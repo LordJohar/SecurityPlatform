@@ -11,67 +11,865 @@
 html body,html body .site-shell,html body .work,html body .global-nav,html body .doc-content,html body .doc-content table,html body .local-toc,html body .toolbar,html body .page-head,html body .related,html body .pager,html body .footer,html body button,html body input,html body select,html body textarea {font-family:Vazir,Vazirmatn,"Portal Vazir",Tahoma,"Segoe UI",Arial,sans-serif !important;}
 /* Keep commands and identifiers legible and aligned. */
 html body .doc-content pre,html body .doc-content code,html body .doc-content kbd,html body .doc-content samp {font-family:Consolas,"Courier New",monospace !important;}
-</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a class="nav-item" href="../00-original/enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a class="nav-item" href="M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a class="nav-item" href="M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a class="nav-item" href="M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a aria-current="page" class="nav-item current" href="M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a class="nav-item" href="M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a class="nav-item" href="M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a class="nav-item" href="M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a class="nav-item" href="M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a class="nav-item" href="M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="M05-vault.html" title="M05 — خزانه و اعتبارنامه">← بعدی</a><a class="tool" href="M03-workflow.html" title="M03 — درخواست و تأیید">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">مشخصات محصول و MVP · 9/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 9 / 56 · مشخصات محصول و MVP</div><h1>M04 — Privileged Account Management</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۳</span><span>نسخه تجمیعی / خط مبنای طراحی</span><span>۸ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:16.07%"></span></div></header><details class="local-toc" id="contents" open=""><summary>فهرست مطالب همین سند</summary><ul class="toc-links"><li><a class="" href="#sec-01">تصمیمات M04-DEC-01..10</a></li><li><a class="" href="#sec-02">پذیرش PACC-001..013</a></li><li><a class="" href="#sec-03">باز</a></li></ul></details><article class="doc-content" id="doc">
-<p>وضعیت: خط مبنای تفویض‌شده، نه آزمون عملی.</p>
-<p>هدف: تفکیک هویت شخص، حساب مقصد و Credential؛ attribution حساب مشترک. Inventory برای Linux local/root، Windows local admin، AD/domain admin، shared، SQL login، service/application، emergency، API/machine. مدیریت عملیاتی فقط حساب‌های انسانی و مقصدهای منتخب آزموده‌شده؛ SQL، سرویس و ماشین فقط ثبت/وابستگی در MVP، بدون تغییر خودکار.</p>
-<p>مدل: Account ID، resource، owner، technical owner، type، privilege، criticality، credential reference، dependency status، rotation policy، interactive access، management status. Secret در Vault نه Inventory. چرخه: discovered/registered → classified → dependency review → pending onboarding → validated → managed → suspended/unmanaged → retired. Offboarding به معنی حذف/disable مقصد نیست.</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th>گروه</th>
-<th>Must</th>
-<th>Should</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Inventory</td>
-<td>دستی، CSV/API، یکتا، resource mapping</td>
-<td>Discovery خودکار read-only</td>
-</tr>
-<tr>
-<td>Classification</td>
-<td>نوع، اختیار، محیط، حساسیت</td>
-<td>پیشنهاد خودکار</td>
-</tr>
-<tr>
-<td>Ownership</td>
-<td>مالک، مسئول فنی، حساب بدون مالک</td>
-<td>بازبینی دوره‌ای</td>
-</tr>
-<tr>
-<td>Dependency</td>
-<td>ثبت وابستگی و وضعیت بررسی</td>
-<td>کشف وابستگی</td>
-</tr>
-<tr>
-<td>Lifecycle</td>
-<td>Onboarding، Offboarding، Suspend</td>
-<td>review دوره‌ای</td>
-</tr>
-<tr>
-<td>Governance</td>
-<td>تأیید onboarding، سیاست حساب، Scope</td>
-<td>Access Certification</td>
-</tr>
-<tr>
-<td>Security</td>
-<td>SoD، Audit، منع تغییر بدون مجوز</td>
-<td>تحلیل ریسک</td>
-</tr>
-<tr>
-<td>Integration</td>
-<td>Vault/Grant/Session</td>
-<td>CMDB</td>
-</tr>
-</tbody>
-</table></div>
-<p>خارج MVP: ایجاد/حذف خودکار حساب‌ها، چرخه خودکار service account و پوشش جامع Cloud/K8s. Discovery به معنی اجازه Rotation نیست. حساب وابسته به Windows Service، scheduled task، IIS App Pool یا DB application باید پیش از تغییر بررسی شود.</p>
-<h2 id="sec-01">تصمیمات M04-DEC-01..10</h2>
-<p>Inventory مستقل Vault؛ تفکیک identity/account؛ شخصی/مشترک؛ ثبت سرویس بدون rotation؛ read-only discovery؛ مالک/حساسیت؛ dependency review؛ secret فقط Vault؛ چند grant معتبر؛ offboarding بدون حذف مقصد.</p>
-<p>Build: inventory/classification/ownership/dependency/lifecycle؛ Integrate: directory/discovery؛ reuse <a href="M03-workflow.html">M03</a>/<a href="M05-vault.html">M05</a>.</p>
-<h2 id="sec-02">پذیرش PACC-001..013</h2>
-<p>ثبت و mapping؛ منع تکرار؛ گزارش بدون مالک؛ منع onboarding غیرمجاز؛ منع rotation با وابستگی ناشناخته؛ تفکیک identity/account؛ audit تغییر مالک؛ کنترل مجوز حساب؛ suspend بدون حذف؛ secret در inventory نباشد؛ ارتباط grant/session؛ خطای validation مانع مدیریت؛ discovery بدون mutation در صورت ارائه.</p>
-<h2 id="sec-03">باز</h2>
-<p>روش discovery، پوشش دقیق حساب و OS، dependency review و قواعد shared account.</p>
+</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a class="nav-item" href="../00-original/enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a class="nav-item" href="M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a class="nav-item" href="M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a class="nav-item" href="M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a aria-current="page" class="nav-item current" href="M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a class="nav-item" href="M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a class="nav-item" href="M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a class="nav-item" href="M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a class="nav-item" href="M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a class="nav-item" href="M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="M05-vault.html" title="M05 — خزانه و اعتبارنامه">← بعدی</a><a class="tool" href="M03-workflow.html" title="M03 — درخواست و تأیید">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">مشخصات محصول و MVP · 9/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 9 / 56 · مشخصات محصول و MVP</div><h1>M04 — Privileged Account Management</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۴</span><span>مشخصات عملکردی M04 / بازنویسی</span><span>۹ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:16.07%"></span></div></header><details class="local-toc" id="contents" open="">
+  <summary>فهرست مطالب همین سند</summary>
+  <ul class="toc-links">
+    <li><a href="#summary">۰۱ — خلاصه مدیریتی</a></li>
+    <li><a href="#intro">۰۲ — معرفی به زبان ساده</a></li>
+    <li><a href="#problem">۰۳ — مسئله و نیاز سازمان</a></li>
+    <li><a href="#objectives">۰۴ — اهداف و شاخص‌های موفقیت</a></li>
+    <li><a href="#scope">۰۵ — محدوده مسئولیت و پوشش حساب‌ها</a></li>
+    <li><a href="#actors">۰۶ — نقش‌ها و مسئولیت‌ها</a></li>
+    <li><a href="#concepts">۰۷ — مفاهیم پایه</a></li>
+    <li><a href="#architecture">۰۸ — معماری مفهومی و مدل اطلاعات</a></li>
+    <li><a href="#sec-01">۰۹ — تصمیمات طراحی (خط مبنای تفویض‌شده)</a></li>
+    <li><a href="#requirements">۱۰ — نیازمندی‌های عملکردی</a></li>
+    <li><a href="#rules">۱۱ — قوانین کسب‌وکار و Dependency Review</a></li>
+    <li><a href="#workflows">۱۲ — جریان‌های کاری و چرخه حساب</a></li>
+    <li><a href="#use-cases">۱۳ — سناریوهای واقعی استفاده</a></li>
+    <li><a href="#security">۱۴ — الزامات امنیتی</a></li>
+    <li><a href="#failures">۱۵ — رفتار هنگام خرابی</a></li>
+    <li><a href="#nfr">۱۶ — الزامات غیرعملکردی</a></li>
+    <li><a href="#dependencies">۱۷ — ارتباط با سایر ماژول‌ها</a></li>
+    <li><a href="#priorities">۱۸ — اولویت‌بندی MoSCoW (حفظ خط مبنا)</a></li>
+    <li><a href="#out-of-scope">۱۹ — خارج از محدوده MVP</a></li>
+    <li><a href="#sec-02">۲۰ — معیارهای پذیرش تفصیلی (Acceptance Criteria)</a></li>
+    <li><a href="#sec-03">۲۱ — تصمیمات باز</a></li>
+    <li><a href="#glossary">۲۲ — واژه‌نامه (Glossary)</a></li>
+  </ul>
+</details><article class="doc-content" id="doc">
+  <h2 id="summary">۰۱ — خلاصه مدیریتی</h2>
+  <p>ماژول M04 مسئول شناخت، ثبت، طبقه‌بندی، تعیین مالک و مدیریت چرخه ورود و خروج حساب‌های ممتاز از پلتفرم است. پیش از آنکه محصول بتواند دسترسی به یک حساب حساس را کنترل کند یا رمز آن را به شکل ایمن تغییر دهد، باید بداند این حساب متعلق به کدام منبع است، چه اختیاری دارد، چه کسی مسئول آن است و چه سرویس‌هایی به آن وابسته‌اند.</p>
+<p>هدف، ایجاد فهرست قابل اعتماد از حساب‌ها و جلوگیری از تغییر ناخواسته در زیرساخت موجود مشتری است. برای مثال، یک حساب که با آن سرویس Windows یا IIS اجرا می‌شود نباید صرفاً به دلیل داشتن سطح دسترسی بالا وارد چرخه تغییر خودکار رمز شود.</p>
+<div class="warning-note">وضعیت: خط مبنای طراحی تفویض‌شده M04، شامل ۱۰ تصمیم و ۱۳ معیار پذیرش قبلی است؛ نه تأیید مستقل تمام جزئیات و نه آزمون عملی. ۸ گروه اولویت موجود بدون تغییر حفظ شده‌اند. شناسه‌های FR، جزئیات مدل و آزمون‌های تکمیلی پیشنهادی در این بازنویسی برای بازبینی تعریف شده‌اند. انتخاب فناوری نهایی باز است.</div>
+
+  <h2 id="intro">۰۲ — معرفی به زبان ساده</h2>
+  <p>حساب ممتاز (Privileged Account) حسابی است که اختیارات حساس دارد؛ مانند root در Linux، مدیر محلی Windows یا حساب مدیریتی دامنه. حتی یک حساب بدون نام مدیریتی ممکن است مجوز حساس داشته باشد. نام حساب معیار کافی برای تعیین سطح اختیار نیست.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">مفهوم</th><th scope="col">معنی</th><th scope="col">مثال</th></tr></thead>
+    <tbody>
+      <tr><td>Identity — هویت</td><td>شخص یا سرویس قابل شناسایی در پلتفرم (M01).</td><td>مهندس نگهداری با حساب شخصی.</td></tr>
+      <tr><td>Target Account — حساب مقصد</td><td>حسابی که سیستم مقصد عملیات را به نام آن اجرا می‌کند (M04).</td><td>root روی سرور آزمایشی A.</td></tr>
+      <tr><td>Credential — اعتبارنامه</td><td>راز یا سازوکار اثبات اختیار استفاده از حساب (M05).</td><td>رمز، کلید SSH یا مرجع اعتبارنامه.</td></tr>
+      <tr><td>Grant — مجوز</td><td>اجازه مشخص استفاده از منبع، حساب و روش در شرایط مصوب (M03).</td><td>اجازه SSH دو ساعته به سرور A.</td></tr>
+      <tr><td>Session — نشست</td><td>اتصال واقعی به مقصد (M06 یا M02).</td><td>نشست SSH ثبت‌شده پیمانکار.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>ممکن است دو فرد با حساب مقصد مشترک عملیات انجام دهند، ولی هویت انسانی، مجوز و نشست هر یک باید جداگانه ردیابی شود. نام حساب مقصد به تنهایی اثبات نمی‌کند کدام فرد عملیات را انجام داده است.</p>
+
+
+  <h2 id="problem">۰۳ — مسئله و نیاز سازمان</h2>
+  <ul>
+  <li>فهرست پراکنده یا ناقص حساب‌ها، حساب بدون مالک و حساب مشترک بدون انتساب قابل ردیابی به فرد.</li>
+  <li>عدم شناخت اختیار واقعی، محیط و وابستگی حساب به سرویس یا برنامه.</li>
+  <li>تغییر رمز یا غیرفعال‌سازی حساب سرویسی بدون بررسی، با احتمال توقف سامانه.</li>
+  <li>ثبت رمز یا کلید در Spreadsheet، تیکت یا Inventory به جای خزانه امن.</li>
+  <li>هم‌نام بودن حساب‌های محلی در سرورهای متفاوت و اشتباه در تطبیق هدف.</li>
+  <li>اشتباه گرفتن مشاهده حساب در Discovery با مجوز مدیریت یا Rotation.</li>
+  <li>حذف یا غیرفعال‌شدن حساب مقصد به دلیل خارج کردن آن از مدیریت PAM.</li>
+</ul>
+<p>M04 اطلاعات حاکمیتی و وضعیت حساب را مستقل نگه می‌دارد. M05 مسئول راز و تغییر منتخب اعتبارنامه است؛ M03 مجوز استفاده را مدیریت می‌کند. هیچ‌یک نباید از ثبت ساده یک حساب نتیجه بگیرند که اجازه تغییر مقصد وجود دارد.</p>
+
+
+  <h2 id="objectives">۰۴ — اهداف و شاخص‌های موفقیت</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">هدف</th><th scope="col">روش سنجش پیشنهادی</th></tr></thead>
+    <tbody>
+      <tr><td>فهرست دقیق و بدون رکورد تکراری</td><td>ثبت دستی و CSV/API، آزمون تطبیق منابع و نام‌های همسان در مقصدهای متفاوت.</td></tr>
+      <tr><td>مالکیت روشن</td><td>گزارش حساب‌های بدون مالک/مسئول فنی و ردیابی تغییر مالک.</td></tr>
+      <tr><td>شناخت وابستگی</td><td>ثبت شواهد بررسی؛ جلوگیری از Rotation حساب با وضعیت نامعلوم.</td></tr>
+      <tr><td>Onboarding کنترل‌شده</td><td>عدم ورود به Managed بدون تأیید، قابلیت پشتیبانی و Validation موفق.</td></tr>
+      <tr><td>حفظ دسترس‌پذیری مقصد</td><td>آزمون Suspend/Offboarding بدون حذف یا Disable حساب واقعی.</td></tr>
+      <tr><td>انتساب عملیات حساب مشترک</td><td>ارتباط Identity، Account ID، Grant، Session و Audit.</td></tr>
+      <tr><td>عدم افشای راز</td><td>آزمون Inventory، CSV، API، لاگ و تیکت برای نبود Secret.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>درصد پوشش Discovery، زمان ثبت، ظرفیت Inventory و زمان اعمال Suspend در PoC تعیین می‌شوند. هیچ عددی از پیش تضمین نشده است.</p>
+
+
+  <h2 id="scope">۰۵ — محدوده مسئولیت و پوشش حساب‌ها</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">نوع حساب</th><th scope="col">ثبت و طبقه‌بندی در MVP</th><th scope="col">مدیریت عملیاتی</th></tr></thead>
+    <tbody>
+      <tr><td>Linux local / root</td><td>بله</td><td>حساب‌های انسانی و مقصدهای منتخب آزموده‌شده؛ مشروط به مالک، وابستگی و قابلیت.</td></tr>
+      <tr><td>Windows local administrator</td><td>بله</td><td>حساب‌های انسانی منتخب؛ بررسی سرویس و Scheduled Task حتی برای Local Admin.</td></tr>
+      <tr><td>AD / Domain admin</td><td>بله</td><td>فقط موارد انسانی منتخب پس از بررسی دقیق وابستگی، دامنه و آزمون Adapter؛ پوشش نسخه/دامنه باز.</td></tr>
+      <tr><td>Personal / Shared</td><td>بله</td><td>در صورت قرار گرفتن در پوشش مقصد و سیاست مصوب؛ حساب مشترک نیازمند انتساب و کنترل هم‌زمانی.</td></tr>
+      <tr><td>SQL login</td><td>بله</td><td>Inventory و وابستگی؛ بدون تغییر خودکار در MVP.</td></tr>
+      <tr><td>Service / Application account</td><td>بله</td><td>ثبت مالک، وابستگی و وضعیت؛ بدون Rotation یا تغییر خودکار در MVP.</td></tr>
+      <tr><td>Emergency account</td><td>بله</td><td>سیاست اختصاصی و مسیر اضطراری کنترل‌شده؛ مدیریت عملیاتی فقط در صورت پوشش آزموده و مجوز.</td></tr>
+      <tr><td>API / Machine identity</td><td>بله</td><td>ثبت و وابستگی؛ بدون تغییر خودکار در MVP.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>طبقه‌بندی‌ها ممکن است هم‌پوشان باشند: یک حساب Domain می‌تواند Service Account یا Shared باشد. تشخیص نوع و کاربری واقعی مستقل از نام و محل ذخیره حساب است. پوشش دقیق حساب، OS و Adapter باید با M05/M09 مشخص شود.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">در M04</th><th scope="col">در ماژول دیگر</th></tr></thead>
+    <tbody>
+      <tr><td>Inventory، Classification، Ownership، Dependency و Lifecycle</td><td>M01 هویت، M02 منابع و سیاست مسیر.</td></tr>
+      <tr><td>سیاست حساب، وضعیت آمادگی مدیریت و Scope</td><td>M03 Grant و Approval، M05 سیاست استفاده/Rotation و Secret.</td></tr>
+      <tr><td>ارجاع حساب به نشست و رخداد</td><td>M06 اجرای نشست؛ M07 نگهداری شواهد.</td></tr>
+      <tr><td>قرارداد Discovery و Import</td><td>M09 Adapter، M10 استقرار، بازیابی و پایش.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="actors">۰۶ — نقش‌ها و مسئولیت‌ها</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">نقش</th><th scope="col">مسئولیت و محدودیت</th></tr></thead>
+    <tbody>
+      <tr><td>Account Owner — مالک حساب</td><td>پاسخگویی سازمانی و تعیین کاربری حساب، حساسیت و مجوز مدیریت.</td></tr>
+      <tr><td>Technical Owner — مسئول فنی</td><td>شناخت مقصد، وابستگی‌ها و اثر تغییر؛ ارائه شواهد Validation و برنامه بازگشت.</td></tr>
+      <tr><td>Resource Owner</td><td>مالک منبع در M02؛ ممکن است با مالک حساب متفاوت باشد.</td></tr>
+      <tr><td>Account / Access Admin</td><td>ثبت، طبقه‌بندی و پیشنهاد Onboarding در Scope مجاز؛ بدون اختیار ضمنی خواندن راز.</td></tr>
+      <tr><td>Security Approver</td><td>بررسی حساسیت و تأیید مدیریت حساب طبق سیاست؛ تفکیک وظایف رعایت شود.</td></tr>
+      <tr><td>Vault Admin / Worker</td><td>اجرای عملیات مجاز خزانه طبق M05؛ نه تغییر خودسرانه مالک یا Scope.</td></tr>
+      <tr><td>Requester / Operator</td><td>درخواست استفاده از حساب مقصد قابل درخواست؛ بدون اختیار تغییر وضعیت یا مشاهده راز مگر با مجوز جداگانه.</td></tr>
+      <tr><td>Auditor / SOC Analyst</td><td>مشاهده تاریخچه و گزارش‌های مجاز؛ نه دستکاری شواهد.</td></tr>
+      <tr><td>Discovery Identity</td><td>هویت سرویس محدود برای خواندن اطلاعات مجاز مقصد؛ بدون اختیار تغییر حساب.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>این نقش‌ها نمونه طراحی هستند؛ ماتریس نهایی Permission و شیوه تفویض اختیار باید با M01 و M03 تعیین شود.</p>
+
+
+  <h2 id="concepts">۰۷ — مفاهیم پایه</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">مفهوم</th><th scope="col">توضیح ساده</th></tr></thead>
+    <tbody>
+      <tr><td>Inventory</td><td>فهرست ساختاریافته حساب‌ها و اطلاعات مدیریتی؛ محل نگهداری راز نیست.</td></tr>
+      <tr><td>Discovery / Registration</td><td>شناسایی حساب موجود / ثبت آگاهانه آن در Inventory؛ هیچ‌کدام مجوز تغییر نیست.</td></tr>
+      <tr><td>Classification</td><td>تعیین نوع، اختیار، محیط و حساسیت حساب؛ ممکن است نیازمند بررسی انسانی باشد.</td></tr>
+      <tr><td>Dependency</td><td>هر سرویس، برنامه یا وظیفه‌ای که برای عملکرد به حساب یا اعتبارنامه وابسته است.</td></tr>
+      <tr><td>Dependency Review</td><td>بررسی مستند وابستگی و تأیید نتیجه توسط فرد مسئول؛ نبود اطلاعات با نبود وابستگی یکسان نیست.</td></tr>
+      <tr><td>Onboarding</td><td>فرایند کنترل‌شده آماده‌سازی حساب برای مدیریت محصول، پس از بررسی و تأیید.</td></tr>
+      <tr><td>Validation</td><td>آزمون قابلیت و اعتبار اطلاعات لازم برای مدیریت؛ بدون تغییر غیرمجاز مقصد.</td></tr>
+      <tr><td>Suspend</td><td>تعلیق مدیریت یا استفاده جدید از حساب در پلتفرم؛ نه Disable حساب واقعی.</td></tr>
+      <tr><td>Offboarding / Retired</td><td>خروج کنترل‌شده از دامنه مدیریت / وضعیت پایان چرخه در Inventory؛ نه حذف مقصد.</td></tr>
+      <tr><td>Vault Reference</td><td>شناسه یا مرجع امن اعتبارنامه در M05، بدون نگهداری مقدار آن در M04.</td></tr>
+      <tr><td>Attribution</td><td>انتساب عملیات به هویت شخص، حساب مقصد، مجوز و نشست قابل ردیابی.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="architecture">۰۸ — معماری مفهومی و مدل اطلاعات</h2>
+  <p>Inventory اختصاصی محصول، منبع اطلاعات حاکمیتی حساب است. اطلاعات واقعی مقصد از ثبت معتبر یا Discovery خواندنی دریافت می‌شود. اعتبارنامه و عملیات حساس آن از M05، مجوز از M03 و نشست از M06 جدا هستند.</p>
+<svg viewBox="0 0 800 390" role="img" aria-labelledby="pacc-diagram-title" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;height:auto;display:block;margin:auto">
+  <title id="pacc-diagram-title">Account inventory, identity, credential vault and grant relationships</title>
+  <defs><marker id="pacc-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#14675f"/></marker></defs>
+  <g fill="#e6efed" stroke="#86a9a2"><rect x="20" y="15" width="240" height="50" rx="8"/><rect x="280" y="15" width="240" height="50" rx="8"/><rect x="540" y="15" width="240" height="50" rx="8"/><rect x="240" y="115" width="320" height="65" rx="8"/><rect x="20" y="230" width="240" height="60" rx="8"/><rect x="280" y="230" width="240" height="60" rx="8"/><rect x="540" y="230" width="240" height="60" rx="8"/><rect x="240" y="335" width="320" height="42" rx="8"/></g>
+  <g font-family="Arial,sans-serif" font-size="14" fill="#172b36" text-anchor="middle"><text x="140" y="35">Manual / CSV / API</text><text x="140" y="53" font-size="12">Registration</text><text x="400" y="35">Directory / Discovery</text><text x="400" y="53" font-size="12">Read-only when available</text><text x="660" y="35">M01 / M02</text><text x="660" y="53" font-size="12">Identity / Resource</text><text x="400" y="140">M04 Account Inventory</text><text x="400" y="159" font-size="12">Owner / Classification / Dependency / Lifecycle</text><text x="140" y="254">M03 Grant</text><text x="140" y="273" font-size="12">Account-specific authorization</text><text x="400" y="254">M05 Vault</text><text x="400" y="273" font-size="12">Reference only in M04</text><text x="660" y="254">M06 Session</text><text x="660" y="273" font-size="12">Identity + account + grant</text><text x="400" y="361">M07 Audit and Evidence</text></g>
+  <g fill="none" stroke="#14675f" stroke-width="2" marker-end="url(#pacc-arrow)"><path d="M140 65 V90 H325 V115"/><path d="M400 65 V115"/><path d="M660 65 V90 H475 V115"/><path d="M325 180 V205 H140 V230"/><path d="M400 180 V230"/><path d="M475 180 V205 H660 V230"/><path d="M140 290 V310 H325 V335"/><path d="M400 290 V335"/><path d="M660 290 V310 H475 V335"/></g>
+</svg><p>شکل روابط منطقی را نشان می‌دهد، نه توپولوژی یا ترتیب قطعی API. اطلاعات حساب و Credential از هم جدا هستند؛ حتی داشتن مرجع Vault نباید به معنی اجازه Reveal یا Use باشد.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">فیلد خط مبنا</th><th scope="col">معنی و کنترل پیشنهادی</th></tr></thead>
+    <tbody>
+      <tr><td>Account ID</td><td>شناسه داخلی پایدار؛ مستقل از نام نمایشی.</td></tr>
+      <tr><td>Resource</td><td>ارجاع مقصد در M02؛ دامنه حساب و منبع باید معتبر باشد.</td></tr>
+      <tr><td>Owner / Technical Owner</td><td>مالک سازمانی و مسئول فنی؛ نبود هرکدام قابل مشاهده باشد.</td></tr>
+      <tr><td>Type / Privilege</td><td>نوع و سطح اختیار؛ مشترک/شخصی و کاربری انسانی/سرویسی با شواهد.</td></tr>
+      <tr><td>Criticality / Environment</td><td>حساسیت حساب و محیط مقصد؛ Production/Test و مانند آن.</td></tr>
+      <tr><td>Credential Reference</td><td>ارجاع غیرمحرمانه به M05؛ دسترسی به مرجع به معنی دسترسی به راز نیست.</td></tr>
+      <tr><td>Dependency Status</td><td>نتیجه بررسی وابستگی و ارجاع شواهد؛ Unknown با No Dependency متفاوت.</td></tr>
+      <tr><td>Rotation Policy</td><td>ارجاع سیاست M05؛ تعیین سیاست به معنی اجازه اجرا نیست.</td></tr>
+      <tr><td>Interactive Access</td><td>مجاز بودن استفاده تعاملی طبق سیاست و نوع حساب؛ برای سرویس به‌طور پیش‌فرض مجوز جدید صادر نشود.</td></tr>
+      <tr><td>Management Status</td><td>وضعیت چرخه مدیریت مستقل از فعال/غیرفعال بودن حساب واقعی در مقصد.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>پیشنهاد تکمیلی مدل: ثبت شناسه بومی مقصد در صورت قابلیت، نوع دامنه هویت مقصد، زمان و منبع آخرین مشاهده، نسخه رکورد و شواهد بررسی وابستگی. کلید یکتایی دقیق و نحوه تطبیق حساب دامینی در چند Resource در تصمیمات باز تثبیت می‌شود. Schema فیزیکی هنوز انتخاب نشده است.</p>
+
+
+  <h2 id="sec-01">۰۹ — تصمیمات طراحی (خط مبنای تفویض‌شده)</h2>
+  <h3 id="m04-dec-01"><code>M04-DEC-01</code> — Inventory مستقل از Vault</h3>
+<p><strong>شرح:</strong> اطلاعات مالکیت، نوع، منبع و چرخه در M04؛ مقدار Credential در M05.</p>
+<p><strong>دلیل و اثر:</strong> جست‌وجو و گزارش حساب نباید به افشای راز منجر شود؛ Inventory حتی برای حساب فاقد Vault Reference معتبر قابل استفاده است.</p>
+
+<h3 id="m04-dec-02"><code>M04-DEC-02</code> — تفکیک Identity و Account</h3>
+<p><strong>شرح:</strong> هویت انسانی یا ماشین با حساب مقصد و مرجع اعتبارنامه یکی نیست.</p>
+<p><strong>دلیل و اثر:</strong> قابلیت ردیابی فردی حتی در استفاده از حساب مشترک و جلوگیری از تخصیص ضمنی اختیار مقصد.</p>
+
+<h3 id="m04-dec-03"><code>M04-DEC-03</code> — پشتیبانی حساب شخصی و مشترک</h3>
+<p><strong>شرح:</strong> ثبت نوع استفاده و اتصال Grant/Session به هویت فردی؛ کنترل هم‌زمانی در M05/M06.</p>
+<p><strong>دلیل و اثر:</strong> حساب root مشترک نباید همه استفاده‌ها را به نام یک فرد ثبت کند.</p>
+
+<h3 id="m04-dec-04"><code>M04-DEC-04</code> — ثبت Service Account بدون Rotation خودکار</h3>
+<p><strong>شرح:</strong> SQL، سرویس، برنامه و ماشین در MVP برای Inventory و وابستگی ثبت شوند؛ نه تغییر خودکار.</p>
+<p><strong>دلیل و اثر:</strong> تغییر ناخواسته رمز ممکن است سرویس، App Pool، Job یا برنامه وابسته را متوقف کند.</p>
+
+<h3 id="m04-dec-05"><code>M04-DEC-05</code> — Discovery خواندنی (Read-only)</h3>
+<p><strong>شرح:</strong> در صورت ارائه قابلیت Should، فقط اطلاعات حساب در Scope مجاز خوانده شود؛ بدون تغییر مقصد.</p>
+<p><strong>دلیل و اثر:</strong> شناخت حساب با مجوز مدیریت آن برابر نیست؛ کاهش ریسک حین Discovery.</p>
+
+<h3 id="m04-dec-06"><code>M04-DEC-06</code> — مالکیت و حساسیت</h3>
+<p><strong>شرح:</strong> مالک، مسئول فنی، سطح اختیار و حساسیت ثبت شوند؛ حساب بدون مالک گزارش شود.</p>
+<p><strong>دلیل و اثر:</strong> برای تصمیم مدیریت و تغییر حساس باید مسئول و اثر آن روشن باشد.</p>
+
+<h3 id="m04-dec-07"><code>M04-DEC-07</code> — Dependency Review پیش از تغییر</h3>
+<p><strong>شرح:</strong> نتیجه بررسی وابستگی و شواهد قبل از ورود به مدیریت تغییردهنده یا Rotation کنترل شود.</p>
+<p><strong>دلیل و اثر:</strong> Unknown نباید به عنوان نبود وابستگی فرض شود؛ تغییر دارای ریسک بدون بررسی ممنوع.</p>
+
+<h3 id="m04-dec-08"><code>M04-DEC-08</code> — Secret فقط در Vault</h3>
+<p><strong>شرح:</strong> مقدار راز در M04، CSV، API، تیکت یا لاگ نگهداری نشود؛ فقط Reference.</p>
+<p><strong>دلیل و اثر:</strong> تفکیک مجوز مشاهده اطلاعات حساب از Use/Reveal/Rotate در M05.</p>
+
+<h3 id="m04-dec-09"><code>M04-DEC-09</code> — پشتیبانی چند Grant معتبر</h3>
+<p><strong>شرح:</strong> حساب می‌تواند چند Grant مستقل داشته باشد؛ هر استفاده و نشست باید انتساب معتبر و کنترل هم‌زمانی داشته باشد.</p>
+<p><strong>دلیل و اثر:</strong> لغو Grant A نباید بی‌دلیل B را لغو کند؛ وجود چند Grant الزاماً به معنی Checkout هم‌زمان نیست.</p>
+
+<h3 id="m04-dec-10"><code>M04-DEC-10</code> — Offboarding بدون حذف حساب مقصد</h3>
+<p><strong>شرح:</strong> تعلیق یا خروج حساب از مدیریت، با پیگیری دسترسی‌های پلتفرم؛ هیچ Disable/Delete خودکار در مقصد.</p>
+<p><strong>دلیل و اثر:</strong> پرهیز از توقف سرویس و تغییر ناخواسته؛ عملیات مستقل مقصد فقط خارج از این چرخه و طبق فرایند مجاز مشتری.</p>
+<p>Build: مدل Inventory، Classification، Ownership، Dependency و Lifecycle در محصول. Integrate: Directory و Discovery از طریق Adapter. Reuse: Approval/Grant در M03 و Credential Lifecycle در M05. این جهت‌گیری خط مبناست؛ انتخاب فناوری اجرایی هنوز باز است.</p>
+
+
+  <h2 id="requirements">۱۰ — نیازمندی‌های عملکردی</h2>
+  <p>سند قبلی ۸ گروه Must/Should دارد، نه فهرست شمارش‌شده قابلیت‌های مستقل. برای ردیابی در این نسخه، عبارت‌های همان جدول به ۳۱ ردیف (۲۳ Must و ۸ Should) بسط داده شده‌اند. CSV/API و Vault/Grant/Session همچنان هر کدام یک ردیف ترکیبی محسوب شده‌اند. این شمارش جدید طراحی است، نه تعداد تاریخی مصوب. ستون «عبارت خط مبنا» برای تطبیق حفظ شده است.</p>
+<h3>Inventory</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M04-FR-01</code></td><td>ثبت دستی</td><td>Manual Registration</td><td>ثبت حساب با Resource معتبر، نوع و اطلاعات پایه توسط عامل مجاز؛ بدون تغییر مقصد.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-02</code></td><td>CSV/API</td><td>CSV / API Import</td><td>ثبت گروهی از فایل یا API با کنترل Scope، اعتبارسنجی هر ردیف، گزارش خطا و منع دریافت Secret؛ اجرای دوباره نباید تکرار بسازد.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-03</code></td><td>یکتا</td><td>Account Uniqueness</td><td>کنترل هویت حساب با دامنه و منبع معتبر؛ حساب هم‌نام در دو مقصد محلی متفاوت ادغام نشود.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-04</code></td><td>resource mapping</td><td>Resource Mapping</td><td>پیوند قابل ردیابی حساب به Resource یا دامنه معتبر؛ جلوگیری از ارتباط نامعتبر.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-05</code></td><td>Discovery خودکار read-only</td><td>Read-only Automatic Discovery</td><td>خواندن حساب‌های موجود در مقصدهای پشتیبانی‌شده با هویت محدود؛ پیشنهاد ثبت و عدم تغییر مقصد.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Classification</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M04-FR-06</code></td><td>نوع</td><td>Account Type</td><td>تفکیک local/root، domain، shared، SQL، service/application، emergency و API/machine؛ نوع و کاربری واقعی قابل ثبت.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-07</code></td><td>اختیار</td><td>Privilege Classification</td><td>سطح اختیار و منبع شواهد ثبت شود؛ نام حساب به تنهایی کافی نیست.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-08</code></td><td>محیط</td><td>Environment Classification</td><td>وابستگی حساب به محیط و Resource صحیح؛ تفکیک Production/Test و Scope.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-09</code></td><td>حساسیت</td><td>Criticality Classification</td><td>تعیین حساسیت و اثر امنیتی/عملیاتی؛ تغییر حساسیت ثبت شود.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-10</code></td><td>پیشنهاد خودکار</td><td>Automatic Classification Suggestion</td><td>پیشنهاد قابل بازبینی از اطلاعات کشف‌شده؛ عدم تغییر قطعی نوع یا اختیار بدون فرایند معتبر.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Ownership</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M04-FR-11</code></td><td>مالک</td><td>Account Ownership</td><td>تخصیص مالک سازمانی، ثبت تغییر و دامنه مسئولیت.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-12</code></td><td>مسئول فنی</td><td>Technical Ownership</td><td>ثبت فرد یا گروه مسئول شناخت وابستگی و عملیات مقصد.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-13</code></td><td>حساب بدون مالک</td><td>Unowned Account Reporting</td><td>گزارش حساب فاقد مالک یا مسئول؛ عدم عبور از کنترل‌های لازم Onboarding.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-14</code></td><td>بازبینی دوره‌ای</td><td>Periodic Ownership Review</td><td>بازبینی مالکیت و پیگیری موارد بی‌پاسخ طبق سیاست.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Dependency</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M04-FR-15</code></td><td>ثبت وابستگی</td><td>Dependency Register</td><td>ثبت سرویس، برنامه، وظیفه یا مصرف‌کننده وابسته، محیط، مسئول و شاهد بررسی؛ عدم نگهداری راز.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-16</code></td><td>وضعیت بررسی</td><td>Dependency Review Status</td><td>تفکیک وضعیت نامعلوم، در بررسی، بررسی‌شده و وابستگی شناسایی‌شده؛ کنترل تغییر بر اساس نتیجه معتبر.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-17</code></td><td>کشف وابستگی</td><td>Dependency Discovery</td><td>کمک خواندنی به شناسایی وابستگی؛ نبود نتیجه کشف اثبات نبود وابستگی نیست.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Lifecycle</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M04-FR-18</code></td><td>Onboarding</td><td>Account Onboarding</td><td>ورود کنترل‌شده پس از ثبت، طبقه‌بندی، بررسی وابستگی، تأیید و Validation؛ بررسی مرجع Vault در صورت نیاز.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-19</code></td><td>Offboarding</td><td>Account Offboarding</td><td>خروج کنترل‌شده از مدیریت پلتفرم؛ پیگیری Grant/Session مشمول و نگهداری سابقه؛ بدون Delete/Disable مقصد.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-20</code></td><td>Suspend</td><td>Account Suspension</td><td>منع استفاده جدید یا مدیریت تغییردهنده طبق Scope و پیگیری دسترسی موجود؛ عدم تغییر خودکار مقصد.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-21</code></td><td>review دوره‌ای</td><td>Periodic Account Review</td><td>بازبینی چرخه، وضعیت و ضرورت ادامه مدیریت.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Governance</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M04-FR-22</code></td><td>تأیید onboarding</td><td>Onboarding Approval</td><td>تأیید معتبر عامل دارای اختیار، بدون خودتأییدی یا عبور از سیاست؛ با استفاده از M03 در صورت انطباق.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-23</code></td><td>سیاست حساب</td><td>Account Policy</td><td>تعریف مجاز بودن استفاده تعاملی و ارجاع سیاست Credential/Rotation؛ رد ناسازگاری نوع و قابلیت.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-24</code></td><td>Scope</td><td>Scope Validation</td><td>کنترل سمت سرور دامنه منبع، حساب، مالک، نقش و عملیات؛ عدم اعطای ضمنی اختیار.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-25</code></td><td>Access Certification</td><td>Access Certification</td><td>بازبینی و تأیید دوره‌ای مجوزهای حساب توسط مالک مجاز؛ خارج از الزامات Must.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Security</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M04-FR-26</code></td><td>SoD</td><td>Separation of Duties</td><td>تفکیک ثبت، تأیید، عملیات حساس و مشاهده Secret؛ کنترل اختیار بر اساس M01.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-27</code></td><td>Audit</td><td>Account Audit Trail</td><td>ثبت عامل، زمان، شناسه حساب/منبع، قبل/بعد و نتیجه تغییر؛ ارجاع M07.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-28</code></td><td>منع تغییر بدون مجوز</td><td>Unauthorized Mutation Prevention</td><td>عدم تغییر مقصد یا سیاست حساس بدون مجوز معتبر و قابلیت آزموده؛ بررسی مجدد وابستگی قبل از تغییر.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-29</code></td><td>تحلیل ریسک</td><td>Account Risk Analysis</td><td>تحلیل ریسک قابل توضیح برای بازبینی انسانی؛ جایگزین Approval نیست.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Integration</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M04-FR-30</code></td><td>Vault/Grant/Session</td><td>Vault / Grant / Session Integration</td><td>پیوند Account ID به Vault Reference، Grant و Session مستقل؛ کنترل Use و وضعیت حساب در مسیر واقعی، نه ذخیره Secret.</td><td>M</td></tr>
+      <tr><td><code>M04-FR-31</code></td><td>CMDB</td><td>CMDB Integration</td><td>تطبیق اختیاری حساب/منبع با داده پیکربندی سازمان؛ کنترل تعارض و مرجع مالکیت.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>توصیه اجرایی برای Import: پیش‌نمایش/اعتبارسنجی رکورد، تشخیص تعارض، گزارش ردیف موفق و ناموفق و ثبت نتیجه؛ ستون رمز یا کلید نباید وارد Inventory شود. سیاست دقیق تراکنش دسته‌ای و مدل شناسه در طراحی تفصیلی تعیین می‌شود.</p>
+
+
+  <h2 id="rules">۱۱ — قوانین کسب‌وکار و Dependency Review</h2>
+  <ul>
+  <li>ثبت/کشف حساب اجازه تغییر مقصد، اعطای Grant، خواندن راز یا Rotation نیست.</li>
+  <li>شناسه حساب و Resource باید قابل تطبیق باشند؛ نام نمایشی به تنهایی معیار یکتایی یا انتساب نیست.</li>
+  <li>حساب‌های SQL، سرویس، برنامه و ماشین در MVP به چرخه تغییر خودکار وارد نمی‌شوند، حتی اگر مالک داشته باشند.</li>
+  <li>برای حساب انسانی منتخب، نوع حساب، مالک و مسئول فنی، حساسیت، وابستگی، Scope و قابلیت Adapter قبل از مدیریت تغییردهنده بررسی شوند.</li>
+  <li>وابستگی نامعلوم، قدیمی یا بررسی ناقص نباید به‌عنوان No Dependency تلقی شود؛ Rotation و تغییر حساس تا بررسی معتبر مسدود شوند.</li>
+  <li>Validation موفق شرط لازم برای Managed است، نه مجوز همیشگی تغییر؛ M05 قبل از عملیات Pre-check مستقل انجام دهد.</li>
+  <li>Managed به معنی مجاز بودن Use، Reveal یا Rotate برای هر کاربر نیست؛ هر عملیات مجوز مستقل لازم دارد.</li>
+  <li>Suspend/Offboarding باید مسیرهای جدید وابسته به حساب را در پلتفرم محدود و دسترسی‌های موجود مشمول را طبق سیاست پیگیری کند؛ حساب مقصد خودکار Disable/Delete نشود.</li>
+  <li>Grantهای هم‌پوشان مستقل‌اند؛ لغو یکی به معنی لغو همه یا اجازه استفاده هم‌زمان از راز نیست.</li>
+  <li>بازبینی مالکیت یا نوع حساب نباید بدون مجوز و Audit تغییر قطعی در مقصد ایجاد کند.</li>
+</ul>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">وضعیت پیشنهادی بررسی وابستگی</th><th scope="col">معنی</th><th scope="col">رفتار تغییر حساس</th></tr></thead>
+    <tbody>
+      <tr><td>Unknown / Not Reviewed</td><td>اطلاعات کافی یا شواهد معتبر موجود نیست.</td><td>Block.</td></tr>
+      <tr><td>Review in Progress</td><td>بررسی ناقص است.</td><td>Block.</td></tr>
+      <tr><td>Reviewed — No Known Dependency</td><td>بررسی مستند در دامنه و زمان مشخص انجام شده و وابستگی شناخته نشده؛ تضمین مطلق نیست.</td><td>فقط حساب انسانی پشتیبانی‌شده، پس از سایر کنترل‌ها و تأیید؛ بررسی مجدد در صورت تغییر شرایط.</td></tr>
+      <tr><td>Reviewed — Dependency Identified</td><td>وابستگی معلوم و مستند است.</td><td>بدون بررسی اثر و مسیر مجاز تغییر انجام نشود؛ Service/SQL/Machine همچنان بدون تغییر خودکار.</td></tr>
+      <tr><td>Review Stale / Changed</td><td>داده بررسی قدیمی یا محیط تغییر کرده است.</td><td>تا بازاعتبارسنجی Block.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>این نام‌ها پیشنهاد تفصیلی‌اند؛ سند پایه فقط ثبت وابستگی و وضعیت بررسی را الزام می‌کند. مدت اعتبار Review و مسئول تأیید در تصمیمات باز تعیین می‌شود.</p>
+
+
+  <h2 id="workflows">۱۲ — جریان‌های کاری و چرخه حساب</h2>
+  <h3>ثبت یا کشف</h3>
+<blockquote>ثبت دستی/CSV/API یا Discovery خواندنی ← تطبیق Resource و شناسه ← ثبت/پیشنهاد رکورد بدون راز ← رسیدگی به تعارض ← Registered یا Discovered.</blockquote>
+<h3>طبقه‌بندی و مالکیت</h3>
+<blockquote>بررسی نوع/اختیار/محیط/حساسیت ← تخصیص مالک و مسئول فنی ← گزارش موارد بدون مالک ← Classified.</blockquote>
+<h3>بررسی وابستگی</h3>
+<blockquote>جمع‌آوری اطلاعات مجاز سرویس‌ها، Jobها، برنامه‌ها ← ثبت شواهد و Scope بررسی ← تأیید مسئول ← تصمیم درباره آمادگی مدیریت؛ Unknown مسدود.</blockquote>
+<h3>Onboarding</h3>
+<blockquote>درخواست ورود حساب به مدیریت ← بررسی نوع و پوشش مقصد ← تأیید مجاز ← Validation کنترل‌شده و ارجاع Vault در صورت نیاز ← Managed فقط پس از نتیجه معتبر.</blockquote>
+<h3>استفاده حساب مشترک</h3>
+<blockquote>Identity شخصی M01 ← Grant معتبر شامل Account در M03 ← استفاده امن Credential در M05 ← نشست M06 ← ارتباط شناسه‌ها در M07.</blockquote>
+<h3>Suspend</h3>
+<blockquote>عامل مجاز و دلیل ← تعلیق استفاده/تغییر جدید در پلتفرم ← پیگیری Grant/Session مشمول ← ثبت نتیجه واقعی ← بازگشت فقط با ارزیابی و تأیید لازم.</blockquote>
+<h3>Offboarding</h3>
+<blockquote>تصمیم مجاز خروج از مدیریت ← منع دسترسی جدید از پلتفرم ← رسیدگی به Grant/Session و عملیات جاری ← حفظ تاریخچه و رسیدگی امن به مرجع M05 طبق سیاست ← Unmanaged/Retired، بدون حذف مقصد.</blockquote>
+<h3>بازگشت پس از خرابی</h3>
+<blockquote>بازیابی Inventory ← تطبیق مقصد و مرجع Vault ← بازاعتبارسنجی وضعیت، مجوز و وابستگی ← عدم احیای مدیریت یا دسترسی قدیمی بدون تأیید.</blockquote><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">Management Status</th><th scope="col">توضیح و کنترل</th></tr></thead>
+    <tbody>
+      <tr><td>Discovered / Registered</td><td>حساب مشاهده یا ثبت شده؛ هیچ اجازه تغییر از این وضعیت ناشی نمی‌شود.</td></tr>
+      <tr><td>Classified</td><td>نوع، محیط، حساسیت و اختیار ثبت/بررسی شده‌اند.</td></tr>
+      <tr><td>Dependency Review</td><td>وابستگی در حال بررسی یا نتیجه مستند شده؛ عبور از مرحله تابع سیاست است.</td></tr>
+      <tr><td>Pending Onboarding</td><td>در انتظار کنترل و تأیید معتبر برای ورود به مدیریت.</td></tr>
+      <tr><td>Validated</td><td>Validation لازم موفق؛ فعال‌شدن مدیریت هنوز نیازمند تکمیل شروط است.</td></tr>
+      <tr><td>Managed</td><td>حساب در دامنه عملیات پشتیبانی‌شده و سیاست معتبر مدیریت می‌شود؛ مجوز هر عملیات مستقل.</td></tr>
+      <tr><td>Suspended / Unmanaged</td><td>تعلیق موقت یا خروج از دامنه مدیریت؛ بدون تغییر خودکار حساب مقصد.</td></tr>
+      <tr><td>Retired</td><td>پایان چرخه Inventory با تاریخچه محفوظ؛ به معنی حذف یا Disable مقصد نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>چرخه بالا مراحل سند پایه را حفظ می‌کند. مسیرهای برگشت، Retry، وضعیت جزئی شکست و نحوه برخورد با Grant فعال در طراحی تفصیلی تثبیت می‌شوند. وضعیت Management از وضعیت حساب مقصد (مثلاً Enabled/Disabled) و وضعیت Credential در M05 مستقل است.</p>
+
+
+  <h2 id="use-cases">۱۳ — سناریوهای واقعی استفاده</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">سناریو</th><th scope="col">رفتار مطلوب</th><th scope="col">کنترل منفی</th></tr></thead>
+    <tbody>
+      <tr><td>Linux root روی دو سرور آزمایشی</td><td>ثبت دو حساب محلی مستقل و Resource صحیح؛ فقط یکی برای مدیریت منتخب تأیید شود.</td><td>نام root باعث ادغام یا انتقال مجوز به سرور دیگر نشود.</td></tr>
+      <tr><td>Windows local administrator</td><td>ثبت، بررسی گروه‌ها و وابستگی سرویس/Task، تأیید و Validation در محیط آزمون.</td><td>اگر وابستگی نامعلوم یا قابلیت Adapter نامعتبر باشد، تغییر رمز مجاز نشود.</td></tr>
+      <tr><td>حساب اجرای Windows Service</td><td>Inventory و ثبت سرویس وابسته، مالک فنی و اثر توقف.</td><td>حتی با دسترسی ممتاز و مالک مشخص، Rotation خودکار در MVP اجرا نشود.</td></tr>
+      <tr><td>IIS Application Pool</td><td>ثبت Identity مورد استفاده Pool، برنامه و مسئول؛ تعیین اینکه حساب اختصاصی یا داخلی است.</td><td>هیچ تغییر رمز، Disable یا Restart خودکار به دلیل Discovery/Onboarding انجام نشود.</td></tr>
+      <tr><td>SQL login برنامه</td><td>ثبت SQL instance/resource، کاربری برنامه، وابستگی و وضعیت بررسی.</td><td>SQL login وارد چرخه تغییر خودکار MVP نشود.</td></tr>
+      <tr><td>حساب AD انسانی ممتاز</td><td>ثبت دامنه و هویت حساب، بررسی وابستگی احتمالی و قابلیت منتخب.</td><td>ثبت حساب دامینی به معنی مدیریت همه اعضای گروه یا منابع دامنه نیست.</td></tr>
+      <tr><td>حساب مشترک نگهداری</td><td>دو هویت شخصی، Grant مستقل و Session قابل انتساب؛ سیاست هم‌زمانی M05 اعمال شود.</td><td>نام حساب مشترک به جای هویت فردی یا Reveal خودکار استفاده نشود.</td></tr>
+      <tr><td>خارج کردن حساب قدیمی از PAM</td><td>Offboarding و پیگیری دسترسی‌های پلتفرم؛ حساب واقعی و سرویس مشتری دست‌نخورده.</td><td>عدم حذف، Disable یا تغییر Credential خودکار.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>سناریوها مثال طراحی هستند، نه داده یا گزارش آزمون از محیط واقعی مشتری. هرگونه آزمون تغییردهنده باید در Lab ایزوله یا با مجوز صریح مشتری و طرح بازگشت انجام شود.</p>
+
+
+  <h2 id="security">۱۴ — الزامات امنیتی</h2>
+  <ul>
+  <li>کنترل سمت سرور دسترسی به رکورد و عملیات بر اساس Account ID، Resource، Site و Scope؛ حفاظت در برابر دستکاری شناسه.</li>
+  <li>راز تنها در M05؛ Inventory، فایل Import، پاسخ API، اعلان و تیکت فاقد مقدار رمز، کلید یا Token کامل باشند. اگر داده ناخواسته حاوی راز دریافت شد، عدم بازتاب و رسیدگی امن طبق سیاست.</li>
+  <li>Discovery در صورت پیاده‌سازی با اعتبار خواندنی، دامنه محدود، ارتباط امن و بدون عملیات تغییر؛ نتیجه کشف فقط شاهد محدود است.</li>
+  <li>تفکیک وظایف ثبت/تأیید/اجرا و مشاهده راز؛ هیچ نقش مالک یا مدیر حساب به‌صورت ضمنی Reveal نگیرد.</li>
+  <li>تأیید Onboarding به حساب و Scope مشخص مرتبط باشد؛ تغییر مهم در نوع، مقصد یا وابستگی نیازمند ارزیابی مجدد لازم است.</li>
+  <li>کنترل وابستگی پیش از عملیات حساس؛ نوع حساب و قابلیت Adapter باید مستقلاً بررسی شوند؛ حساب inventory-only وارد عملیات خودکار نشود.</li>
+  <li>Audit عامل، زمان، قبل/بعد، دلیل و نتیجه؛ تاریخچه هویت و Grant/Session حفظ شود.</li>
+  <li>نتیجه عملیات و وضعیت Provider صادقانه گزارش شوند؛ عدم مشاهده مقصد به معنی سالم بودن آن یا موفقیت تغییر نیست.</li>
+</ul>
+
+
+  <h2 id="failures">۱۵ — رفتار هنگام خرابی</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">خرابی / وضعیت</th><th scope="col">رفتار مورد انتظار</th><th scope="col">بازیابی پیشنهادی</th></tr></thead>
+    <tbody>
+      <tr><td>Import با رکورد نامعتبر</td><td>خطای قابل ردیابی بدون ثبت تکراری یا افشای داده حساس؛ رکورد نامعتبر فعال نشود.</td><td>اصلاح ردیف و اجرای مجدد امن؛ سیاست تراکنش دسته‌ای باز.</td></tr>
+      <tr><td>Discovery قطع یا ناقص</td><td>وضعیت نتیجه ناقص/نامعلوم؛ عدم حذف حساب‌هایی که در خروجی دیده نشدند.</td><td>Retry محدود و مشاهده دوباره، بدون Mutation.</td></tr>
+      <tr><td>مالک یا وابستگی نامعلوم</td><td>حساب در Inventory قابل گزارش؛ عملیات تغییردهنده مسدود.</td><td>تخصیص مسئول، بررسی و تأیید شواهد.</td></tr>
+      <tr><td>Validation ناموفق</td><td>عدم انتقال به Managed؛ ثبت دلیل شکست بدون Secret.</td><td>اصلاح و تکرار مجاز Validation در دامنه آزموده.</td></tr>
+      <tr><td>Vault Reference ناسازگار یا در دسترس نیست</td><td>عدم Use/Rotation فاقد شرایط لازم؛ وضعیت رکورد حساب با وضعیت Credential اشتباه نشود.</td><td>تطبیق مرجع با M05 و تأیید سلامت.</td></tr>
+      <tr><td>تغییر نوع یا مقصد خارج محصول</td><td>ثبت اختلاف و بررسی مجدد؛ عدم تطبیق خودکار هویت حساب صرفاً بر اساس نام.</td><td>تأیید مالک و بازاعتبارسنجی قبل از عملیات.</td></tr>
+      <tr><td>Suspend با نشست فعال یا قطع Provider</td><td>منع استفاده جدید مشمول در اجزای قابل کنترل؛ پیگیری قطع/لغو با M03/M06، وضعیت Pending/Failed در صورت عدم تأیید.</td><td>Reconciliation و شاهد واقعی؛ بدون تغییر ناخواسته مقصد.</td></tr>
+      <tr><td>Restore داده قدیمی</td><td>عدم احیای Grant، مدیریت یا مرجع ناسازگار بدون بررسی وضعیت معتبر.</td><td>تطبیق Inventory با M02/M03/M05 و مقصد؛ فعال‌سازی بعد از کنترل.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="nfr">۱۶ — الزامات غیرعملکردی</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">محور</th><th scope="col">روش سنجش پیشنهادی</th></tr></thead>
+    <tbody>
+      <tr><td>کارایی</td><td>زمان فهرست، جست‌وجو و Import در بار هدف؛ اعداد در PoC.</td></tr>
+      <tr><td>ظرفیت</td><td>تعداد حساب، Resource، وابستگی و رکورد Import هم‌زمان طبق پروفایل مشتری.</td></tr>
+      <tr><td>صحت داده</td><td>آزمون یکتایی، تفکیک دامنه، ارتباط رکورد و تاریخچه تغییر؛ بدون ادغام اشتباه.</td></tr>
+      <tr><td>امنیت عملیاتی</td><td>آزمون منع Mutation ناخواسته و عدم افشای راز؛ Discovery فقط خواندنی در صورت ارائه.</td></tr>
+      <tr><td>دسترس‌پذیری</td><td>خطای Discovery یا Inventory باعث مجوز تغییر نامطمئن نشود؛ رفتار نشست موجود طبق M03/M06.</td></tr>
+      <tr><td>قابلیت استفاده</td><td>نمایش روشن نوع، مالک، Dependency Status، وضعیت Management و قابلیت واقعی.</td></tr>
+      <tr><td>قابلیت نگهداری</td><td>نسخه قرارداد Adapter و مشخصات حساب/OS پشتیبانی‌شده؛ گزارش خطا و تطبیق.</td></tr>
+      <tr><td>حریم خصوصی</td><td>حداقل اطلاعات لازم حساب و مسئولان؛ محدودیت Export و Audit طبق M01/M07.</td></tr>
+      <tr><td>بازیابی / آفلاین</td><td>آزمون Backup/Restore و تطبیق با Vault و Grant؛ RTO/RPO و وابستگی داخلی در M10.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="dependencies">۱۷ — ارتباط با سایر ماژول‌ها</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">ماژول</th><th scope="col">ورودی / خروجی و مرز مسئولیت</th></tr></thead>
+    <tbody>
+      <tr><td><a href='M01-identity.html'>M01</a></td><td>هویت شخص، نقش، Scope و کنترل مالک/مدیر/عامل؛ حساب مقصد مستقل است.</td></tr>
+      <tr><td><a href='M02-ztna.html'>M02</a></td><td>Resource، Site، محیط و Access Mode؛ جلوگیری از دسترسی خارج دامنه مقصد.</td></tr>
+      <tr><td><a href='M03-workflow.html'>M03</a></td><td>درخواست استفاده یا تأیید مدیریت در چارچوب Workflow، Grant مستقل و پیگیری لغو.</td></tr>
+      <tr><td><a href='M05-vault.html'>M05</a></td><td>Vault Reference، وضعیت Credential، سیاست Rotation، Use/Reveal/Verify/Reconcile؛ کنترل وابستگی قبل از تغییر.</td></tr>
+      <tr><td><a href='M06-sessions.html'>M06</a></td><td>حساب مقصد معتبر برای نشست، ارتباط Identity/Grant/Session و نتیجه قطع مشمول.</td></tr>
+      <tr><td><a href='M07-audit.html'>M07</a></td><td>Audit ثبت/تغییر مالک/طبقه‌بندی/وابستگی/چرخه و ارجاع شواهد.</td></tr>
+      <tr><td><a href='M08-portal.html'>M08</a></td><td>Inventory، فرم ثبت، گزارش بدون مالک، وضعیت Lifecycle و امکان درخواست حساب مجاز.</td></tr>
+      <tr><td><a href='M09-integration.html'>M09</a></td><td>Adapter Directory/Discovery/CMDB، قرارداد قابلیت و خطا، Scope و تطبیق.</td></tr>
+      <tr><td><a href='M10-operations.html'>M10</a></td><td>استقرار، Backup/Restore، مانیتورینگ و مدیریت امن عملیات.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="priorities">۱۸ — اولویت‌بندی MoSCoW (حفظ خط مبنا)</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">گروه</th><th scope="col">Must — عبارت‌های سند قبلی</th><th scope="col">Should — عبارت سند قبلی</th><th scope="col">شمارش ردیف تفصیلی</th></tr></thead>
+    <tbody>
+      <tr><td>Inventory</td><td>ثبت دستی؛ CSV/API؛ یکتا؛ resource mapping</td><td>Discovery خودکار read-only</td><td>4 M / 1 S</td></tr>
+      <tr><td>Classification</td><td>نوع؛ اختیار؛ محیط؛ حساسیت</td><td>پیشنهاد خودکار</td><td>4 M / 1 S</td></tr>
+      <tr><td>Ownership</td><td>مالک؛ مسئول فنی؛ حساب بدون مالک</td><td>بازبینی دوره‌ای</td><td>3 M / 1 S</td></tr>
+      <tr><td>Dependency</td><td>ثبت وابستگی؛ وضعیت بررسی</td><td>کشف وابستگی</td><td>2 M / 1 S</td></tr>
+      <tr><td>Lifecycle</td><td>Onboarding؛ Offboarding؛ Suspend</td><td>review دوره‌ای</td><td>3 M / 1 S</td></tr>
+      <tr><td>Governance</td><td>تأیید onboarding؛ سیاست حساب؛ Scope</td><td>Access Certification</td><td>3 M / 1 S</td></tr>
+      <tr><td>Security</td><td>SoD؛ Audit؛ منع تغییر بدون مجوز</td><td>تحلیل ریسک</td><td>3 M / 1 S</td></tr>
+      <tr><td>Integration</td><td>Vault/Grant/Session</td><td>CMDB</td><td>1 M / 1 S</td></tr>
+      <tr><td>جمع</td><td>۲۳ ردیف بسط‌یافته</td><td>۸ ردیف بسط‌یافته</td><td>۳۱ ردیف</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>در سند قبلی برای M04 شمارش مستقل Could/Won't ثبت نشده است؛ در این بازنویسی تعداد تاریخی برای آن‌ها اختراع نشده و قابلیت تازه Could تصویب نمی‌شود. موارد صریح خارج از MVP در بخش بعدی حفظ شده‌اند.</p>
+
+
+  <h2 id="out-of-scope">۱۹ — خارج از محدوده MVP</h2>
+  <ul>
+  <li>ایجاد و حذف خودکار حساب‌های مقصد؛ Offboarding به معنی Delete/Disable نیست.</li>
+  <li>چرخه خودکار Service Account و Rotation خودکار SQL، سرویس، برنامه و ماشین.</li>
+  <li>پوشش جامع Cloud/Kubernetes و حساب‌های پویا؛ نیازمند بررسی جداگانه.</li>
+  <li>ساخت موتور کامل CMDB یا Identity Governance؛ اتصال CMDB در Should است.</li>
+  <li>مدیریت Credential و عملیات Rotation خارج از مسئولیت مستقیم M04 و در M05 با پوشش منتخب.</li>
+</ul>
+<p>Discovery خواندنی، پیشنهاد خودکار طبقه‌بندی، بازبینی‌های دوره‌ای، کشف وابستگی، Access Certification، تحلیل ریسک و CMDB در Should باقی می‌مانند؛ از خط مبنا حذف یا به Must ارتقا داده نشده‌اند.</p>
+
+
+  <h2 id="sec-02">۲۰ — معیارهای پذیرش تفصیلی (Acceptance Criteria)</h2>
+  <p>۱۳ موضوع PACC-001 تا PACC-013 از فهرست موجود با همان ترتیب حفظ شده‌اند. تطبیق شماره با موضوع بر اساس ترتیب فهرست سند فعلی است. هر آزمون دارای Given/When/Then، کنترل منفی، شواهد و شرط قبولی است. PACC-013 به دلیل اولویت Should قابلیت Discovery، فقط در صورت ارائه آن قابلیت اجرا می‌شود.</p>
+<div class="warning-note">همه آزمون‌ها Not Run هستند. پیش‌شرط وابسته به تصمیم باز باید قبل از آزمون تصویب شود؛ در غیر این صورت Blocked. آزمون تغییردهنده در Lab ایزوله با حساب آزمایشی و مجوز مشخص؛ تغییر روی حساب واقعی Production از متن این سند مجاز نمی‌شود.</div><section id="pacc-001" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>PACC-001</code> — ثبت و Resource Mapping</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M04-FR-01، M04-FR-04، M04-FR-06 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاربر ثبت‌کننده مجاز، Resource A معتبر و حساب آزمایشی موجود بدون تغییر مقصد.</td></tr>
+      <tr><td>اقدام (When)</td><td>حساب را با Resource، نوع، اطلاعات پایه و مالک ثبت کند؛ رکورد را بازخوانی کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Account ID مستقل، پیوند صحیح به Resource، نوع و وضعیت ثبت‌شده؛ هیچ تغییر در حساب مقصد ایجاد نشود.</td></tr>
+      <tr><td>آزمون منفی</td><td>Resource نامعتبر یا ثبت خارج Scope رد؛ Secret وارد Inventory نشود.</td></tr>
+      <tr><td>شواهد</td><td>رکورد حساب، Resource ID، Audit و شاهد عدم تغییر مقصد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار و شواهد مرتبط ثبت شوند؛ وضعیت نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="pacc-002" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>PACC-002</code> — منع رکورد تکراری</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M04-FR-03، M04-FR-02 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>حساب محلی A روی R1 ثبت شده و حساب هم‌نام روی R2 موجود است.</td></tr>
+      <tr><td>اقدام (When)</td><td>همان حساب R1 را دستی و با Import/API مجدداً ثبت کند؛ سپس حساب هم‌نام R2 را ثبت کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>رکورد تکراری R1 ایجاد نشود؛ R2 به عنوان حساب مستقل باقی بماند؛ تعارض مبهم برای بررسی ثبت شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>نام مشترک باعث ادغام حساب دو Resource یا انتساب Grant به مقصد اشتباه نشود.</td></tr>
+      <tr><td>شواهد</td><td>شناسه‌ها، نتیجه Import/API و شمار رکورد؛ کلید دقیق یکتایی قبل آزمون تعیین شود.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار و شواهد مرتبط ثبت شوند؛ وضعیت نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="pacc-003" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>PACC-003</code> — گزارش حساب بدون مالک</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M04-FR-11، M04-FR-12، M04-FR-13 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>یک حساب دارای مالک و مسئول فنی و یک حساب فاقد اطلاعات مسئول ثبت شده‌اند.</td></tr>
+      <tr><td>اقدام (When)</td><td>گزارش Unowned را مشاهده و تلاش برای Onboarding تغییردهنده حساب فاقد مالک انجام دهد.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>حساب فاقد مالک/مسئول به‌وضوح گزارش شود؛ کنترل لازم مالکیت قبل از مدیریت تغییردهنده عبور داده نشود.</td></tr>
+      <tr><td>آزمون منفی</td><td>مقدار خالی یا مالک نامعتبر به‌عنوان تأیید خودکار تفسیر نشود.</td></tr>
+      <tr><td>شواهد</td><td>گزارش مالکیت، وضعیت و پاسخ رد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار و شواهد مرتبط ثبت شوند؛ وضعیت نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="pacc-004" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>PACC-004</code> — منع Onboarding غیرمجاز</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M04-FR-18، M04-FR-22، M04-FR-24، M04-FR-26 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>حساب منتخب دارای اطلاعات بررسی؛ کاربر فاقد اختیار و تأییدکننده مجاز تعریف شده‌اند.</td></tr>
+      <tr><td>اقدام (When)</td><td>کاربر نامجاز از UI/API درخواست فعال‌سازی مدیریت دهد؛ سپس مسیر معتبر Approval و Validation را اجرا کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>درخواست غیرمجاز رد؛ فقط پس از کنترل معتبر حساب، تأیید و Validation موفق به Managed برسد.</td></tr>
+      <tr><td>آزمون منفی</td><td>خودتأییدی یا تغییر مستقیم status به Managed باعث عبور از کنترل نشود.</td></tr>
+      <tr><td>شواهد</td><td>تاریخچه تصمیم، وضعیت قبل/بعد و نتیجه Validation.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار و شواهد مرتبط ثبت شوند؛ وضعیت نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="pacc-005" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>PACC-005</code> — منع Rotation با وابستگی ناشناخته</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M04-FR-15، M04-FR-16، M04-FR-23، M04-FR-28 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>حساب آزمایشی انسانی منتخب با Dependency Unknown؛ M05 و Adapter قابل مشاهده. حساب سرویس جداگانه نیز ثبت شده است.</td></tr>
+      <tr><td>اقدام (When)</td><td>Rotation حساب اول را درخواست کند؛ نتیجه Pre-check را بررسی کند؛ سپس حساب سرویسی را با وابستگی مستند برای Rotation خودکار درخواست کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>هر دو عملیات تغییر مسدود شوند: اول به دلیل Unknown، دوم به دلیل خارج از پوشش خودکار MVP؛ پس از بررسی حساب انسانی صرفاً واجد شرایط دیگر قابل ارزیابی باشد.</td></tr>
+      <tr><td>آزمون منفی</td><td>نداشتن داده Discovery، مالک معتبر یا Approval به‌تنهایی مجوز تغییر ایجاد نکند؛ هیچ Mutation رخ ندهد.</td></tr>
+      <tr><td>شواهد</td><td>وضعیت وابستگی، نتیجه Pre-check M05، لاگ رد و شاهد عدم تغییر واقعی مقصد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار و شواهد مرتبط ثبت شوند؛ وضعیت نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="pacc-006" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>PACC-006</code> — تفکیک Identity و Account</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M04-FR-30، M04-FR-03 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>دو هویت انسانی A/B و حساب مشترک مقصد R؛ سیاست مجاز استفاده از حساب.</td></tr>
+      <tr><td>اقدام (When)</td><td>با هویت‌های جدا، Grant و نشست مجاز مستقل ایجاد و انتساب بررسی شود؛ هم‌زمانی تابع M05 باشد.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Identity ID، Account ID، Grant ID و Session ID مستقل و قابل ردیابی باشند؛ نام حساب مقصد جای هویت شخص را نگیرد.</td></tr>
+      <tr><td>آزمون منفی</td><td>کاربر بدون Grant نتواند با شناسه حساب مشترک استفاده کند؛ انتساب هویت دیگری رد شود.</td></tr>
+      <tr><td>شواهد</td><td>گزارش پیوند شناسه‌ها، Audit و نتیجه نشست.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار و شواهد مرتبط ثبت شوند؛ وضعیت نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="pacc-007" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>PACC-007</code> — Audit تغییر مالک</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M04-FR-11، M04-FR-12، M04-FR-27 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>حساب با مالک O1 و مدیر دارای اختیار تغییر؛ کاربر نامجاز نیز وجود دارد.</td></tr>
+      <tr><td>اقدام (When)</td><td>مالک را با دلیل به O2 تغییر دهد؛ تغییر نامجاز و مشاهده تاریخچه آزموده شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>مالک جاری صحیح و قبل/بعد، عامل، زمان و دلیل ثبت شود؛ تاریخچه باقی بماند.</td></tr>
+      <tr><td>آزمون منفی</td><td>کاربر خارج Scope نتواند مالک یا تاریخچه را تغییر دهد.</td></tr>
+      <tr><td>شواهد</td><td>رکورد حساب، Audit M07 و پاسخ رد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار و شواهد مرتبط ثبت شوند؛ وضعیت نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="pacc-008" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>PACC-008</code> — کنترل مجوز حساب</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M04-FR-24، M04-FR-23، M04-FR-26، M04-FR-30 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاربر مجاز به R1/account A ولی فاقد مجوز account B روی همان منبع؛ Reveal مجاز نیست.</td></tr>
+      <tr><td>اقدام (When)</td><td>درخواست A و B، و تلاش Use/Reveal خارج مجوز از مسیر مستقیم API/Broker انجام شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط عملیات و حساب تحت سیاست و Grant معتبر مجاز؛ M05 Use و Reveal مستقل را اعمال کند.</td></tr>
+      <tr><td>آزمون منفی</td><td>داشتن Resource access، Account ID یا Vault Reference مجوز استفاده از B یا Reveal نباشد.</td></tr>
+      <tr><td>شواهد</td><td>تصمیم M01/M03/M05، نتیجه واقعی مسیر و Audit.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار و شواهد مرتبط ثبت شوند؛ وضعیت نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="pacc-009" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>PACC-009</code> — Suspend بدون حذف مقصد</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M04-FR-20، M04-FR-28، M04-FR-30 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>حساب Managed در Lab، یک Grant/Session قابل ردیابی؛ وضعیت حساب مقصد ثبت شده است.</td></tr>
+      <tr><td>اقدام (When)</td><td>Suspend توسط عامل مجاز اجرا و تلاش استفاده جدید و وضعیت نشست مشمول بررسی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>استفاده یا تغییر جدید طبق سیاست تعلیق رد؛ لغو/قطع موجود با M03/M06 پیگیری و نتیجه واقعی ثبت؛ حساب واقعی حذف یا Disable نشود.</td></tr>
+      <tr><td>آزمون منفی</td><td>اگر قطع نشست تأیید نشد، موفقیت کاذب گزارش نشود؛ هیچ تغییر مقصد به دلیل Suspend رخ ندهد.</td></tr>
+      <tr><td>شواهد</td><td>وضعیت قبل/بعد Inventory و مقصد، تصمیم و شاهد لغو/قطع یا Pending.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار و شواهد مرتبط ثبت شوند؛ وضعیت نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="pacc-010" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>PACC-010</code> — عدم ذخیره Secret در Inventory</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M04-FR-30، M04-FR-02، M04-FR-27 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>حساب دارای Vault Reference و راز آزمایشی در M05؛ مسیر Import و API آماده است.</td></tr>
+      <tr><td>اقدام (When)</td><td>Inventory، Export، لاگ و پاسخ API را بررسی کند؛ ورودی آزمایشی حاوی ستون رمز/کلید را ارسال کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط Reference و اطلاعات مجاز دیده شود؛ ورودی حساس رد یا طبق سیاست امن پاک‌سازی شود، بدون ذخیره یا بازتاب راز در M04.</td></tr>
+      <tr><td>آزمون منفی</td><td>نمایش Reference یا خطای Adapter نباید مقدار راز را افشا کند.</td></tr>
+      <tr><td>شواهد</td><td>نمونه خروجی پاک‌سازی‌شده، بررسی مدل/Storage و گزارش کنترل راز؛ از ثبت مقدار راز در شواهد خودداری شود.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار و شواهد مرتبط ثبت شوند؛ وضعیت نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="pacc-011" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>PACC-011</code> — ارتباط Grant و Session</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M04-FR-30، M04-FR-23، M04-FR-24 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>حساب مشترک پشتیبانی‌شده، دو Grant معتبر مستقل و نشست‌های قابل انتساب مطابق سیاست هم‌زمانی.</td></tr>
+      <tr><td>اقدام (When)</td><td>استفاده از A و B را آزمون کند؛ یکی از Grantها را لغو و وضعیت دیگری را بررسی کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>هر Grant و Session به Account و Identity مربوط پیوند دارد؛ Grant دیگر در محدوده مجاز خود حفظ شود؛ نشست متعلق به Grant لغوشده طبق M03 پیگیری شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>وجود چند Grant اجازه Checkout هم‌زمان یا انتقال خودکار نشست به Grant دیگر نیست.</td></tr>
+      <tr><td>شواهد</td><td>شناسه‌های مرتبط، نتیجه M03/M05/M06 و شواهد M07.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار و شواهد مرتبط ثبت شوند؛ وضعیت نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="pacc-012" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>PACC-012</code> — خطای Validation مانع مدیریت</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M04-FR-18، M04-FR-23، M04-FR-28 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>حساب با Approval معتبر ولی Validation ناموفق یا قابلیت Adapter تأییدنشده.</td></tr>
+      <tr><td>اقدام (When)</td><td>Validation را با خطا/پاسخ نامعلوم اجرا و تلاش فعال‌سازی Managed انجام دهد.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>حساب به Managed نرسد؛ دلیل و وضعیت نامعلوم ثبت شود؛ Retry فقط پس از رفع و بررسی معتبر.</td></tr>
+      <tr><td>آزمون منفی</td><td>Approval یا تغییر دستی UI نباید شکست Validation را دور بزند.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه Validation، تاریخچه وضعیت و پاسخ رد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار و شواهد مرتبط ثبت شوند؛ وضعیت نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="pacc-013" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>PACC-013</code> — Discovery بدون Mutation در صورت ارائه</h3>
+  <p><strong>اولویت:</strong> Should — مشروط به ارائه · <strong>ردیابی:</strong> M04-FR-05، M04-FR-28، M04-FR-04 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>قابلیت Should Discovery در نسخه مورد آزمون ارائه شده؛ هویت خواندنی و منابع Lab مجاز/غیرمجاز.</td></tr>
+      <tr><td>اقدام (When)</td><td>Discovery را اجرا و وضعیت حساب‌ها و مجوزهای مقصد را قبل/بعد مقایسه کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط اطلاعات مجاز خوانده شود؛ رکورد پیشنهادی/مشاهده‌شده بدون اعطای مجوز تغییر؛ حساب خارج Scope خوانده یا تغییر داده نشود.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم Create/Delete/Disable/Reset/Rotation و عدم Onboarding خودکار؛ نبود نتیجه کشف به معنی حذف حساب نیست.</td></tr>
+      <tr><td>شواهد</td><td>مجوز Discovery، Audit مقصد، مقایسه قبل/بعد و رکورد کشف.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار و شواهد مرتبط ثبت شوند؛ وضعیت نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section><p><strong>سناریوهای تکمیلی پیشنهادی QA:</strong> شماره‌های PACC تغییر نکرده‌اند. موارد زیر برای پوشش رفتارهایی مانند Import، طبقه‌بندی و Offboarding که سناریوی مستقل در فهرست پایه ندارند اضافه شده‌اند.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">ردیابی</th><th scope="col">سناریو / اقدام</th><th scope="col">نتیجه مثبت و کنترل منفی</th><th scope="col">شواهد</th></tr></thead>
+    <tbody>
+      <tr><td>QA-01</td><td>M04-FR-02</td><td><strong>ثبت دسته‌ای و کنترل خطا</strong><br/>فایل/API دارای ردیف معتبر، تکراری، مقصد غیرمجاز و ورودی حساس؛ اجرای مجدد.</td><td>رکورد معتبر طبق سیاست Import ثبت؛ خطاها مشخص و Secret افشا نشود؛ عدم تکرار و عدم تغییر مقصد.</td><td>گزارش ردیف‌ها و شمار رکورد و Audit.</td></tr>
+      <tr><td>QA-02</td><td>M04-FR-07، M04-FR-08، M04-FR-09، M04-FR-06</td><td><strong>طبقه‌بندی مستند</strong><br/>حساب با نام غیرمدیریتی ولی اختیار حساس و حساب هم‌نام در Test/Production؛ تغییر طبقه‌بندی توسط عامل مجاز و نامجاز.</td><td>نوع، اختیار، محیط و حساسیت طبق داده معتبر ثبت؛ نام به تنهایی معیار نیست؛ تغییر نامجاز رد و Audit شود.</td><td>قبل/بعد و منبع شواهد طبقه‌بندی.</td></tr>
+      <tr><td>QA-03</td><td>M04-FR-19، M04-FR-28</td><td><strong>Offboarding بدون تغییر مقصد</strong><br/>حساب Managed با Grant فعال و مرجع Vault؛ خروج مجاز و تلاش استفاده جدید پس از خروج.</td><td>Grant/Session مشمول طبق سیاست پیگیری؛ Unmanaged/Retired فقط طبق شرایط و وضعیت واقعی؛ بدون Delete/Disable/Rotation مقصد؛ تاریخچه حفظ.</td><td>وضعیت Inventory، M03/M06 و مقایسه مقصد.</td></tr>
+      <tr><td>QA-04</td><td>M04-FR-15، M04-FR-16، M04-FR-23</td><td><strong>وابستگی چند مصرف‌کننده و بازبینی</strong><br/>حساب Service آزمایشی وابسته به Windows Service و Scheduled Task یا App Pool، با مالک فنی؛ تغییر شرایط پس از Review.</td><td>وابستگی و شواهد هر مصرف‌کننده ثبت؛ Review قدیمی معتبر فرض نشود؛ تغییر خودکار Service مسدود و هیچ وقفه ناشی از عملیات M04 رخ ندهد.</td><td>رکورد وابستگی، وضعیت Review، شاهد عدم تغییر.</td></tr>
+      <tr><td>QA-05</td><td>M04-FR-23، M04-FR-30</td><td><strong>ناسازگاری مرجع Vault و قابلیت حساب</strong><br/>حساب دارای Reference نامعتبر/غیرقابل دسترس یا نوع inventory-only؛ درخواست استفاده/تغییر فاقد شرایط.</td><td>رد عملیات فاقد مجوز/قابلیت؛ ثبت وضعیت صادقانه و عدم استفاده از راز جایگزین؛ رفع تنها پس از بررسی معتبر.</td><td>رویداد M04/M05، نتیجه واقعی و خطای پاک‌سازی‌شده.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>پوشش ردیابی تمام ۲۳ ردیف Must با آزمون‌های اصلی یا تکمیلی برقرار شده است؛ این پوشش به معنی اثبات همه رفتارها یا تست موفق نیست. قابلیت‌های Should در صورت ارائه آزمون اختصاصی می‌خواهند. گزارش اجرا شامل نسخه محصول، Adapter و OS، محیط، داده آزمایشی، زمان، مجری، نتیجه واقعی، Pass/Fail/Blocked و شناسه شواهد باشد.</p>
+
+
+  <h2 id="sec-03">۲۱ — تصمیمات باز</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">موضوع خط مبنا</th><th scope="col">خروجی لازم برای بسته شدن</th></tr></thead>
+    <tbody>
+      <tr><td>OD-M04-01</td><td>روش Discovery</td><td>محدوده خواندنی، هویت اجرا، پروتکل، روش تطبیق، نحوه ثبت نتایج ناقص و آزمون عدم Mutation.</td></tr>
+      <tr><td>OD-M04-02</td><td>پوشش دقیق حساب و OS</td><td>ماتریس نوع حساب × OS × Adapter × قابلیت؛ تفکیک Inventory-only از عملیات منتخب، هماهنگ با M05/M09.</td></tr>
+      <tr><td>OD-M04-03</td><td>Dependency Review</td><td>مدل وضعیت و شواهد، دامنه بررسی، تازگی و مسئول تأیید، روش بررسی Windows Service/Task/IIS و برنامه‌ها؛ منع تغییر در Unknown.</td></tr>
+      <tr><td>OD-M04-04</td><td>قواعد Shared Account</td><td>سیاست انتساب هویت، Grant هم‌پوشان، محدودیت Checkout/Session و شرایط لغو مستقل در هماهنگی M03/M05/M06.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>سند پایه چهار موضوع باز دارد و شناسه مستقل تاریخی برای هر موضوع ثبت نشده است؛ شماره‌های بالا پیشنهادی‌اند. زیرموضوع‌های کلید یکتایی، مدل Import، Transition چرخه، مرز مالکیت و رسیدگی به Reference در Offboarding برای طراحی تفصیلی ذیل همین چهار محور بررسی می‌شوند. هیچ تصمیم باز در این بازنویسی بسته نشده است.</p>
+
+
+  <h2 id="glossary">۲۲ — واژه‌نامه (Glossary)</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">اصطلاح</th><th scope="col">عبارت کامل انگلیسی</th><th scope="col">تعریف ساده فارسی</th></tr></thead>
+    <tbody>
+      <tr><td>PAM</td><td>Privileged Access Management</td><td>مدیریت و کنترل دسترسی ممتاز؛ شامل حساب، اعتبارنامه، مجوز و نشست.</td></tr>
+      <tr><td>Privileged Account</td><td>Privileged Account</td><td>حساب دارای اختیار حساس در مقصد؛ نام حساب معیار کافی نیست.</td></tr>
+      <tr><td>Identity</td><td>Identity</td><td>هویت مستقل شخص یا سرویس در پلتفرم.</td></tr>
+      <tr><td>Account / Target Account</td><td>Account / Target Account</td><td>حسابی که در سیستم مقصد عملیات به نام آن اجرا می‌شود.</td></tr>
+      <tr><td>Credential</td><td>Credential</td><td>داده یا سازوکار اثبات اختیار استفاده از حساب؛ مانند رمز یا کلید.</td></tr>
+      <tr><td>Secret</td><td>Secret</td><td>اطلاعات محرمانه مانند رمز، کلید یا Token حساس.</td></tr>
+      <tr><td>Vault</td><td>Credential Vault</td><td>خزانه امن اعتبارنامه تحت کنترل M05.</td></tr>
+      <tr><td>Vault Reference</td><td>Vault Reference</td><td>ارجاع امن به اعتبارنامه؛ نه مقدار راز یا مجوز استفاده.</td></tr>
+      <tr><td>Inventory</td><td>Account Inventory</td><td>فهرست حساب‌ها و اطلاعات مدیریتی.</td></tr>
+      <tr><td>Resource</td><td>Resource</td><td>منبع یا مقصد مشخص تحت سیاست M02.</td></tr>
+      <tr><td>Resource Mapping</td><td>Resource Mapping</td><td>پیوند حساب به منبع/دامنه صحیح.</td></tr>
+      <tr><td>Account ID</td><td>Account Identifier</td><td>شناسه داخلی پایدار حساب مستقل از نام.</td></tr>
+      <tr><td>Native ID</td><td>Native Account Identifier</td><td>شناسه بومی حساب در مقصد، در صورت پشتیبانی.</td></tr>
+      <tr><td>Uniqueness</td><td>Account Uniqueness</td><td>جلوگیری از ثبت دوباره همان حساب بدون ادغام حساب‌های مستقل.</td></tr>
+      <tr><td>Linux / root</td><td>Linux / root Account</td><td>سیستم‌عامل لینوکس / حساب دارای اختیار مدیریتی بسیار بالا.</td></tr>
+      <tr><td>Windows Local Admin</td><td>Windows Local Administrator</td><td>حساب مدیریتی محلی یک سیستم Windows.</td></tr>
+      <tr><td>AD / Domain Admin</td><td>Active Directory / Domain Administrator</td><td>دایرکتوری سازمانی / اختیار مدیریتی دامنه.</td></tr>
+      <tr><td>Directory</td><td>Directory Service</td><td>سامانه ثبت کاربران، حساب‌ها و گروه‌ها.</td></tr>
+      <tr><td>SQL Login</td><td>SQL Server Login</td><td>حساب ورود به موتور SQL؛ در MVP ثبت و وابستگی، نه تغییر خودکار.</td></tr>
+      <tr><td>Service Account</td><td>Service Account</td><td>حسابی که سرویس یا Job تحت آن اجرا می‌شود.</td></tr>
+      <tr><td>Application Account</td><td>Application Account</td><td>حساب یا هویت مصرف‌شده توسط برنامه برای ارتباط یا اجرا.</td></tr>
+      <tr><td>API / Machine Identity</td><td>Application Programming Interface / Machine Identity</td><td>هویت نرم‌افزار یا ماشین برای عملیات برنامه‌ای.</td></tr>
+      <tr><td>Personal / Shared Account</td><td>Personal / Shared Account</td><td>حساب مخصوص فرد / حساب قابل استفاده توسط چند هویت مجاز.</td></tr>
+      <tr><td>Emergency Account</td><td>Emergency Account</td><td>حساب حساس برای شرایط اضطراری با سیاست جداگانه.</td></tr>
+      <tr><td>Privilege</td><td>Privilege</td><td>اختیار انجام عملیات حساس.</td></tr>
+      <tr><td>Classification</td><td>Account Classification</td><td>طبقه‌بندی نوع، اختیار، محیط و حساسیت.</td></tr>
+      <tr><td>Criticality</td><td>Criticality</td><td>حساسیت و اهمیت امنیتی/عملیاتی حساب یا منبع.</td></tr>
+      <tr><td>Environment</td><td>Environment</td><td>محیط استقرار مانند Production یا Test.</td></tr>
+      <tr><td>Owner</td><td>Account Owner</td><td>مالک پاسخگو به لحاظ سازمانی.</td></tr>
+      <tr><td>Technical Owner</td><td>Technical Owner</td><td>مسئول فنی شناخت و نگهداری حساب و وابستگی‌ها.</td></tr>
+      <tr><td>Unowned Account</td><td>Unowned Account</td><td>حساب فاقد مالک معتبر؛ نیازمند رسیدگی.</td></tr>
+      <tr><td>Dependency</td><td>Account Dependency</td><td>سرویس یا برنامه‌ای که به حساب/اعتبارنامه وابسته است.</td></tr>
+      <tr><td>Dependency Review</td><td>Dependency Review</td><td>بررسی مستند دامنه، شواهد و اثر وابستگی پیش از تغییر.</td></tr>
+      <tr><td>Unknown</td><td>Unknown Dependency</td><td>وضعیت نامعلوم؛ معادل نبود وابستگی نیست.</td></tr>
+      <tr><td>Windows Service</td><td>Windows Service</td><td>فرایند سرویس سیستم که ممکن است با حساب خاص اجرا شود.</td></tr>
+      <tr><td>Scheduled Task</td><td>Scheduled Task</td><td>وظیفه زمان‌بندی‌شده که ممکن است از حساب/اعتبارنامه استفاده کند.</td></tr>
+      <tr><td>IIS / App Pool</td><td>Internet Information Services / Application Pool</td><td>وب‌سرور Windows / محیط اجرای برنامه با Identity مشخص.</td></tr>
+      <tr><td>Job</td><td>Scheduled or Background Job</td><td>کار خودکار یا زمان‌بندی‌شده.</td></tr>
+      <tr><td>Discovery</td><td>Account Discovery</td><td>شناسایی حساب موجود؛ نه اجازه تغییر آن.</td></tr>
+      <tr><td>Read-only</td><td>Read-only Access</td><td>اختیار فقط خواندن در دامنه مجاز.</td></tr>
+      <tr><td>Mutation</td><td>Target Mutation</td><td>تغییر وضعیت، عضویت، حساب یا اعتبارنامه واقعی مقصد.</td></tr>
+      <tr><td>Registration</td><td>Account Registration</td><td>ثبت اطلاعات حساب در Inventory.</td></tr>
+      <tr><td>CSV / Import</td><td>Comma-Separated Values / Import</td><td>فایل جدولی متنی / ورود رکوردها به سامانه.</td></tr>
+      <tr><td>API</td><td>Application Programming Interface</td><td>رابط برنامه‌ای برای عملیات کنترل‌شده.</td></tr>
+      <tr><td>Onboarding</td><td>Account Onboarding</td><td>ورود حساب به فرایند مدیریت پس از کنترل و تأیید.</td></tr>
+      <tr><td>Validation</td><td>Validation</td><td>بررسی معتبر بودن اطلاعات و قابلیت مدیریت.</td></tr>
+      <tr><td>Managed</td><td>Managed Account</td><td>حساب داخل دامنه عملیات پشتیبانی‌شده؛ نه مجوز همیشگی هر عملیات.</td></tr>
+      <tr><td>Suspend</td><td>Account Suspension</td><td>تعلیق مدیریت/استفاده در پلتفرم بدون Disable خودکار مقصد.</td></tr>
+      <tr><td>Offboarding</td><td>Account Offboarding</td><td>خروج کنترل‌شده حساب از مدیریت پلتفرم.</td></tr>
+      <tr><td>Unmanaged / Retired</td><td>Unmanaged / Retired</td><td>خارج از مدیریت / پایان چرخه Inventory با سابقه قابل ردیابی.</td></tr>
+      <tr><td>Disable / Delete</td><td>Disable / Delete Account</td><td>غیرفعال‌سازی / حذف واقعی حساب مقصد؛ مستقل از Offboarding.</td></tr>
+      <tr><td>Rotation</td><td>Credential Rotation</td><td>تغییر کنترل‌شده اعتبارنامه در M05.</td></tr>
+      <tr><td>Pre-check</td><td>Pre-operation Check</td><td>بررسی شرایط و ریسک پیش از عملیات.</td></tr>
+      <tr><td>Use / Reveal</td><td>Credential Use / Reveal</td><td>استفاده بدون الزام مشاهده راز / مشاهده صریح راز با مجوز جداگانه.</td></tr>
+      <tr><td>Checkout</td><td>Credential Checkout</td><td>اختصاص کنترل‌شده استفاده از اعتبارنامه طبق سیاست M05.</td></tr>
+      <tr><td>Grant</td><td>Access Grant</td><td>مجوز مستقل استفاده از منبع و حساب در شرایط مصوب.</td></tr>
+      <tr><td>Session</td><td>Session</td><td>اتصال واقعی به مقصد؛ مستقل از Grant.</td></tr>
+      <tr><td>Attribution</td><td>Activity Attribution</td><td>انتساب عملیات به هویت، حساب، مجوز و نشست.</td></tr>
+      <tr><td>Scope</td><td>Authorization Scope</td><td>دامنه مجاز منابع، حساب‌ها و عملیات.</td></tr>
+      <tr><td>SoD</td><td>Separation of Duties</td><td>تفکیک وظایف حساس و اختیارها.</td></tr>
+      <tr><td>Audit Trail</td><td>Audit Trail</td><td>تاریخچه قابل ردیابی عامل، تصمیم و تغییر.</td></tr>
+      <tr><td>Access Certification</td><td>Access Certification</td><td>بازبینی و تأیید دوره‌ای مجوزها توسط مالک مسئول.</td></tr>
+      <tr><td>CMDB</td><td>Configuration Management Database</td><td>پایگاه داده اطلاعات اقلام پیکربندی و روابط سازمان.</td></tr>
+      <tr><td>Adapter / Provider</td><td>Integration Adapter / Service Provider</td><td>واسط یکپارچه‌سازی / موتور واقعی ارائه قابلیت.</td></tr>
+      <tr><td>OS</td><td>Operating System</td><td>سیستم‌عامل مقصد؛ پوشش نسخه‌ها نیازمند آزمون.</td></tr>
+      <tr><td>Cloud / K8s</td><td>Cloud / Kubernetes</td><td>محیط ابری / سامانه مدیریت اجرای کانتینرها؛ پوشش جامع خارج MVP.</td></tr>
+      <tr><td>Retry / Reconciliation</td><td>Retry / Reconciliation</td><td>تلاش مجدد کنترل‌شده / تطبیق وضعیت مورد انتظار و واقعی.</td></tr>
+      <tr><td>Backup / Restore</td><td>Backup / Restore</td><td>پشتیبان‌گیری و بازیابی کنترل‌شده.</td></tr>
+      <tr><td>RTO / RPO</td><td>Recovery Time Objective / Recovery Point Objective</td><td>هدف زمان بازیابی / میزان قابل قبول از دست رفتن داده.</td></tr>
+      <tr><td>UI / RBAC</td><td>User Interface / Role-Based Access Control</td><td>رابط کاربری / کنترل دسترسی مبتنی بر نقش.</td></tr>
+      <tr><td>MVP / PoC</td><td>Minimum Viable Product / Proof of Concept</td><td>کمینه محصول / آزمون امکان‌پذیری فنی.</td></tr>
+      <tr><td>FR / AC / QA</td><td>Functional Requirement / Acceptance Criteria / Quality Assurance</td><td>نیازمندی عملکردی / معیار پذیرش / تضمین کیفیت.</td></tr>
+      <tr><td>MoSCoW</td><td>Must / Should / Could / Won't</td><td>روش اولویت‌بندی قابلیت‌ها.</td></tr>
+      <tr><td>Lab / Production</td><td>Laboratory / Production Environment</td><td>محیط آزمون / محیط عملیاتی.</td></tr>
+      <tr><td>Not Run / Blocked</td><td>Test Execution Status</td><td>آزمون اجرا نشده / اجرای آن به علت پیش‌شرط نامعتبر مسدود است.</td></tr>
+    </tbody>
+  </table>
+</div>
+
 </article><section class="related"><h2>اسناد مرتبط</h2><div class="related-links"><a href="00-overview.html">نمای کلی MVP</a><a href="../04-decisions/02-open-decisions.html">تصمیمات باز</a><a href="../03-architecture/reference-architecture.html">معماری مرجع</a><a href="../04-decisions/01-decision-register.html">ثبت تصمیمات</a><a href="../07-execution/poc-and-roadmap.html">نقشه راه و PoC</a></div></section><nav aria-label="پیمایش ترتیبی" class="pager"><a href="M05-vault.html" title="M05 — خزانه و اعتبارنامه"><small>سند بعدی ←</small><strong>M05 — خزانه و اعتبارنامه</strong></a><a href="M03-workflow.html" title="M03 — درخواست و تأیید"><small>→ سند قبلی</small><strong>M03 — درخواست و تأیید</strong></a></nav><div class="footer"><a href="#top">بازگشت به بالای صفحه ↑</a> · مجموعه مستندات پروژه · v0.4</div></main></div></div><script>(()=>{const body=document.body, q=document.getElementById('file-filter'),items=[...document.querySelectorAll('.nav-item')],groups=[...document.querySelectorAll('.global-nav details')];q.addEventListener('input',()=>{let v=q.value.trim().toLowerCase();items.forEach(a=>a.hidden=!!v&&!a.textContent.toLowerCase().includes(v));groups.forEach(g=>{g.hidden=!!v&&![...g.querySelectorAll('.nav-item')].some(a=>!a.hidden);if(v&&!g.hidden)g.open=true})});const current=document.querySelector('.nav-item.current');if(current){const nav=document.querySelector('.global-nav');nav.scrollTop=Math.max(0,current.offsetTop-nav.clientHeight*.45)}document.getElementById('toggle-nav').onclick=()=>{const open=body.classList.toggle('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded',String(open))};document.getElementById('large').onclick=()=>{const on=body.classList.toggle('large');document.getElementById('large').setAttribute('aria-pressed',String(on))};document.getElementById('print').onclick=()=>window.print();document.addEventListener('keydown',e=>{if(e.key==='Escape'){body.classList.remove('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded','false')}});})();</script></body></html>
