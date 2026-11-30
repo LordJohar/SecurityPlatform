@@ -39,6 +39,7 @@ html body .doc-content pre,html body .doc-content code,html body .doc-content kb
   </ul>
 </details><article class="doc-content" id="doc">
   <h2 id="summary">۰۱ — خلاصه مدیریتی</h2>
+<div class="warning-note"><strong>بازبینی یکپارچه — نسخه قرارداد مشترک:</strong> تصمیمات صریح <a href="../04-decisions/01-decision-register.html#xm-dec-01">XM-DEC-01</a>، <a href="../04-decisions/01-decision-register.html#xm-dec-04">XM-DEC-04</a>، <a href="../04-decisions/01-decision-register.html#xm-dec-09">XM-DEC-09</a>، <a href="../04-decisions/01-decision-register.html#xm-dec-11">XM-DEC-11</a>، <a href="../04-decisions/01-decision-register.html#xm-dec-12">XM-DEC-12</a> و اصلاحات تفویض‌شده در قواعد و آزمون‌های زیر اعمال شده‌اند. شناسه و اولویت‌های قبلی حفظ شده‌اند؛ در صورت اختلاف تعبیر، تصمیم مصوب جدید و قرارداد مشترک مقدم است. انتخاب Stack، Provider نسخه عرضه، آستانه و PoC همچنان باز است. <a href="../03-architecture/cross-module-architecture.html">معماری مشترک</a> · <a href="../03-architecture/shared-contracts.html">قراردادها</a> · <a href="../03-architecture/unified-data-model.html">مدل داده</a> · <a href="../03-architecture/central-glossary.html">واژه‌نامه مرکزی</a> · <a href="requirements-traceability.html">ماتریس ردیابی</a></div>
   <p>M05 مسئول حفاظت و مدیریت چرخه اعتبارنامه‌های حساس است؛ از نگهداری امن رمز و کلید تا استفاده کنترل‌شده، تغییر دوره‌ای، بررسی نتیجه و بازیابی در صورت شکست. هدف آن است که کاربر مجاز بتواند کار خود را انجام دهد، بدون اینکه لزوماً رمز حساب مقصد را ببیند یا در اختیار داشته باشد.</p>
 <p>برای نمونه، پیمانکار برای اتصال به سرور Linux آزمایشی از هویت شخصی خود و مجوز دو ساعته استفاده می‌کند. کارگزار نشست (Broker) اعتبارنامه را از مسیر امن دریافت و به مقصد ارائه می‌کند؛ پیمانکار رمز را دریافت نمی‌کند. پس از پایان دسترسی، تغییر رمز فقط در صورت سیاست معتبر، پوشش آزموده و بررسی وابستگی انجام می‌شود.</p>
 <p>ریسک اصلی صرفاً سرقت رمز نیست. اگر رمز مقصد تغییر کند ولی خزانه از نتیجه مطلع نشود، ممکن است دسترسی مدیران یا سرویس از بین برود. به همین دلیل تشخیص وضعیت نامعلوم، جلوگیری از تکرار کور عملیات و بازیابی کنترل‌شده بخشی از هسته طراحی هستند.</p>
@@ -111,7 +112,7 @@ html body .doc-content pre,html body .doc-content code,html body .doc-content kb
   <table>
     <thead><tr><th scope="col">مورد</th><th scope="col">محدوده MVP</th></tr></thead>
     <tbody>
-      <tr><td>حساب انسانی Linux/Windows منتخب</td><td>ذخیره، Use و Rotation فقط در ماتریس قابلیت آزموده‌شده و پس از بررسی وابستگی.</td></tr>
+      <tr><td>حساب انسانی Linux Local/Windows Local منتخب</td><td>ذخیره، Use و Rotation فقط در ماتریس قابلیت آزموده‌شده و پس از بررسی وابستگی.</td></tr>
       <tr><td>حساب انسانی AD منتخب</td><td>محدوده دقیق Adapter و تغییر اعتبارنامه دامنه باز؛ ثبت حساب در M04 به معنی پشتیبانی Rotation نیست.</td></tr>
       <tr><td>SQL، Service/Application، API/Machine</td><td>در M04 ثبت و وابستگی؛ بدون تغییر خودکار در MVP. قابلیت نگهداری یا استفاده ویژه فقط پس از تعیین Scope و پوشش معتبر؛ تعهد عملیاتی جدید ایجاد نمی‌شود.</td></tr>
       <tr><td>Shared / Emergency</td><td>تحت سیاست خاص، Scope، کنترل هم‌زمانی و بررسی قابلیت؛ Emergency Retrieve مستقل از Use روزمره.</td></tr>
@@ -208,7 +209,7 @@ html body .doc-content pre,html body .doc-content code,html body .doc-content kb
 <p><strong>دلیل و اثر:</strong> کاهش افشای غیرضروری و اتصال شخص به Grant و Session.</p>
 
 <h3 id="m05-dec-05"><code>M05-DEC-05</code> — Rotation منتخب Linux و Windows</h3>
-<p><strong>شرح:</strong> تغییر رمز دستی یا زمان‌بندی‌شده برای حساب انسانی منتخب، با Adapter آزموده و پیش‌شرط‌های معتبر.</p>
+<p><strong>شرح:</strong> تغییر رمز درخواستی یا زمان‌بندی‌شده توسط محصول برای حساب انسانی Linux Local/Windows Local منتخب، با Adapter آزموده و پیش‌شرط‌های معتبر.</p>
 <p><strong>دلیل و اثر:</strong> کنترل دامنه MVP؛ تغییر جامع Service Account، SQL و ماشین خودکار خارج محدوده.</p>
 
 <h3 id="m05-dec-06"><code>M05-DEC-06</code> — منع تغییر با وابستگی ناشناخته</h3>
@@ -269,7 +270,7 @@ html body .doc-content pre,html body .doc-content code,html body .doc-content kb
     <tbody>
       <tr><td><code>M05-FR-10</code></td><td>manual</td><td>Manual Rotation</td><td>عملیات دستی درخواستی و مجاز روی حساب منتخب با Pre-check، قفل، Verify و ثبت نتیجه.</td><td>M</td></tr>
       <tr><td><code>M05-FR-11</code></td><td>scheduled</td><td>Scheduled Rotation</td><td>زمان‌بندی ماندگار و اجرای ایمن پس از بررسی شرایط و پنجره مجاز؛ عدم تغییر ناخواسته.</td><td>M</td></tr>
-      <tr><td><code>M05-FR-12</code></td><td>selected Linux &amp; Windows</td><td>Selected Linux / Windows Rotation</td><td>پوشش حساب‌های انسانی و Adapterهای مشخص پس از آزمون؛ Service/SQL/Machine بدون تغییر خودکار.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-12</code></td><td>selected Linux &amp; Windows</td><td>Selected Linux / Windows Rotation</td><td>پوشش حساب‌های انسانی Local منتخب Linux/Windows و Adapterهای مشخص پس از آزمون؛ AD/Domain rotation خارج MVP؛ Service/SQL/Application/Machine Inventory-only.</td><td>M</td></tr>
       <tr><td><code>M05-FR-13</code></td><td>adapter بیشتر</td><td>Additional Rotation Adapters</td><td>افزایش پوشش مقصد پس از ارزیابی و آزمون؛ Should.</td><td>S</td></tr>
     </tbody>
   </table>
@@ -343,6 +344,7 @@ html body .doc-content pre,html body .doc-content code,html body .doc-content kb
 
 
   <h2 id="rules">۱۱ — قوانین کسب‌وکار و مدل Permission</h2>
+<h3 id="xm-rules">قواعد هماهنگ‌شده Cross-Module (مصوب / تفویض‌شده)</h3><ul><li>Use پیش‌فرض، Reveal پیش‌فرض غیرفعال؛ فعال‌سازی با مجوز مستقل و سیاست حساب/کاربر، Step-up تازه، دلیل، امکان الزام Approval و Audit بدون مقدار راز. تحویل فقط مسیر اختصاصی جدا از Portal/Viewer عمومی؛ طراحی کلاینت/کانال و آزمون عدم افشا باز؛ هیچ API عادی یا Provider admin secret به Browser نرود. راز دیده‌شده قابل پس‌گرفتن نیست.</li><li>Rotation خودکار یا اجرای تغییر رمز توسط محصول تنها حساب انسانی منتخب Linux Local/Windows Local، پس از Dependency Review/Pre-check/قفل/Verify. AD انسانی در صورت صلاحیت فقط Vault/Use؛ Rotation دامینی فاز بعد؛ SQL/Service/Application/Machine Inventory-only و خارج عملیات Vault.</li><li>سیاست Reveal به تفکیک حساب واجد شرایط Vault: Deny؛ Require Automatic Rotation فقط در پوشش آزموده؛ Require Manual Change با مسئول حساب و به‌روزرسانی امن Vault/Verify؛ یا No Rotation فقط با پذیرش صریح ریسک و Audit. پیش‌فرض حساب فاقد Rotation خودکار Deny. حالت Manual پس از افشا Rotation Pending با محدودسازی استفاده طبق سیاست تا Verify؛ محصول روی مقصد خارج پوشش تغییر انجام نمی‌دهد. پذیرش ریسک و فعال‌سازی Reveal تابع Dual Control.</li><li>Checkout حساس پیش‌فرض Exclusive؛ قفل Rotation مستقل و پایان TTL دلیل ایمنی Worker نیست. در timeout بعد از اثر، staged حفاظت‌شده، Unknown/Out of Sync و Reconcile قبل Retry؛ Worker دیررس بدون fence اثبات‌شده موجب Block مسیر. Verify و commit قبل Use عادی؛ لغو Token/Grant/Session/رمز جدا.</li><li>Break-glass تحت کنترل مشتری، مواد Recovery مستقل و حفاظت‌شده؛ Emergency Retrieve مجوز مستقل و بدون bypass. بازیابی Credential قدیمی فقط پس از تطبیق مقصد، نه به صرف Snapshot.</li></ul><p>مرجع: <a href="../04-decisions/01-decision-register.html#xm-dec-01">XM-DEC-01</a>، <a href="../04-decisions/01-decision-register.html#xm-dec-04">XM-DEC-04</a>، <a href="../04-decisions/01-decision-register.html#xm-dec-09">XM-DEC-09</a>، <a href="../04-decisions/01-decision-register.html#xm-dec-11">XM-DEC-11</a>، <a href="../04-decisions/01-decision-register.html#xm-dec-12">XM-DEC-12</a>؛ <a href="../03-architecture/shared-contracts.html#sc-authorization">قرارداد مشترک sc-authorization</a>؛ <a href="../03-architecture/shared-contracts.html#sc-lifecycle">قرارداد مشترک sc-lifecycle</a>؛ <a href="../03-architecture/shared-contracts.html#sc-operations">قرارداد مشترک sc-operations</a>. مقادیر زمانی و روش اثبات Provider در OD باز می‌مانند.</p>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">Permission مصوب خط مبنا</th><th scope="col">اجازه</th><th scope="col">به‌طور ضمنی اجازه نمی‌دهد</th></tr></thead>
@@ -360,7 +362,7 @@ html body .doc-content pre,html body .doc-content code,html body .doc-content kb
 </div>
 <ul>
   <li>وجود Account ID، Vault Reference، Grant یا نقش مدیر به‌تنهایی همه Permissionها را ایجاد نمی‌کند؛ کنترل سمت سرور و سیاست Vault مستقل لازم است.</li>
-  <li>Use مسیر پیش‌فرض است؛ Reveal اقدام صریح با MFA، دلیل و Audit و Rotation بعد از افشا طبق سیاست و پوشش آزموده انجام می‌شود.</li>
+  <li>Use مسیر پیش‌فرض است؛ Reveal پیش‌فرض خاموش، اقدام صریح با Step-up، دلیل و Audit، و پیامد بعد از افشا طبق XM-DEC-01/12 است.</li>
   <li>Check-in، Logout یا لغو Grant مقدار رمز مشاهده‌شده را از حافظه انسان یا فایل خارج پلتفرم حذف نمی‌کند. Rotation کنترل‌شده می‌تواند اعتبار رمز قدیمی را تغییر دهد ولی لزوماً نشست موجود را قطع نمی‌کند.</li>
   <li>Exclusive Checkout پیش‌فرض پیشنهادی حساب حساس است. Concurrent Access محدود فقط با سیاست معتبر؛ تعداد Grant با تعداد Checkout/Session یکسان نیست.</li>
   <li>قفل Checkout و قفل Rotation اهداف متفاوت دارند. در زمان تغییر، تعارض نشست/استفاده/تغییر هم‌زمان مطابق سیاست و قابلیت واقعی مقصد کنترل شود؛ پایان TTL قفل عملیات به‌تنهایی اثبات پایان تغییر نیست.</li>
@@ -961,7 +963,8 @@ html body .doc-content pre,html body .doc-content code,html body .doc-content kb
 </section><p>همه ۲۶ ردیف Must به آزمون اصلی یا تکمیلی نگاشت شده‌اند؛ این ردیابی اثبات کامل پوشش رفتاری یا قبولی آزمون نیست. قابلیت‌های Should در صورت ارائه آزمون مستقل می‌خواهند. گزارش اجرا شامل شناسه، نسخه محصول/Provider/OS، محیط، زمان، مجری، داده آزمایشی، نتیجه واقعی، Pass/Fail/Blocked و شناسه شواهد فاقد راز باشد.</p>
 
 
-  <h2 id="sec-03">۲۱ — تصمیمات باز</h2>
+  <h3 id="xm-qa">آزمون‌های تکمیلی بازبینی یکپارچه</h3><p>وضعیت همه Not Run؛ اجرای Lab، پیش‌شرط مصوب و شاهد واقعی الزامی است. شناسه‌های جدید مکمل هستند و شناسه‌های تاریخی تغییر نمی‌کنند.</p><section id="m05-xm-qa-01"><h4><code>M05-XM-QA-01</code> — Reveal و پوشش Rotation</h4><p>ردیابی: M05-FR-08؛ M05-FR-10؛ M05-FR-12؛ M05-FR-24؛ تصمیمات: <a href="../04-decisions/01-decision-register.html#xm-dec-01">XM-DEC-01</a>، <a href="../04-decisions/01-decision-register.html#xm-dec-04">XM-DEC-04</a>، <a href="../04-decisions/01-decision-register.html#xm-dec-09">XM-DEC-09</a>، <a href="../04-decisions/01-decision-register.html#xm-dec-11">XM-DEC-11</a>، <a href="../04-decisions/01-decision-register.html#xm-dec-12">XM-DEC-12</a></p><div class="table-wrap"><table><tbody><tr><th>Given / When</th><td>حساب Local و AD انسانی واجد Vault، حساب فاقد پوشش و چهار سیاست Reveal؛ کاربر Use-only و درخواست بدون Step-up.</td></tr><tr><th>Then / آزمون منفی</th><td>Deny پیش‌فرض، فقط Reveal اختصاصی مصوب؛ Automatic فقط Local آزموده؛ Manual Pending تا Verify؛ No Rotation با پذیرش ریسک؛ حساب Inventory-only رد و هیچ Mutation دامینی.</td></tr><tr><th>شواهد</th><td>Audit بدون راز، وضعیت Credential/Policy، شواهد عدم تغییر و بررسی مسیر تحویل.</td></tr><tr><th>شرط قبولی</th><td>همه نتایج مثبت و منفی با شواهد معتبر؛ Unknown یا آستانه نامصوب Pass نیست. Not Run.</td></tr></tbody></table></div></section>
+<h2 id="sec-03">۲۱ — تصمیمات باز</h2><p>تصمیم سیاست محصول طبق XM-DEC مرتبط بسته شده است؛ جزئیات فنی/آستانه/PoC در ODهای زیر باز هستند. مرجع تجمیع: <a href="../04-decisions/02-open-decisions.html">ثبت مرکزی تصمیمات باز</a>.</p>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">موضوع خط مبنا</th><th scope="col">خروجی لازم برای بسته شدن</th></tr></thead>
