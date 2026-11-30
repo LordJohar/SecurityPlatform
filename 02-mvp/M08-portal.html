@@ -11,14 +11,618 @@
 html body,html body .site-shell,html body .work,html body .global-nav,html body .doc-content,html body .doc-content table,html body .local-toc,html body .toolbar,html body .page-head,html body .related,html body .pager,html body .footer,html body button,html body input,html body select,html body textarea {font-family:Vazir,Vazirmatn,"Portal Vazir",Tahoma,"Segoe UI",Arial,sans-serif !important;}
 /* Keep commands and identifiers legible and aligned. */
 html body .doc-content pre,html body .doc-content code,html body .doc-content kbd,html body .doc-content samp {font-family:Consolas,"Courier New",monospace !important;}
-</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a class="nav-item" href="../00-original/enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a class="nav-item" href="M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a class="nav-item" href="M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a class="nav-item" href="M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a class="nav-item" href="M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a class="nav-item" href="M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a class="nav-item" href="M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a class="nav-item" href="M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a aria-current="page" class="nav-item current" href="M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a class="nav-item" href="M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="M09-integration.html" title="M09 — یکپارچه‌سازی">← بعدی</a><a class="tool" href="M07-audit.html" title="M07 — ممیزی و شواهد">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">مشخصات محصول و MVP · 13/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 13 / 56 · مشخصات محصول و MVP</div><h1>M08 — Unified Management Portal</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۳</span><span>نسخه تجمیعی / خط مبنای طراحی</span><span>۸ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:23.21%"></span></div></header><details class="local-toc" id="contents" open=""><summary>فهرست مطالب همین سند</summary><ul class="toc-links"><li><a class="" href="#sec-01">M08-DEC-01..08</a></li><li><a class="" href="#sec-02">UI-001..012</a></li><li><a class="" href="#sec-03">باز</a></li></ul></details><article class="doc-content" id="doc">
-<p>یک Portal اختصاصی با چهار نما: User (resource/request/grant/launch)، Approver (approve/restrict/history)، Admin (identity/resource/policy/account/provider)، Auditor (event/session/evidence). مشتری برای کار روزمره بین پنل ابزارها جابه‌جا نشود. منو: Overview/alerts/health، Identity، Resources/Sites/Devices، Access Management، PAM Accounts، Vault metadata/rotation، Sessions، Audit &amp; Evidence، Integrations، Administration/licensing.</p>
-<p>Must: navigation، RBAC views، فارسی/انگلیسی، RTL/LTR، timezone، responsive admin، accessibility پایه، جستجو/فیلتر/فرم/گزارش، نمایش وضعیت واقعی و خطا. Should: dark/light، personalization، branding، report builder، bulk operations کنترل‌شده. Full mobile app خارج MVP. Launcher منابع available/requestable/pending را جدا می‌کند؛ نام منابع خارج scope نشان داده نشود.</p>
-<p>Frontend → authenticated API → AuthZ → application service → adapter. مخفی‌سازی UI کافی نیست؛ provider admin secret و credential مقصد در browser ممنوع. عملیات حساس preview/reconfirmation و Audit. Build frontend/design system/launcher/approver/admin/evidence؛ integrate Keycloak/Guacamole؛ library chart/table.</p>
-<h2 id="sec-01">M08-DEC-01..08</h2>
-<p>portal اصلی؛ role views؛ bilingual؛ frontend جدا؛ backend authz؛ no privileged secret browser؛ actual state؛ audit sensitive actions.</p>
-<h2 id="sec-02">UI-001..012</h2>
-<p>role view؛ resources؛ request/approval؛ session launch؛ resource/account CRUD مجاز؛ actual grant؛ deny API scope؛ pending/error؛ فارسی/انگلیسی؛ playback/audit authorized؛ no secret browser؛ audit admin.</p>
-<h2 id="sec-03">باز</h2>
-<p>frontend stack/design system، viewer integration، supported browsers، white label.</p>
+</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a class="nav-item" href="../00-original/enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a class="nav-item" href="M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a class="nav-item" href="M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a class="nav-item" href="M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a class="nav-item" href="M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a class="nav-item" href="M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a class="nav-item" href="M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a class="nav-item" href="M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a aria-current="page" class="nav-item current" href="M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a class="nav-item" href="M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="M09-integration.html" title="M09 — یکپارچه‌سازی">← بعدی</a><a class="tool" href="M07-audit.html" title="M07 — ممیزی و شواهد">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">مشخصات محصول و MVP · 13/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 13 / 56 · مشخصات محصول و MVP</div><h1>M08 — Unified Management Portal</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۴</span><span>مشخصات عملکردی M08 / بازنویسی</span><span>۹ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:23.21%"></span></div></header><details class="local-toc" id="contents" open=""><summary>فهرست مطالب همین سند</summary><ul class="toc-links">
+<li><a href="#summary">۰۱ — خلاصه مدیریتی</a></li>
+<li><a href="#intro">۰۲ — معرفی به زبان ساده</a></li>
+<li><a href="#problem">۰۳ — مسئله و نیاز سازمان</a></li>
+<li><a href="#objectives">۰۴ — اهداف و شاخص‌های موفقیت</a></li>
+<li><a href="#scope">۰۵ — محدوده مسئولیت</a></li>
+<li><a href="#actors">۰۶ — نقش‌ها و مسئولیت‌ها</a></li>
+<li><a href="#concepts">۰۷ — مفاهیم پایه</a></li>
+<li><a href="#architecture">۰۸ — معماری مفهومی و مرز اعتماد</a></li>
+<li><a href="#sec-01">۰۹ — تصمیمات طراحی (خط مبنای تفویض‌شده)</a></li>
+<li><a href="#requirements">۱۰ — نیازمندی‌های عملکردی</a></li>
+<li><a href="#rules">۱۱ — قوانین کسب‌وکار و مدل نمایش وضعیت</a></li>
+<li><a href="#workflows">۱۲ — جریان‌های کاری و طراحی تجربه صفحات</a></li>
+<li><a href="#use-cases">۱۳ — سناریوهای واقعی نمونه</a></li>
+<li><a href="#security">۱۴ — الزامات امنیتی</a></li>
+<li><a href="#failures">۱۵ — رفتار هنگام خرابی</a></li>
+<li><a href="#nfr">۱۶ — الزامات غیرعملکردی</a></li>
+<li><a href="#dependencies">۱۷ — ارتباط با سایر ماژول‌ها</a></li>
+<li><a href="#priorities">۱۸ — اولویت‌بندی MoSCoW (حفظ خط مبنا)</a></li>
+<li><a href="#out-of-scope">۱۹ — خارج از محدوده MVP</a></li>
+<li><a href="#sec-02">۲۰ — معیارهای پذیرش تفصیلی (Acceptance Criteria)</a></li>
+<li><a href="#sec-03">۲۱ — تصمیمات باز</a></li>
+<li><a href="#glossary">۲۲ — واژه‌نامه (Glossary)</a></li>
+</ul></details><article class="doc-content" id="doc">
+<h2 id="summary">۰۱ — خلاصه مدیریتی</h2>
+<p>ماژول M08 درگاه اصلی استفاده از محصول Enterprise Security & Engineering Platform است. هدف این است که کاربر، تأییدکننده، مدیر و ممیز بتوانند وظایف روزمره خود را در یک محیط منسجم انجام دهند، بدون آنکه مجبور باشند برای هر عملیات بین پنل‌های موتور هویت، ZTNA، Vault و Broker جابه‌جا شوند.</p>
+<p>برای نمونه، پیمانکار پس از ورود فقط منابعی را می‌بیند که اجازه مشاهده یا درخواست آن‌ها را دارد. پس از درخواست و تأیید، پورتال وضعیت واقعی اعطای مجوز را نشان می‌دهد. تنها زمانی که شرایط اتصال برقرار است، امکان شروع نشست ارائه می‌شود. مسئول امنیت نیز می‌تواند مسیر درخواست تا شواهد را با مجوز مستقل بررسی کند.</p>
+<p>این پورتال صرفاً یک داشبورد نیست؛ رابط کنترل‌شده تعامل با قابلیت‌های M01 تا M07 و M09/M10 است. تصمیم امنیتی، نگهداری راز و اجرای عملیات در سمت سرور باقی می‌مانند. نمایش یک دکمه، مخفی شدن آن یا دریافت پاسخ موفق API به تنهایی اثبات مجاز بودن یا انجام واقعی عملیات نیست.</p>
+<div class="warning-note">وضعیت: خط مبنای تفویض‌شده M08 شامل ۸ تصمیم، ۱۲ موضوع معیار پذیرش و اولویت‌های Must/Should است. ساختار صفحات، شناسه‌های FR، جزئیات تجربه کاربری و آزمون‌های تکمیلی این نسخه پیشنهاد طراحی‌اند؛ فناوری Frontend، Viewer، مرورگرها و White Label هنوز نهایی نیستند. این سند مشخصات عملکردی است، نه پورتال پیاده‌سازی‌شده یا نتیجه آزمون.</div>
+
+<h2 id="intro">۰۲ — معرفی به زبان ساده</h2>
+<p>پورتال مانند یک میز خدمت واحد است: هر شخص پس از ورود، ابزارهایی متناسب با وظیفه و مجوز خود می‌بیند. اگر کارمند برای استفاده از یک برنامه نیاز به تأیید دارد، مسیر ثبت درخواست و پیگیری آن مشخص است. مدیر نیز وضعیت واقعی تغییرات را می‌بیند، نه صرفاً اینکه فرم ثبت شده است.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">نما</th><th scope="col">کار اصلی</th><th scope="col">مثال</th></tr></thead><tbody>
+<tr><td>User — کاربر</td><td>مشاهده منابع مجاز، درخواست، پیگیری Grant و اتصال.</td><td>کارمند به برنامه مالی یا پیمانکار به سرور مصوب.</td></tr>
+<tr><td>Approver — تأییدکننده</td><td>رسیدگی به درخواست‌های در دامنه اختیار؛ تأیید، رد، اصلاح یا محدودسازی.</td><td>مالک منبع مدت درخواست را محدود می‌کند.</td></tr>
+<tr><td>Admin — مدیر</td><td>مدیریت هویت، منابع، حساب، سیاست و Provider در محدوده نقش.</td><td>تعریف منبع جدید و پیگیری همگام‌سازی.</td></tr>
+<tr><td>Auditor — ممیز</td><td>جست‌وجوی رویداد، نشست و شواهد با اختیار مستقل.</td><td>بررسی زنجیره یک دسترسی زمان‌دار.</td></tr></tbody></table></div>
+<p>این چهار نما دسته‌بندی تجربه کاربری‌اند، نه چهار نقش امنیتی با اختیارات نامحدود. یک فرد ممکن است چند نقش معتبر داشته باشد، اما نمی‌تواند با جابه‌جایی نما کنترل Scope، تفکیک وظایف یا منع خودتأییدی را دور بزند.</p>
+
+
+<h2 id="problem">۰۳ — مسئله و نیاز سازمان</h2>
+<ul><li>پراکنده بودن پنل ابزارها، نیاز به آموزش جداگانه و نبود مسیر یکپارچه برای کاربران روزمره.</li>
+<li>تفاوت معنی وضعیت در سامانه‌های مختلف؛ مثلاً تأیید درخواست با اعمال واقعی مجوز اشتباه گرفته شود.</li>
+<li>نمایش نام یا اطلاعات منابع حساس به فرد خارج دامنه، حتی اگر اتصال به آن‌ها مسدود باشد.</li>
+<li>اتکا به مخفی‌سازی دکمه‌ها به جای کنترل API و امکان تغییر شناسه منبع یا حساب در مرورگر.</li>
+<li>خطاهای فنی نامفهوم، عملیات تکراری در زمان timeout و گزارش موفقیت پیش از تأیید Provider.</li>
+<li>ناسازگاری رابط فارسی، متن‌های ترکیبی فارسی/انگلیسی، تاریخ و منطقه زمانی در تصمیم‌های زمان‌دار.</li>
+<li>افشای Secret یا Token مدیریتی Provider در تنظیمات Frontend، پاسخ API، DevTools یا لاگ مرورگر.</li>
+<li>انجام عملیات حساس بدون مرور دامنه اثر، تأیید مجدد و ثبت Audit.</li></ul>
+<p>M08 رابط مشترک برای این مسائل فراهم می‌کند؛ مجوزدهی، سیاست امنیتی و وضعیت واقعی باید از ماژول مسئول دریافت شوند، نه در Frontend دوباره تعریف شوند.</p>
+
+
+<h2 id="objectives">۰۴ — اهداف و شاخص‌های موفقیت</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">هدف</th><th scope="col">روش سنجش پیشنهادی</th></tr></thead><tbody>
+<tr><td>تجربه یکپارچه</td><td>اجرای سناریوهای روزمره هر چهار نما بدون مراجعه به پنل مدیریتی Provider.</td></tr>
+<tr><td>نمای متناسب با اختیار</td><td>مقایسه منو، نتایج، API و پیوند مستقیم با ماتریس Role/Scope.</td></tr>
+<tr><td>مسیر روشن درخواست تا اتصال</td><td>آزمون Launcher برای Available/Requestable/Pending و وضعیت Grant واقعی.</td></tr>
+<tr><td>نمایش صادقانه وضعیت</td><td>شبیه‌سازی خطا، timeout، drift، revoke و Recording Gap؛ عدم نمایش موفقیت کاذب.</td></tr>
+<tr><td>فارسی و انگلیسی قابل استفاده</td><td>آزمون RTL/LTR، متن مختلط، فرم، جدول، تاریخ/زمان و خطاها در هر دو زبان.</td></tr>
+<tr><td>دسترسی‌پذیری و Responsive پایه</td><td>آزمون صفحه‌کلید، Focus، برچسب فرم، خوانایی و اندازه‌های مرورگر مصوب.</td></tr>
+<tr><td>حفاظت راز و عملیات حساس</td><td>آزمون داده‌های مرورگر/API و مسیر Preview/Reconfirmation/Audit.</td></tr>
+<tr><td>قابلیت پیگیری</td><td>شناسه درخواست/عملیات، خطای قابل اقدام و گزارش شواهد در Scope مجاز.</td></tr></tbody></table></div>
+<p>زمان انجام وظیفه، تأخیر صفحات و معیارهای دقیق دسترسی‌پذیری و مرورگر در PoC تعیین می‌شوند. مقادیر نمونه به تعهد SLA یا استاندارد انطباق تبدیل نشده‌اند.</p>
+
+
+<h2 id="scope">۰۵ — محدوده مسئولیت</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">در M08</th><th scope="col">خارج از مسئولیت مستقیم M08</th></tr></thead><tbody>
+<tr><td>Frontend اختصاصی، طراحی مشترک، Navigation و چهار نمای نقش</td><td>M01 احراز هویت، AuthZ و نقش؛ پورتال جایگزین IdP نیست.</td></tr>
+<tr><td>Launcher، Request/Approval و نمایش Grant</td><td>M02 منابع/مسیر و M03 تصمیم، اعطا و لغو واقعی.</td></tr>
+<tr><td>فرم و گزارش Inventory و Vault Metadata/Rotation</td><td>M04 مالکیت و چرخه حساب؛ M05 راز، Rotation، Verify و Reconcile.</td></tr>
+<tr><td>شروع نشست، وضعیت و Viewer/Playback</td><td>M06 Broker و کنترل نشست؛ M07 شواهد، نگهداری و مجوز بازپخش.</td></tr>
+<tr><td>صفحات Integrations، Health، Administration و Licensing</td><td>M09 قرارداد Provider و M10 عملیات/لایسنس؛ پورتال اجراکننده مستقیم API مدیریتی بیرونی نیست.</td></tr>
+<tr><td>فارسی/انگلیسی، RTL/LTR، Timezone، Responsive Admin و Accessibility پایه</td><td>اپلیکیشن موبایل کامل، White Label پیشرفته و Report Builder در تعهد Must نیستند.</td></tr></tbody></table></div>
+<p>ساخت Frontend، Design System، Launcher، Approver، Admin و Evidence UI در محصول؛ یکپارچه‌سازی با نامزدهای Keycloak و Guacamole و استفاده از کتابخانه‌های جدول/نمودار طبق خط مبنا. انتخاب کتابخانه و روش Viewer باز است.</p>
+
+
+<h2 id="actors">۰۶ — نقش‌ها و مسئولیت‌ها</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">نقش / نما</th><th scope="col">اقدامات روزمره</th><th scope="col">محدودیت</th></tr></thead><tbody>
+<tr><td>User / Employee</td><td>مشاهده منابع قابل اتصال یا درخواست، پیگیری درخواست و Grant، Launch.</td><td>عدم مشاهده منابع خارج Scope یا دریافت Credential در Use.</td></tr>
+<tr><td>Contractor</td><td>درخواست حساب/منبع مشخص، زمان و دلیل؛ اتصال طبق سیاست.</td><td>عدم دسترسی دائمی یا انتخاب حساب خارج مجوز.</td></tr>
+<tr><td>Approver / Resource Owner</td><td>صف درخواست، جزئیات نسخه، تأیید/رد/اصلاح/Restrict و تاریخچه.</td><td>عدم خودتأییدی و عدم تصمیم خارج Scope؛ بدون امکان اعطای مستقل.</td></tr>
+<tr><td>Admin / Access Admin</td><td>مدیریت هویت، منابع، سیاست، حساب و مجوز در اختیار مشخص.</td><td>نقش Admin به معنی مجوز همه عملیات، Reveal یا Playback نیست.</td></tr>
+<tr><td>Vault Operator</td><td>متادیتا، درخواست عملیات مجاز Rotation و پیگیری وضعیت.</td><td>عدم مشاهده راز یا تغییر حساب خارج پوشش M05.</td></tr>
+<tr><td>Infrastructure Operator</td><td>Health، وضعیت Provider/Connector و عملیات مجاز.</td><td>عدم دسترسی ضمنی به ضبط یا مدیریت نقش.</td></tr>
+<tr><td>Auditor / SOC Analyst</td><td>فیلتر رویداد، Case، مشاهده یا Playback مجاز، درخواست Export.</td><td>View، Download و Export مستقل؛ ممیزی مشاهده الزامی.</td></tr>
+<tr><td>Security Admin</td><td>تعریف سیاست در Scope و اقدام حساس با کنترل مجوز و ثبت شواهد.</td><td>نمی‌تواند سیاست جاری، MFA یا تأیید موردنیاز را دور بزند.</td></tr></tbody></table></div>
+<p>ماتریس تفصیلی Permission از M01 و ماژول مالک عملیات مشتق می‌شود. نقش‌های بالا نمونه تفصیلی‌اند، نه نقش‌های جدید مصوب.</p>
+
+
+<h2 id="concepts">۰۷ — مفاهیم پایه</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">مفهوم</th><th scope="col">توضیح ساده</th></tr></thead><tbody>
+<tr><td>Portal / Frontend</td><td>رابطی که کاربر در مرورگر می‌بیند و برای ارسال درخواست استفاده می‌کند.</td></tr>
+<tr><td>Backend / API</td><td>لایه سمت سرور و رابط انجام عملیات؛ تصمیم مجاز بودن در این لایه است.</td></tr>
+<tr><td>Authentication / Authorization</td><td>اثبات هویت / تعیین اینکه این فرد چه عملیاتی روی کدام شیء می‌تواند انجام دهد.</td></tr>
+<tr><td>Role View / Scope</td><td>نمای وظیفه‌ای متناسب با نقش / دامنه اشیا و عملیات مجاز.</td></tr>
+<tr><td>Resource Launcher</td><td>صفحه پیدا کردن منابع قابل مشاهده، درخواست یا اتصال؛ بدون نمایش منابع نامجاز.</td></tr>
+<tr><td>Available / Requestable / Pending</td><td>آماده اتصال طبق وضعیت معتبر / قابل درخواست / فرایند هنوز تکمیل نشده.</td></tr>
+<tr><td>Desired / Actual State</td><td>وضعیت مورد انتظار / وضعیت واقعاً اعمال‌شده یا مشاهده‌شده.</td></tr>
+<tr><td>Preview / Reconfirmation</td><td>مرور اثر عملیات حساس و تأیید آگاهانه دوباره؛ جایگزین MFA یا AuthZ نیست.</td></tr>
+<tr><td>Design System</td><td>قواعد مشترک مؤلفه‌ها، فرم، پیام، جدول، رنگ، اندازه و تعامل.</td></tr>
+<tr><td>RTL / LTR</td><td>جهت خواندن راست‌به‌چپ برای فارسی / چپ‌به‌راست برای انگلیسی.</td></tr>
+<tr><td>Responsive / Accessibility</td><td>سازگاری چیدمان با اندازه صفحه / امکان استفاده با نیازهای متفاوت.</td></tr>
+<tr><td>Viewer</td><td>جزء نمایش نشست یا بازپخش مدرک؛ نباید به اعتبار مدیریتی Provider دسترسی داشته باشد.</td></tr></tbody></table></div>
+
+
+<h2 id="architecture">۰۸ — معماری مفهومی و مرز اعتماد</h2>
+<p>مسیر خط مبنا: Frontend → authenticated API → AuthZ → application service → adapter. Frontend از API اختصاصی محصول استفاده می‌کند؛ تصمیم امنیتی در هر عملیات حساس و هر شیء سمت سرور بررسی می‌شود. Identity و Broker از طریق قراردادهای مجاز یکپارچه می‌شوند؛ Backend منطق ماژول مالک را فراخوانی می‌کند.</p>
+<svg viewBox="0 0 800 420" role="img" aria-labelledby="ui-diagram-title" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;height:auto;display:block;margin:auto">
+<title id="ui-diagram-title">Role views, authenticated API and server-side policy boundaries</title>
+<defs><marker id="ui-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#14675f"/></marker></defs>
+<g fill="#e6efed" stroke="#86a9a2"><rect x="20" y="12" width="175" height="42" rx="8"/><rect x="215" y="12" width="175" height="42" rx="8"/><rect x="410" y="12" width="175" height="42" rx="8"/><rect x="605" y="12" width="175" height="42" rx="8"/><rect x="180" y="84" width="440" height="48" rx="8"/><rect x="180" y="172" width="440" height="58" rx="8"/><rect x="20" y="270" width="245" height="56" rx="8"/><rect x="278" y="270" width="244" height="56" rx="8"/><rect x="535" y="270" width="245" height="56" rx="8"/><rect x="180" y="365" width="440" height="42" rx="8"/></g>
+<g font-family="Arial,sans-serif" font-size="14" fill="#172b36" text-anchor="middle"><text x="107" y="38">User</text><text x="302" y="38">Approver</text><text x="497" y="38">Admin</text><text x="692" y="38">Auditor</text><text x="400" y="104">M08 Frontend / Shared Design System</text><text x="400" y="122" font-size="12">Browser: no privileged provider secrets</text><text x="400" y="194">Authenticated API / Server-side AuthZ</text><text x="400" y="214" font-size="12">Identity / role / object scope / policy / step-up</text><text x="142" y="292">M01–M04</text><text x="142" y="310" font-size="12">Identity / Resource / Grant / Account</text><text x="400" y="292">M05–M07</text><text x="400" y="310" font-size="12">Vault / Session / Evidence</text><text x="657" y="292">M09–M10</text><text x="657" y="310" font-size="12">Adapters / Operations</text><text x="400" y="391">Provider actions / verified state / audit evidence</text></g>
+<g fill="none" stroke="#14675f" stroke-width="2" marker-end="url(#ui-arrow)"><path d="M107 54 V67 H250 V84"/><path d="M302 54 V84"/><path d="M497 54 V84"/><path d="M692 54 V67 H550 V84"/><path d="M400 132 V172"/><path d="M310 230 V248 H142 V270"/><path d="M400 230 V270"/><path d="M490 230 V248 H657 V270"/><path d="M142 326 V346 H250 V365"/><path d="M400 326 V365"/><path d="M657 326 V346 H550 V365"/></g><path d="M15 151 H785" stroke="#ad6d35" stroke-width="2" stroke-dasharray="6 5"/><text x="30" y="146" fill="#825222" font-family="Arial" font-size="11">Trust boundary</text></svg><p>شکل معماری منطقی است، نه توپولوژی نهایی شبکه. نشست و Playback می‌توانند مسیر داده مجاز جدا از API مدیریتی داشته باشند؛ جریان رسانه از Backend اختصاصی الزاماً عبور نمی‌کند. Viewer باید با مجوز محدود به نشست/مدرک و بدون Token مدیریتی Provider کار کند.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">لایه / داده</th><th scope="col">مسئولیت</th></tr></thead><tbody>
+<tr><td>Frontend</td><td>نمایش، اعتبارسنجی کمکی فرم، ارسال درخواست، زبان و وضعیت؛ داده ورودی غیرقابل اعتماد فرض شود.</td></tr>
+<tr><td>Authenticated API</td><td>بررسی نشست هویتی و قرارداد درخواست، خطای پاک‌سازی‌شده، شناسه عملیات.</td></tr>
+<tr><td>AuthZ</td><td>کنترل سمت سرور نقش، Scope، شیء و عملیات، سیاست جاری و MFA موردنیاز.</td></tr>
+<tr><td>Application Service</td><td>اجرای منطق ماژول مسئول؛ مدیریت هم‌زمانی و نسخه، درخواست عملیات و دریافت وضعیت واقعی.</td></tr>
+<tr><td>Adapter</td><td>ارتباط محدود با Provider طبق M09؛ Credential سرویس در Vault.</td></tr>
+<tr><td>View Model پیشنهادی</td><td>شناسه شیء، اقدام‌های مجاز، state/reason، آخرین زمان مشاهده، operation ID و نسخه؛ بدون داده محرمانه غیرضروری.</td></tr>
+<tr><td>Viewer Authorization پیشنهادی</td><td>مجوز کوتاه‌عمر محدود به Session/Evidence و کاربر؛ روش دقیق و کنترل ابطال در PoC.</td></tr></tbody></table></div>
+<p>توکن عادی هویت کاربر با Secret مدیریتی Provider تفاوت دارد؛ روش مدیریت اعتبار نشست مرورگر، Cookie/Token، CSRF و سیاست Origin در طراحی امنیتی انتخاب می‌شود. هیچ API واقعی Provider از نام‌های این سند استنباط نشود.</p>
+
+
+<h2 id="sec-01">۰۹ — تصمیمات طراحی (خط مبنای تفویض‌شده)</h2>
+<h3 id="m08-dec-01"><code>M08-DEC-01</code> — Portal اصلی و اختصاصی</h3><p><strong>شرح:</strong> یک نقطه ورود روزمره برای کاربران و مدیران؛ پنل‌های ابزارها فقط در فرایند عملیاتی مجاز و استثنایی.</p>
+<p><strong>دلیل و اثر:</strong> تجربه واحد و کاهش وابستگی کاربر به رابط Vendor؛ استقلال پورتال به معنی حذف کنسول Recovery نیست.</p>
+
+<h3 id="m08-dec-02"><code>M08-DEC-02</code> — چهار نمای Role-based</h3><p><strong>شرح:</strong> User، Approver، Admin و Auditor با منو و وظایف متناسب؛ نقش‌های چندگانه طبق M01.</p>
+<p><strong>دلیل و اثر:</strong> سادگی کاربری و حداقل اختیار؛ View به تنهایی مرز امنیت نیست.</p>
+
+<h3 id="m08-dec-03"><code>M08-DEC-03</code> — Bilingual و RTL/LTR</h3><p><strong>شرح:</strong> فارسی/انگلیسی و جهت صحیح، پیام و فرم همسان از نظر معنا.</p>
+<p><strong>دلیل و اثر:</strong> کاربری مناسب سازمان ایرانی و توسعه آینده؛ نام فنی و شناسه‌ها بدون تغییر معنا.</p>
+
+<h3 id="m08-dec-04"><code>M08-DEC-04</code> — Frontend جدا از Backend</h3><p><strong>شرح:</strong> رابط اختصاصی از API محصول استفاده کند؛ کتابخانه UI/جدول/نمودار قابل جایگزینی.</p>
+<p><strong>دلیل و اثر:</strong> تفکیک ارائه از منطق، آزمون‌پذیری و جلوگیری از وابستگی مستقیم مرورگر به پنل Provider.</p>
+
+<h3 id="m08-dec-05"><code>M08-DEC-05</code> — Backend Authorization</h3><p><strong>شرح:</strong> اعتبارسنجی هویت، Role، Scope و شیء در API و سرویس؛ عدم اعتماد به داده Frontend.</p>
+<p><strong>دلیل و اثر:</strong> جلوگیری از دسترسی مستقیم API یا تغییر شناسه برای دورزدن UI.</p>
+
+<h3 id="m08-dec-06"><code>M08-DEC-06</code> — عدم Secret ممتاز در Browser</h3><p><strong>شرح:</strong> Provider Admin Secret و Credential مقصد به مرورگر پورتال منتقل نشوند؛ Use سمت سرور.</p>
+<p><strong>دلیل و اثر:</strong> کاهش افشا؛ Reveal صریح M05 مسیر مستقل با Permission/MFA/دلیل/Audit است و این تصمیم مجوز اضافه کردن Reveal عمومی به Portal نیست.</p>
+
+<h3 id="m08-dec-07"><code>M08-DEC-07</code> — نمایش Actual State</h3><p><strong>شرح:</strong> تفکیک وضعیت درخواستی و واقعی، Pending/Failed/Unknown/Drift و آخرین مشاهده.</p>
+<p><strong>دلیل و اثر:</strong> عدم گزارش موفقیت صرفاً پس از ارسال فرمان؛ قابلیت پیگیری عملیات.</p>
+
+<h3 id="m08-dec-08"><code>M08-DEC-08</code> — Audit عملیات حساس</h3><p><strong>شرح:</strong> Preview/Reconfirmation و ثبت عامل، اقدام و نتیجه برای عملیات حساس؛ MFA/Approval طبق سیاست ماژول.</p>
+<p><strong>دلیل و اثر:</strong> پیشگیری از خطای انسانی و امکان ردیابی؛ تأیید UI جایگزین مجوز نیست.</p>
+<p>مسیر تحویل صریح Secret در Reveal مستقل M05 نیازمند تعیین مرز و بررسی امنیتی است؛ این بازنویسی تصمیم عدم Credential مقصد در Browser پورتال را تغییر نمی‌دهد. روش Viewer و احراز هویت همچنان باز است.</p>
+
+
+<h2 id="requirements">۱۰ — نیازمندی‌های عملکردی</h2>
+<p>سند پایه فهرست گروهی Must/Should و شرح چهار نما و کنترل‌های امنیتی دارد، نه شمارش مستقل یا شناسه FR. در این بازنویسی 30 ردیف تفصیلی (25 Must و 5 Should) با گروه‌بندی پیشنهادی استخراج شده‌اند. مواردی که از شرح نماها، منو یا تصمیمات به دست آمده‌اند در ستون خط مبنا مشخص‌اند؛ شمارش جدید به معنی افزایش مصوب دامنه نیست.</p>
+<h3>Navigation & Role Views</h3><div class="table-wrap"><table><thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت یا منشأ خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead><tbody>
+<tr><td id="m08-fr-01"><code>M08-FR-01</code></td><td>navigation</td><td>Unified Navigation</td><td>منوی منسجم، عنوان، مسیر صفحه و بازگشت به صفحه مرتبط طبق Scope.</td><td>M</td></tr>
+<tr><td id="m08-fr-02"><code>M08-FR-02</code></td><td>RBAC views</td><td>Role-based Views</td><td>چهار نمای اصلی و نمایش فقط صفحات و اعمال مجاز؛ تغییر نقش/نما مجوز تازه نسازد.</td><td>M</td></tr></tbody></table></div>
+
+<h3>Localization & Usability</h3><div class="table-wrap"><table><thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت یا منشأ خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead><tbody>
+<tr><td id="m08-fr-03"><code>M08-FR-03</code></td><td>فارسی/انگلیسی</td><td>Persian / English Localization</td><td>منو، پیام، فرم، وضعیت، راهنما و خطا در هر دو زبان با معنی یکسان.</td><td>M</td></tr>
+<tr><td id="m08-fr-04"><code>M08-FR-04</code></td><td>RTL/LTR</td><td>Bidirectional Layout</td><td>جهت صحیح چیدمان و متن مختلط، حفظ شناسه، IP و مقادیر فنی.</td><td>M</td></tr>
+<tr><td id="m08-fr-05"><code>M08-FR-05</code></td><td>timezone</td><td>Timezone-aware Presentation</td><td>زمان مرجع ثابت سمت سرور، نمایش منطقه زمانی و تبدیل ورودی بدون تغییر معنی Grant.</td><td>M</td></tr>
+<tr><td id="m08-fr-06"><code>M08-FR-06</code></td><td>responsive admin</td><td>Responsive Administration</td><td>چیدمان قابل استفاده صفحات مدیریت در اندازه‌های مرورگر مصوب؛ بدون الزام اپلیکیشن کامل موبایل.</td><td>M</td></tr>
+<tr><td id="m08-fr-07"><code>M08-FR-07</code></td><td>accessibility پایه</td><td>Basic Accessibility</td><td>کاربری صفحه‌کلید، Focus، برچسب، خطای قابل فهم و عدم اتکا به رنگ تنها.</td><td>M</td></tr>
+<tr><td id="m08-fr-08"><code>M08-FR-08</code></td><td>dark/light</td><td>Dark / Light Theme</td><td>تم‌های دیداری قابل انتخاب پس از بررسی خوانایی و سازگاری؛ Should.</td><td>S</td></tr>
+<tr><td id="m08-fr-09"><code>M08-FR-09</code></td><td>personalization</td><td>Personalization</td><td>ترجیحات محدود نمایش و چیدمان بدون تغییر مجوز؛ Should.</td><td>S</td></tr>
+<tr><td id="m08-fr-10"><code>M08-FR-10</code></td><td>branding</td><td>Branding</td><td>هویت بصری مشتری در محدوده White Label مصوب؛ Should.</td><td>S</td></tr></tbody></table></div>
+
+<h3>Data Interaction</h3><div class="table-wrap"><table><thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت یا منشأ خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead><tbody>
+<tr><td id="m08-fr-11"><code>M08-FR-11</code></td><td>جستجو</td><td>Authorized Search</td><td>جست‌وجو در اشیای مجاز؛ بدون افشای نام یا شمار داده خارج Scope.</td><td>M</td></tr>
+<tr><td id="m08-fr-12"><code>M08-FR-12</code></td><td>فیلتر</td><td>Authorized Filtering</td><td>فیلترهای مرتبط با منبع، وضعیت، زمان، کاربر و سایر فیلدهای مجاز.</td><td>M</td></tr>
+<tr><td id="m08-fr-13"><code>M08-FR-13</code></td><td>فرم</td><td>Validated Forms</td><td>فرم ایجاد/ویرایش/درخواست با پیام واضح و کنترل نهایی Backend.</td><td>M</td></tr>
+<tr><td id="m08-fr-14"><code>M08-FR-14</code></td><td>گزارش</td><td>Basic Reporting</td><td>گزارش‌های پایه در Scope، وضعیت و زمان مرجع؛ Export با مجوز مستقل M07.</td><td>M</td></tr>
+<tr><td id="m08-fr-15"><code>M08-FR-15</code></td><td>report builder</td><td>Report Builder</td><td>ساخت گزارش سفارشی با کنترل داده و مجوز؛ Should.</td><td>S</td></tr>
+<tr><td id="m08-fr-16"><code>M08-FR-16</code></td><td>bulk operations کنترل‌شده</td><td>Controlled Bulk Operations</td><td>عملیات چندشیئی با Preview، کنترل مستقل هر مورد و نتیجه جزئی؛ Should.</td><td>S</td></tr></tbody></table></div>
+
+<h3>Access & Workflow</h3><div class="table-wrap"><table><thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت یا منشأ خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead><tbody>
+<tr><td id="m08-fr-17"><code>M08-FR-17</code></td><td>User: resource/request/grant/launch</td><td>Resource Launcher</td><td>تفکیک Available/Requestable/Pending و عدم نمایش منابع خارج Scope؛ Launch فقط پس از بررسی معتبر.</td><td>M</td></tr>
+<tr><td id="m08-fr-18"><code>M08-FR-18</code></td><td>User: request/grant</td><td>Request and Grant Center</td><td>ثبت، نمایش تاریخچه و وضعیت درخواست/Grant مستقل طبق M03.</td><td>M</td></tr>
+<tr><td id="m08-fr-19"><code>M08-FR-19</code></td><td>Approver: approve/restrict/history</td><td>Approver Work Queue</td><td>صف مجاز، مشاهده نسخه و دامنه، تأیید/رد/اصلاح/Restrict در حدود اختیار.</td><td>M</td></tr></tbody></table></div>
+
+<h3>Administration & Evidence</h3><div class="table-wrap"><table><thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت یا منشأ خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead><tbody>
+<tr><td id="m08-fr-20"><code>M08-FR-20</code></td><td>Admin: identity/resource/policy/account/provider</td><td>Scoped Administration</td><td>صفحات مدیریت هویت، منبع، سیاست، حساب و Provider در Scope مجاز؛ منطق تغییر در ماژول مالک.</td><td>M</td></tr>
+<tr><td id="m08-fr-21"><code>M08-FR-21</code></td><td>Vault metadata/rotation</td><td>Vault Metadata and Rotation UI</td><td>نمایش متادیتا و ثبت/پیگیری Rotation مجاز بدون Secret؛ منع حساب خارج پوشش.</td><td>M</td></tr>
+<tr><td id="m08-fr-22"><code>M08-FR-22</code></td><td>Sessions</td><td>Session Launch and Status</td><td>شروع نشست کنترل‌شده، وضعیت و خاتمه مجاز از M06/M02؛ عدم ادعای قطع بدون شاهد.</td><td>M</td></tr>
+<tr><td id="m08-fr-23"><code>M08-FR-23</code></td><td>Auditor: event/session/evidence</td><td>Authorized Audit and Evidence UI</td><td>جست‌وجو، Case، Playback و خروجی مجاز با کیفیت مدرک و Audit مشاهده.</td><td>M</td></tr>
+<tr><td id="m08-fr-24"><code>M08-FR-24</code></td><td>Overview/alerts/health؛ Integrations؛ Administration/licensing</td><td>Operational Views</td><td>نمای کلی، هشدار، سلامت و وضعیت Integrations/Administration/licensing مطابق مجوز و داده واقعی.</td><td>M</td></tr></tbody></table></div>
+
+<h3>Security & State</h3><div class="table-wrap"><table><thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت یا منشأ خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead><tbody>
+<tr><td id="m08-fr-25"><code>M08-FR-25</code></td><td>backend authz</td><td>Server-side Authorization</td><td>کنترل مجوز و شیء در API و سرویس؛ UI تنها ارائه‌کننده است.</td><td>M</td></tr>
+<tr><td id="m08-fr-26"><code>M08-FR-26</code></td><td>no privileged secret browser</td><td>Privileged Secret Isolation</td><td>عدم ارسال Credential مقصد/Secret مدیریتی Provider در Browser و مسیر Use؛ تنظیم اتصال سمت سرور.</td><td>M</td></tr>
+<tr><td id="m08-fr-27"><code>M08-FR-27</code></td><td>نمایش وضعیت واقعی</td><td>Actual State Presentation</td><td>نمایش وضعیت واقعی، آخرین مشاهده و تفاوت Desired/Actual؛ Pending و Unknown مستقل.</td><td>M</td></tr>
+<tr><td id="m08-fr-28"><code>M08-FR-28</code></td><td>خطا</td><td>Actionable Error Handling</td><td>خطای قابل فهم و پاک‌سازی‌شده با شناسه پیگیری؛ Retry پس از بررسی نتیجه، بدون موفقیت کاذب.</td><td>M</td></tr>
+<tr><td id="m08-fr-29"><code>M08-FR-29</code></td><td>preview/reconfirmation</td><td>Sensitive Action Confirmation</td><td>مرور اثر عملیات و تأیید مجدد؛ بازاعتبارسنجی سیاست و نسخه پس از تأیید.</td><td>M</td></tr>
+<tr><td id="m08-fr-30"><code>M08-FR-30</code></td><td>audit sensitive actions</td><td>Sensitive Action Audit</td><td>ثبت اقدام، عامل، شیء، تصمیم و نتیجه واقعی طبق M07؛ بدون Secret.</td><td>M</td></tr></tbody></table></div>
+<h3>نقشه صفحات و مسئولیت‌ها (بسط پیشنهادی منوی مصوب)</h3><div class="table-wrap"><table><thead><tr><th scope="col">صفحه</th><th scope="col">داده و اقدام اصلی</th><th scope="col">مالک و کنترل</th></tr></thead><tbody>
+<tr><td>Overview / Alerts / Health</td><td>خلاصه Grant/Session/Provider و هشدارهای مجاز، زمان آخرین مشاهده و لینک جزئیات.</td><td>M02/M03/M06/M09/M10؛ شاخص Unknown به جای صفر کاذب.</td></tr>
+<tr><td>Identity</td><td>کاربران، نقش‌ها، گروه و وضعیت احراز؛ مدیریت مجاز.</td><td>M01؛ بدون Secret IdP یا اختیار ضمنی.</td></tr>
+<tr><td>Resources / Sites / Devices</td><td>فهرست، مالک، محیط، مقصد، Mode، Connector و سلامت؛ فرم تغییر.</td><td>M02؛ پیش‌نمایش اثر تغییر حساس و نتیجه واقعی.</td></tr>
+<tr><td>Access Management</td><td>Request Center، Approver Queue، Grant و تاریخچه، تمدید/لغو مجاز.</td><td>M03؛ تفکیک Request و Grant و Session.</td></tr>
+<tr><td>PAM Accounts</td><td>Inventory، نوع، مالک، وابستگی و Lifecycle.</td><td>M04؛ Offboarding/Suspend بدون Disable/Delete خودکار مقصد.</td></tr>
+<tr><td>Vault Metadata / Rotation</td><td>مرجع، نسخه و وضعیت، عملیات مجاز و نتیجه Verify/Reconcile.</td><td>M05؛ بدون Credential مقصد در Browser.</td></tr>
+<tr><td>Sessions</td><td>Launcher، وضعیت نشست، شروع/پایان یا قطع مجاز؛ ضبط و Gap.</td><td>M02/M06؛ Native Direct معادل PAM نیست.</td></tr>
+<tr><td>Audit & Evidence</td><td>Event search، Session/Evidence، Case، Playback و خروجی مجاز.</td><td>M07؛ Scope و View/Download/Export مستقل.</td></tr>
+<tr><td>Integrations</td><td>Provider، نسخه، Capability، وضعیت و خطا؛ ثبت/تغییر مجاز.</td><td>M09؛ Unsupported/Conditional/Unverified صادقانه.</td></tr>
+<tr><td>Administration / Licensing</td><td>تنظیمات مجاز، سلامت عملیاتی و وضعیت لایسنس و پیام‌های مرتبط.</td><td>M10؛ عدم افشای کلید محرمانه و عدم دورزدن سیاست امنیتی.</td></tr></tbody></table></div>
+<p>صفحات و مسیرهای URL، ترتیب دقیق زیرمنوها، مؤلفه‌ها و Wireframe اجرایی بعداً تعیین می‌شوند. این نقشه به جایگزینی صفحه مدیریتی خارج محصول در شرایط Recovery تعهد نمی‌دهد.</p>
+
+
+<h2 id="rules">۱۱ — قوانین کسب‌وکار و مدل نمایش وضعیت</h2>
+<ul><li>تمام منو، فهرست، شمارنده، جست‌وجو، autocomplete و پیوند مستقیم فقط داده مجاز را برگردانند؛ عدم نمایش منبع خارج Scope حتی اگر اتصال آن رد شود.</li>
+<li>نمای نقش از Permission سمت سرور مشتق شود. انتخاب View، مسیر URL یا تغییر داده محلی مرورگر مجوز ایجاد نمی‌کند.</li>
+<li>Launcher فقط Actionهای معتبر را ارائه کند؛ اتصال نهایی دوباره Grant، MFA، Mode، Account، وضعیت و قابلیت لازم را بررسی کند.</li>
+<li>فرم از خطاهای ساده پیشگیری کند ولی Backend تمام فیلدها و حدود اختیار را بررسی کند. تغییر نسخه/سیاست پس از Preview باعث بازبینی و تأیید تازه در صورت نیاز شود.</li>
+<li>پیام موفقیت فقط مطابق نتیجه واقعی؛ عملیات ثبت‌شده یا در صف نباید با اعمال‌شده برابر باشد. داده کهنه/نامعلوم با زمان آخرین مشاهده مشخص شود.</li>
+<li>در timeout، شناسه عملیات برای پیگیری نمایش داده شود؛ تکرار خودکار عملیات تغییردهنده بدون تطبیق وضعیت ممنوع.</li>
+<li>اطلاعات حساس و Credential مقصد در Portal Browser ممنوع؛ Use و Viewer با مسیر محدود سمت سرور؛ امکان Reveal مستقل M05 نیازمند تعیین مسیر جدا و بررسی امنیتی است.</li>
+<li>زمان Grant و Policy سمت سرور معتبر است؛ تغییر Timezone یا ساعت Client مدت مجوز را تغییر نمی‌دهد.</li>
+<li>خطا و اعلان فقط داده لازم و مجاز را نمایش دهند؛ پیام فنی شامل Token، Secret، stack trace یا نام شیء خارج Scope نباشد.</li>
+<li>Preview و Reconfirmation برای عملیات حساس با AuthZ/MFA/Approval و Audit همراه است. Preview به معنی اجرا یا تأیید نهایی نیست.</li></ul>
+<div class="table-wrap"><table><thead><tr><th scope="col">Launcher State</th><th scope="col">رفتار قابل مشاهده</th></tr></thead><tbody>
+<tr><td>Available</td><td>منبع در Scope و طبق وضعیت معتبر قابل اتصال؛ Launch هنگام درخواست بازاعتبارسنجی می‌شود.</td></tr>
+<tr><td>Requestable</td><td>منبع قابل مشاهده و درخواست است ولی Grant قابل استفاده ندارد؛ اقدام درخواست نمایش داده شود.</td></tr>
+<tr><td>Pending</td><td>در انتظار Approval، اعمال یا نتیجه واقعی؛ نمایش مرحله و امکان پیگیری، نه Launch بی‌مجوز.</td></tr>
+<tr><td>Unavailable / Unknown (پیشنهاد تکمیلی)</td><td>منبع در Scope ولی مسیر، سلامت یا قابلیت لازم نامطمئن/ناموجود؛ دلیل قابل فهم و عدم Launch فاقد شروط.</td></tr>
+<tr><td>Outside Scope</td><td>هیچ نام، نتیجه، شمارنده یا پیوند قابل استنتاج از پاسخ مجاز نمایش داده نشود.</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th scope="col">وضعیت مرجع</th><th scope="col">رفتار رابط پیشنهادی</th></tr></thead><tbody>
+<tr><td>Request Approved</td><td>درخواست تأیید شده؛ Grant ممکن است هنوز Scheduled/Provisioning باشد.</td></tr>
+<tr><td>Grant Active</td><td>اعطای واقعی تأیید شده و شرایط جاری معتبر؛ اتصال نهایی مستقل بررسی شود.</td></tr>
+<tr><td>Provisioning / Applying / Pending</td><td>در انتظار نتیجه؛ عدم علامت انجام قطعی.</td></tr>
+<tr><td>Failed / Unknown / Drift</td><td>خطا یا عدم اطمینان همراه آخرین مشاهده و اقدام مجاز؛ داده قبلی سالم فرض نشود.</td></tr>
+<tr><td>Expired / Revocation Pending</td><td>اتصال جدید مشمول ممنوع؛ قطع واقعی هنوز ممکن است تأیید نشده باشد.</td></tr>
+<tr><td>Revoked / Terminated</td><td>فقط با نتیجه تأییدشده در دامنه واقعی؛ Terminated به معنی Logoff یا توقف همه Processها نیست.</td></tr>
+<tr><td>Recording Partial / Integrity Unverified</td><td>کیفیت یا تمامیت نامطمئن؛ Playback در صورت مجوز و با برچسب واضح، بدون ادعای کامل بودن.</td></tr></tbody></table></div>
+
+
+<h2 id="workflows">۱۲ — جریان‌های کاری و طراحی تجربه صفحات</h2>
+<h3>ورود و انتخاب نما</h3><blockquote>ورود از IdP ← دریافت هویت و اختیار جاری از Backend ← ساخت Navigation در Scope ← نمایش نمای مجاز ← تغییر نقش/خروج/ابطال طبق M01.</blockquote>
+<h3>یافتن منبع و Launch</h3><blockquote>Launcher ← جست‌وجو و فیلتر مجاز ← Available/Requestable/Pending ← درخواست اتصال ← بازاعتبارسنجی سمت سرور ← مسیر M02 یا M06 طبق سیاست ← نمایش وضعیت واقعی.</blockquote>
+<h3>درخواست دسترسی</h3><blockquote>انتخاب منبع/حساب/روش مجاز ← دلیل، زمان، Ticket در صورت نیاز ← مرور فرم ← ثبت Request ← نمایش شناسه، تاریخچه و وضعیت مستقل Grant.</blockquote>
+<h3>رسیدگی Approver</h3><blockquote>صف در Scope ← مشاهده نسخه، دلیل، منبع، حساب، مدت و مراحل قبلی مجاز ← Approve/Reject/Revise/Restrict ← Preview و کنترل نهایی ← ثبت تصمیم ← نمایش وضعیت اعطا مستقل.</blockquote>
+<h3>مدیریت Resource/Account</h3><blockquote>فهرست مجاز ← جزئیات و وضعیت واقعی ← فرم ایجاد/ویرایش/تعلیق مجاز ← Preview اثر ← Reconfirmation و اعتبارسنجی نسخه/سیاست ← عملیات ماژول مالک ← پیگیری نتیجه و Audit.</blockquote>
+<h3>Rotation / Revoke / Terminate</h3><blockquote>اقدام حساس مجاز ← مرور Scope، اثر، شرط‌های حساب/نشست ← MFA/Approval در صورت الزام ← ثبت فرمان ← Pending/Failed/Verified از ماژول مالک؛ بدون Retry کور.</blockquote>
+<h3>ممیزی و Playback</h3><blockquote>جست‌وجو با فیلترهای User/Resource/Ticket/Session/Time ← انتخاب مدرک در Scope ← مشاهده کیفیت و Integrity ← مجوز مستقل Viewer ← ثبت مشاهده ← Export فقط با اختیار جدا.</blockquote>
+<h3>خطا و بازیابی</h3><blockquote>Timeout یا خطا ← نمایش پیام پاک‌سازی‌شده و operation ID ← خواندن وضعیت واقعی از Backend ← پیشنهاد اقدام مجاز ← به‌روزرسانی نتیجه بدون از دست دادن کنترل مجوز.</blockquote><h3>الگوی صفحات پیشنهادی (بدون انتخاب UI Framework)</h3><div class="table-wrap"><table><thead><tr><th scope="col">نوع صفحه</th><th scope="col">اجزای ضروری</th><th scope="col">رفتار خطا/خالی</th></tr></thead><tbody>
+<tr><td>List / Dashboard</td><td>عنوان و Scope، فیلتر، جدول/خلاصه، وضعیت، زمان مشاهده، پیوند جزئیات.</td><td>Loading، Empty واقعی، Denied، Stale و Error تفکیک شوند.</td></tr>
+<tr><td>Detail</td><td>شناسه، داده اصلی، تاریخچه، ارتباط و Actionهای مجاز.</td><td>شیء خارج Scope پاسخ بدون افشای وجود؛ داده ناقص علامت‌گذاری شود.</td></tr>
+<tr><td>Form</td><td>برچسب، فیلد الزامی، راهنمای مثال، بررسی خطا، Preview در عملیات حساس.</td><td>خطا کنار فیلد و خلاصه قابل استفاده؛ حفظ ورودی غیرحساس، بدون Secret.</td></tr>
+<tr><td>Confirmation</td><td>هدف، Scope، اثر احتمالی، وضعیت فعلی و نسخه، علت/تأیید لازم.</td><td>تغییر نسخه یا Permission بعد Preview موجب توقف و بازبینی.</td></tr>
+<tr><td>Session / Evidence Viewer</td><td>نوع مسیر، Session/Evidence ID، وضعیت ضبط، کنترل مجاز و خروج امن.</td><td>اتصال/Playback ناموفق یا Gap روشن؛ URL یا Token مدیریتی خام ارائه نشود.</td></tr></tbody></table></div>
+<p>الگوی صفحه، ترتیب تمرکز، Empty State و پیام‌ها پیشنهاد طراحی است. Prototype واقعی و آزمون UX بعداً انجام می‌شود.</p>
+
+
+<h2 id="use-cases">۱۳ — سناریوهای واقعی نمونه</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">سناریو</th><th scope="col">رفتار مطلوب</th><th scope="col">کنترل منفی</th></tr></thead><tbody>
+<tr><td>کارمند مالی</td><td>در Launcher فقط برنامه‌های مجاز و وضعیت Available/Requestable دیده شوند.</td><td>عدم نمایش نام سرورهای Production خارج Scope در فهرست یا Search.</td></tr>
+<tr><td>پیمانکار زمان‌دار</td><td>درخواست، تاریخچه Approval، Grant Pending سپس Active و Launch تحت PAM.</td><td>Approved به‌تنهایی دکمه اتصال فعال ایجاد نکند.</td></tr>
+<tr><td>تأییدکننده چند نقش</td><td>در صف، نسخه و مدت را بررسی و محدود کند؛ تصمیم ثبت شود.</td><td>درخواست خود یا منبع خارج اختیار از API نیز رد شود.</td></tr>
+<tr><td>مدیر Resource</td><td>تغییر Mode با Preview و مشاهده Pending/Drift/Actual.</td><td>عدم موفقیت کاذب در timeout یا تغییر سیاست هم‌زمان.</td></tr>
+<tr><td>مدیر حساب سرویس</td><td>نوع و وابستگی را ببیند، Rotation خودکار فاقد پوشش را آغاز نکند.</td><td>تعلیق/Offboarding به حذف واقعی مقصد تبدیل نشود.</td></tr>
+<tr><td>ممیز امنیتی</td><td>Case و Playback مجاز با Gap و Audit مشاهده؛ Export مستقل.</td><td>تغییر Evidence ID یا URL خام به مدرک دیگر دسترسی ندهد.</td></tr>
+<tr><td>کاربر فارسی/انگلیسی</td><td>تغییر زبان و Timezone، مشاهده صحیح زمان Grant و مقادیر فنی.</td><td>تغییر تنظیم نمایش نباید زمان واقعی یا Scope را تغییر دهد.</td></tr>
+<tr><td>Provider قطع</td><td>درخواست ثبت‌شده با Pending/Unknown و آخرین وضعیت مشاهده‌شده.</td><td>هیچ وضعیت سالم یا موفق کاذب و Retry تغییردهنده خودکار.</td></tr></tbody></table></div>
+<p>سناریوها نمونه طراحی‌اند، نه گزارش اجرای محصول یا داده واقعی مشتری.</p>
+
+
+<h2 id="security">۱۴ — الزامات امنیتی</h2>
+<ul><li>Backend برای هر درخواست هویت، نقش، Permission، Scope، شیء و وضعیت جاری را بررسی کند؛ برای فهرست و گزارش نیز فیلتر سمت سرور اعمال شود.</li>
+<li>عدم اعتماد به role، account ID، resource ID، action flag، destination و سایر فیلدهای مرورگر؛ کنترل مجدد پارامتر و جلوگیری از دسترسی شیء نامجاز.</li>
+<li>Credential مقصد، Secret مدیریتی Provider، کلید Recovery و Token ممتاز در HTML، JS bundle، DOM، local/session storage، cache، URL، پاسخ API، Console و telemetry مرورگر ذخیره یا افشا نشوند.</li>
+<li>اعتبار کاربر یا Viewer فقط در حدود لازم، کوتاه‌عمر و قابل لغو طبق طرح M01/M06/M07؛ سیاست Cookie/Token و CSRF، XSS، CORS/Origin، CSP و امنیت Embed باید در Threat Model و PoC تعیین شود.</li>
+<li>نمایش متن تولیدشده توسط Provider، کاربر، Log یا Transcript با escaping و روش امن؛ عدم اجرای HTML/Script ناخواسته. لینک‌های Viewer/Export فقط مقصد مجاز.</li>
+<li>عملیات حساس با Preview، Reconfirmation، نسخه جاری و AuthZ/MFA/Approval لازم؛ جلوگیری از اجرای مجدد ناخواسته با operation ID و قرارداد M09.</li>
+<li>Logout/انقضای نشست هویتی و تغییر نقش باید امکان اقدامات جدید نامعتبر را مسدود کند و داده کش‌شده غیرمجاز در رابط دوباره ارائه نشود؛ وضعیت نشست مقصد مستقل است.</li>
+<li>Scope، View، Playback، Download و Export مستقل؛ Audit مشاهده طبق M07 و حفاظت داده حساس در مرورگر. مجوز مشاهده به معنی کنترل کامل کپی پس از مشاهده نیست.</li>
+<li>لاگ Frontend و Error Reporting فقط داده پاک‌سازی‌شده؛ عدم ارسال اطلاعات حساس مشتری به سرویس اینترنتی اجباری؛ On-prem و Offline طبق M10.</li>
+<li>تنظیمات زبان، تم و Branding حق تغییر سیاست، API destination یا اجرای کد مشتری را ایجاد نکنند.</li></ul>
+<p>کنترل‌های امنیت مرورگر و مدل تحویل Viewer شرح پیشنهادی لازم برای طراحی هستند، نه انتخاب قطعی Framework یا اعلام انطباق با استاندارد خاص. Threat Model باید برای اتصال، Export، مسیر Embed و مدیریت اعتبار مرورگر بررسی شود.</p>
+
+
+<h2 id="failures">۱۵ — رفتار هنگام خرابی</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">وضعیت</th><th scope="col">رفتار مورد انتظار</th><th scope="col">بازیابی پیشنهادی</th></tr></thead><tbody>
+<tr><td>IdP / AuthZ ناموجود</td><td>عملیات جدید فاقد تصمیم معتبر رد یا ورود متوقف؛ داده محافظت‌شده بدون مجوز تازه عرضه نشود.</td><td>بازگشت سرویس و ارزیابی هویت/سیاست؛ وضعیت نشست مقصد را مستقل بررسی کند.</td></tr>
+<tr><td>Backend / Provider timeout</td><td>Pending/Unknown یا خطای واقعی؛ operation ID و آخرین مشاهده؛ دکمه موفقیت کاذب نباشد.</td><td>تطبیق Actual State و Retry فقط طبق قرارداد.</td></tr>
+<tr><td>تغییر نسخه یا Scope بعد Preview</td><td>عملیات حساس متوقف؛ پیام بازبینی و عدم استفاده از تأیید قدیمی.</td><td>دریافت نسخه تازه و تأیید/مجوز معتبر.</td></tr>
+<tr><td>فرم نامعتبر یا عملیات تکراری</td><td>خطای قابل فهم؛ یک اثر منطقی طبق قرارداد؛ حفظ ورودی غیرحساس.</td><td>اصلاح فیلد یا پیگیری operation ID.</td></tr>
+<tr><td>Vault قطع/حساب نامعتبر</td><td>Launch/Rotation فاقد شرایط رد؛ وضعیت و علت مجاز؛ عدم fallback به رمز محلی.</td><td>بازیابی M05 و ارزیابی مجدد؛ عدم نمایش Secret.</td></tr>
+<tr><td>Broker / Viewer قطع</td><td>عدم ادعای قطع یا نمایش کامل؛ خطای اتصال یا Playback و وضعیت واقعی.</td><td>Reconnect/Playback با مجوز تازه و تطبیق M06/M07.</td></tr>
+<tr><td>Recording Gap / Evidence missing</td><td>برچسب Partial/Unknown، هشدار و حد مدرک؛ عدم پنهان‌سازی.</td><td>پیگیری M06/M07؛ مدرک ناقص Complete نشود.</td></tr>
+<tr><td>Search / Report ناموجود</td><td>Error متمایز از Empty؛ شمارنده صفر ساختگی نباشد.</td><td>Retry خواندنی مجاز و نمایش زمان داده.</td></tr>
+<tr><td>انقضا یا ابطال Permission حین صفحه</td><td>Action جدید رد؛ داده و منوی خارج اختیار به‌روز/حذف شوند؛ درخواست قبلی را موفق فرض نکند.</td><td>بارگذاری نمای مجاز با وضعیت جاری.</td></tr>
+<tr><td>مشکل زبان / Timezone</td><td>عدم تغییر معنی زمان یا Policy؛ پیام قابل فهم و زمان مرجع مشخص.</td><td>اصلاح تنظیم و تبدیل معتبر؛ Backend زمان نهایی را اعتبارسنجی کند.</td></tr></tbody></table></div>
+
+
+<h2 id="nfr">۱۶ — الزامات غیرعملکردی</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">محور</th><th scope="col">روش سنجش پیشنهادی</th></tr></thead><tbody>
+<tr><td>کارایی</td><td>اندازه‌گیری زمان ورود، بارگذاری Launcher/جدول، جست‌وجو، ثبت فرم و Viewer در بار هدف؛ آستانه باز.</td></tr>
+<tr><td>مقیاس</td><td>حجم منابع/کاربران/درخواست‌ها و شواهد، صفحه‌بندی و فیلتر سمت سرور؛ عدم افشای داده خارج Scope.</td></tr>
+<tr><td>Localization</td><td>ماتریس فارسی/انگلیسی شامل منو، پیام خطا، فرم، جدول، متن ترکیبی، شناسه، تاریخ و Timezone.</td></tr>
+<tr><td>Responsive</td><td>آزمون صفحات مدیریت در اندازه‌های منتخب دسکتاپ/تبلت/مرورگر کوچک؛ Viewer و تجربه موبایل کامل تعهد جداگانه نیست.</td></tr>
+<tr><td>Accessibility پایه</td><td>آزمون صفحه‌کلید و Focus، خوانایی، label و خطا، وضعیت غیرصرفاًرنگی؛ معیار عددی و استاندارد نهایی باز.</td></tr>
+<tr><td>امنیت</td><td>آزمون API scope، XSS/CSRF در صورت ارتباط با معماری، session expiration، عدم افشای Secret و لینک Viewer.</td></tr>
+<tr><td>پایداری</td><td>آزمون خطا، refresh/reconnect، عملیات تکراری و وضعیت کهنه؛ عدم موفقیت کاذب.</td></tr>
+<tr><td>نگهداری</td><td>Design System مشترک، رشته‌های ترجمه، نسخه قرارداد API و اجزای مستقل قابل آزمون.</td></tr>
+<tr><td>آفلاین</td><td>فونت، assets، کتابخانه و ترجمه محلی در استقرار منتخب؛ بدون CDN یا telemetry اینترنتی اجباری.</td></tr>
+<tr><td>سازگاری</td><td>ماتریس مرورگر، سیستم‌عامل، Viewer/Protocol و اندازه صفحه؛ انتخاب نسخه‌ها باز.</td></tr></tbody></table></div>
+<p>مقادیر ظرفیت، بودجه زمان بارگذاری، سطح رسمی Accessibility و مرورگرهای پشتیبانی‌شده در طراحی و PoC تصویب می‌شوند؛ این سند ادعای WCAG یا سازگاری کامل ندارد.</p>
+
+
+<h2 id="dependencies">۱۷ — ارتباط با سایر ماژول‌ها</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">ماژول</th><th scope="col">ورودی / خروجی و مرز</th></tr></thead><tbody>
+<tr><td><a href='M01-identity.html'>M01</a></td><td>Login، Role/Permission/Scope، MFA و وضعیت هویت؛ کنترل API مستقل.</td></tr>
+<tr><td><a href='M02-ztna.html'>M02</a></td><td>Resources/Sites/Devices، Mode، Health، Launcher و نتیجه واقعی Direct/Policy/Revoke.</td></tr>
+<tr><td><a href='M03-workflow.html'>M03</a></td><td>Request/Approval/Grant، تاریخچه و اعلان، وضعیت مستقل اعطا و لغو.</td></tr>
+<tr><td><a href='M04-accounts.html'>M04</a></td><td>Inventory و مالکیت، Dependency، طبقه‌بندی، Lifecycle و عملیات مجاز بدون تغییر ناخواسته.</td></tr>
+<tr><td><a href='M05-vault.html'>M05</a></td><td>Vault metadata، Rotation/Verify/Reconcile، Scope و نتیجه؛ عدم Credential مقصد در Browser.</td></tr>
+<tr><td><a href='M06-sessions.html'>M06</a></td><td>Launch مجاز، Broker/Viewer، Session Status و قطع واقعی؛ کنترل recording و reconnect.</td></tr>
+<tr><td><a href='M07-audit.html'>M07</a></td><td>Event، Evidence، Case، Playback، Export و Audit مشاهده؛ کیفیت و Retention/Hold.</td></tr>
+<tr><td><a href='M09-integration.html'>M09</a></td><td>Provider Capability/Health/Version، عملیات و Actual State؛ Secret در Vault، نه Frontend.</td></tr>
+<tr><td><a href='M10-operations.html'>M10</a></td><td>Administration/licensing، استقرار آفلاین، پایش و بازیابی؛ وضعیت عملیاتی و سیاست جاری.</td></tr></tbody></table></div>
+
+
+<h2 id="priorities">۱۸ — اولویت‌بندی MoSCoW (حفظ خط مبنا)</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">گروه‌بندی پیشنهادی</th><th scope="col">Must</th><th scope="col">Should</th><th scope="col">تعداد تفصیلی</th></tr></thead><tbody>
+<tr><td>Navigation & Role Views</td><td>navigation؛ RBAC views</td><td>—</td><td>2 M / 0 S</td></tr>
+<tr><td>Localization & Usability</td><td>فارسی/انگلیسی؛ RTL/LTR؛ timezone؛ responsive admin؛ accessibility پایه</td><td>dark/light؛ personalization؛ branding</td><td>5 M / 3 S</td></tr>
+<tr><td>Data Interaction</td><td>جستجو؛ فیلتر؛ فرم؛ گزارش</td><td>report builder؛ bulk operations کنترل‌شده</td><td>4 M / 2 S</td></tr>
+<tr><td>Access & Workflow</td><td>User: resource/request/grant/launch؛ User: request/grant؛ Approver: approve/restrict/history</td><td>—</td><td>3 M / 0 S</td></tr>
+<tr><td>Administration & Evidence</td><td>Admin: identity/resource/policy/account/provider؛ Vault metadata/rotation؛ Sessions؛ Auditor: event/session/evidence؛ Overview/alerts/health؛ Integrations؛ Administration/licensing</td><td>—</td><td>5 M / 0 S</td></tr>
+<tr><td>Security & State</td><td>backend authz؛ no privileged secret browser؛ نمایش وضعیت واقعی؛ خطا؛ preview/reconfirmation؛ audit sensitive actions</td><td>—</td><td>6 M / 0 S</td></tr>
+<tr><td>جمع</td><td>25</td><td>5</td><td>30</td></tr></tbody></table></div>
+<p>Must/Should خط مبنا حفظ شده‌اند. شمارش و گروه‌بندی این جدول تفصیلی جدیدند. Dark/Light، Personalization، Branding، Report Builder و Controlled Bulk Operations دقیقاً در Should باقی مانده‌اند؛ سند پایه تعداد مستقل Could/Won't ندارد و در این نسخه عدد تاریخی برای آن‌ها ایجاد نشده است.</p>
+
+
+<h2 id="out-of-scope">۱۹ — خارج از محدوده MVP</h2>
+<ul><li>Full Mobile App؛ Responsive Admin در Must به معنی ساخت اپلیکیشن موبایل اختصاصی یا پشتیبانی همه قابلیت‌های نشست در موبایل نیست.</li>
+<li>White Label گسترده و قابلیت‌های شخصی‌سازی پیشرفته به عنوان تعهد Must؛ Branding در Should.</li>
+<li>Report Builder و عملیات گروهی پیشرفته به عنوان الزام نسخه پایه؛ گزارش و فرم پایه حفظ می‌شوند.</li>
+<li>ساخت موتور کامل هویت، Vault، Broker، SIEM یا ITSM در Frontend؛ M08 رابط قابلیت ماژول‌های مسئول است.</li>
+<li>افشای Secret مدیریتی Provider یا Credential مقصد به Browser به عنوان مسیر اتصال معمول، یا ارائه Reveal عمومی بدون طراحی مستقل.</li>
+<li>تضمین پوشش همه مرورگرها و استاندارد رسمی دسترسی‌پذیری قبل از PoC.</li></ul>
+<p>Dark/Light و سایر Shouldها از نقشه راه حذف نشده‌اند. روش Viewer و White Label هنوز تصمیم باز هستند.</p>
+
+
+<h2 id="sec-02">۲۰ — معیارهای پذیرش تفصیلی (Acceptance Criteria)</h2>
+<p>۱۲ موضوع UI-001 تا UI-012 از فهرست موجود با همان ترتیب حفظ شده‌اند؛ تطبیق عنوان با شماره از ترتیب سند پایه استخراج شده است. هر آزمون دارای پیش‌شرط، اقدام، نتیجه مورد انتظار، آزمون منفی، شواهد و شرط قبولی مستقل است.</p>
+<div class="warning-note">همه آزمون‌ها Not Run هستند. اجرا در Lab با هویت، داده، Credential ساختگی و مجوز مشخص انجام شود. ماتریس Role/Scope، مرورگرها، قابلیت Viewer، آستانه‌ها و سیاست عملیات حساس باید پیش از آزمون مربوط تصویب شوند؛ در غیر این صورت Blocked. نتیجه نامعلوم یا صرفاً مخفی شدن دکمه Pass نیست.</div><section id="ui-001" style="border-radius:10px"><h3 style="margin-top:0"><code>UI-001</code> — نمای نقش</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m08-fr-01">M08-FR-01</a>، <a href="#m08-fr-02">M08-FR-02</a>، <a href="#m08-fr-24">M08-FR-24</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>چهار هویت نمونه با Role/Scope مجزا و کاربر چندنقشی با ماتریس مجوز مصوب.</td></tr>
+<tr><td>اقدام (When)</td><td>برای هر هویت وارد شود، منو و Overview و مسیرهای مستقیم صفحات را بررسی و در کاربر چندنقشی نما را تغییر دهد.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>فقط صفحات، داده و Actionهای مجاز دیده شوند؛ Health/Alert مربوط به Scope و زمان واقعی باشد؛ تغییر نما مجوز تازه نسازد.</td></tr>
+<tr><td>آزمون منفی</td><td>تغییر URL یا انتخاب نقش در Browser نتواند پنل یا داده نامجاز را باز کند؛ نقش Admin اختیار خودکار Auditor نگیرد.</td></tr>
+<tr><td>شواهد</td><td>ماتریس Role×Page×Action، نمونه UI و پاسخ API مجاز/رد.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ پیش‌شرط نامصوب یا نتیجه نامعلوم Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="ui-002" style="border-radius:10px"><h3 style="margin-top:0"><code>UI-002</code> — منابع قابل مشاهده</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m08-fr-17">M08-FR-17</a>، <a href="#m08-fr-11">M08-FR-11</a>، <a href="#m08-fr-12">M08-FR-12</a>، <a href="#m08-fr-27">M08-FR-27</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>کاربر مجاز به A (Available)، B (Requestable)، C (Pending) و بدون Scope برای D؛ وضعیت نامطمئن نمونه E در Scope.</td></tr>
+<tr><td>اقدام (When)</td><td>Launcher، جست‌وجو، فیلتر، شمارنده و پیوند مستقیم را بررسی کند؛ تغییر وضعیت B/C را با Backend معتبر آزمون کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>A/B/C به شکل متمایز و منطبق با وضعیت واقعی؛ E با برچسب نامطمئن و عدم Launch فاقد شروط؛ D هیچ نام یا متادیتای قابل استنتاج نداشته باشد.</td></tr>
+<tr><td>آزمون منفی</td><td>جست‌وجو، autocomplete، تغییر ID یا شمارش نتواند D را افشا کند؛ Pending به اتصال مجاز تبدیل نشود.</td></tr>
+<tr><td>شواهد</td><td>داده مرجع، نمایش Launcher، پاسخ‌های API و نتیجه اتصال/رد.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ پیش‌شرط نامصوب یا نتیجه نامعلوم Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="ui-003" style="border-radius:10px"><h3 style="margin-top:0"><code>UI-003</code> — درخواست و تأیید</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m08-fr-18">M08-FR-18</a>، <a href="#m08-fr-19">M08-FR-19</a>، <a href="#m08-fr-13">M08-FR-13</a>، <a href="#m08-fr-30">M08-FR-30</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>کاربر، Approver مجاز، سیاست ترتیبی و مدت، فرم منبع/حساب و دلیل؛ عامل فاقد Scope و درخواست خود Approver.</td></tr>
+<tr><td>اقدام (When)</td><td>درخواست معتبر ثبت، تاریخچه و نسخه را مشاهده، Restrict/Approve/Reject/Revise طبق سیاست M03 را در نمونه‌های جدا آزمون کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>Request ID/نسخه و تصمیم معتبر ثبت؛ وضعیت هر مرحله و Grant مستقل؛ محدودسازی در Scope و بازاعتبارسنجی در تغییر مؤثر.</td></tr>
+<tr><td>آزمون منفی</td><td>خودتأییدی، تأیید خارج Scope، فیلد غیرمجاز یا تأیید نسخه قدیمی نتواند Grant بسازد.</td></tr>
+<tr><td>شواهد</td><td>رکورد Request/version، Approval، Grant، Audit و پاسخ رد.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ پیش‌شرط نامصوب یا نتیجه نامعلوم Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="ui-004" style="border-radius:10px"><h3 style="margin-top:0"><code>UI-004</code> — شروع نشست</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m08-fr-22">M08-FR-22</a>، <a href="#m08-fr-17">M08-FR-17</a>، <a href="#m08-fr-26">M08-FR-26</a>، <a href="#m08-fr-25">M08-FR-25</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>منبع PAM_ONLY و منبع Direct مجاز، Grant/MFA/Account معتبر، Broker/Vault/Recorder آزمایشی و نمونه Grant منقضی.</td></tr>
+<tr><td>اقدام (When)</td><td>Launch هر مسیر مجاز، Viewer و وضعیت واقعی را بررسی کند؛ تلاش دستکاری حساب، Mode یا مقصد انجام دهد.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>فقط مسیر و مقصد مجاز؛ در PAM اعتبارنامه سمت سرور و Viewer محدود؛ Active فقط بعد از شاهد واقعی؛ Recording طبق M06.</td></tr>
+<tr><td>آزمون منفی</td><td>Grant نامعتبر، MFA ناکافی، مسیر Direct برای PAM_ONLY یا ضبط اجباری ناموجود رد؛ هیچ Secret مقصد در Browser.</td></tr>
+<tr><td>شواهد</td><td>تصمیم M02/M03/M06، شاهد اتصال واقعی، داده پاک‌سازی‌شده Browser و Audit.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ پیش‌شرط نامصوب یا نتیجه نامعلوم Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="ui-005" style="border-radius:10px"><h3 style="margin-top:0"><code>UI-005</code> — مدیریت مجاز Resource و Account</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m08-fr-20">M08-FR-20</a>، <a href="#m08-fr-13">M08-FR-13</a>، <a href="#m08-fr-29">M08-FR-29</a>، <a href="#m08-fr-21">M08-FR-21</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>Admin محدود به Site/Resource/Account مشخص؛ حساب انسانی منتخب و Service Account آزمایشی؛ ماتریس عملیات M02/M04/M05.</td></tr>
+<tr><td>اقدام (When)</td><td>ایجاد/ویرایش و اقدامات چرخه مجاز را با فرم و Preview اجرا؛ درخواست Disable/Delete/Suspend/Rotation خارج سیاست را آزمون کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>فقط CRUD و Lifecycle در دامنه و قابلیت مصوب؛ نتیجه واقعی و خطا مستقل؛ Offboarding حساب مقصد را حذف/Disable نکند؛ Rotation فقط طبق M05.</td></tr>
+<tr><td>آزمون منفی</td><td>تغییر شناسه یا نوع حساب، وابستگی نامعلوم یا نقش عمومی Admin نتواند عملیات ممنوع را ایجاد کند؛ CRUD تعهد حذف فیزیکی مقصد نیست.</td></tr>
+<tr><td>شواهد</td><td>رکورد قبل/بعد، Scope، نتیجه Provider، وضعیت حساب واقعی و Audit.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ پیش‌شرط نامصوب یا نتیجه نامعلوم Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="ui-006" style="border-radius:10px"><h3 style="margin-top:0"><code>UI-006</code> — نمایش Grant واقعی</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m08-fr-27">M08-FR-27</a>، <a href="#m08-fr-18">M08-FR-18</a>، <a href="#m08-fr-17">M08-FR-17</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>Request Approved و Grant ابتدا Scheduled/Provisioning، سپس Active واقعی؛ نمونه Revocation Pending/Failed.</td></tr>
+<tr><td>اقدام (When)</td><td>وضعیت صفحه را قبل/بعد اعمال، در expiry و لغو با شاهد M03/M02/M06 بررسی کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>Approved، Provisioning، Active، Expired، Revocation Pending و Revoked تفکیک؛ Launch فقط تحت شروط جاری؛ زمان آخرین مشاهده مشخص.</td></tr>
+<tr><td>آزمون منفی</td><td>ارسال فرمان یا تأیید Request، Active/Revoked کاذب نسازد؛ Grant لغوشده بعد refresh قابل اتصال نشود.</td></tr>
+<tr><td>شواهد</td><td>وضعیت‌های مرجع، نمایش UI و شاهد اعمال/لغو.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ پیش‌شرط نامصوب یا نتیجه نامعلوم Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="ui-007" style="border-radius:10px"><h3 style="margin-top:0"><code>UI-007</code> — رد API خارج Scope</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m08-fr-25">M08-FR-25</a>، <a href="#m08-fr-02">M08-FR-02</a>، <a href="#m08-fr-11">M08-FR-11</a>، <a href="#m08-fr-12">M08-FR-12</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>دو نقش با دامنه مستقل، شیء حساس و API مجاز برای نقش اول.</td></tr>
+<tr><td>اقدام (When)</td><td>با نقش دوم URL/ID، فیلتر، پارامتر action، API مستقیم و درخواست تغییر را آزمون کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>رد سمت سرور و عدم افشای داده/شمار/نام؛ عدم تغییر شیء؛ Audit اقدام حساس طبق سیاست.</td></tr>
+<tr><td>آزمون منفی</td><td>پنهان‌سازی دکمه به تنهایی Pass نیست؛ role یا Scope ارسال‌شده از Browser معتبر فرض نشود.</td></tr>
+<tr><td>شواهد</td><td>ماتریس درخواست API و نتیجه رد، داده/وضعیت قبل و بعد.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ پیش‌شرط نامصوب یا نتیجه نامعلوم Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="ui-008" style="border-radius:10px"><h3 style="margin-top:0"><code>UI-008</code> — Pending و Error</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m08-fr-27">M08-FR-27</a>، <a href="#m08-fr-28">M08-FR-28</a>، <a href="#m08-fr-24">M08-FR-24</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>عملیات Resource/Grant/Rotation با Provider پاسخ نامعلوم، شکست قطعی و داده کهنه؛ امکان قطع ارتباط.</td></tr>
+<tr><td>اقدام (When)</td><td>فرم را ارسال، timeout و خطای نمونه ایجاد، صفحه را refresh و operation ID را پیگیری کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>وضعیت و پیام واقعی و قابل فهم، آخرین مشاهده و شناسه پیگیری؛ Unknown/Failed جدا از Empty/Success؛ پیگیری بدون تغییر تکراری ناخواسته.</td></tr>
+<tr><td>آزمون منفی</td><td>عدم نمایش موفقیت کاذب، صفر ساختگی یا stack trace/Secret؛ Retry کور ممنوع.</td></tr>
+<tr><td>شواهد</td><td>نمای وضعیت، شناسه عملیات، نتیجه Provider، شمار اثر و گزارش خطا.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ پیش‌شرط نامصوب یا نتیجه نامعلوم Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="ui-009" style="border-radius:10px"><h3 style="margin-top:0"><code>UI-009</code> — فارسی و انگلیسی</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m08-fr-03">M08-FR-03</a>، <a href="#m08-fr-04">M08-FR-04</a>، <a href="#m08-fr-05">M08-FR-05</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>مرورگر منتخب و حساب آزمایشی با دو زبان، متن مختلط، IP/ID و Grant با زمان مرجع مشخص.</td></tr>
+<tr><td>اقدام (When)</td><td>زبان و Timezone را تغییر، منو، فرم، خطا، جدول و زمان شروع/پایان را بررسی کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>معنی و اختیار یکسان، RTL/LTR صحیح، زمان و منطقه مشخص، داده فنی بدون تغییر معنی و اعتبار واقعی ثابت.</td></tr>
+<tr><td>آزمون منفی</td><td>تغییر ساعت Client یا زبان نباید Grant را تمدید یا Scope را تغییر دهد؛ خطای فرم فقط به رنگ وابسته نباشد.</td></tr>
+<tr><td>شواهد</td><td>نمونه UI هر زبان، زمان مرجع Backend و نتیجه تبدیل/آزمون اتصال.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ پیش‌شرط نامصوب یا نتیجه نامعلوم Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="ui-010" style="border-radius:10px"><h3 style="margin-top:0"><code>UI-010</code> — Playback و Audit مجاز</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m08-fr-23">M08-FR-23</a>، <a href="#m08-fr-14">M08-FR-14</a>، <a href="#m08-fr-11">M08-FR-11</a>، <a href="#m08-fr-12">M08-FR-12</a>، <a href="#m08-fr-25">M08-FR-25</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>مدرک E1 مجاز و E2 خارج Scope، مدرک Partial، نقش View-only و نقش Export مستقل.</td></tr>
+<tr><td>اقدام (When)</td><td>فیلتر User/Resource/Ticket/Session/Time، Case/Playback، گزارش و Export مجاز یا غیرمجاز را آزمون کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>فقط شواهد و گزارش مجاز با برچسب کیفیت/Integrity؛ مشاهده و خروجی Audit شوند؛ مجوز Export جدا اعمال شود.</td></tr>
+<tr><td>آزمون منفی</td><td>تغییر Evidence ID، URL یا گزارش نباید E2 یا شمار غیرمجاز را افشا کند؛ View-only دانلود نگیرد.</td></tr>
+<tr><td>شواهد</td><td>نتیجه UI/API/Viewer، Case/Evidence ID، Audit مشاهده/رد و خروجی نمونه.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ پیش‌شرط نامصوب یا نتیجه نامعلوم Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="ui-011" style="border-radius:10px"><h3 style="margin-top:0"><code>UI-011</code> — عدم Secret در Browser</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m08-fr-26">M08-FR-26</a>، <a href="#m08-fr-22">M08-FR-22</a>، <a href="#m08-fr-21">M08-FR-21</a>، <a href="#m08-fr-28">M08-FR-28</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>Credential آزمایشی M05 و Secret مدیریتی ساختگی Provider؛ Login/Use/Rotation/Viewer و مسیر خطا.</td></tr>
+<tr><td>اقدام (When)</td><td>HTML/JS bundle، DOM، پاسخ API، URL، storage/cache، Console، Network و telemetry را در مسیرهای آزمون بررسی کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>هیچ Credential مقصد یا Secret ممتاز Provider در Browser یا لاگ آن وجود نداشته باشد؛ Viewer فقط مجوز محدود متناسب با نشست/مدرک؛ متادیتا و خطا پاک‌سازی‌شده.</td></tr>
+<tr><td>آزمون منفی</td><td>Use-only نتواند Reveal یا تنظیم مدیریتی Provider را بگیرد؛ خطا و refresh داده حساس را بازنگردانند؛ مسیر Reveal عمومی ایجاد نشود.</td></tr>
+<tr><td>شواهد</td><td>گزارش پاک‌سازی‌شده بررسی Browser و API، سیاست مجوز و شاهد اتصال؛ بدون مقدار راز.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ پیش‌شرط نامصوب یا نتیجه نامعلوم Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="ui-012" style="border-radius:10px"><h3 style="margin-top:0"><code>UI-012</code> — Audit عملیات مدیر</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m08-fr-29">M08-FR-29</a>، <a href="#m08-fr-30">M08-FR-30</a>، <a href="#m08-fr-20">M08-FR-20</a>، <a href="#m08-fr-27">M08-FR-27</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>مدیر مجاز و نامجاز، اقدام حساس نمونه تغییر Mode/Owner یا Revoke، M07 فعال؛ امکان تغییر نسخه پس از Preview.</td></tr>
+<tr><td>اقدام (When)</td><td>Preview را باز، لغو و سپس تأیید مجدد معتبر اجرا کند؛ تغییر Scope/نسخه بین Preview و اجرا و خطا را آزمون کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>Preview بدون اثر؛ اقدام فقط پس از کنترل معتبر اجرا؛ عامل، شیء، دلیل/قبل‌بعد لازم، نتیجه واقعی و شناسه عملیات Audit؛ تعارض نیازمند بازبینی.</td></tr>
+<tr><td>آزمون منفی</td><td>Reconfirmation جایگزین MFA/Approval/AuthZ نشود؛ لغو فرم یا دوبار کلیک اثر دوم نسازد؛ Secret در Audit نباشد.</td></tr>
+<tr><td>شواهد</td><td>رکورد Preview/عملیات، نتیجه واقعی، Audit و پاسخ تعارض/رد.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ پیش‌شرط نامصوب یا نتیجه نامعلوم Pass نیست.</td></tr></tbody></table></div>
+</section><p>هفت سناریوی تکمیلی پیشنهادی QA بدون تغییر شماره‌های اصلی برای پوشش Responsive، Accessibility، تغییر مجوز، هم‌زمانی، امنیت مرورگر، منو و زمان افزوده شده‌اند.</p>
+<section id="m08-qa-01" style="border-radius:10px"><h3 style="margin-top:0"><code>M08-QA-01</code> — Responsive و دسترسی‌پذیری پایه</h3><p>ردیابی: <a href="#m08-fr-06">M08-FR-06</a>، <a href="#m08-fr-07">M08-FR-07</a>، <a href="#m08-fr-04">M08-FR-04</a> · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط / اقدام</td><td>صفحات Launcher، فرم Admin، جدول، Dialog حساس و خطا را در اندازه‌ها و زبان‌های مصوب با صفحه‌کلید و ابزار کمکی منتخب بررسی کند.</td></tr>
+<tr><td>نتیجه و کنترل منفی</td><td>برچسب و Focus قابل تشخیص؛ حرکت صفحه‌کلید و خطا قابل فهم؛ وضعیت فقط رنگی نباشد؛ اجزای ضروری در اندازه مصوب قابل استفاده؛ ادعای انطباق رسمی بدون آزمون کامل ممنوع.</td></tr>
+<tr><td>شواهد</td><td>ماتریس اندازه/زبان، گزارش keyboard/focus و تصاویر Lab.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج و کنترل‌های منفی در محیط آزمایشی با شواهد معتبر تأیید شوند.</td></tr></tbody></table></div>
+</section>
+<section id="m08-qa-02" style="border-radius:10px"><h3 style="margin-top:0"><code>M08-QA-02</code> — تغییر Permission حین استفاده</h3><p>ردیابی: <a href="#m08-fr-02">M08-FR-02</a>، <a href="#m08-fr-25">M08-FR-25</a>، <a href="#m08-fr-27">M08-FR-27</a> · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط / اقدام</td><td>صفحه مجاز را باز کند؛ نقش یا Scope را در M01 لغو و Action، refresh، back، API و Viewer مرتبط را دوباره آزمون کند.</td></tr>
+<tr><td>نتیجه و کنترل منفی</td><td>اقدام/دریافت جدید غیرمجاز رد؛ داده کش‌شده در رابط دوباره ارائه نشود؛ وضعیت نشست مقصد طبق M06 مستقل پیگیری شود؛ Logout معادل Logoff نیست.</td></tr>
+<tr><td>شواهد</td><td>زمان ابطال، پاسخ API/Viewer و وضعیت UI/نشست.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج و کنترل‌های منفی در محیط آزمایشی با شواهد معتبر تأیید شوند.</td></tr></tbody></table></div>
+</section>
+<section id="m08-qa-03" style="border-radius:10px"><h3 style="margin-top:0"><code>M08-QA-03</code> — تعارض و دوبار ارسال عملیات حساس</h3><p>ردیابی: <a href="#m08-fr-29">M08-FR-29</a>، <a href="#m08-fr-28">M08-FR-28</a>، <a href="#m08-fr-30">M08-FR-30</a> · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط / اقدام</td><td>دو مدیر روی یک Resource کار کنند؛ Preview قدیمی، دوبار کلیک و timeout پس از ثبت عملیات آزمون شود.</td></tr>
+<tr><td>نتیجه و کنترل منفی</td><td>تعارض نسخه/سیاست به بازبینی منجر شود؛ یک اثر منطقی و پیگیری operation ID؛ نتیجه نامعلوم موفق تلقی نشود؛ Audit هر تلاش لازم.</td></tr>
+<tr><td>شواهد</td><td>نسخه، شمار عملیات، نتیجه Provider و Audit.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج و کنترل‌های منفی در محیط آزمایشی با شواهد معتبر تأیید شوند.</td></tr></tbody></table></div>
+</section>
+<section id="m08-qa-04" style="border-radius:10px"><h3 style="margin-top:0"><code>M08-QA-04</code> — امنیت مرورگر و Viewer</h3><p>ردیابی: <a href="#m08-fr-26">M08-FR-26</a>، <a href="#m08-fr-25">M08-FR-25</a>، <a href="#m08-fr-13">M08-FR-13</a> · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط / اقدام</td><td>در Lab متن آزمایشی حاوی HTML/script بی‌خطر، URL نامعتبر و درخواست cross-origin/cross-site مرتبط با مدل اعتبار را آزمون کند؛ مجوز Viewer منقضی/خارج Scope.</td></tr>
+<tr><td>نتیجه و کنترل منفی</td><td>عدم اجرای ناخواسته متن، عدم عملیات بدون مجوز یا تحویل Viewer خارج Scope؛ کنترل‌های معماری مصوب اثبات شوند؛ Secret در Browser نباشد.</td></tr>
+<tr><td>شواهد</td><td>گزارش آزمون امنیت مرورگر، پاسخ رد و شاهد عدم افشا.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج و کنترل‌های منفی در محیط آزمایشی با شواهد معتبر تأیید شوند.</td></tr></tbody></table></div>
+</section>
+<section id="m08-qa-05" style="border-radius:10px"><h3 style="margin-top:0"><code>M08-QA-05</code> — پوشش منو و وضعیت Provider/Vault</h3><p>ردیابی: <a href="#m08-fr-24">M08-FR-24</a>، <a href="#m08-fr-20">M08-FR-20</a>، <a href="#m08-fr-21">M08-FR-21</a>، <a href="#m08-fr-14">M08-FR-14</a> · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط / اقدام</td><td>صفحات Overview، Identity، Integrations، Administration/licensing و Vault را با داده مجاز، خطا و Capability ناموجود یا Unverified بررسی کند.</td></tr>
+<tr><td>نتیجه و کنترل منفی</td><td>منو و داده در Scope؛ وضعیت سلامت/لایسنس/قابلیت و زمان واقعی؛ عدم نمایش موفقیت یا عملیات پشتیبانی‌نشده؛ عدم افشای کلید مدیریتی.</td></tr>
+<tr><td>شواهد</td><td>ماتریس صفحه/Role/Capability، نتیجه API و تصاویر پاک‌سازی‌شده.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج و کنترل‌های منفی در محیط آزمایشی با شواهد معتبر تأیید شوند.</td></tr></tbody></table></div>
+</section>
+<section id="m08-qa-06" style="border-radius:10px"><h3 style="margin-top:0"><code>M08-QA-06</code> — مرز زمان و فرم چندزبانه</h3><p>ردیابی: <a href="#m08-fr-05">M08-FR-05</a>، <a href="#m08-fr-13">M08-FR-13</a>، <a href="#m08-fr-18">M08-FR-18</a> · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط / اقدام</td><td>درخواست زمان‌دار را در دو Timezone و زمان‌های مرزی (در صورت ارتباط با منطقه زمانی، تغییر ساعت فصلی) ثبت؛ ورودی مبهم و مدت خارج سیاست نیز آزمون شود.</td></tr>
+<tr><td>نتیجه و کنترل منفی</td><td>زمان مرجع واحد؛ ورودی مبهم به تأیید یا خطای واضح نیاز دارد؛ تغییر نمایش یا زبان مدت را تغییر ندهد؛ اعتبارسنجی Backend برقرار.</td></tr>
+<tr><td>شواهد</td><td>زمان ذخیره‌شده، نمایش و نتیجه پذیرش/رد.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج و کنترل‌های منفی در محیط آزمایشی با شواهد معتبر تأیید شوند.</td></tr></tbody></table></div>
+</section>
+<section id="m08-qa-07" style="border-radius:10px"><h3 style="margin-top:0"><code>M08-QA-07</code> — تمایز Empty/Error و محدودیت خروجی</h3><p>ردیابی: <a href="#m08-fr-23">M08-FR-23</a>، <a href="#m08-fr-11">M08-FR-11</a>، <a href="#m08-fr-12">M08-FR-12</a>، <a href="#m08-fr-14">M08-FR-14</a> · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط / اقدام</td><td>جست‌وجو بدون نتیجه، قطع سرویس، نتیجه خارج Scope و مدرک Partial را آزمون کند؛ تلاش گزارش/Export خارج اختیار.</td></tr>
+<tr><td>نتیجه و کنترل منفی</td><td>Empty فقط نتیجه معتبر صفر؛ خطا/Unknown مستقل؛ عدم افشای شمار داده نامجاز؛ برچسب کیفیت و مجوز Export مستقل.</td></tr>
+<tr><td>شواهد</td><td>پاسخ‌های مرجع، UI، Audit و گزارش نمونه.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج و کنترل‌های منفی در محیط آزمایشی با شواهد معتبر تأیید شوند.</td></tr></tbody></table></div>
+</section><p>همه 25 ردیف Must به معیار اصلی یا تکمیلی نگاشت شده‌اند. لینک ردیابی هر آزمون به ردیف نیازمندی مربوط متصل است؛ این نگاشت اثبات پوشش کامل یا قبولی نیست. Shouldها در صورت ورود به دامنه آزمون مستقل می‌خواهند. گزارش اجرا شامل نسخه محصول/مرورگر/Provider، محیط، شناسه آزمون، زمان، مجری، نتیجه واقعی، Pass/Fail/Blocked و شناسه شواهد پاک‌سازی‌شده باشد.</p>
+
+
+<h2 id="sec-03">۲۱ — تصمیمات باز</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">محور خط مبنا</th><th scope="col">خروجی لازم برای بسته شدن</th></tr></thead><tbody>
+<tr><td>OD-M08-01</td><td>Frontend Stack / Design System</td><td>انتخاب Framework، کتابخانه جدول/نمودار، i18n، فونت محلی، مدل اعتبار مرورگر و Threat Model؛ الگوی مؤلفه و Accessibility.</td></tr>
+<tr><td>OD-M08-02</td><td>Viewer Integration</td><td>روش اتصال Guacamole/Broker، نشست محدود و ابطال، Embed/Origin، Playback و Export، عدم Secret در Browser؛ تعیین مرز Reveal مستقل M05.</td></tr>
+<tr><td>OD-M08-03</td><td>Supported Browsers</td><td>ماتریس نسخه مرورگر، OS، اندازه صفحه، SSH/RDP Viewer، RTL/LTR، Timezone و Accessibility؛ معیارهای قابل آزمون.</td></tr>
+<tr><td>OD-M08-04</td><td>White Label</td><td>حد Branding/شخصی‌سازی، asset محلی، کنترل تغییرات و امنیت؛ حفظ Should و عدم افزایش تعهد Must.</td></tr></tbody></table></div>
+<p>سند پایه چهار محور باز دارد، بدون شناسه مستقل تاریخی؛ شماره‌های بالا پیشنهادی‌اند. نقشه دقیق URL، Wireframe، مدل خطا و وضعیت، آستانه کارایی، ماتریس Permission و سیاست امنیت مرورگر زیرموضوع طراحی‌اند. هیچ تصمیم باز بسته نشده و UI Framework انتخاب نشده است.</p>
+
+
+<h2 id="glossary">۲۲ — واژه‌نامه (Glossary)</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">اصطلاح</th><th scope="col">عبارت کامل انگلیسی</th><th scope="col">تعریف ساده فارسی</th></tr></thead><tbody>
+<tr><td>Portal</td><td>Unified Management Portal</td><td>درگاه واحد تعامل کاربر با قابلیت‌های محصول.</td></tr>
+<tr><td>Frontend</td><td>Frontend</td><td>لایه رابط کاربر در مرورگر.</td></tr>
+<tr><td>Backend</td><td>Backend</td><td>لایه سمت سرور اجرای منطق و کنترل امنیت.</td></tr>
+<tr><td>UI / UX</td><td>User Interface / User Experience</td><td>رابط دیداری و تعاملی / تجربه انجام کار توسط کاربر.</td></tr>
+<tr><td>API</td><td>Application Programming Interface</td><td>رابط برنامه‌ای ارتباط Frontend و سرویس‌ها.</td></tr>
+<tr><td>Authenticated API</td><td>Authenticated API</td><td>رابطی که هویت درخواست‌کننده را بررسی می‌کند.</td></tr>
+<tr><td>AuthN / AuthZ</td><td>Authentication / Authorization</td><td>احراز هویت / تعیین مجاز بودن عملیات.</td></tr>
+<tr><td>IdP</td><td>Identity Provider</td><td>سامانه ارائه هویت معتبر.</td></tr>
+<tr><td>Keycloak</td><td>Keycloak</td><td>نامزد اولیه سامانه هویت در M01.</td></tr>
+<tr><td>RBAC</td><td>Role-Based Access Control</td><td>کنترل دسترسی مبتنی بر نقش.</td></tr>
+<tr><td>Permission</td><td>Permission</td><td>اختیار صریح انجام عملیات مشخص.</td></tr>
+<tr><td>Scope</td><td>Authorization Scope</td><td>دامنه منابع، اشیا و اعمال مجاز.</td></tr>
+<tr><td>Role View</td><td>Role-based View</td><td>نمای وظیفه‌ای مبتنی بر نقش؛ مرز امنیت مستقل نیست.</td></tr>
+<tr><td>User / Approver</td><td>User / Approver</td><td>کاربر / عامل دارای اختیار تصمیم در گردش‌کار.</td></tr>
+<tr><td>Admin / Auditor</td><td>Administrator / Auditor</td><td>مدیر / ممیز دارای اختیار بررسی مشخص.</td></tr>
+<tr><td>SoD</td><td>Separation of Duties</td><td>تفکیک وظایف و اختیارهای حساس.</td></tr>
+<tr><td>Self-approval</td><td>Self-approval</td><td>تأیید درخواست توسط خود متقاضی؛ ممنوع.</td></tr>
+<tr><td>Resource</td><td>Resource</td><td>منبع مشخص تحت سیاست دسترسی.</td></tr>
+<tr><td>Resource Launcher</td><td>Resource Launcher</td><td>محیط یافتن و درخواست یا اتصال به منابع مجاز.</td></tr>
+<tr><td>Available</td><td>Available</td><td>قابل اتصال طبق وضعیت معتبر؛ بررسی نهایی همچنان لازم.</td></tr>
+<tr><td>Requestable</td><td>Requestable</td><td>قابل درخواست ولی لزوماً قابل اتصال نیست.</td></tr>
+<tr><td>Pending</td><td>Pending</td><td>در انتظار تصمیم یا نتیجه؛ نه موفقیت.</td></tr>
+<tr><td>Request</td><td>Access Request</td><td>درخواست دسترسی با شرایط مشخص.</td></tr>
+<tr><td>Approval</td><td>Approval</td><td>تصمیم تأیید در دامنه اختیار.</td></tr>
+<tr><td>Grant</td><td>Access Grant</td><td>مجوز مستقل و محدود دسترسی.</td></tr>
+<tr><td>Session</td><td>Session</td><td>ارتباط واقعی با مقصد، مستقل از Grant.</td></tr>
+<tr><td>Ticket</td><td>Service Ticket</td><td>مرجع کار سازمانی در صورت وجود.</td></tr>
+<tr><td>Restrict / Revise</td><td>Restriction / Revision</td><td>محدودکردن دامنه/مدت / درخواست اصلاح نسخه.</td></tr>
+<tr><td>MFA / Step-up</td><td>Multi-Factor Authentication / Step-up Authentication</td><td>احراز با عوامل مستقل / احراز قوی‌تر یا تازه‌تر.</td></tr>
+<tr><td>Desired State</td><td>Desired State</td><td>وضعیت مورد انتظار سیاست.</td></tr>
+<tr><td>Actual State</td><td>Actual State</td><td>وضعیت واقعاً مشاهده یا تأییدشده.</td></tr>
+<tr><td>Drift</td><td>Policy Drift</td><td>اختلاف وضعیت واقعی و مورد انتظار.</td></tr>
+<tr><td>Stale / Unknown</td><td>Stale / Unknown State</td><td>داده کهنه / نتیجه نامعلوم.</td></tr>
+<tr><td>Approved / Active</td><td>Approved / Active</td><td>تأیید درخواست / مجوز واقعاً اعمال‌شده و معتبر.</td></tr>
+<tr><td>Revocation Pending / Revoked</td><td>Revocation Pending / Revoked</td><td>لغو تأییدنشده / لغو با نتیجه واقعی احراز شده.</td></tr>
+<tr><td>Operation ID</td><td>Operation Identifier</td><td>شناسه پیگیری عملیات ثبت‌شده.</td></tr>
+<tr><td>Preview</td><td>Action Preview</td><td>مرور دامنه و اثر پیش‌بینی‌شده عملیات بدون اجرا.</td></tr>
+<tr><td>Reconfirmation</td><td>Reconfirmation</td><td>تأیید دوباره اقدام حساس؛ نه مجوز مستقل.</td></tr>
+<tr><td>Version Check</td><td>Version Check</td><td>کنترل اینکه تصمیم روی نسخه جاری معتبر باشد.</td></tr>
+<tr><td>CRUD</td><td>Create, Read, Update, Delete</td><td>عملیات ایجاد/خواندن/ویرایش/حذف در دامنه مجاز؛ نه حذف خودکار مقصد.</td></tr>
+<tr><td>Inventory</td><td>Account Inventory</td><td>فهرست اطلاعات مدیریتی حساب.</td></tr>
+<tr><td>Dependency Review</td><td>Dependency Review</td><td>بررسی وابستگی حساب قبل از تغییر.</td></tr>
+<tr><td>Vault</td><td>Credential Vault</td><td>خزانه اعتبارنامه M05.</td></tr>
+<tr><td>Credential / Secret</td><td>Credential / Secret</td><td>سازوکار اثبات اختیار / مقدار محرمانه.</td></tr>
+<tr><td>Metadata</td><td>Metadata</td><td>اطلاعات توصیفی، بدون لزوم محتوای راز.</td></tr>
+<tr><td>Use / Reveal</td><td>Credential Use / Reveal</td><td>استفاده کنترل‌شده / دریافت صریح راز با مسیر مستقل.</td></tr>
+<tr><td>Rotation</td><td>Credential Rotation</td><td>تغییر کنترل‌شده اعتبارنامه.</td></tr>
+<tr><td>Verify / Reconcile</td><td>Verification / Reconciliation</td><td>بررسی نتیجه / تطبیق اختلاف واقعی.</td></tr>
+<tr><td>PAM / ZTNA</td><td>Privileged Access Management / Zero Trust Network Access</td><td>مدیریت ممتاز / دسترسی محدود مبتنی بر هویت و سیاست.</td></tr>
+<tr><td>PAM_ONLY / Direct</td><td>PAM Only / Direct Access</td><td>فقط مسیر ممتاز / مسیر مستقیم مجاز M02.</td></tr>
+<tr><td>Broker</td><td>Session Broker</td><td>واسط اجرای نشست.</td></tr>
+<tr><td>Guacamole</td><td>Apache Guacamole</td><td>نامزد Broker تحت وب؛ انتخاب و قابلیت نهایی باز.</td></tr>
+<tr><td>Viewer</td><td>Session / Evidence Viewer</td><td>جزء نمایش نشست یا بازپخش مجاز.</td></tr>
+<tr><td>Playback</td><td>Evidence Playback</td><td>بازپخش شواهد ضبط‌شده.</td></tr>
+<tr><td>Recording Gap</td><td>Recording Gap</td><td>بخش مفقود یا غیرقابل تأیید ضبط.</td></tr>
+<tr><td>Evidence / Case</td><td>Evidence / Evidence Case</td><td>مدرک / پرونده بررسی با پیوند مدارک.</td></tr>
+<tr><td>Integrity</td><td>Data Integrity</td><td>تمامیت نسبت به مرجع معتبر؛ نه اثبات کامل بودن.</td></tr>
+<tr><td>Export</td><td>Data Export</td><td>تحویل خروجی تحت مجوز مستقل.</td></tr>
+<tr><td>Audit Trail</td><td>Audit Trail</td><td>تاریخچه قابل پیگیری تصمیم و اقدام.</td></tr>
+<tr><td>Provider / Adapter</td><td>Service Provider / Integration Adapter</td><td>موتور ارائه قابلیت / واسط ارتباط کنترل‌شده.</td></tr>
+<tr><td>Capability</td><td>Provider Capability</td><td>قابلیت واقعی یا مشروط Provider طبق M09.</td></tr>
+<tr><td>Unverified / Unsupported</td><td>Unverified / Unsupported</td><td>تأییدنشده / پشتیبانی‌نشده؛ نه قابل استفاده پیش‌فرض.</td></tr>
+<tr><td>Design System</td><td>Design System</td><td>قواعد مشترک ظاهر، مؤلفه و تعامل.</td></tr>
+<tr><td>Component</td><td>UI Component</td><td>جزء قابل استفاده مجدد مانند فرم یا جدول.</td></tr>
+<tr><td>Navigation</td><td>Navigation</td><td>مسیر حرکت میان صفحات مجاز.</td></tr>
+<tr><td>Dashboard</td><td>Dashboard</td><td>نمای خلاصه شاخص‌ها و وضعیت واقعی.</td></tr>
+<tr><td>Localization / i18n</td><td>Localization / Internationalization</td><td>بومی‌سازی / آماده‌سازی محصول برای چند زبان و منطقه.</td></tr>
+<tr><td>RTL / LTR</td><td>Right-to-Left / Left-to-Right</td><td>جهت نوشتار راست‌به‌چپ / چپ‌به‌راست.</td></tr>
+<tr><td>Timezone / UTC</td><td>Time Zone / Coordinated Universal Time</td><td>منطقه نمایش زمان / زمان مرجع هماهنگ.</td></tr>
+<tr><td>Responsive</td><td>Responsive Layout</td><td>چیدمان سازگار با اندازه صفحه.</td></tr>
+<tr><td>Accessibility</td><td>Accessibility</td><td>امکان استفاده برای کاربران با نیازهای متفاوت.</td></tr>
+<tr><td>Focus</td><td>Keyboard Focus</td><td>عنصر جاری برای تعامل صفحه‌کلید.</td></tr>
+<tr><td>Empty / Error State</td><td>Empty State / Error State</td><td>نتیجه معتبر خالی / ناتوانی در دریافت یا پردازش.</td></tr>
+<tr><td>Pagination / Filter</td><td>Pagination / Filtering</td><td>تقسیم نتایج به صفحه / محدودکردن نتایج طبق معیار.</td></tr>
+<tr><td>Autocomplete</td><td>Autocomplete</td><td>پیشنهاد تکمیل ورودی از داده مجاز.</td></tr>
+<tr><td>Dark / Light</td><td>Dark / Light Theme</td><td>حالت ظاهری تیره و روشن؛ Should.</td></tr>
+<tr><td>Personalization</td><td>Personalization</td><td>ترجیحات شخصی نمایش؛ Should.</td></tr>
+<tr><td>Branding / White Label</td><td>Branding / White Label</td><td>هویت بصری مشتری / عرضه با ظاهر برند مشتری.</td></tr>
+<tr><td>Report Builder</td><td>Report Builder</td><td>ابزار ساخت گزارش سفارشی؛ Should.</td></tr>
+<tr><td>Bulk Operations</td><td>Bulk Operations</td><td>عملیات چندشیئی کنترل‌شده؛ Should.</td></tr>
+<tr><td>Browser / DOM</td><td>Web Browser / Document Object Model</td><td>مرورگر / ساختار قابل دسترسی صفحه در مرورگر.</td></tr>
+<tr><td>Token / Cookie</td><td>Access Token / HTTP Cookie</td><td>اعتبار دسترسی / داده نشست یا تنظیم مرورگر؛ روش نهایی باز.</td></tr>
+<tr><td>Cache / Storage</td><td>Cache / Browser Storage</td><td>داده موقت یا ذخیره‌شده مرورگر؛ محل Secret ممتاز نیست.</td></tr>
+<tr><td>XSS</td><td>Cross-Site Scripting</td><td>اجرای اسکریپت ناخواسته در صفحه از داده نامطمئن.</td></tr>
+<tr><td>CSRF</td><td>Cross-Site Request Forgery</td><td>واداشتن مرورگر دارای اعتبار به ارسال درخواست ناخواسته.</td></tr>
+<tr><td>CORS / Origin</td><td>Cross-Origin Resource Sharing / Origin</td><td>قواعد دسترسی میان مبدأهای وب / مبدأ صفحه.</td></tr>
+<tr><td>CSP</td><td>Content Security Policy</td><td>سیاست محدودکننده منابع و اجرای محتوا در مرورگر.</td></tr>
+<tr><td>Embed</td><td>Embedded Viewer</td><td>نمایش Viewer در صفحه با مرز و مجوز کنترل‌شده.</td></tr>
+<tr><td>Threat Model</td><td>Threat Model</td><td>مدل تهدید، مرز اعتماد و کنترل‌های موردنیاز.</td></tr>
+<tr><td>Retry / Idempotency</td><td>Retry / Idempotency</td><td>تلاش مجدد کنترل‌شده / جلوگیری از اثر تکراری.</td></tr>
+<tr><td>Health / Alert</td><td>Health / Alert</td><td>وضعیت سلامت / هشدار؛ عدم دریافت معادل سالم نیست.</td></tr>
+<tr><td>CDN / Telemetry</td><td>Content Delivery Network / Telemetry</td><td>شبکه تحویل محتوا / داده پایش؛ وابستگی بیرونی اجباری ممنوع.</td></tr>
+<tr><td>On-prem / Offline</td><td>On-premises / Offline Operation</td><td>استقرار تحت کنترل مشتری / عملیات بدون اینترنت اجباری.</td></tr>
+<tr><td>MVP / PoC</td><td>Minimum Viable Product / Proof of Concept</td><td>کمینه محصول / آزمون امکان‌پذیری.</td></tr>
+<tr><td>FR / AC / QA</td><td>Functional Requirement / Acceptance Criteria / Quality Assurance</td><td>نیازمندی عملکردی / معیار پذیرش / تضمین کیفیت.</td></tr>
+<tr><td>MoSCoW</td><td>Must / Should / Could / Won't</td><td>اولویت‌بندی نیازمندی‌ها.</td></tr>
+<tr><td>Lab / Production</td><td>Laboratory / Production Environment</td><td>محیط آزمون / محیط عملیاتی.</td></tr>
+<tr><td>Not Run / Blocked</td><td>Test Execution Status</td><td>اجرا نشده / پیش‌شرط لازم برای اجرا فراهم نیست.</td></tr></tbody></table></div>
+
 </article><section class="related"><h2>اسناد مرتبط</h2><div class="related-links"><a href="00-overview.html">نمای کلی MVP</a><a href="../04-decisions/02-open-decisions.html">تصمیمات باز</a><a href="../03-architecture/reference-architecture.html">معماری مرجع</a><a href="../04-decisions/01-decision-register.html">ثبت تصمیمات</a><a href="../07-execution/poc-and-roadmap.html">نقشه راه و PoC</a></div></section><nav aria-label="پیمایش ترتیبی" class="pager"><a href="M09-integration.html" title="M09 — یکپارچه‌سازی"><small>سند بعدی ←</small><strong>M09 — یکپارچه‌سازی</strong></a><a href="M07-audit.html" title="M07 — ممیزی و شواهد"><small>→ سند قبلی</small><strong>M07 — ممیزی و شواهد</strong></a></nav><div class="footer"><a href="#top">بازگشت به بالای صفحه ↑</a> · مجموعه مستندات پروژه · v0.4</div></main></div></div><script>(()=>{const body=document.body, q=document.getElementById('file-filter'),items=[...document.querySelectorAll('.nav-item')],groups=[...document.querySelectorAll('.global-nav details')];q.addEventListener('input',()=>{let v=q.value.trim().toLowerCase();items.forEach(a=>a.hidden=!!v&&!a.textContent.toLowerCase().includes(v));groups.forEach(g=>{g.hidden=!!v&&![...g.querySelectorAll('.nav-item')].some(a=>!a.hidden);if(v&&!g.hidden)g.open=true})});const current=document.querySelector('.nav-item.current');if(current){const nav=document.querySelector('.global-nav');nav.scrollTop=Math.max(0,current.offsetTop-nav.clientHeight*.45)}document.getElementById('toggle-nav').onclick=()=>{const open=body.classList.toggle('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded',String(open))};document.getElementById('large').onclick=()=>{const on=body.classList.toggle('large');document.getElementById('large').setAttribute('aria-pressed',String(on))};document.getElementById('print').onclick=()=>window.print();document.addEventListener('keydown',e=>{if(e.key==='Escape'){body.classList.remove('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded','false')}});})();</script></body></html>
