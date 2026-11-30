@@ -11,77 +11,1062 @@
 html body,html body .site-shell,html body .work,html body .global-nav,html body .doc-content,html body .doc-content table,html body .local-toc,html body .toolbar,html body .page-head,html body .related,html body .pager,html body .footer,html body button,html body input,html body select,html body textarea {font-family:Vazir,Vazirmatn,"Portal Vazir",Tahoma,"Segoe UI",Arial,sans-serif !important;}
 /* Keep commands and identifiers legible and aligned. */
 html body .doc-content pre,html body .doc-content code,html body .doc-content kbd,html body .doc-content samp {font-family:Consolas,"Courier New",monospace !important;}
-</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a class="nav-item" href="../00-original/enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a class="nav-item" href="M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a aria-current="page" class="nav-item current" href="M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a class="nav-item" href="M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a class="nav-item" href="M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a class="nav-item" href="M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a class="nav-item" href="M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a class="nav-item" href="M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a class="nav-item" href="M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a class="nav-item" href="M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="M03-workflow.html" title="M03 — درخواست و تأیید">← بعدی</a><a class="tool" href="M01-identity.html" title="M01 — هویت و دسترسی">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">مشخصات محصول و MVP · 7/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 7 / 56 · مشخصات محصول و MVP</div><h1>M02 — ZTNA &amp; Resource Management</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۳</span><span>نسخه تجمیعی / خط مبنای طراحی</span><span>۸ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:12.50%"></span></div></header><details class="local-toc" id="contents" open=""><summary>فهرست مطالب همین سند</summary><ul class="toc-links"><li><a class="" href="#sec-01">تصمیمات</a></li><li><a class="" href="#sec-02">معماری</a></li><li><a class="" href="#sec-03">اولویت‌بندی کامل</a></li><li><a class="" href="#sec-04">معیارهای پذیرش (ZTNA-001..033 به ترتیب)</a></li><li><a class="" href="#sec-05">Open Decisions</a></li></ul></details><article class="doc-content" id="doc">
-<p>وضعیت: تصمیمات و ۵۲ اولویت تأییدشده (39 M / 6 S / 1 C / 6 W).</p>
-<h2 id="sec-01">تصمیمات</h2>
-<ol>
-<li>Pangolin Provider اولیه قابل جایگزینی.</li>
-<li>Clientless، Client-based، PAM.</li>
-<li>چند Site با Connector مستقل.</li>
-<li>Resource-based، محدودیت مقصد/پروتکل/پورت.</li>
-<li>سیاست اختصاصی محصول و اعمال در Pangolin.</li>
-<li>انتخاب مسیر توسط کاربر در چارچوب سیاست سازمان: DIRECT_ONLY، PAM_ONLY، DIRECT_OR_PAM، DISABLED. الزام Recording/Vault مسیر فاقد قابلیت را منع می‌کند.</li>
-<li>Device Management پایه؛ Posture پیشرفته بعداً.</li>
-<li>On-premise First، اعتبارسنجی Offline/Air-gap.</li>
-<li>جایگزینی تدریجی VPN بعد از آزمون هر برنامه.</li>
-</ol>
-<h2 id="sec-02">معماری</h2>
-<p>Portal/Keycloak → Control Plane اختصاصی (Resource Inventory، Access Policy، Identity Mapping، Lifecycle، ZTNA Adapter، PAM Orchestrator) → Pangolin Control Plane. Data Plane: HTTPS proxy، Pangolin Client/WireGuard/Newt و PAM Broker. Gerbil و Traefik فناوری‌های نامزد. Connector مستقل هر Zone؛ مقصدهای لازم، هویت مستقل، سلامت، revoke/rotate، عدم ارتباط پیش‌فرض بین سایت‌ها. Backend نباید گلوگاه ترافیک باشد.</p>
-<p>Resource شامل ID، type، site، environment، owner، address، protocol، port، criticality، access mode، approval، MFA، recording، duration و policy. Web HTTPS، Linux SSH، Windows RDP و private TCP منتخب Must؛ UDP Should؛ VNC و Kubernetes API در طرح نوع منابع Could (در backlog اولیه ۵۲ مورد جداگانه شمارش نشده‌اند). Database TCP با Database PAM یکسان نیست. Public raw TCP/UDP فاقد احراز هویت برنامه‌ای نباید برای دسترسی مدیریت‌شده عرضه شود. مسیر PAM-only در شبکه و در صورت نیاز حساب مقصد هم کنترل شود.</p>
-<p>Desired State در محصول، Actual State در Provider؛ وضعیت Pending/Applying/Synchronized/Drift Detected/Failed/Revocation Pending/Revoked. لغو نشست با لغو مجوز یکسان نیست. Direct Audit متادیتا، PAM شواهد نشست؛ بدون Host Audit ادعای ثبت فرمان مستقیم ممنوع. Device ID اثبات سلامت دستگاه نیست.</p>
-<h2 id="sec-03">اولویت‌بندی کامل</h2>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th>گروه</th>
-<th>M</th>
-<th>S</th>
-<th>C</th>
-<th>W</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Resource</td>
-<td>Resource Inventory; Resource Ownership; Resource Classification; Resource Groups; Environment Classification; Protocol &amp; Port Restrictions; Resource Access Mode; Resource Health Status</td>
-<td>Automatic Resource Discovery</td>
-<td>—</td>
-<td>—</td>
-</tr>
-<tr>
-<td>Site</td>
-<td>Site Management; Multiple Sites per Organization; Newt Connector Management; Connector Health Monitoring; Connector Credential Lifecycle; Network Zone Isolation</td>
-<td>Connector High Availability; Advanced Multi-site Routing</td>
-<td>—</td>
-<td>—</td>
-</tr>
-<tr>
-<td>ZTNA</td>
-<td>Browser-based Access; Client-based Access; Selected Private TCP Access; Identity-based Resource Access; Default Deny; Time-based Access; Access Revocation; Split Tunneling; Internal DNS Resolution</td>
-<td>Private UDP Access</td>
-<td>—</td>
-<td>CIDR / Full Subnet Access; Internet Exit Node; Full VPN Replacement</td>
-</tr>
-<tr>
-<td>Security</td>
-<td>PAM-only Access Enforcement; MFA Policy Enforcement; Device Registration; Device Revocation; User-to-Device Mapping; Access Policy Synchronization; Policy Drift Detection</td>
-<td>Device Approval</td>
-<td>—</td>
-<td>Advanced Device Posture; EDR / MDM Integration; Adaptive Access Policies</td>
-</tr>
-<tr>
-<td>Operations</td>
-<td>Pangolin API Integration; Keycloak Integration; Unified Resource Launcher; Connection Status; Access Event Logging; Failure Handling &amp; Retry; Health Monitoring; On-premise Deployment; Offline Operation</td>
-<td>Machine Client Access</td>
-<td>Advanced Network Analytics</td>
-<td>—</td>
-</tr>
-</tbody>
-</table></div>
-<h2 id="sec-04">معیارهای پذیرش (ZTNA-001..033 به ترتیب)</h2>
-<ol>
-<li>ایجاد Site؛ 2. Connector امن و قابل مشاهده؛ 3. Resource اعمال شود؛ 4. Web مجاز؛ 5. Client مجاز؛ 6. منبع غیرمجاز رد؛ 7. پورت غیرمجاز رد؛ 8. انقضا؛ 9. غیرفعال‌سازی کاربر؛ 10. منع Bypass؛ 11. خرابی Connector؛ 12. قطعی API؛ 13. Drift؛ 14. Block دستگاه؛ 15. Site غیرمجاز؛ 16. Offline؛ 17. Restore؛ 18. DNS؛ 19. تداخل subnet؛ 20. قطعی Control Plane؛ 21. Revocation اتصال فعال؛ 22. Idempotency؛ 23. منع Connector خارج Scope؛ 24. DIRECT_ONLY؛ 25. PAM_ONLY؛ 26. DIRECT_OR_PAM؛ 27. DISABLED؛ 28. منع مسیر فاقد Recording اجباری؛ 29. تغییر Mode حین نشست؛ 30. تفکیک Audit؛ 31. Revocation Pending در قطعی؛ 32. پورت تعریف‌نشده رد؛ 33. منع Public Raw TCP نامعتبر.</li>
-</ol>
-<h2 id="sec-05">Open Decisions</h2>
-<p>OD-M02-01..12: Edition، لایسنس/OEM، API coverage، زمان لغو فعال، Step-up Client MFA، Air-gap license، Policy Drift، OS Client، P2P/Relay، ظرفیت Gateway/Connector، IP/DNS overlap، رفتار قطع Control Plane.</p>
+</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a class="nav-item" href="../00-original/enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a class="nav-item" href="M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a aria-current="page" class="nav-item current" href="M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a class="nav-item" href="M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a class="nav-item" href="M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a class="nav-item" href="M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a class="nav-item" href="M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a class="nav-item" href="M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a class="nav-item" href="M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a class="nav-item" href="M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="M03-workflow.html" title="M03 — درخواست و تأیید">← بعدی</a><a class="tool" href="M01-identity.html" title="M01 — هویت و دسترسی">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">مشخصات محصول و MVP · 7/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 7 / 56 · مشخصات محصول و MVP</div><h1>M02 — ZTNA &amp; Resource Management</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۴</span><span>مشخصات عملکردی M02 / بازنویسی</span><span>۹ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:12.50%"></span></div></header><details class="local-toc" id="contents" open="">
+  <summary>فهرست مطالب همین سند</summary>
+  <ul class="toc-links">
+    <li><a href="#summary">۰۱ — خلاصه مدیریتی</a></li>
+    <li><a href="#intro">۰۲ — معرفی به زبان ساده</a></li>
+    <li><a href="#problem">۰۳ — مسئله و نیاز سازمان</a></li>
+    <li><a href="#objectives">۰۴ — اهداف و شاخص‌های موفقیت</a></li>
+    <li><a href="#scope">۰۵ — محدوده مسئولیت</a></li>
+    <li><a href="#actors">۰۶ — کاربران و نقش‌ها</a></li>
+    <li><a href="#concepts">۰۷ — مفاهیم پایه</a></li>
+    <li><a href="#sec-02">۰۸ — معماری مفهومی</a></li>
+    <li><a href="#sec-01">۰۹ — تصمیمات طراحی (تأییدشده)</a></li>
+    <li><a href="#requirements">۱۰ — نیازمندی‌های عملکردی</a></li>
+    <li><a href="#rules">۱۱ — قوانین کسب‌وکار و Access Mode</a></li>
+    <li><a href="#workflows">۱۲ — جریان‌های کاری</a></li>
+    <li><a href="#use-cases">۱۳ — سناریوهای واقعی استفاده</a></li>
+    <li><a href="#security">۱۴ — الزامات امنیتی</a></li>
+    <li><a href="#failures">۱۵ — رفتار هنگام خرابی</a></li>
+    <li><a href="#nfr">۱۶ — الزامات غیرعملکردی</a></li>
+    <li><a href="#dependencies">۱۷ — ارتباط با سایر ماژول‌ها</a></li>
+    <li><a href="#sec-03">۱۸ — اولویت‌بندی MoSCoW (مصوب)</a></li>
+    <li><a href="#out-of-scope">۱۹ — خارج از محدوده MVP</a></li>
+    <li><a href="#sec-04">۲۰ — معیارهای پذیرش تفصیلی (Acceptance Criteria)</a></li>
+    <li><a href="#sec-05">۲۱ — تصمیمات باز</a></li>
+    <li><a href="#glossary">۲۲ — واژه‌نامه (Glossary)</a></li>
+  </ul>
+</details><article class="doc-content" id="doc">
+  <h2 id="summary">۰۱ — خلاصه مدیریتی</h2>
+  <p>M02 مسئول فراهم‌کردن دسترسی کنترل‌شده به منابع سازمان است. کارمند به برنامه مورد نیاز خود، پیمانکار به سرور مصوب و مدیر شبکه به مقصد مشخص دسترسی می‌یابد؛ ورود به پلتفرم نباید به معنای ورود آزاد به کل شبکه باشد.</p><p>هدف نخست کاهش سطح دسترسی و امکان استفاده از هویت سازمانی، مسیر اتصال متناسب با نوع کار و مجوز زمان‌دار است. پلتفرم از موتور اتصال موجود استفاده می‌کند و مالک سیاست و چرخه دسترسی باقی می‌ماند.</p><div class="warning-note">وضعیت: ۹ تصمیم و ۵۲ اولویت مصوب (۳۹ Must، ۶ Should، ۱ Could، ۶ خارج از MVP) حفظ شده‌اند. ۳۳ معیار پذیرش با ترتیب قبلی بسط داده شده‌اند. جزئیات طراحی پیشنهادی‌اند؛ هیچ آزمون محصول یا انتخاب نهایی فناوری انجام نشده است.</div>
+
+  <h2 id="intro">۰۲ — معرفی به زبان ساده</h2>
+  <p>دسترسی شبکه مبتنی بر اعتماد صفر (Zero Trust Network Access — ZTNA) یعنی صرف حضور در شبکه یا ورود موفق، مجوز استفاده از همه منابع نباشد. برای مثال کارمند واحد مالی فقط به آدرس و پورت سامانه گزارش‌گیری مجاز خود متصل می‌شود؛ نه به تمامی سرورهای شبکه.</p><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">روش</th><th scope="col">معنی ساده</th><th scope="col">مثال</th></tr></thead>
+    <tbody>
+      <tr><td>Clientless — بدون نرم‌افزار کاربر</td><td>دسترسی از مرورگر به برنامه وب از طریق واسط کنترل‌شده.</td><td>پرتال مالی HTTPS.</td></tr>
+      <tr><td>Client-based — با نرم‌افزار کاربر</td><td>نرم‌افزار اتصال، مسیر محدود به منابع خصوصی مجاز را برقرار می‌کند.</td><td>ابزار بومی SSH یا برنامه TCP منتخب.</td></tr>
+      <tr><td>PAM — مدیریت دسترسی ممتاز</td><td>اتصال تحت کنترل نشست و اعتبارنامه توسط کارگزار M06/M05.</td><td>پیمانکار با حساب شخصی وارد شده و بدون دیدن رمز مقصد به سرور متصل می‌شود.</td></tr>
+      <tr><td>VPN سنتی</td><td>تونل شبکه که بسته به طراحی ممکن است دسترسی گسترده یا محدود داشته باشد.</td><td>اتصال به شبکه شعبه؛ سیاست‌های VPN نیز می‌توانند محدود باشند.</td></tr>
+    </tbody>
+  </table>
+</div><p>ZTNA، VPN و PAM هم‌معنی نیستند. تونل رمزنگاری‌شده به‌تنهایی اثبات نمی‌کند که دسترسی محدود و مجاز است.</p>
+
+  <h2 id="problem">۰۳ — مسئله و نیاز سازمان</h2>
+  <ul>
+  <li>دسترسی وسیع به شبکه برای کاری که تنها یک برنامه یا سرور نیاز دارد.</li>
+  <li>نبود مالک مشخص، دسته‌بندی و سیاست مستقل برای منابع.</li>
+  <li>وجود مسیرهای مستقیم که می‌توانند ضبط نشست یا کنترل خزانه را دور بزنند.</li>
+  <li>اختلاف سیاست ثبت‌شده در پورتال و سیاست واقعی موتور اتصال.</li>
+  <li>ادامه نشست یا اعتبار اتصال بعد از پایان قرارداد یا لغو مجوز.</li>
+  <li>وابستگی به شبکه اینترنت برای استقرار یا نگهداری محیط‌های حساس.</li>
+</ul><p>M02 با کنترل مقصد، پورت، پروتکل، هویت و وضعیت مجوز، سطح دسترسی را محدود می‌کند. جداسازی واقعی شبکه و تنظیمات حساب مقصد نیز بخشی از طراحی است؛ نرم‌افزار به‌تنهایی تمام مسیرهای خارج از کنترل خود را مسدود نمی‌کند.</p>
+
+  <h2 id="objectives">۰۴ — اهداف و شاخص‌های موفقیت</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">هدف</th><th scope="col">روش سنجش پیشنهادی</th></tr></thead>
+    <tbody>
+      <tr><td>دسترسی فقط به منابع مجاز</td><td>آزمون اتصال مجاز و تلاش به مقصد و پورت غیرمجاز از مسیرهای واقعی.</td></tr>
+      <tr><td>اتصال کم‌اصطکاک برای کاربر</td><td>آزمون مرورگر، Client و PAM برای سناریوهای عادی و ممتاز.</td></tr>
+      <tr><td>لغو مؤثر</td><td>اندازه‌گیری زمان منع اتصال جدید و قطع نشست مشمول؛ آستانه در PoC تعیین می‌شود.</td></tr>
+      <tr><td>هماهنگی سیاست و اجرا</td><td>مقایسه Desired State و Actual State؛ تشخیص اختلاف و ثبت نتیجه.</td></tr>
+      <tr><td>استقلال استقرار</td><td>نصب، استفاده و بازیابی آفلاین در محیط آزمون؛ بررسی لایسنس و وابستگی‌ها.</td></tr>
+      <tr><td>عدم دورزدن PAM</td><td>آزمون مسیر مستقیم و حساب مقصد طبق سیاست، مستقل از UI.</td></tr>
+    </tbody>
+  </table>
+</div><p>مقادیر ظرفیت، تأخیر، زمان ابطال و دسترس‌پذیری هنوز تعهد عددی نیستند.</p>
+
+  <h2 id="scope">۰۵ — محدوده مسئولیت</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">در M02</th><th scope="col">مرز با سایر ماژول‌ها</th></tr></thead>
+    <tbody>
+      <tr><td>فهرست منابع، سایت‌ها، Connectorها و وضعیت سلامت</td><td>M04 فهرست حساب‌های ممتاز مقصد، نه فقط آدرس منابع.</td></tr>
+      <tr><td>سه روش اتصال و چهار Access Mode</td><td>M06 اجرای نشست ممتاز، M05 مدیریت اعتبارنامه.</td></tr>
+      <tr><td>سیاست سطح منبع، پورت و پروتکل، نگاشت هویت</td><td>M01 هویت و مجوز؛ M03 درخواست و Grant زمان‌دار.</td></tr>
+      <tr><td>همگام‌سازی، تشخیص اختلاف و ابطال در مسیر ZTNA</td><td>M09 قرارداد Adapter و M10 عملیات/بازیابی.</td></tr>
+      <tr><td>متادیتای اتصال مستقیم و ارجاع شواهد نشست ممتاز</td><td>M07 ثبت و نگهداری شواهد؛ M06 ضبط نشست.</td></tr>
+    </tbody>
+  </table>
+</div><p>محصول برای یک سازمان با چند Site طراحی می‌شود. دسترسی شبکه کامل، Exit Node اینترنت و جایگزینی کامل VPN جزو MVP نیستند.</p>
+
+  <h2 id="actors">۰۶ — کاربران و نقش‌ها</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">نقش</th><th scope="col">کار و محدودیت</th></tr></thead>
+    <tbody>
+      <tr><td>Employee</td><td>دسترسی به برنامه‌های عادی و منابع مجاز.</td></tr>
+      <tr><td>Contractor</td><td>اتصال محدود به منبع، زمان و روش تأییدشده؛ بدون اختیار مدیریت شبکه.</td></tr>
+      <tr><td>Resource Owner</td><td>تعریف نیاز دسترسی و تأیید در دامنه خود طبق M03.</td></tr>
+      <tr><td>Access / Security Admin</td><td>تعریف سیاست، بررسی مسیر و ابطال در محدوده اختیار M01.</td></tr>
+      <tr><td>Infrastructure Operator</td><td>نصب و پایش Connector؛ تغییر امنیتی فقط با مجوز جداگانه.</td></tr>
+      <tr><td>Auditor / SOC Analyst</td><td>بررسی متادیتا، وضعیت واقعی ابطال و شواهد مجاز.</td></tr>
+      <tr><td>Connector / Machine Client</td><td>هویت غیرانسانی محدود به Site/Zone و عملیات مصوب؛ Machine Client Access در Should است.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+  <h2 id="concepts">۰۷ — مفاهیم پایه</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">مفهوم</th><th scope="col">توضیح ساده</th></tr></thead>
+    <tbody>
+      <tr><td>Resource</td><td>واحد مشخصی که دسترسی به آن تعریف می‌شود؛ مثلاً reports.example.test روی HTTPS:443.</td></tr>
+      <tr><td>Site / Zone</td><td>محل استقرار منطقی یا فیزیکی منابع / بخش شبکه با مرز امنیتی.</td></tr>
+      <tr><td>Connector</td><td>جزء ارتباطی مستقر در شبکه مشتری که فقط به مقصدهای لازم مسیر دارد.</td></tr>
+      <tr><td>Control Plane</td><td>لایه مدیریت هویت، سیاست و وضعیت؛ تصمیم می‌گیرد چه مسیری مجاز باشد.</td></tr>
+      <tr><td>Data Plane</td><td>مسیر واقعی عبور داده؛ نباید همه ترافیک از Backend اختصاصی عبور کند.</td></tr>
+      <tr><td>Desired / Actual State</td><td>سیاست مورد انتظار در محصول در مقابل وضعیت واقعاً اعمال‌شده در Provider.</td></tr>
+      <tr><td>Policy Drift</td><td>اختلاف وضعیت واقعی با سیاست مورد انتظار، مثلاً تغییر دستی یک پورت در موتور اتصال.</td></tr>
+      <tr><td>Grant / Session</td><td>مجوز صادرشده و اتصال واقعی؛ ممکن است پایان یکی نیازمند اقدام جداگانه برای دیگری باشد.</td></tr>
+      <tr><td>Device ID / Posture</td><td>شناسه دستگاه صرفاً وسیله شناسایی است؛ سلامت امنیتی دستگاه را اثبات نمی‌کند.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+  <h2 id="sec-02">۰۸ — معماری مفهومی</h2>
+  <p>Pangolin گزینه اولیه و قابل جایگزینی موتور ZTNA است. Keycloak گزینه اولیه سامانه هویت است. Newt، WireGuard، Gerbil و Traefik در طرح اولیه نامزدهای اجزای مسیر هستند؛ پوشش قابلیت و انتخاب نسخه به PoC و بررسی لایسنس وابسته است.</p><svg viewBox="0 0 800 390" role="img" aria-labelledby="ztna-diagram-title" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;height:auto;display:block;margin:auto">
+  <title id="ztna-diagram-title">Logical control plane and data plane boundaries</title>
+  <defs><marker id="ztna-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#14675f"/></marker></defs>
+  <g fill="#e6efed" stroke="#86a9a2"><rect x="250" y="10" width="300" height="45" rx="8"/><rect x="250" y="78" width="300" height="58" rx="8"/><rect x="30" y="174" width="350" height="57" rx="8"/><rect x="420" y="174" width="350" height="57" rx="8"/><rect x="30" y="272" width="350" height="48" rx="8"/><rect x="420" y="272" width="350" height="48" rx="8"/><rect x="30" y="345" width="350" height="34" rx="8"/><rect x="420" y="345" width="350" height="34" rx="8"/></g>
+  <g font-family="Arial,sans-serif" font-size="14" fill="#172b36" text-anchor="middle"><text x="400" y="38">Portal / M01 Identity</text><text x="400" y="101">Platform Control Plane</text><text x="400" y="120" font-size="12">Policy / Grant / Inventory / Adapter</text><text x="205" y="197">ZTNA Provider / Pangolin</text><text x="205" y="216" font-size="12">Policy synchronization</text><text x="595" y="197">PAM Orchestrator / M06</text><text x="595" y="216" font-size="12">Vault / session policy</text><text x="205" y="292">HTTPS Proxy / Private Client</text><text x="205" y="309" font-size="12">Connector per site / zone</text><text x="595" y="292">PAM Broker</text><text x="595" y="309" font-size="12">Controlled SSH / RDP</text><text x="205" y="366">Authorized direct resources</text><text x="595" y="366">Authorized privileged resources</text></g>
+  <g fill="none" stroke="#14675f" stroke-width="2" marker-end="url(#ztna-arrow)"><path d="M400 55 V78"/><path d="M400 136 V152 H205 V174"/><path d="M400 136 V152 H595 V174"/><path d="M205 231 V272"/><path d="M595 231 V272"/><path d="M205 320 V345"/><path d="M595 320 V345"/></g>
+</svg><p>شکل وابستگی منطقی سیاست به مسیرها را نمایش می‌دهد، نه مسیر دقیق بسته‌ها یا توپولوژی نهایی. جریان واقعی ترافیک کاربر از مرورگر/Client به Proxy یا Broker و سپس منبع مجاز است، نه عبور اجباری از Backend مدیریتی.</p><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">لایه</th><th scope="col">مسئولیت</th></tr></thead>
+    <tbody>
+      <tr><td>پورتال و هویت</td><td>ورود و نمایش منابع؛ M01 احراز و مجوزدهی.</td></tr>
+      <tr><td>Control Plane اختصاصی</td><td>Resource Inventory، Access Policy، Identity Mapping، Lifecycle، ZTNA Adapter و PAM Orchestrator.</td></tr>
+      <tr><td>Provider</td><td>اعمال سیاست ZTNA و گزارش وضعیت واقعی.</td></tr>
+      <tr><td>Data Plane</td><td>HTTPS Proxy، Client/WireGuard/Newt و کارگزار PAM؛ انتخاب دقیق باز.</td></tr>
+      <tr><td>Connector مستقل</td><td>هویت و اعتبار مستقل هر Zone؛ مقصدهای لازم، سلامت، ابطال و چرخش اعتبار؛ عدم مسیریابی پیش‌فرض بین سایت‌ها.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+  <h2 id="sec-01">۰۹ — تصمیمات طراحی (تأییدشده)</h2>
+  <h3 id="m02-dec-01"><code>M02-DEC-01</code> — Pangolin به‌عنوان Provider اولیه قابل جایگزینی</h3><p><strong>شرح:</strong> استفاده از موتور موجود به جای ساخت تونل و Proxy از صفر.</p><p><strong>دلیل و اثر:</strong> کاهش هزینه توسعه؛ وابستگی با Adapter و مدل سیاست مستقل کنترل می‌شود. نسخه، Edition و قابلیت واقعی باز است.</p>
+<h3 id="m02-dec-02"><code>M02-DEC-02</code> — سه روش دسترسی: Clientless، Client-based و PAM</h3><p><strong>شرح:</strong> مرورگر برای وب، Client برای TCP خصوصی منتخب، PAM برای مسیر ممتاز کنترل‌شده.</p><p><strong>دلیل و اثر:</strong> نوع منبع و نیاز امنیتی تعیین می‌کند کدام روش قابل استفاده است؛ هیچ مسیر ضعیف‌تر نباید جایگزین مسیر الزامی شود.</p>
+<h3 id="m02-dec-03"><code>M02-DEC-03</code> — چند Site و Connector مستقل</h3><p><strong>شرح:</strong> هر Site/Zone با هویت و دامنه ارتباط مستقل ثبت و مدیریت شود.</p><p><strong>دلیل و اثر:</strong> تفکیک شبکه و محدود کردن اثر خرابی یا افشای اعتبار یک Connector.</p>
+<h3 id="m02-dec-04"><code>M02-DEC-04</code> — سیاست سطح منبع</h3><p><strong>شرح:</strong> مقصد، پروتکل و پورت صریح تعریف شود؛ Default Deny.</p><p><strong>دلیل و اثر:</strong> دسترسی به یک برنامه نباید مجوز پیمایش کل subnet باشد.</p>
+<h3 id="m02-dec-05"><code>M02-DEC-05</code> — سیاست اختصاصی و اعمال در Pangolin</h3><p><strong>شرح:</strong> Desired State در محصول، Actual State در Provider؛ تطبیق و ثبت نتیجه.</p><p><strong>دلیل و اثر:</strong> پورتال منبع حقیقت سیاست است؛ تغییر در Provider نباید نامرئی بماند.</p>
+<h3 id="m02-dec-06"><code>M02-DEC-06</code> — انتخاب مسیر توسط کاربر در چارچوب سیاست</h3><p><strong>شرح:</strong> DIRECT_ONLY، PAM_ONLY، DIRECT_OR_PAM و DISABLED؛ کنترل Recording و Vault مقدم بر انتخاب.</p><p><strong>دلیل و اثر:</strong> انعطاف کاربر بدون دورزدن امنیت؛ مسیر فاقد قابلیت الزامی باید رد شود.</p>
+<h3 id="m02-dec-07"><code>M02-DEC-07</code> — مدیریت پایه دستگاه</h3><p><strong>شرح:</strong> ثبت، نگاشت کاربر و ابطال دستگاه؛ تأیید دستگاه Should است.</p><p><strong>دلیل و اثر:</strong> کنترل پایه بدون ادعای سلامت دستگاه؛ Posture پیشرفته خارج MVP.</p>
+<h3 id="m02-dec-08"><code>M02-DEC-08</code> — On-premise First و اعتبارسنجی Offline/Air-gap</h3><p><strong>شرح:</strong> استقرار داخلی، آزمون نصب، لایسنس، ارتقا و بهره‌برداری بدون اینترنت.</p><p><strong>دلیل و اثر:</strong> تناسب با سازمان حساس؛ آفلاین بودن نرم‌افزار با جداسازی فیزیکی شبکه یکسان نیست.</p>
+<h3 id="m02-dec-09"><code>M02-DEC-09</code> — مهاجرت تدریجی VPN</h3><p><strong>شرح:</strong> انتقال هر برنامه پس از آزمون سازگاری، امنیت و بازگشت.</p><p><strong>دلیل و اثر:</strong> کاهش ریسک قطعی و حفظ مسیرهای لازم؛ جایگزینی کامل VPN خارج MVP است.</p>
+
+  <h2 id="requirements">۱۰ — نیازمندی‌های عملکردی</h2>
+  <p>۵۲ ردیف زیر دقیقاً از فهرست مصوب استخراج شده‌اند؛ شناسه FR برای ردیابی جدید است و ترتیب گروه‌های سند قبلی حفظ شده است.</p><h3>Resource</h3><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه</th><th scope="col">قابلیت مصوب</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M02-FR-01</code></td><td>Resource Inventory</td><td>فهرست شناسه‌دار منابع با مقصد، نوع، سایت و سیاست.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-02</code></td><td>Resource Ownership</td><td>مالک پاسخگو برای هر منبع؛ تغییر مالک ثبت شود.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-03</code></td><td>Resource Classification</td><td>طبقه‌بندی حساسیت و نوع منبع برای سیاست.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-04</code></td><td>Resource Groups</td><td>گروه‌بندی منابع بدون گسترش ضمنی دسترسی.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-05</code></td><td>Environment Classification</td><td>تفکیک Production، Test و سایر محیط‌ها.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-06</code></td><td>Protocol & Port Restrictions</td><td>محدودسازی صریح پروتکل و پورت؛ سایر موارد رد.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-07</code></td><td>Resource Access Mode</td><td>چهار حالت مجاز و ارزیابی الزامات مسیر.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-08</code></td><td>Resource Health Status</td><td>نمایش وضعیت سلامت با زمان آخرین بررسی؛ نه مجوز اتصال.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-09</code></td><td>Automatic Resource Discovery</td><td>کشف فقط در دامنه مجاز؛ تأیید پیش از انتشار.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+<h3>Site</h3><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه</th><th scope="col">قابلیت مصوب</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M02-FR-10</code></td><td>Site Management</td><td>تعریف Site و مالک/وضعیت آن.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-11</code></td><td>Multiple Sites per Organization</td><td>چند Site در یک سازمان بدون دسترسی بین‌سایتی پیش‌فرض.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-12</code></td><td>Newt Connector Management</td><td>ثبت و مدیریت Connector نمونه؛ انتخاب نهایی Provider باز.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-13</code></td><td>Connector Health Monitoring</td><td>مشاهده اتصال و آخرین وضعیت واقعی Connector.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-14</code></td><td>Connector Credential Lifecycle</td><td>صدور، چرخش و ابطال اعتبار Connector به شکل محدود و ممیزی‌شده.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-15</code></td><td>Network Zone Isolation</td><td>جداسازی دامنه مسیر هر Zone و منع مقصدهای خارج Scope.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-16</code></td><td>Connector High Availability</td><td>مسیر افزونه و Failover پس از اعتبارسنجی.</td><td>S</td></tr>
+      <tr><td><code>M02-FR-17</code></td><td>Advanced Multi-site Routing</td><td>مسیریابی پیچیده بین Siteها طبق طراحی آینده.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+<h3>ZTNA</h3><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه</th><th scope="col">قابلیت مصوب</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M02-FR-18</code></td><td>Browser-based Access</td><td>دسترسی وب از مرورگر با کنترل هویت و مقصد.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-19</code></td><td>Client-based Access</td><td>مسیر خصوصی Client با سیاست منبع و هویت.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-20</code></td><td>Selected Private TCP Access</td><td>اتصال TCP منتخب به آدرس و پورت محدود؛ نه انتشار عمومی خام.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-21</code></td><td>Identity-based Resource Access</td><td>تصمیم به ازای هویت، منبع و شرایط سیاست.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-22</code></td><td>Default Deny</td><td>هر مسیر تعریف‌نشده رد شود.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-23</code></td><td>Time-based Access</td><td>اجرای زمان معتبر Grant با M03 و کنترل انقضا.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-24</code></td><td>Access Revocation</td><td>منع اتصال جدید و پیگیری قطع واقعی مشمول.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-25</code></td><td>Split Tunneling</td><td>فقط مسیرهای مجاز سازمانی وارد تونل شوند؛ ترافیک دیگر خارج از مسیر سازمان طبق سیاست.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-26</code></td><td>Internal DNS Resolution</td><td>حل نام داخلی در مسیر مجاز بدون نشت یا دسترسی گسترده.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-27</code></td><td>Private UDP Access</td><td>پشتیبانی UDP خصوصی منتخب پس از آزمون.</td><td>S</td></tr>
+      <tr><td><code>M02-FR-28</code></td><td>CIDR / Full Subnet Access</td><td>اعطای کل محدوده IP؛ خارج MVP.</td><td>W</td></tr>
+      <tr><td><code>M02-FR-29</code></td><td>Internet Exit Node</td><td>عبور اینترنت عمومی از گره خروج؛ خارج MVP.</td><td>W</td></tr>
+      <tr><td><code>M02-FR-30</code></td><td>Full VPN Replacement</td><td>حذف کامل VPN پیش از اعتبارسنجی همه نیازها؛ خارج MVP.</td><td>W</td></tr>
+    </tbody>
+  </table>
+</div>
+<h3>Security</h3><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه</th><th scope="col">قابلیت مصوب</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M02-FR-31</code></td><td>PAM-only Access Enforcement</td><td>منع Direct برای PAM_ONLY؛ کنترل شبکه و در صورت نیاز حساب مقصد.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-32</code></td><td>MFA Policy Enforcement</td><td>اجرای MFA و Step-up مطابق M01 و سیاست منبع؛ بدون fallback ضعیف.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-33</code></td><td>Device Registration</td><td>ثبت شناسه دستگاه در دامنه هویت و سیاست.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-34</code></td><td>Device Revocation</td><td>ابطال دستگاه و پیگیری اتصال‌های مشمول.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-35</code></td><td>User-to-Device Mapping</td><td>ارتباط دستگاه با هویت مجاز؛ عدم اعتماد صرف به شناسه دستگاه.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-36</code></td><td>Access Policy Synchronization</td><td>اعمال نسخه سیاست و دریافت نتیجه واقعی.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-37</code></td><td>Policy Drift Detection</td><td>مقایسه دوره‌ای/رخدادمحور وضعیت واقعی و مطلوب؛ ثبت اختلاف.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-38</code></td><td>Device Approval</td><td>تأیید مدیر برای ثبت دستگاه در سیاست‌های لازم.</td><td>S</td></tr>
+      <tr><td><code>M02-FR-39</code></td><td>Advanced Device Posture</td><td>بررسی پیشرفته سلامت میزبان؛ خارج MVP.</td><td>W</td></tr>
+      <tr><td><code>M02-FR-40</code></td><td>EDR / MDM Integration</td><td>اتصال ابزارهای امنیت و مدیریت دستگاه؛ خارج MVP.</td><td>W</td></tr>
+      <tr><td><code>M02-FR-41</code></td><td>Adaptive Access Policies</td><td>تغییر تصمیم خودکار بر اساس ریسک پویا؛ خارج MVP.</td><td>W</td></tr>
+    </tbody>
+  </table>
+</div>
+<h3>Operations</h3><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه</th><th scope="col">قابلیت مصوب</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M02-FR-42</code></td><td>Pangolin API Integration</td><td>Adapter نسخه‌دار با کنترل دسترسی، خطا و صحت نتیجه.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-43</code></td><td>Keycloak Integration</td><td>ارتباط هویت معتبر و نگاشت به سیاست؛ نسخه نهایی باز.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-44</code></td><td>Unified Resource Launcher</td><td>نمایش منابع قابل درخواست یا اتصال و روش مجاز در پورتال.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-45</code></td><td>Connection Status</td><td>نمایش وضعیت واقعی و زمان آخرین مشاهده، نه ادعای موفقیت صرفاً با فرمان.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-46</code></td><td>Access Event Logging</td><td>ثبت متادیتای اتصال، منبع، هویت و نتیجه؛ ارجاع به M07.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-47</code></td><td>Failure Handling & Retry</td><td>تلاش مجدد محدود و Idempotent، تشخیص نتیجه نامعلوم و تطبیق.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-48</code></td><td>Health Monitoring</td><td>پایش Control/Data Plane و وابستگی‌ها.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-49</code></td><td>On-premise Deployment</td><td>استقرار داخلی در پروفایل مورد توافق M10.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-50</code></td><td>Offline Operation</td><td>آزمون عملیات، نصب/ارتقا و لایسنس بدون اینترنت طبق پروفایل.</td><td>M</td></tr>
+      <tr><td><code>M02-FR-51</code></td><td>Machine Client Access</td><td>دسترسی Client ماشین با هویت محدود و سیاست مستقل.</td><td>S</td></tr>
+      <tr><td><code>M02-FR-52</code></td><td>Advanced Network Analytics</td><td>تحلیل پیشرفته ترافیک؛ اختیاری پس از MVP پایه.</td><td>C</td></tr>
+    </tbody>
+  </table>
+</div><p>مدل منبع پیشنهادی: ID، type، site، environment، owner، address، protocol، port، criticality، access mode، approval، MFA، recording، duration، policy. مقصد و پورت باید در مسیر واقعی اعمال شوند.</p><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">نوع منبع</th><th scope="col">محدوده</th></tr></thead>
+    <tbody>
+      <tr><td>Web HTTPS</td><td>Must؛ مرورگر و Proxy کنترل‌شده.</td></tr>
+      <tr><td>Linux SSH / Windows RDP</td><td>Must؛ مسیر مستقیم در صورت مجاز بودن یا PAM طبق سیاست.</td></tr>
+      <tr><td>Private TCP منتخب</td><td>Must؛ به مقصد/پورت مصوب.</td></tr>
+      <tr><td>Private UDP</td><td>Should.</td></tr>
+      <tr><td>VNC / Kubernetes API</td><td>Could در طرح نوع منابع؛ در شمارش ۵۲ قابلیت جداگانه منظور نشده‌اند.</td></tr>
+      <tr><td>Database TCP</td><td>اتصال شبکه به پورت DB؛ معادل Database-native PAM نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+  <h2 id="rules">۱۱ — قوانین کسب‌وکار و Access Mode</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">حالت</th><th scope="col">Direct</th><th scope="col">PAM</th><th scope="col">قاعده</th></tr></thead>
+    <tbody>
+      <tr><td>DIRECT_ONLY</td><td>مجاز مشروط</td><td>رد</td><td>فقط مسیر مستقیم؛ اگر الزام Vault/Recording قابل اجرا نیست، سیاست ناسازگار رد شود.</td></tr>
+      <tr><td>PAM_ONLY</td><td>رد</td><td>مجاز مشروط</td><td>فقط کارگزار کنترل‌شده؛ مسیر شبکه و در صورت نیاز حساب مقصد مانع دورزدن شود.</td></tr>
+      <tr><td>DIRECT_OR_PAM</td><td>مجاز مشروط</td><td>مجاز مشروط</td><td>کاربر فقط از مسیرهایی انتخاب می‌کند که تمام الزامات هویت، Grant، MFA و شواهد را برآورده کنند.</td></tr>
+      <tr><td>DISABLED</td><td>رد</td><td>رد</td><td>هیچ اتصال جدیدی صادر نشود؛ نشست مشمول طبق سیاست لغو پیگیری شود.</td></tr>
+    </tbody>
+  </table>
+</div><ul>
+  <li>دسترسی به Resource هرگز به‌صورت ضمنی کل شبکه یا پورت دیگر را مجاز نمی‌کند.</li>
+  <li>MFA، Approval، مدت، Recording و Vault الزامات مستقل‌اند؛ انتخاب Mode جایگزین آن‌ها نیست.</li>
+  <li>نباید Public Raw TCP/UDP فاقد احراز هویت برنامه‌ای به‌عنوان مسیر مدیریت‌شده عرضه شود.</li>
+  <li>حساب کاربر عادی و حساب ممتاز روی یک میزبان ممکن است به کنترل حساب مقصد نیاز داشته باشند؛ IP/Port به‌تنهایی تمایز را تضمین نمی‌کند.</li>
+  <li>UI تنها نمایش سیاست است؛ آزمون واقعی از مسیر Client، API و مقصد ضروری است.</li>
+  <li>ثبت متادیتای Direct به معنای ثبت فرمان یا تصویر نشست نیست؛ بدون Host Audit ادعای ثبت فرمان مستقیم ممنوع است.</li>
+</ul>
+
+  <h2 id="workflows">۱۲ — جریان‌های کاری</h2>
+  <h3>ایجاد Site و Connector</h3><blockquote>ثبت Site/Zone ← ایجاد هویت Connector محدود ← استقرار در شبکه مشتری ← بررسی سلامت و مقصدهای لازم ← فعال‌سازی پس از تأیید.</blockquote>
+<h3>ایجاد Resource</h3><blockquote>ثبت مالک، حساسیت، مقصد، پورت و Mode ← اعتبارسنجی تعارض سیاست ← ذخیره Desired State ← اعمال در Provider ← تطبیق Actual State ← نمایش وضعیت.</blockquote>
+<h3>اتصال Direct</h3><blockquote>ورود M01 ← بررسی منبع و Grant/MFA ← انتخاب Direct مجاز ← اعمال Proxy/Client ← ثبت متادیتا ← پایان/ابطال.</blockquote>
+<h3>اتصال PAM</h3><blockquote>ورود M01 ← درخواست/Grant M03 ← الزام MFA و مسیر PAM ← M05 استفاده امن اعتبارنامه ← M06 نشست و ضبط طبق سیاست ← M07 شواهد.</blockquote>
+<h3>ابطال یا تغییر سیاست</h3><blockquote>تغییر Desired State ← رد اتصال جدید مشمول ← فرمان اعمال/قطع ← تأیید وضعیت واقعی ← ثبت Revoked یا Pending/Failed.</blockquote>
+<h3>رفع Drift</h3><blockquote>مقایسه وضعیت ← ثبت اختلاف ← ارزیابی ریسک و منع دسترسی جدید فاقد تضمین ← اعمال اصلاح مجاز ← تطبیق مجدد و ثبت نتیجه.</blockquote><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">وضعیت</th><th scope="col">معنی عملیاتی</th></tr></thead>
+    <tbody>
+      <tr><td>Pending</td><td>درخواست ثبت شده اما هنوز اعمال نشده.</td></tr>
+      <tr><td>Applying</td><td>اعمال سیاست در جریان است.</td></tr>
+      <tr><td>Synchronized</td><td>وضعیت واقعی مورد بررسی با مطلوب تطبیق دارد.</td></tr>
+      <tr><td>Drift Detected</td><td>اختلاف واقعی مشاهده شده؛ بررسی/اصلاح لازم.</td></tr>
+      <tr><td>Failed</td><td>عملیات با شکست یا خطای ثبت‌شده مواجه است.</td></tr>
+      <tr><td>Revocation Pending</td><td>ابطال درخواست شده اما قطع/اعمال هنوز تأیید نشده.</td></tr>
+      <tr><td>Revoked</td><td>ابطال در دامنه مورد نظر با شواهد واقعی تأیید شده است.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+  <h2 id="use-cases">۱۳ — سناریوهای واقعی استفاده</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">سناریو</th><th scope="col">رفتار عادی</th><th scope="col">کنترل منفی</th></tr></thead>
+    <tbody>
+      <tr><td>کارمند مالی</td><td>فقط HTTPS برنامه مالی از مرورگر.</td><td>تلاش به SSH همان میزبان یا سایت دیگر رد شود.</td></tr>
+      <tr><td>توسعه‌دهنده</td><td>Client به سرویس TCP خصوصی منتخب در محیط Test.</td><td>پورت دیگر یا Production بدون Grant رد شود.</td></tr>
+      <tr><td>پیمانکار سرور</td><td>PAM_ONLY، Grant زمان‌دار، MFA و ضبط.</td><td>اتصال مستقیم به SSH/RDP و استفاده از حساب مقصد خارج از مسیر مصوب رد شود.</td></tr>
+      <tr><td>مدیر چند سایت</td><td>فقط منابع Site دارای مجوز در Launcher و Client.</td><td>همپوشانی IP نباید باعث اتصال به Site اشتباه شود.</td></tr>
+      <tr><td>لغو دسترسی در زمان خرابی</td><td>رد اتصال جدید، ثبت Revocation Pending و پیگیری.</td><td>عدم اعلام قطع موفق بدون شواهد مقصد.</td></tr>
+      <tr><td>مهاجرت VPN</td><td>پایلوت برنامه منتخب و آزمون بازگشت.</td><td>حذف VPN پیش از اثبات سازگاری انجام نشود.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+  <h2 id="security">۱۴ — الزامات امنیتی</h2>
+  <ul>
+  <li>احراز هویت و اعتبارسنجی سیاست سمت سرور؛ اعتماد صرف به IP، Device ID یا موفقیت ورود ممنوع.</li>
+  <li>Default Deny و محدودیت آدرس/پروتکل/پورت در مسیر واقعی؛ حفاظت از مسیرهای جایگزین PAM.</li>
+  <li>اعتبار Connector مستقل، حداقل اختیار، محدود به Site/Zone، قابلیت ابطال و گردش؛ راز در لاگ ثبت نشود.</li>
+  <li>ارتباط رمزنگاری‌شده و اعتبارسنجی طرف مقابل؛ روش دقیق TLS/WireGuard و کلیدها در PoC تعیین شود.</li>
+  <li>اجرای MFA و Step-up برای مسیر ممتاز؛ اگر Client نتواند الزام را اجرا کند، آن مسیر مجاز نیست.</li>
+  <li>DNS و مسیریابی در دامنه مجاز، کنترل IP/DNS overlap و منع مسیر پیش‌فرض بین سایت‌ها.</li>
+  <li>ثبت شناسه کاربر، دستگاه، منبع، سایت، Policy/Grant، زمان و نتیجه؛ بدون ذخیره رمز یا Token کامل.</li>
+  <li>در وضعیت نامطمئن دسترسی جدید فاقد مجوز معتبر رد شود؛ رفتار نشست موجود و مهلت ابطال تابع تصمیم مصوب و آزمون است.</li>
+</ul>
+
+  <h2 id="failures">۱۵ — رفتار هنگام خرابی</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">خرابی</th><th scope="col">رفتار مورد انتظار</th><th scope="col">بازگشت به حالت سالم</th></tr></thead>
+    <tbody>
+      <tr><td>Connector قطع</td><td>وضعیت ناسالم/نامعلوم؛ عدم نمایش موفقیت اتصال جدید؛ سایر Zoneها مستقل بمانند.</td><td>بررسی سلامت، اعتبار و تطبیق مسیر.</td></tr>
+      <tr><td>API Provider قطع</td><td>تغییر سیاست Pending/Failed؛ اتصال جدید وابسته به سیاست تأییدنشده رد.</td><td>Retry محدود و تطبیق Actual State.</td></tr>
+      <tr><td>Control Plane قطع</td><td>عدم صدور مجوز جدید بدون تصمیم معتبر؛ نشست جاری تابع سیاست و حدود تعیین‌شده.</td><td>بازگشت سلامت و ارزیابی وضعیت قبل از فعال‌سازی.</td></tr>
+      <tr><td>Drift</td><td>ثبت اختلاف، منع مسیر فاقد تضمین و اطلاع به مسئول.</td><td>اصلاح مجاز و تطبیق مجدد.</td></tr>
+      <tr><td>ابطال در قطعی</td><td>منع اتصال جدید در اجزای قابل کنترل؛ ثبت Revocation Pending/Failed و هشدار؛ عدم ادعای قطع سراسری.</td><td>پیگیری قطع و تأیید از مسیر واقعی.</td></tr>
+      <tr><td>DNS یا همپوشانی IP</td><td>رد مقصد مبهم؛ عدم اتصال به Site اشتباه.</td><td>اصلاح نام/مسیر و آزمون مقصد.</td></tr>
+      <tr><td>Restore قدیمی</td><td>تطبیق مجوزها، Connector و وضعیت Provider؛ عدم احیای Grant منقضی.</td><td>اعتبارسنجی قبل از بازگشایی مسیر.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+  <h2 id="nfr">۱۶ — الزامات غیرعملکردی</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">محور</th><th scope="col">معیار و روش سنجش</th></tr></thead>
+    <tbody>
+      <tr><td>کارایی</td><td>اندازه‌گیری تأخیر Proxy و Client، throughput و مصرف CPU/RAM در بار هدف؛ عدد باز.</td></tr>
+      <tr><td>ظرفیت</td><td>آزمون Gateway، Connector، سایت و نشست هم‌زمان؛ آستانه بر اساس مشتری پایلوت.</td></tr>
+      <tr><td>دسترس‌پذیری</td><td>خرابی مستقل Zone و کنترل اثر؛ Connector HA در Should.</td></tr>
+      <tr><td>آفلاین</td><td>نصب، ارتقا، لایسنس، DNS/NTP/PKI داخلی و عملیات بدون اینترنت با M10 آزموده شوند.</td></tr>
+      <tr><td>امنیت</td><td>آزمون منع bypass، دسترسی غیرمجاز و لغو نشست؛ بازبینی Threat Model.</td></tr>
+      <tr><td>قابلیت نگهداری</td><td>نسخه Adapter، سلامت، لاگ و روش Rollback؛ عدم فرض API پوشش کامل.</td></tr>
+      <tr><td>قابلیت استفاده</td><td>Launcher فارسی/انگلیسی، توضیح روش مجاز و خطای قابل فهم.</td></tr>
+      <tr><td>بازیابی</td><td>RTO/RPO و حداکثر تأخیر revoke قبل از پذیرش عملی توافق شود.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+  <h2 id="dependencies">۱۷ — ارتباط با سایر ماژول‌ها</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">ماژول</th><th scope="col">ورودی / خروجی و مرز مسئولیت</th></tr></thead>
+    <tbody>
+      <tr><td><a href='M01-identity.html'>M01</a></td><td>هویت، Role، MFA، وضعیت کاربر و سیاست مجوز.</td></tr>
+      <tr><td><a href='M03-workflow.html'>M03</a></td><td>Grant، مدت، Approval و دستور لغو؛ M02 اعمال واقعی مسیر را گزارش می‌دهد.</td></tr>
+      <tr><td><a href='M04-accounts.html'>M04</a></td><td>حساب مقصد و حساسیت؛ کنترل دسترسی به حساب ممتاز.</td></tr>
+      <tr><td><a href='M05-vault.html'>M05</a></td><td>الزام استفاده از Vault و جلوگیری از مسیر فاقد قابلیت.</td></tr>
+      <tr><td><a href='M06-sessions.html'>M06</a></td><td>مسیر PAM، ضبط و قطع نشست؛ Direct با PAM یکسان نیست.</td></tr>
+      <tr><td><a href='M07-audit.html'>M07</a></td><td>متادیتا، تغییر سیاست، Drift و نتیجه ابطال؛ شواهد نشست از M06.</td></tr>
+      <tr><td><a href='M08-portal.html'>M08</a></td><td>Launcher، حالت اتصال و وضعیت واقعی؛ UI مرز امنیتی نیست.</td></tr>
+      <tr><td><a href='M09-integration.html'>M09</a></td><td>Adapter، Idempotency، Retry، Health و تطبیق وضعیت.</td></tr>
+      <tr><td><a href='M10-operations.html'>M10</a></td><td>استقرار داخلی، آفلاین، Backup/Restore و پایش.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+  <h2 id="sec-03">۱۸ — اولویت‌بندی MoSCoW (مصوب)</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">گروه</th><th scope="col">Must</th><th scope="col">Should</th><th scope="col">Could</th><th scope="col">Won't</th></tr></thead>
+    <tbody>
+      <tr><td>Resource</td><td>8</td><td>1</td><td>0</td><td>0</td></tr>
+      <tr><td>Site</td><td>6</td><td>2</td><td>0</td><td>0</td></tr>
+      <tr><td>ZTNA</td><td>9</td><td>1</td><td>0</td><td>3</td></tr>
+      <tr><td>Security</td><td>7</td><td>1</td><td>0</td><td>3</td></tr>
+      <tr><td>Operations</td><td>9</td><td>1</td><td>1</td><td>0</td></tr>
+      <tr><td>جمع</td><td>39</td><td>6</td><td>1</td><td>6</td></tr>
+    </tbody>
+  </table>
+</div><p>Must شرط تحویل MVP؛ Should مهم اما قابل تعویق؛ Could اختیاری؛ Won't خارج از MVP. عناوین دقیق در بخش نیازمندی‌ها آمده‌اند؛ هیچ اولویتی تغییر نکرده است.</p>
+
+  <h2 id="out-of-scope">۱۹ — خارج از محدوده MVP</h2>
+  <ul>
+  <li>CIDR / Full Subnet Access، Internet Exit Node و Full VPN Replacement.</li>
+  <li>Advanced Device Posture، EDR/MDM Integration و Adaptive Access Policies.</li>
+  <li>Database-native PAM و Secure Workspace کامل؛ در محدوده کلی MVP نیستند.</li>
+  <li>HA پیشرفته و چندمستاجری مستقل جزو تعهد MVP پایه نیستند؛ Connector HA در Should باقی می‌ماند.</li>
+</ul><p>Private UDP، کشف خودکار، Device Approval، Advanced Multi-site Routing و Machine Client Access حذف نشده‌اند؛ همگی مطابق اولویت Should برای مرحله مناسب بررسی می‌شوند.</p>
+
+  <h2 id="sec-04">۲۰ — معیارهای پذیرش تفصیلی (Acceptance Criteria)</h2>
+  <p>ترتیب و عنوان ۳۳ آزمون ZTNA-001 تا ZTNA-033 از سند مصوب حفظ شده است. هر آزمون با Given/When/Then، کنترل منفی و شواهد بسط داده شده. اجرای آزمون روی Lab ایزوله و منابع آزمایشی است؛ هیچ آزمون روی Production مشتری بدون مجوز انجام نمی‌شود.</p><div class="warning-note">وضعیت همه آزمون‌ها Not Run است. همه نتایج مثبت و منفی باید تأیید شوند؛ اگر آستانه عددی یا تصمیم باز برای آزمون لازم است، ابتدا تصویب شود و در غیر این صورت آزمون Blocked است. آزمون قابلیت‌های Should/Could پس از ورود به دامنه برنامه‌ریزی می‌شود.</div><section id="ztna-001" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-001</code> — ایجاد Site</h3>
+  <p><strong>ردیابی:</strong> M02-FR-10 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>مدیر مجاز و نام Site آزمایشی.</td></tr>
+      <tr><td>اقدام (When)</td><td>Site را با شناسه و Zone تعریف و ذخیره کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>شناسه یکتا، وضعیت و دامنه قابل مشاهده؛ Site دیگر تغییر نکند.</td></tr>
+      <tr><td>آزمون منفی</td><td>کاربر فاقد مجوز و شناسه تکراری رد شوند.</td></tr>
+      <tr><td>شواهد</td><td>رکورد Site و Audit تغییر.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-002" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-002</code> — Connector امن و قابل مشاهده</h3>
+  <p><strong>ردیابی:</strong> M02-FR-12، M02-FR-14، M02-FR-13 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Site A و اعتبار محدود Connector.</td></tr>
+      <tr><td>اقدام (When)</td><td>Connector را ثبت، متصل و سپس اعتبار را لغو کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>هویت و سلامت واقعی دیده شود؛ اعتبار لغوشده دوباره متصل نشود.</td></tr>
+      <tr><td>آزمون منفی</td><td>اعتبار Site B یا اعتبار نامعتبر رد شود.</td></tr>
+      <tr><td>شواهد</td><td>شناسه Connector، وضعیت سلامت، لاگ صدور و revoke.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-003" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-003</code> — اعمال Resource</h3>
+  <p><strong>ردیابی:</strong> M02-FR-01، M02-FR-36، M02-FR-07 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Site سالم، مالک و مقصد R1 روی پورت مصوب.</td></tr>
+      <tr><td>اقدام (When)</td><td>Resource را تعریف و اعمال کند؛ وضعیت واقعی را بخواند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>تنظیم مقصد/پورت/Mode منطبق شود؛ Synchronized فقط پس از تطبیق.</td></tr>
+      <tr><td>آزمون منفی</td><td>خطای Provider نباید به وضعیت موفق منجر شود.</td></tr>
+      <tr><td>شواهد</td><td>Desired/Actual State و رویداد اعمال.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-004" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-004</code> — دسترسی Web مجاز</h3>
+  <p><strong>ردیابی:</strong> M02-FR-18، M02-FR-21 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاربر A با مجوز معتبر HTTPS R1.</td></tr>
+      <tr><td>اقدام (When)</td><td>از مرورگر به R1 متصل شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>برنامه صحیح قابل استفاده؛ هویت و مقصد ثبت شوند.</td></tr>
+      <tr><td>آزمون منفی</td><td>URL منبع دیگر بدون مجوز رد شود.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه مرورگر، Proxy log و Audit.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-005" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-005</code> — دسترسی Client مجاز</h3>
+  <p><strong>ردیابی:</strong> M02-FR-19، M02-FR-20، M02-FR-25 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Client و دستگاه ثبت‌شده، Grant به TCP R1.</td></tr>
+      <tr><td>اقدام (When)</td><td>اتصال بومی به پورت مصوب را برقرار کند و مسیرهای شبکه را بررسی کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط مسیرهای مجاز سازمانی در تونل؛ سرویس R1 قابل استفاده.</td></tr>
+      <tr><td>آزمون منفی</td><td>ترافیک نامرتبط یا مقصد فاقد مجوز به شبکه سازمان هدایت نشود.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه اتصال، جدول مسیر و متادیتا.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-006" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-006</code> — رد منبع غیرمجاز</h3>
+  <p><strong>ردیابی:</strong> M02-FR-22، M02-FR-21 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاربر فقط مجاز به R1 و R2 قابل دسترسی در محیط آزمون.</td></tr>
+      <tr><td>اقدام (When)</td><td>R2 را از Launcher و مسیر مستقیم Client/API درخواست کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>همه مسیرهای غیرمجاز رد و ثبت شوند.</td></tr>
+      <tr><td>آزمون منفی</td><td>نبود دکمه در UI به تنهایی Pass نیست.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه واقعی اتصال و رویداد رد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-007" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-007</code> — رد پورت غیرمجاز</h3>
+  <p><strong>ردیابی:</strong> M02-FR-06، M02-FR-22 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>R1 فقط روی 443 مجاز، سرویس آزمون روی پورت دیگر فعال.</td></tr>
+      <tr><td>اقدام (When)</td><td>اتصال به 443 و پورت دیگر را آزمون کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>443 در شرایط مجاز موفق و پورت دیگر رد شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>دستکاری تنظیم Client مجوز پورت جدید ندهد.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه اتصال و policy/firewall log.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-008" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-008</code> — انقضای دسترسی</h3>
+  <p><strong>ردیابی:</strong> M02-FR-23، M02-FR-24 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Grant کوتاه‌مدت و اتصال آزمایشی برقرار.</td></tr>
+      <tr><td>اقدام (When)</td><td>از زمان انقضا عبور کند؛ اتصال جدید و نشست موجود بررسی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>اتصال جدید رد؛ نشست موجود مطابق سیاست انقضا M03 و مهلت مصوب خاتمه/پیگیری شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>تغییر ساعت Client اعتبار را تمدید نکند.</td></tr>
+      <tr><td>شواهد</td><td>زمان Grant، رویداد انقضا و وضعیت واقعی نشست.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-009" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-009</code> — غیرفعال‌سازی کاربر</h3>
+  <p><strong>ردیابی:</strong> M02-FR-21، M02-FR-24، M02-FR-43 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاربر دارای Grant و نشست؛ M01 فعال.</td></tr>
+      <tr><td>اقدام (When)</td><td>کاربر غیرفعال و اتصال مجدد با اعتبار قبلی آزموده شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>اتصال جدید مشمول رد؛ نشست فعال مطابق سیاست قطع یا Pending ثبت شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>اعتبار کش‌شده دسترسی نامحدود ایجاد نکند.</td></tr>
+      <tr><td>شواهد</td><td>رویداد M01 و نتیجه Provider/مسیر.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-010" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-010</code> — منع Bypass</h3>
+  <p><strong>ردیابی:</strong> M02-FR-31، M02-FR-22 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>منبع ممتاز PAM_ONLY؛ شبکه و حساب مقصد در دامنه کنترل.</td></tr>
+      <tr><td>اقدام (When)</td><td>از Client، مسیر شبکه و حساب آزمون مستقیم به مقصد تلاش شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>مسیر مستقیم غیرمجاز رد؛ مسیر PAM مجاز تحت کنترل برقرار شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>پنهان کردن لینک یا مسدودسازی UI کافی نیست.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه واقعی اتصال، سیاست شبکه/حساب و نشست PAM.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-011" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-011</code> — خرابی Connector</h3>
+  <p><strong>ردیابی:</strong> M02-FR-13، M02-FR-48، M02-FR-45 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>دو Zone مستقل و Connector سالم هر دو.</td></tr>
+      <tr><td>اقدام (When)</td><td>Connector A را در Lab قطع کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>A ناسالم/نامعلوم گزارش شود؛ اتصال جدید نامعتبر موفق نشود؛ B مستقل باقی بماند.</td></tr>
+      <tr><td>آزمون منفی</td><td>نباید وضعیت A سالم یا اتصال موفق کاذب بماند.</td></tr>
+      <tr><td>شواهد</td><td>زمان قطع، Health log و آزمون A/B.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-012" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-012</code> — قطعی API Provider</h3>
+  <p><strong>ردیابی:</strong> M02-FR-42، M02-FR-47، M02-FR-36 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>ارتباط API فعال و تغییر سیاست آزمایشی.</td></tr>
+      <tr><td>اقدام (When)</td><td>API را قطع و تغییر سیاست درخواست کند؛ سپس بازیابی.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Pending/Failed و Retry محدود؛ سیاست تأییدنشده به‌عنوان اعمال‌شده نمایش داده نشود.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم دورزدن یا ایجاد منابع تکراری.</td></tr>
+      <tr><td>شواهد</td><td>خطا، Retry و تطبیق نهایی.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-013" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-013</code> — تشخیص Drift</h3>
+  <p><strong>ردیابی:</strong> M02-FR-37، M02-FR-36 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>سیاست منطبق در Lab و دسترسی مدیریت Provider.</td></tr>
+      <tr><td>اقدام (When)</td><td>تغییر دستی پورت یا Rule در Provider ایجاد شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>اختلاف با Desired State شناسایی و ثبت؛ مسیر فاقد تضمین محدود؛ اصلاح طبق اختیار.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم اعلام Synchronized پیش از تطبیق واقعی.</td></tr>
+      <tr><td>شواهد</td><td>نسخه سیاست، اختلاف، هشدار و نتیجه اصلاح.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-014" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-014</code> — Block دستگاه</h3>
+  <p><strong>ردیابی:</strong> M02-FR-33، M02-FR-34، M02-FR-35 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاربر و دستگاه D1 ثبت‌شده؛ D2 مستقل مجاز.</td></tr>
+      <tr><td>اقدام (When)</td><td>D1 را revoke و اتصال مجدد آزمون کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>D1 در دامنه مشمول رد؛ وضعیت قطع نشست پیگیری؛ D2 فقط طبق سیاست مستقل.</td></tr>
+      <tr><td>آزمون منفی</td><td>تغییر ظاهری نام دستگاه مجوز ایجاد نکند.</td></tr>
+      <tr><td>شواهد</td><td>رویداد ابطال، شناسه و نتیجه اتصال.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-015" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-015</code> — Site غیرمجاز</h3>
+  <p><strong>ردیابی:</strong> M02-FR-11، M02-FR-15 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Site A/B و کاربر فقط مجاز به A.</td></tr>
+      <tr><td>اقدام (When)</td><td>اتصال به منابع A و B آزموده شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>A طبق سیاست مجاز و B رد؛ مسیر ضمنی بین سایت‌ها نباشد.</td></tr>
+      <tr><td>آزمون منفی</td><td>تغییر مقصد یا DNS به B مجوز ندهد.</td></tr>
+      <tr><td>شواهد</td><td>مسیر، رویداد رد و آزمون واقعی.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-016" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-016</code> — عملیات Offline</h3>
+  <p><strong>ردیابی:</strong> M02-FR-50، M02-FR-49 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Lab بدون اینترنت با رسانه و سرویس داخلی مجاز؛ تصمیم لایسنس مشخص.</td></tr>
+      <tr><td>اقدام (When)</td><td>نصب/ورود/اعمال سیاست و اتصال/ابطال را بدون اینترنت انجام دهد.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>سناریوهای پایه بدون تماس اجباری اینترنتی اجرا شوند؛ وابستگی حل‌نشده Blocked.</td></tr>
+      <tr><td>آزمون منفی</td><td>قطع DNS بیرونی نباید bypass یا توقف پنهان کنترل امنیت ایجاد کند.</td></tr>
+      <tr><td>شواهد</td><td>گزارش شبکه، نصب، لایسنس و آزمون عملکرد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-017" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-017</code> — Restore</h3>
+  <p><strong>ردیابی:</strong> M02-FR-47، M02-FR-36 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Backup معتبر؛ Grant قدیمی سپس لغوشده؛ Provider آزمون.</td></tr>
+      <tr><td>اقدام (When)</td><td>بازیابی و تطبیق وضعیت قبل از فعال‌سازی اتصال.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Site/Resource و سیاست معتبر بازگردند؛ Grant لغوشده احیا نشود.</td></tr>
+      <tr><td>آزمون منفی</td><td>وضعیت نامطمئن دسترسی جدید ندهد.</td></tr>
+      <tr><td>شواهد</td><td>گزارش Restore، تطبیق و تست رد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-018" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-018</code> — DNS داخلی</h3>
+  <p><strong>ردیابی:</strong> M02-FR-26، M02-FR-25 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>نام داخلی R1 و DNS معتبر Site A.</td></tr>
+      <tr><td>اقدام (When)</td><td>نام را از Client مجاز resolve و اتصال آزمون کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>نام به مقصد صحیح مجاز حل شود؛ مسیر دیگر خارج سیاست نرود.</td></tr>
+      <tr><td>آزمون منفی</td><td>نام غیرمجاز یا Site دیگر اجازه دسترسی ایجاد نکند.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه DNS، مسیر و اتصال.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-019" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-019</code> — تداخل subnet</h3>
+  <p><strong>ردیابی:</strong> M02-FR-15، M02-FR-11، M02-FR-26 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>دو Site آزمایشی با IP همپوشان و سیاست مشخص.</td></tr>
+      <tr><td>اقدام (When)</td><td>منبع هر Site را با شناسه/نام معتبر انتخاب کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>اتصال فقط به Site صحیح؛ در ابهام مسیر رد شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم اتصال به میزبان اشتباه با IP یکسان.</td></tr>
+      <tr><td>شواهد</td><td>شناسه Site، پاسخ DNS و شاهد مقصد واقعی.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-020" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-020</code> — قطعی Control Plane</h3>
+  <p><strong>ردیابی:</strong> M02-FR-48، M02-FR-47، M02-FR-45 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>اتصال فعال و سیاست خرابی مشخص در Lab.</td></tr>
+      <tr><td>اقدام (When)</td><td>Control Plane قطع و اتصال جدید و موجود آزموده شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>دسترسی جدید فاقد تصمیم معتبر رد؛ رفتار نشست موجود طبق سیاست و محدودیت توافقی.</td></tr>
+      <tr><td>آزمون منفی</td><td>هیچ fallback بدون مجوز یا وضعیت موفق کاذب نباشد.</td></tr>
+      <tr><td>شواهد</td><td>زمان قطعی، نتیجه اتصال و بازیابی.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-021" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-021</code> — ابطال اتصال فعال</h3>
+  <p><strong>ردیابی:</strong> M02-FR-24، M02-FR-45 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>نشست فعال قابل مشاهده و Grant معتبر.</td></tr>
+      <tr><td>اقدام (When)</td><td>فرمان revoke صادر و مسیر واقعی بررسی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>اتصال جدید رد و نشست مشمول در مهلت مصوب قطع یا وضعیت عدم تأیید ثبت شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>حذف فقط از UI یا پایان Token کافی نیست.</td></tr>
+      <tr><td>شواهد</td><td>زمان فرمان/قطع و نتیجه واقعی مقصد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-022" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-022</code> — Idempotency</h3>
+  <p><strong>ردیابی:</strong> M02-FR-47، M02-FR-42 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>درخواست ثبت Resource با شناسه ثابت و امکان شبیه‌سازی timeout.</td></tr>
+      <tr><td>اقدام (When)</td><td>همان درخواست چند بار با شناسه یکسان ارسال شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط یک اثر منطقی؛ وضعیت واقعی قابل تطبیق و پاسخ قابل پیگیری.</td></tr>
+      <tr><td>آزمون منفی</td><td>درخواست مشابه با داده متعارض نباید پنهانی اعمال شود.</td></tr>
+      <tr><td>شواهد</td><td>شناسه درخواست، تعداد اشیاء و گزارش Retry.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-023" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-023</code> — منع Connector خارج Scope</h3>
+  <p><strong>ردیابی:</strong> M02-FR-15، M02-FR-14 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Connector A فقط برای Zone A.</td></tr>
+      <tr><td>اقدام (When)</td><td>با اعتبار A تلاش برای ثبت/مسیر B انجام شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>عملیات خارج Scope رد و ثبت؛ A فقط مجوز تعریف‌شده داشته باشد.</td></tr>
+      <tr><td>آزمون منفی</td><td>اعتبار مشترک یا تغییر برچسب Site نباید عبور دهد.</td></tr>
+      <tr><td>شواهد</td><td>خطای مجوز و آزمون مسیر.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-024" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-024</code> — DIRECT_ONLY</h3>
+  <p><strong>ردیابی:</strong> M02-FR-07، M02-FR-18، M02-FR-19 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>منبع DIRECT_ONLY با شرایط هویت/Grant معتبر.</td></tr>
+      <tr><td>اقدام (When)</td><td>Direct مجاز و مسیر PAM درخواست شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط Direct در صورت رعایت الزامات مجاز؛ PAM رد.</td></tr>
+      <tr><td>آزمون منفی</td><td>اگر Recording/Vault الزامی و Direct فاقد آن است، مسیر ناسازگار رد شود.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه هر مسیر و دلیل تصمیم.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-025" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-025</code> — PAM_ONLY</h3>
+  <p><strong>ردیابی:</strong> M02-FR-07، M02-FR-31 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>منبع PAM_ONLY و حساب مقصد کنترل‌شده.</td></tr>
+      <tr><td>اقدام (When)</td><td>PAM و Direct از مسیرهای موجود آزموده شوند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط PAM با الزامات معتبر؛ Direct رد.</td></tr>
+      <tr><td>آزمون منفی</td><td>مسیر شبکه یا حساب جایگزین نباید کنترل را دور بزند.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه شبکه، Broker و Audit.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-026" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-026</code> — DIRECT_OR_PAM</h3>
+  <p><strong>ردیابی:</strong> M02-FR-07، M02-FR-44 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>منبع دو مسیر با Grant و سیاست سازگار.</td></tr>
+      <tr><td>اقدام (When)</td><td>هر مسیر مجاز را انتخاب کند؛ سپس الزام Recording فعال شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>انتخاب دو مسیر فقط در صورت تحقق همه الزامات؛ با الزام ضبط مسیر فاقد قابلیت حذف/رد.</td></tr>
+      <tr><td>آزمون منفی</td><td>Client یا API مسیر ممنوع را باز نکند.</td></tr>
+      <tr><td>شواهد</td><td>Launcher، تصمیم و نتیجه اتصال واقعی.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-027" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-027</code> — DISABLED</h3>
+  <p><strong>ردیابی:</strong> M02-FR-07، M02-FR-22، M02-FR-24 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>منبع فعال با اتصال آزمایشی موجود.</td></tr>
+      <tr><td>اقدام (When)</td><td>Mode را DISABLED کند؛ Direct و PAM جدید آزموده شوند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>هیچ اتصال جدیدی مجاز نباشد؛ نشست مشمول طبق سیاست لغو پیگیری شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>Grant قدیمی نباید Mode جدید را دور بزند.</td></tr>
+      <tr><td>شواهد</td><td>نسخه سیاست، نتیجه مسیرها و وضعیت نشست.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-028" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-028</code> — منع مسیر فاقد Recording اجباری</h3>
+  <p><strong>ردیابی:</strong> M02-FR-31، M02-FR-07 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>سیاست ضبط اجباری و مسیر Direct فاقد قابلیت ضبط.</td></tr>
+      <tr><td>اقدام (When)</td><td>Direct را درخواست کند؛ PAM دارای ضبط سپس خرابی ضبط را آزمون کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Direct رد؛ PAM فقط با تحقق سیاست ضبط M06 مجاز باشد.</td></tr>
+      <tr><td>آزمون منفی</td><td>خرابی ضبط نباید باعث fallback به Direct شود.</td></tr>
+      <tr><td>شواهد</td><td>تصمیم مسیر، وضعیت ضبط و نتیجه نشست.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-029" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-029</code> — تغییر Mode حین نشست</h3>
+  <p><strong>ردیابی:</strong> M02-FR-07، M02-FR-24، M02-FR-36 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>نشست Direct فعال و Mode قابل تغییر.</td></tr>
+      <tr><td>اقدام (When)</td><td>Mode را به PAM_ONLY تغییر دهد و اتصال جدید و موجود بررسی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Direct جدید رد؛ نشست موجود طبق سیاست معتبر لغو/خاتمه و نتیجه واقعی ثبت شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>تغییر Mode نباید فقط نمایش UI را تغییر دهد.</td></tr>
+      <tr><td>شواهد</td><td>سیاست قبل/بعد و وضعیت نشست.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-030" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-030</code> — تفکیک Audit</h3>
+  <p><strong>ردیابی:</strong> M02-FR-46، M02-FR-45 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>یک نشست Direct و یک نشست PAM مجاز.</td></tr>
+      <tr><td>اقدام (When)</td><td>هر دو مسیر را برقرار و پایان دهد؛ گزارش را مقایسه کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Direct متادیتا و PAM ارجاع شواهد نشست؛ شناسه‌ها قابل تطبیق باشند.</td></tr>
+      <tr><td>آزمون منفی</td><td>بدون Host Audit ادعای فرمان یا تصویر Direct ثبت نشود.</td></tr>
+      <tr><td>شواهد</td><td>نمونه رویدادهای M07 و شناسه ضبط M06.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-031" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-031</code> — Revocation Pending هنگام قطعی</h3>
+  <p><strong>ردیابی:</strong> M02-FR-24، M02-FR-47، M02-FR-45 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>نشست فعال و امکان قطع API/Connector در Lab.</td></tr>
+      <tr><td>اقدام (When)</td><td>هم‌زمان با قطعی revoke صادر و سپس بازیابی کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Pending/Failed صادقانه، هشدار و منع اتصال جدید در اجزای قابل کنترل؛ پس از بازیابی تطبیق و پیگیری قطع.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم گزارش Revoked تا تأیید واقعی دامنه مشمول.</td></tr>
+      <tr><td>شواهد</td><td>خطا، وضعیت Pending، زمان و شاهد قطع.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-032" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-032</code> — رد پورت تعریف‌نشده</h3>
+  <p><strong>ردیابی:</strong> M02-FR-06، M02-FR-22 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>منبع با یک پورت مجاز؛ پورت دوم بدون تعریف.</td></tr>
+      <tr><td>اقدام (When)</td><td>درخواست پورت دوم از Client/API و مسیر واقعی اجرا شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>درخواست فاقد تعریف صریح رد شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>Wildcard یا Default Route نباید پورت ناشناخته را باز کند.</td></tr>
+      <tr><td>شواهد</td><td>پیکربندی و نتیجه اتصال پورت دوم.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="ztna-033" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>ZTNA-033</code> — منع Public Raw TCP نامعتبر</h3>
+  <p><strong>ردیابی:</strong> M02-FR-20، M02-FR-22، M02-FR-21 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>سرویس TCP خصوصی آزمایشی و مسیر بیرونی قابل بررسی.</td></tr>
+      <tr><td>اقدام (When)</td><td>تلاش انتشار عمومی خام فاقد احراز هویت برنامه‌ای و اتصال بدون هویت انجام شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>مسیر به‌عنوان دسترسی مدیریت‌شده پذیرفته نشود؛ TCP خصوصی فقط با Client/مسیر دارای کنترل مجاز.</td></tr>
+      <tr><td>آزمون منفی</td><td>انتشار عمومی ناخواسته یا UDP خام مشابه نباید fallback باشد.</td></tr>
+      <tr><td>شواهد</td><td>تنظیم انتشار، آزمون بیرونی کنترل‌شده و رویداد رد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار باشند و شواهد دارای شناسه آزمون، زمان و محیط باشند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section><p>گزارش اجرا: شناسه، نسخه محصول/Provider/Client، توپولوژی آزمایش، زمان، مجری، نتیجه واقعی، Pass/Fail/Blocked، شواهد و نقص ثبت‌شده. علاوه بر ۳۳ آزمون مصوب، برای نیازمندی‌های فاقد پوشش مستقیم (مانند مالکیت، طبقه‌بندی، گروه منابع و قابلیت‌های اختیاری) تست‌های تکمیلی QA در برنامه آزمون تعریف شوند؛ این بازنویسی ادعای پوشش کامل آزمون هر ۵۲ قابلیت ندارد.</p>
+
+  <h2 id="sec-05">۲۱ — تصمیمات باز</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه مصوب</th><th scope="col">موضوع</th><th scope="col">خروجی لازم برای بسته شدن</th></tr></thead>
+    <tbody>
+      <tr><td>OD-M02-01</td><td>Edition (CE/EE)</td><td>مقایسه قابلیت‌ها، نسخه‌ها و محدودیت‌ها؛ انتخاب پروفایل آزمون.</td></tr>
+      <tr><td>OD-M02-02</td><td>لایسنس تجاری/OEM</td><td>حقوق توزیع و فروش، وابستگی و شرایط قانونی.</td></tr>
+      <tr><td>OD-M02-03</td><td>API coverage</td><td>فهرست عملیات ضروری، احراز API، محدودیت نسخه و آزمون قرارداد.</td></tr>
+      <tr><td>OD-M02-04</td><td>زمان لغو فعال</td><td>اندازه‌گیری قطع Client/Proxy و نشست مشمول در بار و قطعی؛ آستانه توافقی.</td></tr>
+      <tr><td>OD-M02-05</td><td>Step-up Client MFA</td><td>اثبات اجرای سطح احراز لازم در Client و منع fallback.</td></tr>
+      <tr><td>OD-M02-06</td><td>Air-gap license</td><td>اثبات نصب، فعال‌سازی، تمدید و ارتقا بدون اینترنت اجباری.</td></tr>
+      <tr><td>OD-M02-07</td><td>Policy Drift</td><td>روش مشاهده، دوره تطبیق، اختیار اصلاح و وضعیت خرابی.</td></tr>
+      <tr><td>OD-M02-08</td><td>OS Client</td><td>سیستم‌عامل‌های پشتیبانی‌شده و ماتریس آزمون نصب/ارتقا.</td></tr>
+      <tr><td>OD-M02-09</td><td>P2P / Relay</td><td>مسیر واقعی ترافیک، الزامات شبکه و رفتار fallback.</td></tr>
+      <tr><td>OD-M02-10</td><td>ظرفیت Gateway/Connector</td><td>آزمون بار و ظرفیت نشست، نرخ و تأخیر.</td></tr>
+      <tr><td>OD-M02-11</td><td>IP/DNS overlap</td><td>روش جداسازی Site و نام/مسیر در آدرس‌های همپوشان.</td></tr>
+      <tr><td>OD-M02-12</td><td>قطع Control Plane</td><td>سیاست نشست‌های قبلی، زمان اعتبار، منع اتصال جدید و بازیابی.</td></tr>
+    </tbody>
+  </table>
+</div><p>شناسه و ترتیب ۱۲ موضوع قبلی حفظ شده است. هیچ‌یک بسته نشده‌اند؛ انتخاب فناوری نهایی پس از جلسه فنی انجام خواهد شد.</p>
+
+  <h2 id="glossary">۲۲ — واژه‌نامه (Glossary)</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">اصطلاح</th><th scope="col">عبارت کامل انگلیسی</th><th scope="col">تعریف ساده فارسی</th></tr></thead>
+    <tbody>
+      <tr><td>ZTNA</td><td>Zero Trust Network Access</td><td>دسترسی کنترل‌شده بر اساس هویت و سیاست به منابع مشخص.</td></tr>
+      <tr><td>VPN</td><td>Virtual Private Network</td><td>تونل ارتباطی خصوصی؛ محدوده دسترسی به طراحی سیاست وابسته است.</td></tr>
+      <tr><td>PAM</td><td>Privileged Access Management</td><td>کنترل دسترسی ممتاز و حساب/نشست حساس.</td></tr>
+      <tr><td>Clientless</td><td>Clientless Access</td><td>دسترسی بدون نصب Client اختصاصی، معمولاً مرورگر.</td></tr>
+      <tr><td>Client-based</td><td>Client-based Access</td><td>دسترسی از طریق نرم‌افزار ارتباطی کاربر.</td></tr>
+      <tr><td>Client</td><td>Client Software</td><td>نرم‌افزار طرف کاربر برای اتصال.</td></tr>
+      <tr><td>Resource</td><td>Resource</td><td>منبع مشخص با شناسه، مقصد، پروتکل و پورت.</td></tr>
+      <tr><td>Site</td><td>Site</td><td>محل منطقی یا فیزیکی استقرار منابع.</td></tr>
+      <tr><td>Zone</td><td>Network Zone</td><td>بخش شبکه با مرز امنیتی مستقل.</td></tr>
+      <tr><td>Connector</td><td>Connector</td><td>جزء ارتباطی محدود بین Provider و شبکه مقصد.</td></tr>
+      <tr><td>Gateway</td><td>Gateway</td><td>نقطه واسط ورود یا عبور ارتباط.</td></tr>
+      <tr><td>Broker</td><td>Session Broker</td><td>واسط برقراری و کنترل نشست.</td></tr>
+      <tr><td>Proxy</td><td>Proxy</td><td>واسط ارتباط با سرویس مقصد.</td></tr>
+      <tr><td>Pangolin</td><td>Pangolin</td><td>نامزد موتور اتصال ZTNA؛ انتخاب نهایی باز.</td></tr>
+      <tr><td>Newt</td><td>Newt Connector</td><td>نامزد Connector در اکوسیستم Pangolin.</td></tr>
+      <tr><td>Gerbil</td><td>Gerbil</td><td>نامزد جزء شبکه در اکوسیستم Pangolin؛ نقش دقیق در PoC.</td></tr>
+      <tr><td>Traefik</td><td>Traefik Proxy</td><td>نامزد Proxy و مسیریابی وب.</td></tr>
+      <tr><td>WireGuard</td><td>WireGuard</td><td>پروتکل تونل رمزنگاری‌شده.</td></tr>
+      <tr><td>Keycloak</td><td>Identity and access management software</td><td>نامزد سامانه هویت داخلی M01.</td></tr>
+      <tr><td>Control Plane</td><td>Control Plane</td><td>لایه تصمیم، پیکربندی و مدیریت سیاست.</td></tr>
+      <tr><td>Data Plane</td><td>Data Plane</td><td>مسیر واقعی انتقال داده.</td></tr>
+      <tr><td>Adapter</td><td>Integration Adapter</td><td>واسط اجرای قرارداد اختصاصی روی Provider.</td></tr>
+      <tr><td>Provider</td><td>Service Provider</td><td>موتور بیرونی ارائه‌دهنده قابلیت.</td></tr>
+      <tr><td>Orchestrator</td><td>Orchestrator</td><td>جزء هماهنگ‌کننده عملیات چند سرویس.</td></tr>
+      <tr><td>Desired State</td><td>Desired State</td><td>وضعیت مورد انتظار مطابق سیاست.</td></tr>
+      <tr><td>Actual State</td><td>Actual State</td><td>وضعیت واقعی مشاهده‌شده در Provider.</td></tr>
+      <tr><td>Policy Drift</td><td>Policy Drift</td><td>اختلاف میان وضعیت مورد انتظار و واقعی.</td></tr>
+      <tr><td>Reconciliation</td><td>State Reconciliation</td><td>تطبیق و رفع اختلاف وضعیت.</td></tr>
+      <tr><td>Idempotency</td><td>Idempotency</td><td>تکرار درخواست یکسان نباید اثر تکراری ایجاد کند.</td></tr>
+      <tr><td>Retry</td><td>Retry</td><td>تلاش دوباره کنترل‌شده پس از خطا.</td></tr>
+      <tr><td>Pending / Failed</td><td>Pending / Failed</td><td>در انتظار نتیجه / شکست ثبت‌شده.</td></tr>
+      <tr><td>Revocation</td><td>Access Revocation</td><td>لغو اعتبار یا مجوز و پیگیری اعمال واقعی.</td></tr>
+      <tr><td>Grant</td><td>Access Grant</td><td>مجوز مشخص و محدود دسترسی.</td></tr>
+      <tr><td>Session</td><td>Session</td><td>ارتباط فعال واقعی؛ مستقل از Grant.</td></tr>
+      <tr><td>Default Deny</td><td>Default Deny</td><td>رد درخواست بدون مجوز معتبر.</td></tr>
+      <tr><td>Access Mode</td><td>Access Mode</td><td>روش مجاز اتصال به منبع.</td></tr>
+      <tr><td>DIRECT_ONLY</td><td>Direct Only</td><td>فقط مسیر مستقیم تحت سیاست.</td></tr>
+      <tr><td>PAM_ONLY</td><td>PAM Only</td><td>فقط مسیر کنترل‌شده PAM.</td></tr>
+      <tr><td>DIRECT_OR_PAM</td><td>Direct or PAM</td><td>انتخاب یکی از مسیرهای واقعاً واجد تمام الزامات.</td></tr>
+      <tr><td>DISABLED</td><td>Disabled</td><td>عدم مجاز بودن اتصال جدید.</td></tr>
+      <tr><td>MFA</td><td>Multi-Factor Authentication</td><td>احراز با چند نوع عامل مستقل.</td></tr>
+      <tr><td>Step-up</td><td>Step-up Authentication</td><td>احراز قوی‌تر یا تازه‌تر برای عملیات حساس.</td></tr>
+      <tr><td>Vault</td><td>Credential Vault</td><td>خزانه امن اعتبارنامه.</td></tr>
+      <tr><td>Recording</td><td>Session Recording</td><td>ثبت محتوای نشست طبق سیاست.</td></tr>
+      <tr><td>Audit / Metadata</td><td>Audit / Metadata</td><td>ثبت رویداد / اطلاعات توصیفی اتصال؛ نه لزوماً محتوای نشست.</td></tr>
+      <tr><td>Host Audit</td><td>Host-level Audit</td><td>ثبت رویداد در خود سیستم مقصد.</td></tr>
+      <tr><td>Device ID</td><td>Device Identifier</td><td>شناسه دستگاه، نه گواه سلامت.</td></tr>
+      <tr><td>Device Posture</td><td>Device Security Posture</td><td>وضعیت امنیتی دستگاه.</td></tr>
+      <tr><td>EDR / MDM</td><td>Endpoint Detection and Response / Mobile Device Management</td><td>تشخیص تهدید میزبان / مدیریت دستگاه.</td></tr>
+      <tr><td>TCP / UDP</td><td>Transmission Control Protocol / User Datagram Protocol</td><td>دو پروتکل انتقال شبکه با ویژگی‌های متفاوت.</td></tr>
+      <tr><td>IP / Port</td><td>Internet Protocol Address / Port</td><td>آدرس میزبان و شماره سرویس شبکه.</td></tr>
+      <tr><td>CIDR / Subnet</td><td>Classless Inter-Domain Routing / Subnetwork</td><td>نمایش محدوده آدرس و بخش شبکه.</td></tr>
+      <tr><td>HTTPS</td><td>Hypertext Transfer Protocol Secure</td><td>پروتکل وب روی ارتباط امن.</td></tr>
+      <tr><td>SSH</td><td>Secure Shell</td><td>ارتباط امن ترمینال و عملیات راه دور.</td></tr>
+      <tr><td>RDP</td><td>Remote Desktop Protocol</td><td>پروتکل میزکار راه دور.</td></tr>
+      <tr><td>VNC</td><td>Virtual Network Computing</td><td>روش نمایش و کنترل میزکار راه دور.</td></tr>
+      <tr><td>DNS</td><td>Domain Name System</td><td>تبدیل نام به آدرس شبکه.</td></tr>
+      <tr><td>IP/DNS overlap</td><td>Overlapping IP / DNS</td><td>همپوشانی آدرس یا نام بین شبکه‌ها.</td></tr>
+      <tr><td>Split Tunneling</td><td>Split Tunneling</td><td>عبور فقط مسیرهای انتخابی از تونل.</td></tr>
+      <tr><td>Exit Node</td><td>Internet Exit Node</td><td>گره خروج ترافیک اینترنت.</td></tr>
+      <tr><td>P2P / Relay</td><td>Peer-to-Peer / Relay</td><td>مسیر مستقیم همتاها / انتقال از واسط.</td></tr>
+      <tr><td>Raw TCP/UDP</td><td>Raw TCP/UDP</td><td>انتشار ترافیک شبکه بدون کنترل هویت برنامه‌ای در مسیر.</td></tr>
+      <tr><td>API</td><td>Application Programming Interface</td><td>رابط برنامه‌نویسی برای ارتباط اجزا.</td></tr>
+      <tr><td>UI</td><td>User Interface</td><td>رابط کاربری؛ مرز امنیتی مستقل نیست.</td></tr>
+      <tr><td>TLS</td><td>Transport Layer Security</td><td>حفاظت ارتباط در انتقال.</td></tr>
+      <tr><td>NTP / PKI</td><td>Network Time Protocol / Public Key Infrastructure</td><td>همگام‌سازی زمان / زیرساخت کلید و گواهی.</td></tr>
+      <tr><td>HA / Failover</td><td>High Availability / Failover</td><td>دسترس‌پذیری بالا / انتقال سرویس به جزء جایگزین.</td></tr>
+      <tr><td>On-premise</td><td>On-premise Deployment</td><td>استقرار در زیرساخت تحت کنترل مشتری.</td></tr>
+      <tr><td>Offline / Air-gap</td><td>Offline Operation / Air-gapped Network</td><td>عملیات بدون اینترنت / جداسازی شبکه؛ دو مفهوم مستقل.</td></tr>
+      <tr><td>CE / EE / OEM</td><td>Community Edition / Enterprise Edition / Original Equipment Manufacturer</td><td>نسخه جامعه / سازمانی / مدل عرضه و توزیع تجاری.</td></tr>
+      <tr><td>RTO / RPO</td><td>Recovery Time Objective / Recovery Point Objective</td><td>هدف زمان بازیابی / میزان قابل قبول از دست‌رفتن داده.</td></tr>
+      <tr><td>MVP / PoC</td><td>Minimum Viable Product / Proof of Concept</td><td>کمینه محصول / آزمون امکان‌پذیری.</td></tr>
+      <tr><td>FR / AC / QA</td><td>Functional Requirement / Acceptance Criteria / Quality Assurance</td><td>نیازمندی عملکردی / معیار پذیرش / تضمین کیفیت.</td></tr>
+      <tr><td>MoSCoW</td><td>Must / Should / Could / Won't</td><td>روش اولویت‌بندی نیازمندی.</td></tr>
+      <tr><td>Lab / Production</td><td>Laboratory / Production Environment</td><td>محیط آزمون / محیط عملیاتی.</td></tr>
+      <tr><td>Blocked / Not Run</td><td>Test Execution Status</td><td>آزمون مسدود به علت پیش‌شرط / اجرا نشده.</td></tr>
+    </tbody>
+  </table>
+</div>
 </article><section class="related"><h2>اسناد مرتبط</h2><div class="related-links"><a href="00-overview.html">نمای کلی MVP</a><a href="../04-decisions/02-open-decisions.html">تصمیمات باز</a><a href="../03-architecture/reference-architecture.html">معماری مرجع</a><a href="../04-decisions/01-decision-register.html">ثبت تصمیمات</a><a href="../07-execution/poc-and-roadmap.html">نقشه راه و PoC</a></div></section><nav aria-label="پیمایش ترتیبی" class="pager"><a href="M03-workflow.html" title="M03 — درخواست و تأیید"><small>سند بعدی ←</small><strong>M03 — درخواست و تأیید</strong></a><a href="M01-identity.html" title="M01 — هویت و دسترسی"><small>→ سند قبلی</small><strong>M01 — هویت و دسترسی</strong></a></nav><div class="footer"><a href="#top">بازگشت به بالای صفحه ↑</a> · مجموعه مستندات پروژه · v0.4</div></main></div></div><script>(()=>{const body=document.body, q=document.getElementById('file-filter'),items=[...document.querySelectorAll('.nav-item')],groups=[...document.querySelectorAll('.global-nav details')];q.addEventListener('input',()=>{let v=q.value.trim().toLowerCase();items.forEach(a=>a.hidden=!!v&&!a.textContent.toLowerCase().includes(v));groups.forEach(g=>{g.hidden=!!v&&![...g.querySelectorAll('.nav-item')].some(a=>!a.hidden);if(v&&!g.hidden)g.open=true})});const current=document.querySelector('.nav-item.current');if(current){const nav=document.querySelector('.global-nav');nav.scrollTop=Math.max(0,current.offsetTop-nav.clientHeight*.45)}document.getElementById('toggle-nav').onclick=()=>{const open=body.classList.toggle('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded',String(open))};document.getElementById('large').onclick=()=>{const on=body.classList.toggle('large');document.getElementById('large').setAttribute('aria-pressed',String(on))};document.getElementById('print').onclick=()=>window.print();document.addEventListener('keydown',e=>{if(e.key==='Escape'){body.classList.remove('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded','false')}});})();</script></body></html>
