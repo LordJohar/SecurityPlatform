@@ -11,26 +11,714 @@
 html body,html body .site-shell,html body .work,html body .global-nav,html body .doc-content,html body .doc-content table,html body .local-toc,html body .toolbar,html body .page-head,html body .related,html body .pager,html body .footer,html body button,html body input,html body select,html body textarea {font-family:Vazir,Vazirmatn,"Portal Vazir",Tahoma,"Segoe UI",Arial,sans-serif !important;}
 /* Keep commands and identifiers legible and aligned. */
 html body .doc-content pre,html body .doc-content code,html body .doc-content kbd,html body .doc-content samp {font-family:Consolas,"Courier New",monospace !important;}
-</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a class="nav-item" href="../00-original/enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a aria-current="page" class="nav-item current" href="M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a class="nav-item" href="M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a class="nav-item" href="M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a class="nav-item" href="M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a class="nav-item" href="M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a class="nav-item" href="M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a class="nav-item" href="M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a class="nav-item" href="M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a class="nav-item" href="M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="M02-ztna.html" title="M02 — ZTNA و منابع">← بعدی</a><a class="tool" href="00-overview.html" title="نمای کلی MVP">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">مشخصات محصول و MVP · 6/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 6 / 56 · مشخصات محصول و MVP</div><h1>M01 — Identity &amp; Access Management</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۳</span><span>نسخه تجمیعی / خط مبنای طراحی</span><span>۸ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:10.71%"></span></div></header><details class="local-toc" id="contents" open=""><summary>فهرست مطالب همین سند</summary><ul class="toc-links"><li><a class="" href="#sec-01">تصمیمات</a></li><li><a class="" href="#sec-02">اولویت‌های طرح اولیه</a></li><li><a class="" href="#sec-03">معیارهای پذیرش</a></li><li><a class="" href="#sec-04">باز</a></li></ul></details><article class="doc-content" id="doc">
-<p>وضعیت: پنج تصمیم اصلی صریحاً تأییدشده. جزئیات تکمیلی از طرح قبلی و خلاصه قابل بازیابی ثبت شده‌اند.</p>
-<h2 id="sec-01">تصمیمات</h2>
-<ol>
-<li>Keycloak به‌عنوان IdP داخلی + اتصال IdP مشتری.</li>
-<li>Authorization در لایه اختصاصی، نه واگذاری کل سیاست به IdP.</li>
-<li>کاربران محلی/خارجی بدون الزام عضویت AD.</li>
-<li>Roleهای پیش‌فرض + Role اختصاصی.</li>
-<li>MFA اجباری دسترسی ممتاز و قابل تنظیم برای عادی.</li>
-</ol>
-<p>AuthN: Keycloak/customer IdP، AD/LDAP/local، SSO، MFA و Token. AuthZ: Role/Permission، Group Mapping، Policy Decision، Lifecycle و Audit در محصول. مسیر واقعی اتصال باید سیاست را اجرا کند؛ مخفی شدن UI کافی نیست. هویت شخص با حساب مقصد جداست. هویت داخلی، خارجی، ممتاز، Platform Admin و Service Identity. نقش‌های نمونه: Platform/Security/Access/Vault Admin، Resource Owner، Auditor، SOC Analyst، Operator، Employee، Contractor؛ نقش اختصاصی قابل ایجاد.</p>
-<h2 id="sec-02">اولویت‌های طرح اولیه</h2>
-<ul>
-<li>Must: Active Directory Integration؛ LDAP Integration؛ Local User Management؛ SSO؛ MFA/TOTP؛ OIDC؛ RBAC؛ Group Mapping؛ User Lifecycle؛ Session Revocation؛ Authentication Audit؛ Password Policy؛ Emergency Access.</li>
-<li>Should: SAML؛ Access Review؛ FIDO2/WebAuthn؛ Multiple Identity Providers.</li>
-<li>خارج MVP: Advanced ABAC؛ Adaptive Authentication؛ IGA؛ Advanced Device Posture.</li>
+</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a class="nav-item" href="../00-original/enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a aria-current="page" class="nav-item current" href="M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a class="nav-item" href="M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a class="nav-item" href="M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a class="nav-item" href="M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a class="nav-item" href="M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a class="nav-item" href="M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a class="nav-item" href="M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a class="nav-item" href="M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a class="nav-item" href="M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="M02-ztna.html" title="M02 — ZTNA و منابع">← بعدی</a><a class="tool" href="00-overview.html" title="نمای کلی MVP">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">مشخصات محصول و MVP · 6/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 6 / 56 · مشخصات محصول و MVP</div><h1>M01 — Identity &amp; Access Management</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۴</span><span>بازنویسی پیشنهادی M01 / بازبینی</span><span>۸ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:10.71%"></span></div></header><details class="local-toc" id="contents" open="">
+  <summary>فهرست مطالب همین سند</summary>
+  <ul class="toc-links">
+    <li><a href="#summary">۰۱ — خلاصه مدیریتی</a></li>
+    <li><a href="#intro">۰۲ — معرفی به زبان ساده</a></li>
+    <li><a href="#problem">۰۳ — مسئله و نیاز سازمان</a></li>
+    <li><a href="#objectives">۰۴ — اهداف و شاخص‌های موفقیت</a></li>
+    <li><a href="#scope">۰۵ — محدوده مسئولیت</a></li>
+    <li><a href="#actors">۰۶ — کاربران، نقش‌ها و مسئولیت‌ها</a></li>
+    <li><a href="#concepts">۰۷ — مفاهیم پایه</a></li>
+    <li><a href="#architecture">۰۸ — معماری مفهومی</a></li>
+    <li><a href="#sec-01">۰۹ — تصمیمات طراحی (تأییدشده)</a></li>
+    <li><a href="#requirements">۱۰ — نیازمندی‌های عملکردی</a></li>
+    <li><a href="#rules">۱۱ — قوانین کسب‌وکار</a></li>
+    <li><a href="#workflows">۱۲ — جریان‌های کاری</a></li>
+    <li><a href="#use-cases">۱۳ — سناریوهای واقعی استفاده</a></li>
+    <li><a href="#security">۱۴ — الزامات امنیتی</a></li>
+    <li><a href="#failures">۱۵ — رفتار هنگام خرابی</a></li>
+    <li><a href="#nfr">۱۶ — الزامات غیرعملکردی</a></li>
+    <li><a href="#dependencies">۱۷ — ارتباط با سایر ماژول‌ها</a></li>
+    <li><a href="#sec-02">۱۸ — اولویت‌بندی MoSCoW</a></li>
+    <li><a href="#out-of-scope">۱۹ — خارج از محدوده</a></li>
+    <li><a href="#sec-03">۲۰ — معیارهای پذیرش تفصیلی (Acceptance Criteria)</a></li>
+    <li><a href="#sec-04">۲۱ — تصمیمات باز</a></li>
+    <li><a href="#glossary">۲۲ — واژه‌نامه (Glossary)</a></li>
+  </ul>
+</details><article class="doc-content" id="doc">
+  <h2 id="summary">۰۱ — خلاصه مدیریتی</h2>
+  <p>ماژول M01 نقطه شروع اعتماد در پلتفرم است. قبل از اینکه یک کارمند به سامانه مالی، یک پیمانکار به سرور یا یک مدیر به پنل مدیریت متصل شود، محصول باید بداند چه کسی درخواست را مطرح کرده، هویت او چگونه تأیید شده و بر اساس چه مجوزی می‌تواند اقدام کند.</p><p>نتیجه مورد انتظار، استفاده از هویت‌های فعلی سازمان بدون ساخت حساب‌های غیرضروری، کاهش ریسک دسترسی غیرمجاز و ثبت تصمیمات قابل ممیزی است. M01 خود مسیر اتصال به سرور یا خزانه رمز عبور نیست؛ سایر ماژول‌ها از تصمیم و شناسه هویت آن استفاده می‌کنند.</p><div class="warning-note">وضعیت: مشخصات عملکردی پیشنهادی برای بازبینی. پنج تصمیم اصلی تأیید شده‌اند؛ جزئیات عملکرد و شماره‌بندی آزمون‌ها در این بازنویسی برای بررسی تیم ارائه می‌شوند. هنوز هیچ قابلیت پیاده‌سازی یا آزمایش نشده است.</div>
+
+  <h2 id="intro">۰۲ — معرفی به زبان ساده</h2>
+  <p>مدیریت هویت و دسترسی (Identity and Access Management — IAM) مانند نگهبانی سازمان است: ابتدا کارت شناسایی فرد را بررسی می‌کند (احراز هویت)، سپس تعیین می‌کند به کدام اتاق و در چه شرایطی اجازه ورود دارد (مجوزدهی). ورود موفق، به معنی اجازه ورود به تمام منابع نیست.</p><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">پرسش</th><th scope="col">مسئول پاسخ</th><th scope="col">مثال</th></tr></thead>
+    <tbody>
+      <tr><td>چه کسی هستی؟</td><td>احراز هویت (Authentication / AuthN)</td><td>کارمند با حساب سازمانی خود وارد می‌شود.</td></tr>
+      <tr><td>چه کاری مجاز است؟</td><td>مجوزدهی (Authorization / AuthZ)</td><td>کارمند تنها به سامانه گزارش‌گیری دسترسی دارد.</td></tr>
+      <tr><td>تا چه زمانی؟</td><td>سیاست و چرخه مجوز M03</td><td>پیمانکار فقط در بازه مصوب اجازه اتصال دارد.</td></tr>
+      <tr><td>چه اتفاقی افتاد؟</td><td>ممیزی و شواهد M07</td><td>ثبت هویت، تصمیم و دلیل مجاز یا غیرمجاز بودن.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+  <h2 id="problem">۰۳ — مسئله و نیاز سازمان</h2>
+  <p>در بسیاری از سازمان‌ها هویت کارمند در سامانه مرکزی وجود دارد، ولی مجوز دسترسی به سرورها، برنامه‌ها و ابزارهای مدیریتی در چند محل مختلف نگهداری می‌شود. پیمانکاران و حساب‌های مشترک نیز ردیابی را دشوار می‌کنند. تغییر شغل، پایان قرارداد یا خروج کارمند ممکن است در همه سامانه‌ها هم‌زمان اعمال نشود.</p><ul>
+  <li>تکثیر نام کاربری و رمز عبور و ایجاد حساب‌های بلااستفاده.</li>
+  <li>اشتباه گرفتن ورود موفق با مجوز استفاده از یک منبع.</li>
+  <li>دشواری پاسخ به پرسش «چه کسی، چرا و با چه سطحی از اختیار دسترسی داشت؟».</li>
+  <li>باقی ماندن دسترسی پس از غیرفعال‌سازی، به‌خصوص در نشست‌های از قبل برقرار.</li>
+</ul><p>M01 این مشکلات را با هویت پایدار، سیاست مشترک، تفکیک نقش و اعمال تغییرات چرخه حیات حل می‌کند. کنترل حساب مقصد و قطع واقعی مسیر اتصال به همکاری ماژول‌های دیگر نیاز دارد.</p>
+
+  <h2 id="objectives">۰۴ — اهداف و شاخص‌های موفقیت</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">هدف</th><th scope="col">روش سنجش پیشنهادی</th></tr></thead>
+    <tbody>
+      <tr><td>استفاده مجدد از هویت سازمانی</td><td>ورود موفق نمونه‌های AD و IdP مشتری بدون ایجاد رمز مستقل در پایگاه اختصاصی محصول.</td></tr>
+      <tr><td>حداقل دسترسی</td><td>عدم دسترسی به منبع، عملیات یا API غیرمجاز در مجموعه آزمون‌های منفی.</td></tr>
+      <tr><td>هویت قابل ردیابی</td><td>ارتباط یکتای کاربر، تصمیم سیاست و رویداد ممیزی.</td></tr>
+      <tr><td>لغو دسترسی قابل اتکا</td><td>اندازه‌گیری زمان تا منع اتصال جدید و قطع نشست‌های مشمول؛ آستانه در PoC تصویب می‌شود.</td></tr>
+      <tr><td>آمادگی بازیابی</td><td>بازیابی تنظیمات هویت و سیاست، بدون احیای مجوز منقضی یا لغوشده.</td></tr>
+    </tbody>
+  </table>
+</div><p>هیچ زمان پاسخ، ظرفیت یا SLA عددی بدون آزمون و توافق به‌عنوان تعهد محصول ثبت نشده است.</p>
+
+  <h2 id="scope">۰۵ — محدوده مسئولیت</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">در محدوده M01</th><th scope="col">در ماژول دیگر</th></tr></thead>
+    <tbody>
+      <tr><td>شناسه کاربر، اتصال به سامانه هویت، حساب محلی، ورود یکپارچه</td><td>M04: شناسایی و مالکیت حساب مقصد</td></tr>
+      <tr><td>نقش، Permission، نگاشت گروه و ارزیابی مجوز</td><td>M02: اعمال مجوز در مسیر دسترسی</td></tr>
+      <tr><td>وضعیت هویت، MFA، ابطال اعتبار و اعلام تغییرات</td><td>M03: درخواست، تأیید و Grant؛ M06: قطع نشست مقصد</td></tr>
+      <tr><td>رویدادهای ورود و تغییر سیاست</td><td>M07: ذخیره، نگهداری و بررسی شواهد</td></tr>
+      <tr><td>هویت سرویس و محدودیت اختیار آن</td><td>M09: اجرای Adapter؛ M10: استقرار و بازیابی</td></tr>
+    </tbody>
+  </table>
+</div><p>MVP برای یک سازمان با چند سایت طراحی می‌شود؛ چندسازمانی مستقل و SaaS چندمستاجری خارج از محدوده فعلی است.</p>
+
+  <h2 id="actors">۰۶ — کاربران، نقش‌ها و مسئولیت‌ها</h2>
+  <p>هویت شخص با حساب مقصد یکسان نیست. برای مثال، پیمانکار با هویت شخصی خود وارد می‌شود ولی در یک نشست کنترل‌شده ممکن است از حساب root سرور استفاده کند؛ مالکیت و رمز root در M04 و M05 مدیریت می‌شود.</p><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">نقش نمونه</th><th scope="col">مسئولیت و محدودیت</th></tr></thead>
+    <tbody>
+      <tr><td>Employee — کارمند</td><td>مشاهده و استفاده از منابع عادی مجاز؛ نه مدیریت سیاست.</td></tr>
+      <tr><td>Contractor — پیمانکار</td><td>دسترسی محدود به مدت، مالک و منابع تأییدشده.</td></tr>
+      <tr><td>Platform Admin — مدیر پلتفرم</td><td>مدیریت تنظیمات عملیاتی؛ اختیار امنیتی فقط با مجوز جداگانه.</td></tr>
+      <tr><td>Security Admin — مدیر امنیت</td><td>تعریف و بررسی سیاست‌ها؛ بدون امکان خودتأییدی یا اعطای اختیار نامجاز.</td></tr>
+      <tr><td>Access Admin / Resource Owner</td><td>مدیریت تخصیص دسترسی یا تأیید درخواست در دامنه مسئولیت.</td></tr>
+      <tr><td>Vault Admin</td><td>مدیریت سیاست خزانه؛ مشاهده رمز یا تغییر نقش نیازمند مجوز جدا.</td></tr>
+      <tr><td>Auditor / SOC Analyst</td><td>مشاهده شواهد مجاز و تحلیل رویداد؛ بدون تغییر غیرمجاز شواهد.</td></tr>
+      <tr><td>Operator</td><td>عملیات محدود طبق نقش؛ نه مالک تمام سامانه.</td></tr>
+      <tr><td>Service Identity</td><td>هویت نرم‌افزار برای عملیات مشخص؛ بدون ورود تعاملی پیش‌فرض.</td></tr>
+    </tbody>
+  </table>
+</div><p>این نقش‌ها نمونه خط مبنا هستند. جدول نهایی ریزمجوزها باید در طراحی تفصیلی تأیید شود.</p>
+
+  <h2 id="concepts">۰۷ — مفاهیم پایه</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">مفهوم</th><th scope="col">شرح کاربردی</th></tr></thead>
+    <tbody>
+      <tr><td>Identity Provider (IdP)</td><td>سامانه‌ای که هویت کاربر را تأیید می‌کند؛ Keycloak گزینه اولیه داخلی است.</td></tr>
+      <tr><td>Active Directory / LDAP</td><td>دایرکتوری سازمان و پروتکل ارتباط با آن؛ LDAP به‌خودی‌خود ورود یکپارچه نیست.</td></tr>
+      <tr><td>SSO / OIDC</td><td>ورود یکپارچه؛ OIDC استاندارد دریافت ادعای هویت از IdP است.</td></tr>
+      <tr><td>MFA / Step-up</td><td>بیش از یک نوع عامل مستقل؛ در عملیات حساس ممکن است تأیید قوی‌تر یا تازه‌تر لازم شود.</td></tr>
+      <tr><td>RBAC / Permission</td><td>دسترسی بر اساس نقش و مجوز دقیق؛ مثلاً دیدن منبع با تغییر آن فرق دارد.</td></tr>
+      <tr><td>Grant / Session</td><td>مجوز دسترسی صادرشده در M03 و اتصال واقعی در M06 یا M02؛ هریک چرخه مستقل دارند.</td></tr>
+      <tr><td>Token</td><td>داده امضاشده یا مرجع اعتبار صادرشده؛ داشتن Token قدیمی نباید مجوز لغوشده را معتبر کند.</td></tr>
+    </tbody>
+  </table>
+</div><p>واژه‌نامه کامل در انتهای سند قرار دارد.</p>
+
+  <h2 id="architecture">۰۸ — معماری مفهومی</h2>
+  <p>احراز هویت به سامانه هویت سپرده می‌شود، اما تصمیم درباره دسترسی به منابع و عملیات در لایه اختصاصی محصول باقی می‌ماند. شکل زیر مسئولیت منطقی را نشان می‌دهد، نه تعداد سرورها یا انتخاب قطعی فناوری.</p><svg viewBox="0 0 760 350" role="img" aria-labelledby="iam-diagram-title" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;max-width:760px;display:block;margin:auto">
+  <title id="iam-diagram-title">Identity provider, platform authorization and enforcement</title>
+  <defs><marker id="iam-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#14675f"/></marker></defs>
+  <g fill="#e6efed" stroke="#86a9a2"><rect x="235" y="12" width="290" height="48" rx="9"/><rect x="55" y="95" width="300" height="55" rx="9"/><rect x="405" y="95" width="300" height="55" rx="9"/><rect x="235" y="190" width="290" height="55" rx="9"/><rect x="30" y="285" width="210" height="48" rx="9"/><rect x="275" y="285" width="210" height="48" rx="9"/><rect x="520" y="285" width="210" height="48" rx="9"/></g>
+  <g font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172b36"><text x="380" y="42">Employee / Contractor / Admin</text><text x="205" y="117">Customer IdP / AD / LDAP</text><text x="205" y="137" font-size="12">Existing identity</text><text x="555" y="117">Internal IdP / Keycloak</text><text x="555" y="137" font-size="12">Local / external identities</text><text x="380" y="212">Platform Authorization</text><text x="380" y="231" font-size="12">Role / Permission / Policy / Status</text><text x="135" y="315">M02 / M06 Enforcement</text><text x="380" y="315">M03 Access Grant</text><text x="625" y="315">M07 Audit Evidence</text></g>
+  <g fill="none" stroke="#14675f" stroke-width="2" marker-end="url(#iam-arrow)"><path d="M380 60 V77 H205 V95"/><path d="M380 60 V77 H555 V95"/><path d="M205 150 V172 H380 V190"/><path d="M555 150 V172 H380 V190"/><path d="M380 245 V265 H135 V285"/><path d="M380 245 V285"/><path d="M380 245 V265 H625 V285"/></g>
+</svg><p>مرز اعتماد: اطلاعات هویت از صادرکننده معتبر پذیرفته می‌شود؛ وضعیت فعال بودن، نقش‌ها و مجوز محصول در سمت سرور کنترل می‌شود. رابط کاربری صرفاً نمایش‌دهنده تصمیم است. در صورت نبود اطلاعات کافی برای تصمیم امن، اتصال جدید رد می‌شود.</p>
+
+  <h2 id="sec-01">۰۹ — تصمیمات طراحی (تأییدشده)</h2>
+  <h3 id="m01-dec-01"><code>M01-DEC-01</code> — Keycloak به‌عنوان گزینه اولیه IdP داخلی و اتصال به IdP مشتری</h3><p><strong>شرح:</strong> کاربر سازمانی بتواند از حساب فعلی استفاده کند و هویت محلی نیز در سامانه هویت مدیریت شود.</p><p><strong>دلیل و اثر:</strong> کاهش تکثیر حساب و رمز، استفاده از زیرساخت فعلی و امکان ورود پیمانکار مستقل. انتخاب نسخه و فناوری نهایی پس از بررسی تیم.</p>
+<h3 id="m01-dec-02"><code>M01-DEC-02</code> — مجوزدهی در لایه اختصاصی محصول</h3><p><strong>شرح:</strong> IdP هویت را تأیید می‌کند؛ محصول مجوز منبع، عملیات و نقش را محاسبه می‌کند و مسیر اتصال باید آن را اعمال کند.</p><p><strong>دلیل و اثر:</strong> گروه عمومی سازمان لزوماً مجوز دسترسی ممتاز به منبع مشخص نیست.</p>
+<h3 id="m01-dec-03"><code>M01-DEC-03</code> — کاربران محلی و خارجی بدون الزام عضویت AD</h3><p><strong>شرح:</strong> امکان ایجاد هویت محلی و اتصال به هویت خارجی معتبر؛ پیمانکار دارای مالک سازمانی و انقضا باشد.</p><p><strong>دلیل و اثر:</strong> نیاز به ایجاد حساب دامینی برای هر پیمانکار حذف می‌شود؛ حساب محلی نیز تحت سیاست و ممیزی است.</p>
+<h3 id="m01-dec-04"><code>M01-DEC-04</code> — نقش پیش‌فرض و نقش اختصاصی</h3><p><strong>شرح:</strong> سازمان بتواند در محدوده اختیار مدیر مجاز، نقش با مجموعه Permission تعریف و تخصیص دهد.</p><p><strong>دلیل و اثر:</strong> انعطاف سازمانی بدون اعطای ضمنی اختیار مدیر کل؛ تفکیک وظایف لازم است.</p>
+<h3 id="m01-dec-05"><code>M01-DEC-05</code> — MFA اجباری برای ممتاز؛ قابل تنظیم برای عادی</h3><p><strong>شرح:</strong> قبل از ورود به مسیر ممتاز، سطح احراز لازم باید اثبات شود. اگر ورود عادی کافی نیست، Step-up اجرا شود.</p><p><strong>دلیل و اثر:</strong> کاهش ریسک سرقت رمز و استفاده مجدد از نشست عادی برای عملیات حساس.</p>
+
+  <h2 id="requirements">۱۰ — نیازمندی‌های عملکردی</h2>
+  <p>نیازمندی‌ها با شناسه پیشنهادی M01-FR ثبت می‌شوند. موارد مرتبط از خلاصه موجود بسط داده شده‌اند؛ شمارش ردیف‌ها جایگزین شمارش ویژگی‌های تاریخی نیست.</p><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه</th><th scope="col">نیازمندی</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M01-FR-01</code></td><td>AD و LDAP</td><td>اتصال امن به دایرکتوری سازمان، احراز حساب فعال و شناسایی گروه؛ خطای اتصال نباید ورود غیرمجاز ایجاد کند.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-02</code></td><td>هویت محلی</td><td>ایجاد و مدیریت هویت محلی بدون حساب AD؛ رمز در سامانه هویت مدیریت شود نه DB اختصاصی محصول.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-03</code></td><td>هویت خارجی و OIDC</td><td>پذیرش هویت از صادرکننده تأییدشده، اعتبارسنجی ادعا و شناسه پایدار، بدون اعتماد صرف به نام کاربری.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-04</code></td><td>SSO</td><td>ورود یکپارچه در اجزای پورتال؛ ورود یکپارچه مجوز جدید ایجاد نکند.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-05</code></td><td>MFA و TOTP</td><td>احراز چندعاملی با روش پایه TOTP؛ سیاست ثبت، بازیابی و استفاده تحت ممیزی.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-06</code></td><td>Step-up MFA</td><td>اعمال سطح قوی‌تر یا تازه‌تر برای دسترسی ممتاز؛ رد ادامه در صورت عدم احراز.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-07</code></td><td>سیاست رمز محلی</td><td>اجرای سیاست رمز برای حساب محلی در IdP؛ مقادیر نهایی در طراحی تفصیلی.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-08</code></td><td>نقش پیش‌فرض</td><td>نقش‌های اولیه با Permissionهای محدود و تفکیک مسئولیت.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-09</code></td><td>نقش اختصاصی</td><td>ایجاد، ویرایش و تخصیص نقش با کنترل سروری اختیار مدیر؛ ثبت تغییر.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-10</code></td><td>نگاشت گروه</td><td>نگاشت گروه‌های تأییدشده به نقش؛ رفتار گروه حذف‌شده و تداخل سیاست روشن باشد.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-11</code></td><td>مجوز منبع و عملیات</td><td>بررسی نقش و مجوز مربوط به شناسه منبع و عملیات؛ کنترل مستقیم API و مسیر اتصال.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-12</code></td><td>رد پیش‌فرض</td><td>در نبود مجوز معتبر، درخواست رد شود؛ پنهان کردن دکمه کافی نیست.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-13</code></td><td>مدیریت تفویض‌شده و تفکیک وظایف</td><td>مدیر محدود فقط در دامنه اختیار خود تغییر دهد و نتواند کنترل تأیید یا اختیار بالاتر را دور بزند.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-14</code></td><td>چرخه وضعیت هویت</td><td>ایجاد، فعال‌سازی، غیرفعال‌سازی و تغییر نقش با انتشار تغییر به ماژول‌های وابسته.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-15</code></td><td>هویت پیمانکار</td><td>مالک سازمانی، پایان اعتبار و غیرفعال‌سازی پس از انقضا؛ تمدید فقط با اختیار معتبر.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-16</code></td><td>ابطال نشست و اعتبار</td><td>منع اتصال جدید و درخواست قطع نشست مشمول؛ وضعیت واقعی یا در انتظار گزارش شود.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-17</code></td><td>هویت سرویس</td><td>شناسه مستقل برای ماشین و عملیات محدود؛ بدون استفاده از حساب مدیر انسانی.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-18</code></td><td>دسترسی اضطراری</td><td>مسیر Break Glass کنترل‌شده، محدود و ثبت‌شده؛ بدون bypass خاموش سیاست.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-19</code></td><td>ممیزی احراز</td><td>ثبت موفق، ناموفق و رد MFA با شناسه، زمان و نتیجه؛ عدم ثبت رمز یا Token کامل.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-20</code></td><td>ممیزی مجوز و تغییر نقش</td><td>ثبت تصمیم، عامل تغییر، دامنه و نتیجه؛ امکان ردیابی به M07.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-21</code></td><td>بازیابی</td><td>پشتیبان‌گیری و بازیابی تنظیمات هویت و سیاست با همکاری M10؛ عدم احیای دسترسی لغوشده.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-22</code></td><td>رفتار قطعی IdP</td><td>رد امن ورود یا دسترسی جدید فاقد اعتبار؛ رفتار نشست موجود و مهلت ابطال طبق سیاست مصوب.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-23</code></td><td>امنیت Token</td><td>اعتبارسنجی امضا، صادرکننده، مخاطب، انقضا و وضعیت لازم؛ Token در لاگ افشا نشود.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-24</code></td><td>پیوند امن حساب</td><td>شناسه پایدار وابسته به صادرکننده؛ پیوند حساب فقط پس از تأیید مجاز و ثبت ممیزی.</td><td>Must</td></tr>
+      <tr><td><code>M01-FR-25</code></td><td>SAML</td><td>اتصال به IdP با استاندارد SAML در صورت نیاز مشتری.</td><td>Should</td></tr>
+      <tr><td><code>M01-FR-26</code></td><td>FIDO2 / WebAuthn</td><td>پشتیبانی روش مقاوم‌تر در برابر فیشینگ پس از ارزیابی.</td><td>Should</td></tr>
+      <tr><td><code>M01-FR-27</code></td><td>چند IdP</td><td>اتصال و اداره هم‌زمان چند صادرکننده در سناریوی مورد توافق.</td><td>Should</td></tr>
+      <tr><td><code>M01-FR-28</code></td><td>بازبینی دسترسی</td><td>بررسی دوره‌ای تخصیص نقش و دسترسی توسط مالک مسئول.</td><td>Should</td></tr>
+    </tbody>
+  </table>
+</div>
+
+  <h2 id="rules">۱۱ — قوانین کسب‌وکار</h2>
+  <ul>
+  <li>ورود موفق شرط لازم است، نه شرط کافی برای دسترسی به منبع.</li>
+  <li>مجوزهای حساس در هر نقطه اعمال سیاست سمت سرور بررسی می‌شوند؛ درخواست مستقیم API نباید کنترل را دور بزند.</li>
+  <li>هویت کاربر با زوج شناسه صادرکننده و شناسه پایدار کاربر مرتبط می‌شود؛ نام، ایمیل یا گروه به‌تنهایی مبنای ادغام نیست.</li>
+  <li>حساب غیرفعال یا منقضی نمی‌تواند مجوز جدید بگیرد؛ اعتبار قبلی نیز طبق فرایند ابطال بررسی می‌شود.</li>
+  <li>MFA مسیر ممتاز قابل خاموش‌کردن از طریق سیاست عادی نیست؛ سازوکار اضطراری جداگانه، مستند و ممیزی‌شده است.</li>
+  <li>مدیر محدود نمی‌تواند نقش یا مجوزی فراتر از اختیار تفویض‌شده اعطا کند؛ خودتأییدی دسترسی در M03 ممنوع است.</li>
+  <li>تعارض سیاست یا وضعیت نامطمئن به اعطای دسترسی گسترده‌تر منجر نمی‌شود.</li>
+  <li>رویداد ممیزی شامل راز، رمز یک‌بارمصرف یا Token کامل نیست.</li>
 </ul>
-<h2 id="sec-03">معیارهای پذیرش</h2>
-<p>IAM-001 تا IAM-014: ورود AD، ورود محلی، MFA، Group Mapping، Deny غیرمجاز، غیرفعال‌سازی، لغو نشست/Token، Audit ورود موفق/ناموفق، Audit تغییر Role، Role اختصاصی، جلوگیری privilege escalation، Emergency، Backup/Restore، رفتار قطع AD/IdP.
-IAM-015 تا IAM-020 (خلاصه بازیابی‌شده؛ شماره دقیق هر آزمون تکمیلی نیازمند تطبیق با متن کامل قبلی): External IdP، Step-up MFA، انقضا و غیرفعال‌سازی، رفتار قطع Keycloak، Service Identity، منع ادغام هویت غیرمجاز.</p>
-<h2 id="sec-04">باز</h2>
-<p>نسخه Keycloak، Federation، نگاشت هویت، Token/session lifetime و revocation، Step-up، رفتار خرابی، مدیریت Service Identity، Recovery و پشتیبانی نسخه‌ها. جزئیات دقیق فهرست Open Decisions نهایی <a href="M01-identity.html">M01</a> قابل بازیابی کامل نبود؛ این فهرست جمع‌بندی است.</p>
+
+  <h2 id="workflows">۱۲ — جریان‌های کاری</h2>
+  <h3>ورود کارمند</h3><blockquote>کاربر ← هدایت به سامانه هویت ← اعتبارسنجی پاسخ ← تطبیق شناسه پایدار و وضعیت ← نگاشت گروه و سیاست ← نمایش منابع مجاز ← ثبت ممیزی.</blockquote>
+<h3>ورود پیمانکار</h3><blockquote>ایجاد هویت محلی یا خارجی با مالک و انقضا ← احراز هویت ← MFA در مسیر حساس ← درخواست M03 ← اعمال Grant در مسیر اتصال.</blockquote>
+<h3>دسترسی ممتاز</h3><blockquote>بررسی وضعیت کاربر و منبع ← ارزیابی نقش و Grant ← Step-up در صورت نیاز ← صدور تصمیم محدود ← M06 اتصال و M07 ثبت.</blockquote>
+<h3>غیرفعال‌سازی</h3><blockquote>تغییر وضعیت ← منع تصمیم جدید ← اعلام به M02/M03/M06 ← بررسی و قطع نشست‌های مشمول ← ثبت نتیجه واقعی یا Revocation Pending/Failed.</blockquote><p>خروج از پورتال، ابطال اعتبار، لغو Grant و قطع نشست مقصد عملیات متفاوت هستند. موفقیت یکی به معنی موفقیت دیگری نیست.</p>
+
+  <h2 id="use-cases">۱۳ — سناریوهای واقعی استفاده</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">سناریو</th><th scope="col">رفتار عادی</th><th scope="col">رفتار منفی</th></tr></thead>
+    <tbody>
+      <tr><td>کارمند واحد مالی</td><td>ورود سازمانی؛ مشاهده سامانه گزارش‌ها طبق نقش.</td><td>تلاش برای دسترسی به پنل مدیر یا سرور غیرمجاز رد شود.</td></tr>
+      <tr><td>پیمانکار نگهداری</td><td>هویت شخصی با مالک، مدت محدود و MFA؛ M03 تأیید می‌کند.</td><td>پایان قرارداد یا رد درخواست، مانع اتصال شود.</td></tr>
+      <tr><td>مدیر محدود</td><td>تخصیص نقش مجاز به اعضای دامنه خود.</td><td>تلاش برای اعطای نقش Security Admin به خود یا شخص دیگر رد شود.</td></tr>
+      <tr><td>خروج کارمند</td><td>غیرفعال‌سازی و آغاز ابطال نشست و مجوز.</td><td>نشست قدیمی یا Token قبلی نباید مسیر جدید ایجاد کند.</td></tr>
+      <tr><td>سرویس اتصال</td><td>هویت ماشین با Permission محدود برای کار معین.</td><td>تلاش برای ورود تعاملی یا عملیات خارج از دامنه رد شود.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+  <h2 id="security">۱۴ — الزامات امنیتی</h2>
+  <ul>
+  <li>TLS برای ارتباطات هویت؛ اعتبارسنجی گواهی و عدم نادیده‌گرفتن خطا در محیط عملیاتی.</li>
+  <li>اعتبارسنجی Token شامل امضا، issuer، audience و expiration و کنترل وضعیت موردنیاز برای ابطال؛ طراحی مکانیزم دقیق باز است.</li>
+  <li>حفاظت اطلاعات ورود و کلیدهای سرویس؛ عدم ذخیره رمز کاربر در پایگاه اختصاصی محصول و عدم افشای راز در لاگ.</li>
+  <li>کنترل دسترسی سمت سرور روی هر عملیات حساس و شناسه شیء؛ جلوگیری از افزایش غیرمجاز اختیار و دسترسی به شناسه متعلق به کاربر دیگر.</li>
+  <li>MFA برای ممتاز و Step-up متناسب با سطح و تازگی احراز؛ روش بازیابی و ثبت عوامل با کنترل امنیتی.</li>
+  <li>ممیزی تغییر نقش، پیوند حساب و عملیات اضطراری با شناسه عامل، زمان، نتیجه و دلیل.</li>
+  <li>محدودسازی تلاش‌های ناموفق و سیاست رمز حساب محلی؛ جزئیات آستانه و رفتار قفل در تصمیمات باز.</li>
+</ul>
+
+  <h2 id="failures">۱۵ — رفتار هنگام خرابی</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">خرابی</th><th scope="col">رفتار مورد انتظار</th><th scope="col">شرط بازگشت</th></tr></thead>
+    <tbody>
+      <tr><td>قطع AD یا IdP مشتری</td><td>ورود جدید وابسته به سرویس قطع‌شده بدون احراز معتبر رد شود؛ هویت مستقل فقط طبق سیاست خودش.</td><td>بازگشت ارتباط و احراز معتبر.</td></tr>
+      <tr><td>قطع IdP داخلی</td><td>عدم صدور اعتبار جدید بدون بررسی؛ نشست‌های موجود فقط طبق سیاست و زمان مجاز؛ مسیر اضطراری کنترل‌شده.</td><td>بازیابی و بررسی سلامت؛ عدم bypass.</td></tr>
+      <tr><td>قطع موتور سیاست یا داده نقش</td><td>عدم اعطای دسترسی جدید در وضعیت نامطمئن.</td><td>بازیابی داده معتبر و ارزیابی مجدد.</td></tr>
+      <tr><td>عدم دسترسی به مسیر قطع نشست</td><td>منع مجوز جدید؛ ثبت حالت در انتظار/شکست و هشدار، نه اعلام قطع موفق.</td><td>تلاش مجدد کنترل‌شده و تأیید وضعیت از مقصد.</td></tr>
+      <tr><td>قطعی مسیر ممیزی</td><td>تصمیم حساس تابع سیاست ثبت شواهد؛ فقدان شواهد پنهان نشود.</td><td>رفع خرابی و بررسی رویدادهای جاافتاده.</td></tr>
+      <tr><td>بازیابی نسخه قدیمی تنظیمات</td><td>تطبیق وضعیت هویت و مجوزها پیش از فعال‌سازی؛ عدم احیای دسترسی منقضی یا لغوشده.</td><td>Reconciliation و تأیید عملیاتی.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+  <h2 id="nfr">۱۶ — الزامات غیرعملکردی</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">محور</th><th scope="col">معیار پیشنهادی / روش سنجش</th></tr></thead>
+    <tbody>
+      <tr><td>کارایی</td><td>اندازه‌گیری زمان ورود و تصمیم سیاست در بار هدف؛ آستانه در PoC توافق شود.</td></tr>
+      <tr><td>ظرفیت</td><td>آزمون تعداد کاربران، گروه‌ها، نشست‌ها و درخواست‌های هم‌زمان متناسب با بسته تجاری؛ هیچ عددی از پیش تضمین نمی‌شود.</td></tr>
+      <tr><td>دسترس‌پذیری</td><td>رفتار قطعی کنترل‌شده؛ HA کامل مرحله بعد یا طبق الزام پایلوت.</td></tr>
+      <tr><td>آفلاین</td><td>احراز، پیکربندی و بازیابی در استقرار داخلی بدون نیاز اجباری به سرویس اینترنتی؛ آزمون مستقل M10.</td></tr>
+      <tr><td>قابلیت استفاده</td><td>رابط فارسی و انگلیسی؛ پیام خطا قابل فهم بدون افشای داده حساس.</td></tr>
+      <tr><td>قابلیت نگهداری</td><td>نسخه‌گذاری قراردادها، مانیتورینگ سلامت IdP، ثبت تغییر و روش بازگشت نسخه.</td></tr>
+      <tr><td>حریم خصوصی</td><td>حداقل داده هویتی لازم؛ کنترل مشاهده، نگهداری و خروجی ممیزی طبق سیاست سازمان.</td></tr>
+      <tr><td>زمان و بازیابی</td><td>ثبت زمان قابل تطبیق؛ RTO/RPO و حداکثر تأخیر ابطال در PoC تعیین و آزموده شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+  <h2 id="dependencies">۱۷ — ارتباط با سایر ماژول‌ها</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">ماژول</th><th scope="col">ورودی / خروجی و مرز مسئولیت</th></tr></thead>
+    <tbody>
+      <tr><td><a href='M02-ztna.html'>M02 — دسترسی امن</a></td><td>شناسه، وضعیت و تصمیم سیاست → اعمال واقعی روی مقصد و پورت؛ اعلام وضعیت قطع.</td></tr>
+      <tr><td><a href='M03-workflow.html'>M03 — درخواست و تأیید</a></td><td>هویت و نقش تأییدکننده → درخواست/Grant؛ M01 جایگزین تأیید نیست.</td></tr>
+      <tr><td><a href='M04-accounts.html'>M04 — حساب ممتاز</a></td><td>هویت شخص از حساب مقصد متمایز؛ مالکیت و وابستگی مقصد در M04.</td></tr>
+      <tr><td><a href='M05-vault.html'>M05 — خزانه</a></td><td>Permission عملیات خزانه؛ خود اعتبارنامه در M05.</td></tr>
+      <tr><td><a href='M06-sessions.html'>M06 — نشست ممتاز</a></td><td>سطح احراز و تصمیم مجوز؛ برقراری/قطع واقعی نشست و نتیجه.</td></tr>
+      <tr><td><a href='M07-audit.html'>M07 — شواهد</a></td><td>رویداد ورود، تغییر نقش، تصمیم، ابطال و شناسه پیگیری.</td></tr>
+      <tr><td><a href='M08-portal.html'>M08 — پورتال</a></td><td>نمایش مبتنی بر نقش؛ کنترل سمت سرور همچنان الزامی.</td></tr>
+      <tr><td><a href='M09-integration.html'>M09 — اتصال‌دهنده‌ها</a></td><td>ارتباط نسخه‌دار و محدود با سامانه هویت و سرویس‌ها.</td></tr>
+      <tr><td><a href='M10-operations.html'>M10 — عملیات</a></td><td>نصب، سلامت، پشتیبان‌گیری و بازیابی؛ کنترل کلیدها و زمان.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+  <h2 id="sec-02">۱۸ — اولویت‌بندی MoSCoW</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">اولویت</th><th scope="col">محدوده</th></tr></thead>
+    <tbody>
+      <tr><td>Must — الزامی</td><td>FR-01 تا FR-24: ورود AD/LDAP و محلی، OIDC و SSO، MFA، نقش و سیاست، وضعیت و ابطال، ممیزی، بازیابی و هویت سرویس.</td></tr>
+      <tr><td>Should — مهم ولی قابل تعویق</td><td>FR-25 تا FR-28: SAML، FIDO2/WebAuthn، چند IdP و بازبینی دوره‌ای.</td></tr>
+      <tr><td>Could — اختیاری</td><td>قابلیت جدید مستقل در این بازنویسی تصویب نمی‌شود.</td></tr>
+      <tr><td>Won't for MVP — خارج از این نسخه</td><td>ABAC پیشرفته، احراز تطبیقی، IGA و Device Posture پیشرفته.</td></tr>
+    </tbody>
+  </table>
+</div><p>اولویت‌های بالا از خط مبنا و تصمیمات موجود استخراج یا بسط داده شده‌اند؛ جزئیات تازه برای بازبینی هستند و تغییر مصوب دامنه محسوب نمی‌شوند.</p>
+
+  <h2 id="out-of-scope">۱۹ — خارج از محدوده</h2>
+  <ul>
+  <li>موتور کامل مدیریت چرخه هویت سازمانی (IGA) و اتصال عمومی منابع انسانی.</li>
+  <li>موتور ABAC پیشرفته و تصمیم‌گیری ریسک تطبیقی خودکار.</li>
+  <li>MDM/EDR یا ارزیابی پیشرفته وضعیت دستگاه.</li>
+  <li>سامانه اختصاصی رمزنگاری، بیومتریک یا موتور کامل IdP از صفر.</li>
+  <li>مدیریت رمز حساب مقصد و Rotation (M05)، گردش‌کار درخواست (M03)، قطع واقعی اتصال (M02/M06).</li>
+  <li>چندسازمانی مستقل و جایگزینی کامل سامانه‌های موجود مشتری.</li>
+</ul>
+
+  <h2 id="sec-03">۲۰ — معیارهای پذیرش تفصیلی (Acceptance Criteria)</h2>
+  <p>هر آزمون مستقل شامل پیش‌شرط (Given)، اقدام (When)، نتیجه مورد انتظار (Then)، آزمون منفی و شواهد است. تمام نتایج مثبت و منفی هر ردیف باید برقرار باشند تا آن آزمون Pass شود؛ فقدان شواهد، نتیجه مبهم یا آستانه توافق‌نشده موجب Pending/Blocked است، نه Pass.</p><div class="warning-note">شناسه‌های IAM-001 تا IAM-020 از محدوده خلاصه فعلی بازسازی شده‌اند. ارتباط دقیق شماره با عنوان تاریخی، به‌ویژه 015 تا 020، در مخزن احراز نشده است. این شماره‌بندی پیشنهادی برای تثبیت در همین PR است. هیچ تستی هنوز اجرا نشده است.</div><section id="iam-001" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-001</code> — ورود با حساب AD</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-01، M01-FR-04، M01-FR-19 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاربر فعال A عضو گروه مجاز؛ ارتباط TLS با AD برقرار؛ حساب B غیرفعال.</td></tr>
+      <tr><td>اقدام (When)</td><td>A با اطلاعات سازمانی وارد شود؛ سپس رمز اشتباه و حساب B آزموده شود.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>A با هویت پایدار وارد شود و نقش مجاز بگیرد؛ رمز اختصاصی جدید در DB محصول ایجاد نشود.</td></tr>
+      <tr><td>آزمون منفی</td><td>رمز اشتباه یا B نباید نشست معتبر بسازد.</td></tr>
+      <tr><td>شواهد</td><td>رویداد موفق و ناموفق؛ بررسی مدل ذخیره‌سازی و گزارش نقش.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-002" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-002</code> — ورود با هویت محلی</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-02، M01-FR-07، M01-FR-19 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاربر محلی فعال C، بدون حساب AD؛ سیاست رمز در IdP فعال.</td></tr>
+      <tr><td>اقدام (When)</td><td>C وارد شود؛ رمز نادرست و رمز خارج از سیاست هنگام تغییر آزموده شود.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>ورود مستقل از AD؛ اعمال سیاست رمز در IdP.</td></tr>
+      <tr><td>آزمون منفی</td><td>رمز نامعتبر یا حساب غیرفعال رد شود؛ راز در DB محصول و لاگ نباشد.</td></tr>
+      <tr><td>شواهد</td><td>گزارش ورود، سیاست و بررسی ذخیره‌سازی.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-003" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-003</code> — MFA اجباری مسیر ممتاز</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-05، M01-FR-06، M01-FR-19 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاربر ممتاز دارای عامل ثبت‌شده و Grant معتبر.</td></tr>
+      <tr><td>اقدام (When)</td><td>ورود با رمز تنها، سپس عامل صحیح و سپس عامل نادرست/منقضی آزموده شود.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>فقط پس از احراز چندعاملی معتبر مسیر ممتاز مجاز باشد.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم عامل یا عامل نادرست دسترسی ایجاد نکند.</td></tr>
+      <tr><td>شواهد</td><td>رویداد MFA، تصمیم دسترسی، نتیجه واقعی اتصال.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-004" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-004</code> — نگاشت گروه به نقش</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-08، M01-FR-10، M01-FR-20 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>گروه G1 نگاشت به نقش کارمند؛ G2 بدون نگاشت.</td></tr>
+      <tr><td>اقدام (When)</td><td>کاربر G1 وارد شود؛ سپس عضویت حذف و سیاست همگام شود؛ کاربر G2 آزموده شود.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>فقط نقش تعریف‌شده تخصیص یابد؛ حذف گروه در بازه توافقی اعمال شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>گروه بدون نگاشت یا ادعای جعلی اختیار اضافی ندهد.</td></tr>
+      <tr><td>شواهد</td><td>ثبت گروه، نقش قبل و بعد، زمان همگام‌سازی.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-005" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-005</code> — رد دسترسی غیرمجاز</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-11، M01-FR-12 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاربر مجاز به منبع R1 و غیرمجاز به R2.</td></tr>
+      <tr><td>اقدام (When)</td><td>R1 و R2 را از UI و سپس مستقیماً از API/مسیر اتصال درخواست کند.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>فقط R1 در دامنه مجاز قابل استفاده باشد.</td></tr>
+      <tr><td>آزمون منفی</td><td>R2 و عملیات خارج از Permission بدون اثر جانبی رد شوند.</td></tr>
+      <tr><td>شواهد</td><td>پاسخ API، نتیجه مسیر اتصال و رویداد رد.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-006" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-006</code> — غیرفعال‌سازی کاربر</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-14، M01-FR-16 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاربر فعال با نشست و Grant موجود؛ مدیر مجاز.</td></tr>
+      <tr><td>اقدام (When)</td><td>مدیر کاربر را غیرفعال کند و تلاش ورود/اتصال جدید انجام شود.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>هویت غیرفعال و اتصال جدید ممنوع؛ ابطال مجوز و نشست مشمول آغاز شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>مدیر فاقد اختیار نتواند وضعیت تغییر دهد؛ شکست قطع نباید موفق گزارش شود.</td></tr>
+      <tr><td>شواهد</td><td>وضعیت، رویداد تغییر، نتیجه قطع و زمان ثبت‌شده.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-007" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-007</code> — ابطال نشست و Token</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-16، M01-FR-23 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاربر دارای Token معتبر و نشست فعال؛ مسیرهای ابطال قابل بررسی.</td></tr>
+      <tr><td>اقدام (When)</td><td>ابطال امنیتی صادر شود؛ Token قبلی برای اتصال جدید استفاده شود و وضعیت نشست موجود بررسی شود.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>اعتبار قبلی در مهلت مصوب بی‌اثر شود؛ قطع واقعی نشست مشمول تأیید یا وضعیت pending/failed ثبت شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>قطع ارتباط Provider باعث اعلام کاذب موفقیت نشود.</td></tr>
+      <tr><td>شواهد</td><td>زمان فرمان/اعمال، رد Token و پاسخ واقعی M02/M06؛ آستانه زمانی در PoC.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-008" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-008</code> — ممیزی ورود موفق و ناموفق</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-19 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>دو حساب آزمایشی و مخزن رویداد فعال.</td></tr>
+      <tr><td>اقدام (When)</td><td>ورود درست، اشتباه و MFA ناموفق اجرا شود.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>رویدادها با شناسه کاربر یا شناسه ادعایی، زمان، نتیجه و شناسه پیگیری قابل تفکیک باشند.</td></tr>
+      <tr><td>آزمون منفی</td><td>هیچ رمز، OTP یا Token کامل در شواهد ثبت نشود.</td></tr>
+      <tr><td>شواهد</td><td>نمونه رویدادهای پاک‌سازی‌شده و گزارش بررسی راز.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-009" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-009</code> — ممیزی تغییر نقش</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-09، M01-FR-20 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>مدیر مجاز، نقش R و کاربر A؛ حساب ناظر ممیزی.</td></tr>
+      <tr><td>اقدام (When)</td><td>تخصیص و حذف R؛ سپس تلاش تغییر غیرمجاز.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>عامل، هدف، مقدار قبل/بعد، زمان و نتیجه ثبت شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>تلاش غیرمجاز رد و ثبت شود؛ کاربر عادی نتواند شواهد را تغییر دهد.</td></tr>
+      <tr><td>شواهد</td><td>رویدادهای M07 و وضعیت قبل/بعد.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-010" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-010</code> — نقش اختصاصی محدود</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-08، M01-FR-09، M01-FR-11 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>مدیر دارای اختیار ساخت نقش در دامنه مجاز؛ منابع R1/R2.</td></tr>
+      <tr><td>اقدام (When)</td><td>نقش فقط مشاهده R1 ساخته و به A تخصیص یابد؛ A خواندن و ویرایش آزمون کند.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>خواندن R1 مجاز، ویرایش و دسترسی R2 رد شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>درخواست مستقیم API یا دستکاری شناسه منبع کنترل را دور نزند.</td></tr>
+      <tr><td>شواهد</td><td>تعریف Permission، پاسخ API و نتیجه اتصال.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-011" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-011</code> — جلوگیری از افزایش غیرمجاز اختیار</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-09، M01-FR-13، M01-FR-20 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>مدیر محدود L بدون اختیار مدیریت امنیت.</td></tr>
+      <tr><td>اقدام (When)</td><td>L تلاش کند نقش بالاتر به خود یا دیگری بدهد یا سیاست تأیید را دور بزند.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>هیچ نقش/مجوز جدید غیرمجاز ثبت یا اعمال نشود.</td></tr>
+      <tr><td>آزمون منفی</td><td>مسیر UI و API مستقیم هر دو رد و ممیزی شوند.</td></tr>
+      <tr><td>شواهد</td><td>مقایسه نقش قبل/بعد، پاسخ رد و Audit.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-012" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-012</code> — دسترسی اضطراری</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-18، M01-FR-19، M01-FR-20 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>مسیر اضطراری از قبل پیکربندی و حساب مستقل/کنترل مجاز تعریف شده.</td></tr>
+      <tr><td>اقدام (When)</td><td>خرابی فرضی ایجاد شود؛ شخص مجاز با دلیل و کنترل مصوب درخواست اضطراری دهد؛ پایان مدت آزموده شود.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>فقط دسترسی محدود و قابل ردیابی ایجاد شود؛ پایان و بررسی پس از رخداد ثبت شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>شخص نامجاز یا درخواست خارج از سیاست نتواند مسیر را فعال کند.</td></tr>
+      <tr><td>شواهد</td><td>گزارش فعال‌سازی، مدت، دلیل، نتیجه پایان و بازبینی.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-013" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-013</code> — پشتیبان‌گیری و بازیابی</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-21، M01-FR-14، M01-FR-16 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>نسخه پشتیبان معتبر؛ کاربر A فعال در زمان Backup و سپس لغوشده.</td></tr>
+      <tr><td>اقدام (When)</td><td>بازیابی در محیط آزمون؛ تطبیق وضعیت با داده معتبر؛ تلاش اتصال A.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>تنظیمات و سیاست بازیابی شوند و دسترسی لغوشده احیا نشود.</td></tr>
+      <tr><td>آزمون منفی</td><td>در نبود امکان تطبیق، دسترسی مشمول بسته بماند.</td></tr>
+      <tr><td>شواهد</td><td>گزارش Backup/Restore، Reconciliation، آزمون رد A.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-014" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-014</code> — قطع AD یا IdP مشتری</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-01، M01-FR-22 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاربر وابسته به AD/IdP و هویت محلی مستقل؛ سیاست قطعی تعریف شده.</td></tr>
+      <tr><td>اقدام (When)</td><td>ارتباط مشتری قطع شود؛ ورود جدید و اتصال جدید با اعتبار قبلی بررسی شوند.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>هویت وابسته بدون اعتبار معتبر نتواند وارد شود؛ وضعیت نشست موجود مطابق سیاست؛ مستقل‌ها فقط طبق کنترل خود.</td></tr>
+      <tr><td>آزمون منفی</td><td>خطای ارتباط به ورود با رمز نادرست یا اعطای نقش پیش‌فرض گسترده منجر نشود.</td></tr>
+      <tr><td>شواهد</td><td>لاگ سلامت، تصمیم‌های رد، رفتار نشست و بازیابی.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-015" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-015</code> — ورود از IdP خارجی</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-03، M01-FR-04، M01-FR-23 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>IdP خارجی مورد اعتماد با issuer و audience مشخص؛ کاربر خارجی فعال.</td></tr>
+      <tr><td>اقدام (When)</td><td>ورود معتبر انجام شود؛ Token با issuer/audience اشتباه یا منقضی آزموده شود.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>هویت معتبر بدون الزام عضویت AD نگاشت شود؛ دسترسی همچنان تابع سیاست محصول باشد.</td></tr>
+      <tr><td>آزمون منفی</td><td>ادعای جعلی، نامعتبر یا منقضی رد شود.</td></tr>
+      <tr><td>شواهد</td><td>شناسه پایدار، نتایج اعتبارسنجی و رویداد ورود.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-016" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-016</code> — احراز مرحله‌ای Step-up</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-05، M01-FR-06، M01-FR-11 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاربر با نشست عادی و Grant ممتاز؛ سیاست سطح/تازگی احراز مشخص.</td></tr>
+      <tr><td>اقدام (When)</td><td>کاربر از نشست عادی عملیات ممتاز درخواست کند و سپس Step-up را انجام دهد.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>تا احراز لازم عملیات ممتاز رد/متوقف باشد؛ پس از احراز معتبر فقط عملیات مجاز اجرا شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>لغو، شکست یا احراز قدیمی‌تر از سیاست اجازه ممتاز ندهد.</td></tr>
+      <tr><td>شواهد</td><td>ثبت سطح احراز، نتیجه قبل/بعد و مسیر اتصال.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-017" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-017</code> — انقضای هویت پیمانکار</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-14، M01-FR-15، M01-FR-16 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>پیمانکار با مالک و پایان اعتبار نزدیک؛ نشست مشمول موجود.</td></tr>
+      <tr><td>اقدام (When)</td><td>زمان آزمون از انقضا عبور کند؛ درخواست جدید و نشست قدیمی بررسی شود.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>ورود/اتصال جدید ممنوع؛ لغو Grant و قطع نشست مشمول طبق سیاست پیگیری و نتیجه ثبت شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>تمدید خودکار یا بدون اختیار نباید رخ دهد؛ تغییر ساعت نباید به اعتبار نامحدود منجر شود.</td></tr>
+      <tr><td>شواهد</td><td>زمان انقضا، وضعیت هویت و Grant و نتیجه ابطال.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-018" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-018</code> — قطع Keycloak داخلی</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-22، M01-FR-23، M01-FR-18 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>IdP داخلی در محیط آزمون؛ کاربر محلی و نشست فعال؛ سیاست خرابی مصوب.</td></tr>
+      <tr><td>اقدام (When)</td><td>IdP داخلی قطع و سپس بازیابی شود؛ ورود جدید و عملیات حساس آزموده شود.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>اعتبار جدید بدون احراز صادر نشود؛ تصمیم حساس در وضعیت نامطمئن رد شود؛ بازیابی کنترل‌شده.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم bypass و عدم استفاده از حساب اضطراری خارج از سیاست.</td></tr>
+      <tr><td>شواهد</td><td>گزارش خرابی، تصمیم‌ها، سلامت پس از بازیابی.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-019" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-019</code> — هویت سرویس با حداقل اختیار</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-17، M01-FR-11، M01-FR-20 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>سرویس S با مجوز خواندن وضعیت یک Adapter و بدون نقش مدیر.</td></tr>
+      <tr><td>اقدام (When)</td><td>S عملیات مجاز، سپس تغییر نقش یا ورود تعاملی را درخواست کند.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>عملیات مشخص موفق و قابل انتساب به S؛ سایر عملیات رد شوند.</td></tr>
+      <tr><td>آزمون منفی</td><td>استفاده از هویت ماشین به جای کاربر ممتاز یا افزایش اختیار ممکن نباشد.</td></tr>
+      <tr><td>شواهد</td><td>Permission سرویس، لاگ عملیات و رد درخواست.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="iam-020" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>IAM-020</code> — جلوگیری از پیوند نامعتبر هویت</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M01-FR-03، M01-FR-24، M01-FR-20 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>دو هویت از صادرکننده‌های متفاوت با نام/ایمیل مشابه؛ هیچ پیوند تأییدشده‌ای وجود ندارد.</td></tr>
+      <tr><td>اقدام (When)</td><td>ورود هر دو و تلاش پیوند بدون مجوز؛ سپس پیوند مجاز طبق سیاست آزموده شود.</td></tr>
+      <tr><td>نتیجه (Then)</td><td>هویت‌ها مستقل بمانند مگر پیوند مجاز و ممیزی‌شده؛ هیچ نقش حساب دیگر منتقل نشود.</td></tr>
+      <tr><td>آزمون منفی</td><td>شباهت نام یا ایمیل باعث تصاحب حساب یا ادغام خودکار نشود.</td></tr>
+      <tr><td>شواهد</td><td>شناسه issuer/subject، رویداد پیوند و مقایسه نقش‌ها.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج مورد انتظار و کنترل‌های منفی تأیید شوند؛ شواهد به شناسه آزمون پیوست شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section><p><strong>گزارش اجرای تست:</strong> شناسه آزمون، نسخه محصول و Provider، محیط، تاریخ، مجری، داده آزمایشی، نتیجه واقعی، Pass/Fail/Blocked و شناسه شواهد. معیارهای زمان، ظرفیت و بازیابی باید پیش از اجرای آزمون عددی تصویب شوند.</p>
+
+  <h2 id="sec-04">۲۱ — تصمیمات باز</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">موضوع باز</th><th scope="col">خروجی لازم برای بسته شدن</th></tr></thead>
+    <tbody>
+      <tr><td>OD-M01-01</td><td>نسخه و انتخاب نهایی Keycloak / IdP و پشتیبانی نسخه‌ها</td><td>PoC، سازگاری، مجوز نرم‌افزار و تصمیم تیم.</td></tr>
+      <tr><td>OD-M01-02</td><td>Federation و اتصال AD/LDAP</td><td>پروتکل امن، وضعیت کش و همگام‌سازی، رفتار حذف گروه.</td></tr>
+      <tr><td>OD-M01-03</td><td>شناسه پایدار و پیوند حساب</td><td>مدل issuer/subject و فرایند تأیید پیوند.</td></tr>
+      <tr><td>OD-M01-04</td><td>Token و نشست، مهلت ابطال</td><td>زمان اعتبار، بررسی ابطال، محدودیت کش و آستانه قابل آزمون.</td></tr>
+      <tr><td>OD-M01-05</td><td>Step-up و سیاست MFA</td><td>سطح، تازگی و بازیابی عامل؛ روش اضطراری.</td></tr>
+      <tr><td>OD-M01-06</td><td>رفتار قطعی سرویس هویت</td><td>سیاست نشست موجود، حالت fail-closed و بازیابی.</td></tr>
+      <tr><td>OD-M01-07</td><td>هویت سرویس</td><td>صدور و نگهداری اعتبار، حداقل اختیار و چرخه لغو.</td></tr>
+      <tr><td>OD-M01-08</td><td>Recovery و Backup</td><td>نگهداری کلیدها، RTO/RPO و آزمون تطبیق.</td></tr>
+      <tr><td>OD-M01-09</td><td>ریز نقش‌ها و تفکیک وظایف</td><td>ماتریس Permission و دامنه مدیریت، سناریوهای تداخل.</td></tr>
+      <tr><td>OD-M01-10</td><td>اهداف کارایی و محدودسازی تلاش ورود</td><td>آستانه بار، زمان، Lockout و حفاظت از دسترسی قانونی.</td></tr>
+    </tbody>
+  </table>
+</div><p>این شناسه‌ها پیشنهادی‌اند؛ فهرست تاریخی کامل در سند قبلی موجود نبود. هیچ تصمیم باز با این بازنویسی به‌صورت خودکار بسته نشده است.</p>
+
+  <h2 id="glossary">۲۲ — واژه‌نامه (Glossary)</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">اصطلاح</th><th scope="col">عبارت کامل انگلیسی</th><th scope="col">تعریف ساده فارسی</th></tr></thead>
+    <tbody>
+      <tr><td>IAM</td><td>Identity and Access Management</td><td>مدیریت هویت کاربران و مجوزهای دسترسی.</td></tr>
+      <tr><td>IdP</td><td>Identity Provider</td><td>سامانه‌ای که هویت را تأیید و اطلاعات قابل اعتماد صادر می‌کند.</td></tr>
+      <tr><td>Keycloak</td><td>Identity and access management software</td><td>گزینه اولیه سامانه هویت داخلی؛ انتخاب قطعی فناوری باز است.</td></tr>
+      <tr><td>AuthN</td><td>Authentication</td><td>بررسی اینکه فرد یا سرویس چه کسی است.</td></tr>
+      <tr><td>AuthZ</td><td>Authorization</td><td>تصمیم درباره اینکه هویت مجاز به چه عملیات یا منبعی است.</td></tr>
+      <tr><td>AD</td><td>Active Directory</td><td>دایرکتوری سازمانی مایکروسافت برای کاربران و گروه‌ها.</td></tr>
+      <tr><td>LDAP</td><td>Lightweight Directory Access Protocol</td><td>پروتکل دسترسی به اطلاعات دایرکتوری.</td></tr>
+      <tr><td>Federation</td><td>Identity Federation</td><td>استفاده از هویت سامانه دیگر به جای تکثیر حساب؛ روش اتصال وابسته به فناوری است.</td></tr>
+      <tr><td>SSO</td><td>Single Sign-On</td><td>استفاده از یک فرایند ورود برای چند سامانه مرتبط.</td></tr>
+      <tr><td>OIDC</td><td>OpenID Connect</td><td>استاندارد احراز هویت روی OAuth 2.0.</td></tr>
+      <tr><td>OAuth 2.0</td><td>OAuth 2.0 Authorization Framework</td><td>چارچوب اعطای دسترسی محدود به نرم‌افزار؛ به‌تنهایی پروتکل احراز هویت نیست.</td></tr>
+      <tr><td>SAML</td><td>Security Assertion Markup Language</td><td>استاندارد تبادل ادعاهای هویت و ورود یکپارچه.</td></tr>
+      <tr><td>MFA</td><td>Multi-Factor Authentication</td><td>احراز هویت با حداقل دو نوع عامل مستقل مانند دانستن رمز و داشتن عامل.</td></tr>
+      <tr><td>TOTP</td><td>Time-Based One-Time Password</td><td>رمز یک‌بارمصرف بر اساس زمان.</td></tr>
+      <tr><td>OTP</td><td>One-Time Password</td><td>رمزی که برای استفاده محدود یا یک‌باره صادر می‌شود.</td></tr>
+      <tr><td>Step-up</td><td>Step-up Authentication</td><td>درخواست احراز قوی‌تر یا تازه‌تر برای عملیات حساس.</td></tr>
+      <tr><td>FIDO2 / WebAuthn</td><td>Fast IDentity Online 2 / Web Authentication</td><td>استانداردهای احراز مبتنی بر کلید عمومی، با امکان مقاومت در برابر فیشینگ.</td></tr>
+      <tr><td>RBAC</td><td>Role-Based Access Control</td><td>اعطای مجوز از طریق نقش‌های تعریف‌شده.</td></tr>
+      <tr><td>ABAC</td><td>Attribute-Based Access Control</td><td>تصمیم بر اساس ویژگی‌هایی مانند واحد، منبع یا شرایط.</td></tr>
+      <tr><td>Role</td><td>Role</td><td>مجموعه‌ای از مجوزهای مرتبط با یک مسئولیت.</td></tr>
+      <tr><td>Permission</td><td>Permission</td><td>اجازه انجام عملیاتی مشخص روی دامنه یا منبع مشخص.</td></tr>
+      <tr><td>Group Mapping</td><td>Group-to-role mapping</td><td>تبدیل عضویت گروه سازمانی به نقش طبق سیاست محصول.</td></tr>
+      <tr><td>Policy</td><td>Access Policy</td><td>قانون تعیین شرایط مجاز یا غیرمجاز بودن عملیات.</td></tr>
+      <tr><td>Default Deny</td><td>Default Deny</td><td>رد درخواست مگر آنکه مجوز معتبر وجود داشته باشد.</td></tr>
+      <tr><td>Least Privilege</td><td>Least Privilege</td><td>اعطای کمترین اختیار لازم برای کار.</td></tr>
+      <tr><td>SoD</td><td>Separation of Duties</td><td>تقسیم اختیارات حساس برای جلوگیری از تمرکز و سوءاستفاده.</td></tr>
+      <tr><td>Token</td><td>Security Token</td><td>داده یا مرجع اعتبار صادرشده برای اثبات هویت/مجوز.</td></tr>
+      <tr><td>Issuer / Subject</td><td>Token Issuer / Subject</td><td>صادرکننده اعتبار و شناسه پایدار هویت نزد آن.</td></tr>
+      <tr><td>Audience</td><td>Token Audience</td><td>سرویس یا مخاطبی که Token برای آن صادر شده است.</td></tr>
+      <tr><td>Grant</td><td>Access Grant</td><td>مجوز مشخص صادرشده برای دسترسی، مستقل از هویت و نشست.</td></tr>
+      <tr><td>Session</td><td>Session</td><td>دوره ارتباط فعال؛ نشست پورتال و نشست مقصد یکی نیستند.</td></tr>
+      <tr><td>Revocation</td><td>Access Revocation</td><td>لغو اعتبار یا مجوز و پیگیری اعمال واقعی لغو.</td></tr>
+      <tr><td>Break Glass</td><td>Emergency Access</td><td>دسترسی اضطراری محدود، کنترل‌شده و قابل ممیزی.</td></tr>
+      <tr><td>Service Identity</td><td>Machine / Service Identity</td><td>هویت مستقل نرم‌افزار یا سرویس برای عملیات مشخص.</td></tr>
+      <tr><td>Audit</td><td>Audit Log</td><td>ثبت قابل پیگیری رخدادها و تصمیمات.</td></tr>
+      <tr><td>TLS</td><td>Transport Layer Security</td><td>پروتکل حفاظت از ارتباط در انتقال.</td></tr>
+      <tr><td>API</td><td>Application Programming Interface</td><td>رابط ارتباط برنامه‌ها برای انجام عملیات.</td></tr>
+      <tr><td>UI</td><td>User Interface</td><td>رابط کاربری؛ به‌تنهایی مرز امنیتی نیست.</td></tr>
+      <tr><td>DB</td><td>Database</td><td>پایگاه داده.</td></tr>
+      <tr><td>PAM</td><td>Privileged Access Management</td><td>مدیریت دسترسی ممتاز به حساب‌ها و منابع حساس.</td></tr>
+      <tr><td>ZTNA</td><td>Zero Trust Network Access</td><td>دسترسی شبکه به منابع مشخص بر اساس هویت و سیاست، نه اعتماد گسترده شبکه.</td></tr>
+      <tr><td>SOC</td><td>Security Operations Center</td><td>مرکز پایش و پاسخ امنیتی.</td></tr>
+      <tr><td>IGA</td><td>Identity Governance and Administration</td><td>حاکمیت و مدیریت چرخه هویت و دسترسی سازمانی.</td></tr>
+      <tr><td>EDR / MDM</td><td>Endpoint Detection and Response / Mobile Device Management</td><td>ابزار تشخیص تهدید میزبان / مدیریت دستگاه.</td></tr>
+      <tr><td>Device Posture</td><td>Device Security Posture</td><td>وضعیت امنیتی دستگاه کاربر.</td></tr>
+      <tr><td>HA</td><td>High Availability</td><td>طراحی برای کاهش وقفه هنگام خرابی.</td></tr>
+      <tr><td>SaaS</td><td>Software as a Service</td><td>عرضه نرم‌افزار به صورت خدمت.</td></tr>
+      <tr><td>RTO / RPO</td><td>Recovery Time Objective / Recovery Point Objective</td><td>هدف زمان بازیابی / میزان قابل قبول از دست‌رفتن داده.</td></tr>
+      <tr><td>PoC</td><td>Proof of Concept</td><td>آزمون امکان‌پذیری فنی در محیط محدود.</td></tr>
+      <tr><td>MVP</td><td>Minimum Viable Product</td><td>کمینه محصول قابل عرضه و اعتبارسنجی.</td></tr>
+      <tr><td>FR</td><td>Functional Requirement</td><td>نیازمندی عملکردی با شناسه قابل ردیابی.</td></tr>
+      <tr><td>AC</td><td>Acceptance Criteria</td><td>شرط قابل آزمون پذیرش قابلیت.</td></tr>
+      <tr><td>QA</td><td>Quality Assurance</td><td>فعالیت‌های تضمین کیفیت و بررسی انطباق.</td></tr>
+      <tr><td>MoSCoW</td><td>Must / Should / Could / Won't</td><td>روش اولویت‌بندی نیازمندی‌ها.</td></tr>
+      <tr><td>SLA</td><td>Service Level Agreement</td><td>توافق سطح خدمات؛ تعهد عددی نیازمند توافق و آزمون.</td></tr>
+      <tr><td>Fail-closed</td><td>Fail-closed behavior</td><td>رد دسترسی در وضعیتی که امنیت تصمیم قابل احراز نیست.</td></tr>
+      <tr><td>Reconciliation</td><td>Reconciliation</td><td>تطبیق وضعیت مورد انتظار با وضعیت واقعی و رفع اختلاف.</td></tr>
+      <tr><td>Adapter</td><td>Integration Adapter</td><td>جزء واسط اتصال محصول به سرویس بیرونی.</td></tr>
+      <tr><td>Not Run / Blocked</td><td>Test execution status</td><td>آزمون اجرا نشده / پیش‌شرط یا امکان اجرا فراهم نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
 </article><section class="related"><h2>اسناد مرتبط</h2><div class="related-links"><a href="00-overview.html">نمای کلی MVP</a><a href="../04-decisions/02-open-decisions.html">تصمیمات باز</a><a href="../03-architecture/reference-architecture.html">معماری مرجع</a><a href="../04-decisions/01-decision-register.html">ثبت تصمیمات</a><a href="../07-execution/poc-and-roadmap.html">نقشه راه و PoC</a></div></section><nav aria-label="پیمایش ترتیبی" class="pager"><a href="M02-ztna.html" title="M02 — ZTNA و منابع"><small>سند بعدی ←</small><strong>M02 — ZTNA و منابع</strong></a><a href="00-overview.html" title="نمای کلی MVP"><small>→ سند قبلی</small><strong>نمای کلی MVP</strong></a></nav><div class="footer"><a href="#top">بازگشت به بالای صفحه ↑</a> · مجموعه مستندات پروژه · v0.4</div></main></div></div><script>(()=>{const body=document.body, q=document.getElementById('file-filter'),items=[...document.querySelectorAll('.nav-item')],groups=[...document.querySelectorAll('.global-nav details')];q.addEventListener('input',()=>{let v=q.value.trim().toLowerCase();items.forEach(a=>a.hidden=!!v&&!a.textContent.toLowerCase().includes(v));groups.forEach(g=>{g.hidden=!!v&&![...g.querySelectorAll('.nav-item')].some(a=>!a.hidden);if(v&&!g.hidden)g.open=true})});const current=document.querySelector('.nav-item.current');if(current){const nav=document.querySelector('.global-nav');nav.scrollTop=Math.max(0,current.offsetTop-nav.clientHeight*.45)}document.getElementById('toggle-nav').onclick=()=>{const open=body.classList.toggle('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded',String(open))};document.getElementById('large').onclick=()=>{const on=body.classList.toggle('large');document.getElementById('large').setAttribute('aria-pressed',String(on))};document.getElementById('print').onclick=()=>window.print();document.addEventListener('keydown',e=>{if(e.key==='Escape'){body.classList.remove('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded','false')}});})();</script></body></html>
