@@ -11,15 +11,677 @@
 html body,html body .site-shell,html body .work,html body .global-nav,html body .doc-content,html body .doc-content table,html body .local-toc,html body .toolbar,html body .page-head,html body .related,html body .pager,html body .footer,html body button,html body input,html body select,html body textarea {font-family:Vazir,Vazirmatn,"Portal Vazir",Tahoma,"Segoe UI",Arial,sans-serif !important;}
 /* Keep commands and identifiers legible and aligned. */
 html body .doc-content pre,html body .doc-content code,html body .doc-content kbd,html body .doc-content samp {font-family:Consolas,"Courier New",monospace !important;}
-</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a class="nav-item" href="../00-original/enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a class="nav-item" href="M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a class="nav-item" href="M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a class="nav-item" href="M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a class="nav-item" href="M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a class="nav-item" href="M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a class="nav-item" href="M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a class="nav-item" href="M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a class="nav-item" href="M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a aria-current="page" class="nav-item current" href="M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="M10-operations.html" title="M10 — زیرساخت و عملیات">← بعدی</a><a class="tool" href="M08-portal.html" title="M08 — پنل یکپارچه">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">مشخصات محصول و MVP · 14/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 14 / 56 · مشخصات محصول و MVP</div><h1>M09 — Integration &amp; Connectors</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۳</span><span>نسخه تجمیعی / خط مبنای طراحی</span><span>۸ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:25.00%"></span></div></header><details class="local-toc" id="contents" open=""><summary>فهرست مطالب همین سند</summary><ul class="toc-links"><li><a class="" href="#sec-01">M09-DEC-01..10</a></li><li><a class="" href="#sec-02">INT-001..014</a></li><li><a class="" href="#sec-03">باز</a></li></ul></details><article class="doc-content" id="doc">
-<p>Provider Abstraction Layer: registry، adapter contracts، capabilities، auth، retry/recovery، health، version compatibility و normalization. Provider Adapter ≠ Network Connector ≠ Execution Worker. Worker scope محدود. یک adapter عملیاتی هر حوزه در MVP؛ business logic مستقل. Capability states Supported/Unsupported/Conditional/Unverified؛ عدم فعال‌سازی مسیر فاقد کنترل الزامی.</p>
-<p>نمونه contract منطقی ZTNA: GetCapabilities/GetHealth، Create/UpdateSite، Create/Update/DisableResource، ApplyAccessPolicy/GetActualPolicyState، Provision/RevokeAccess، GetAccessStatus/TerminateConnection. این نام‌ها API واقعی Provider نیستند.</p>
-<p>Must: Keycloak، AD/LDAP، Pangolin/Newt، OpenBao، Guacamole، Linux/Windows rotation منتخب، SMTP/In-app/Webhook، storage، structured export. Should: ITSM adapter Jira/Zammad/customer، SIEM-specific. EDR/MDM/K8s/Git توسعه آینده. Service identity، scoped token، TLS + cert validation، vault secret، request validation، authenticated webhooks/replay، retry limit و audit؛ mTLS بنا بر threat model، service mesh خارج MVP.</p>
-<p>Failure: unavailable/timeout → actual state before retry؛ auth fail/deny → stop؛ rate limit retry کنترل؛ duplicate idempotency؛ partial success reconciliation؛ schema/version error؛ unsupported → deny. Rotation retry کور ممنوع.</p>
-<h2 id="sec-01">M09-DEC-01..10</h2>
-<p>abstraction؛ contracts؛ one adapter؛ capabilities؛ version matrix؛ service identities؛ retry/idempotency/reconciliation؛ API secrets vault؛ independent data model؛ integration over fork.</p>
-<h2 id="sec-02">INT-001..014</h2>
-<p>register provider؛ health؛ unsupported؛ scope؛ timeout؛ retry duplicate؛ reconcile؛ webhook auth؛ replay؛ incompatible version؛ no secrets؛ recover connection؛ adapter audit؛ deny insufficient capability.</p>
-<h2 id="sec-03">باز</h2>
-<p>نسخه، API coverage، adapter development، sync/async، message broker، compatibility، اولین ITSM.</p>
+</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a class="nav-item" href="../00-original/enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a class="nav-item" href="M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a class="nav-item" href="M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a class="nav-item" href="M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a class="nav-item" href="M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a class="nav-item" href="M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a class="nav-item" href="M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a class="nav-item" href="M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a class="nav-item" href="M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a aria-current="page" class="nav-item current" href="M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="M10-operations.html" title="M10 — زیرساخت و عملیات">← بعدی</a><a class="tool" href="M08-portal.html" title="M08 — پنل یکپارچه">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">مشخصات محصول و MVP · 14/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 14 / 56 · مشخصات محصول و MVP</div><h1>M09 — Integration &amp; Connectors</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۴</span><span>مشخصات عملکردی M09 / بازنویسی</span><span>۹ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:25.00%"></span></div></header><details class="local-toc" id="contents" open=""><summary>فهرست مطالب همین سند</summary><ul class="toc-links">
+<li><a href="#summary">۰۱ — خلاصه مدیریتی</a></li>
+<li><a href="#intro">۰۲ — معرفی به زبان ساده</a></li>
+<li><a href="#problem">۰۳ — مسئله و نیاز سازمان</a></li>
+<li><a href="#objectives">۰۴ — اهداف و شاخص‌های موفقیت</a></li>
+<li><a href="#scope">۰۵ — محدوده مسئولیت و پوشش یکپارچه‌سازی</a></li>
+<li><a href="#actors">۰۶ — نقش‌ها و مسئولیت‌ها</a></li>
+<li><a href="#concepts">۰۷ — مفاهیم پایه</a></li>
+<li><a href="#architecture">۰۸ — معماری مفهومی و قرارداد داده</a></li>
+<li><a href="#sec-01">۰۹ — تصمیمات طراحی (خط مبنای تفویض‌شده)</a></li>
+<li><a href="#requirements">۱۰ — نیازمندی‌های عملکردی</a></li>
+<li><a href="#rules">۱۱ — قوانین کسب‌وکار و Capability Matrix</a></li>
+<li><a href="#workflows">۱۲ — جریان‌های کاری، وضعیت و مدل خطا</a></li>
+<li><a href="#use-cases">۱۳ — سناریوهای واقعی نمونه</a></li>
+<li><a href="#security">۱۴ — الزامات امنیتی و مرز اختیار</a></li>
+<li><a href="#failures">۱۵ — رفتار هنگام خرابی</a></li>
+<li><a href="#nfr">۱۶ — الزامات غیرعملکردی</a></li>
+<li><a href="#dependencies">۱۷ — ارتباط با سایر ماژول‌ها</a></li>
+<li><a href="#priorities">۱۸ — اولویت‌بندی MoSCoW (حفظ خط مبنا)</a></li>
+<li><a href="#out-of-scope">۱۹ — خارج از محدوده MVP</a></li>
+<li><a href="#sec-02">۲۰ — معیارهای پذیرش تفصیلی (Acceptance Criteria)</a></li>
+<li><a href="#sec-03">۲۱ — تصمیمات باز</a></li>
+<li><a href="#glossary">۲۲ — واژه‌نامه (Glossary)</a></li>
+</ul></details><article class="doc-content" id="doc">
+<h2 id="summary">۰۱ — خلاصه مدیریتی</h2>
+<p>M09 لایه یکپارچه‌سازی Enterprise Security &amp; Engineering Platform است. این ماژول میان منطق اختصاصی محصول و ابزارهایی که قابلیت واقعی هویت، اتصال شبکه، نگهداری اعتبارنامه، اجرای نشست، تغییر رمز و نگهداری شواهد را ارائه می‌کنند قرار می‌گیرد. هدف، استفاده از ابزارهای موجود بدون وابسته کردن مدل کسب‌وکار، سیاست امنیتی و اطلاعات اصلی محصول به API اختصاصی هر ابزار است.</p>
+<p>برای مثال M03 درخواست اعطای مجوز یک‌ساعته را صادر می‌کند؛ Adapter فرمان منطقی را به قرارداد Provider منتخب ترجمه می‌کند. اگر پاسخ Provider قطع شود، محصول نمی‌تواند صرفاً بر مبنای timeout اعلام کند که مجوز ایجاد نشده است. باید نتیجه واقعی را بررسی کند، از اعطای دوباره یا احیای مجوز منقضی جلوگیری کند و وضعیت نامعلوم را به کاربر و ممیز نشان دهد.</p>
+<p>استقلال از Provider به معنی امکان تعویض فوری و بدون هزینه نیست. هر جایگزین باید از نظر قابلیت اجباری، نسخه، امنیت، قرارداد خطا، مهاجرت داده و نتیجه واقعی در PoC بررسی شود. Provider Abstraction Layer مالک سیاست امنیتی نیست؛ منطق کسب‌وکار در ماژول‌های اختصاصی محصول باقی می‌ماند.</p>
+<div class="warning-note">وضعیت: خط مبنای تفویض‌شده M09 شامل ۱۰ تصمیم، ۱۴ معیار پذیرش و فهرست Must/Should است. شناسه‌های FR، مدل قرارداد، وضعیت‌ها و آزمون‌های تکمیلی این نسخه پیشنهاد طراحی‌اند. نام ابزارها از خط مبنا حفظ شده، اما نسخه، پوشش واقعی API، مجوز توزیع و فناوری انتقال پیام هنوز نهایی نشده‌اند. هیچ API واقعی یا آزمون عملی تأییدشده ادعا نمی‌شود.</div>
+
+<h2 id="intro">۰۲ — معرفی به زبان ساده</h2>
+<p>Adapter مانند مترجم بین دو سامانه با زبان متفاوت عمل می‌کند. اگر محصول فرمان «لغو دسترسی این شخص به این منبع» را صادر کند، مترجم باید آن را به عملیات مناسب ابزار مقصد تبدیل کند و نتیجه را به زبان مشترک برگرداند؛ نه اینکه خودش تصمیم بگیرد چه کسی مجاز است.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء</th><th scope="col">وظیفه</th><th scope="col">مثال</th></tr></thead><tbody>
+<tr><td>Provider</td><td>سامانه‌ای که قابلیت واقعی ارائه می‌دهد.</td><td>OpenBao به عنوان نامزد Vault.</td></tr>
+<tr><td>Provider Adapter</td><td>ترجمه قرارداد منطقی محصول به API یا پروتکل Provider و برگرداندن نتیجه استاندارد.</td><td>Adapter خزانه برای خواندن متادیتا یا استفاده مجاز.</td></tr>
+<tr><td>Network Connector</td><td>جزء شبکه در Site مشتری برای برقراری مسیر کنترل‌شده.</td><td>Newt در گزینه اولیه Pangolin؛ نقش دقیق طبق M02.</td></tr>
+<tr><td>Execution Worker</td><td>اجراکننده کار محدود و مجاز در محیط مشخص.</td><td>Worker تغییر رمز حساب انسانی منتخب در Lab.</td></tr>
+<tr><td>Application Service</td><td>مالک تصمیم و منطق کسب‌وکار ماژول محصول.</td><td>M03 تعیین مدت Grant؛ M05 تعیین مجاز بودن Rotation.</td></tr>
+<tr><td>Registry</td><td>فهرست اتصال‌ها، نسخه‌ها، Scope، وضعیت و قابلیت‌های احرازشده.</td><td>ثبت Provider برای یک Site و عملیات پشتیبانی‌شده.</td></tr></tbody></table></div>
+<p>Adapter، Connector و Worker سه مسئولیت متفاوت دارند؛ ممکن است در پیاده‌سازی به شکل سرویس یا فرایندهای جدا یا مشترک مستقر شوند، اما مرز اختیار و نتیجه هرکدام باید روشن باشد.</p>
+
+
+<h2 id="problem">۰۳ — مسئله و نیاز سازمان</h2>
+<ul><li>API و مدل داده متفاوت ابزارها و تغییر رفتار بین نسخه‌ها؛ وابستگی مستقیم Portal یا Workflow به Vendor.</li>
+<li>فرض پشتیبانی یک قابلیت فقط از روی نام ابزار یا وجود endpoint، بدون آزمون رفتار امنیتی واقعی.</li>
+<li>استفاده از حساب مدیریتی سراسری برای همه Adapterها یا Workerهای مقصد.</li>
+<li>تکرار عملیات تغییردهنده پس از timeout، ایجاد Grant دوم، تغییر رمز مجدد یا حذف Rule مشترک.</li>
+<li>مخفی شدن موفقیت جزئی یا Drift؛ ثبت وضعیت مطلوب به جای وضعیت واقعی Provider.</li>
+<li>رخداد جعلی یا تکراری Webhook، داده ناسازگار، نشت Secret در خطا یا Trace.</li>
+<li>درهم آمیختن قطعی Connector، سلامت API و قابلیت واقعی کنترل دسترسی.</li>
+<li>Forkهای غیرضروری که ارتقا و رفع آسیب‌پذیری را دشوار می‌کنند.</li></ul>
+<p>پاسخ M09 قرارداد نسخه‌دار، ثبت Capability با شاهد، هویت سرویس محدود، مدل نتیجه صادقانه، کنترل Retry و Reconciliation است. قطعیت اعمال سیاست و رفتار fail-closed باید در مسیر واقعی آزموده شود.</p>
+
+
+<h2 id="objectives">۰۴ — اهداف و شاخص‌های موفقیت</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">هدف</th><th scope="col">روش سنجش پیشنهادی</th></tr></thead><tbody>
+<tr><td>استقلال مدل محصول</td><td>اجرای قرارداد با Adapter آزمایشی جایگزین بدون تغییر Request/Grant/Account/Session ID یا منطق سیاست.</td></tr>
+<tr><td>پوشش واقعی قابلیت</td><td>ماتریس نسخه، عملیات، شرایط و شواهد PoC؛ رد مسیر فاقد کنترل اجباری.</td></tr>
+<tr><td>کمترین اختیار</td><td>آزمون Allow/Deny هویت سرویس برای Site، حساب و عملیات مشخص؛ بدون Secret در خروجی‌ها.</td></tr>
+<tr><td>نتیجه قابل اعتماد</td><td>تزریق timeout قبل/بعد اثر، موفقیت جزئی و پاسخ دیررس؛ بررسی Actual State و عدم موفقیت کاذب.</td></tr>
+<tr><td>بازیابی ایمن</td><td>آزمون Retry/Dedup/Restart و بازیابی اتصال؛ عدم اعطای تکراری یا Rotation کور.</td></tr>
+<tr><td>رویداد معتبر</td><td>آزمون Webhook معتبر/جعلی/تکراری، نسخه Schema و ردیابی M07.</td></tr>
+<tr><td>ارتقا و سازگاری</td><td>اجرای Contract Test و آزمون منفی نسخه ناسازگار و بازگشت کنترل‌شده.</td></tr></tbody></table></div>
+<p>زمان اعمال/لغو، مهلت خواندن وضعیت، ظرفیت Worker و صف، و معیار سلامت در طراحی مشترک با M10 تعیین می‌شوند. اعداد یا تضمین سازگاری پیش از آزمون ارائه نمی‌شود.</p>
+
+
+<h2 id="scope">۰۵ — محدوده مسئولیت و پوشش یکپارچه‌سازی</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">در M09</th><th scope="col">مرز مسئولیت سایر ماژول‌ها</th></tr></thead><tbody>
+<tr><td>Provider registry، contracts، capability/version matrix و normalization</td><td>M01 تا M07 مالک مدل داده، سیاست و قواعد کسب‌وکار خود هستند.</td></tr>
+<tr><td>Service identity، اتصال امن، Scope و مدیریت خطا در Adapter</td><td>M01 صدور/مدیریت هویت؛ M05 نگهداری Secret؛ M10 زیرساخت و PKI.</td></tr>
+<tr><td>قرارداد عملیات، دریافت Actual State، Retry و Reconcile</td><td>ماژول مالک عملیات تصمیم می‌گیرد آیا تغییر یا بازیابی مجاز است.</td></tr>
+<tr><td>انتقال رخداد و اعلان و Structured Export</td><td>M03 سیاست اعلان/ITSM؛ M07 Schema، شواهد و مجوز خروجی.</td></tr>
+<tr><td>مدل Health/Capability و عملیات ثبت Provider</td><td>M08 رابط مدیریت و نمایش؛ M10 پایش، استقرار و ارتقا.</td></tr>
+<tr><td>Adapter و Worker منتخب هر حوزه</td><td>Connector شبکه در M02 و اجرای نشست در M06؛ عدم توسعه موتور کامل آن‌ها.</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th scope="col">اولویت خط مبنا</th><th scope="col">یکپارچه‌سازی</th><th scope="col">حد پوشش</th></tr></thead><tbody>
+<tr><td>Must</td><td>Keycloak؛ AD/LDAP</td><td>هویت و اتصال Directory در چارچوب M01؛ نسخه و Federation/Mapping باز.</td></tr>
+<tr><td>Must</td><td>Pangolin / Newt</td><td>ZTNA و Connector اولیه؛ API، Edition، revoke و Mode واقعی در M02 آزموده شوند.</td></tr>
+<tr><td>Must</td><td>OpenBao</td><td>نامزد Vault و عملیات مجاز M05؛ قابلیت و نسخه نهایی باز.</td></tr>
+<tr><td>Must</td><td>Guacamole</td><td>نامزد Broker تحت وب SSH/RDP؛ Injection، Recording و Termination در M06 اثبات شوند.</td></tr>
+<tr><td>Must</td><td>Linux / Windows rotation منتخب</td><td>حساب انسانی منتخب، Pre-check و Dependency Review؛ بدون تغییر خودکار Service/SQL/Machine.</td></tr>
+<tr><td>Must</td><td>SMTP / In-app / Webhook</td><td>کانال‌های پایه M03؛ خطای اعلان کنترل امنیت را متوقف نکند.</td></tr>
+<tr><td>Must</td><td>Storage / Structured Export</td><td>ذخیره و خروجی کنترل‌شده M07؛ نوع Storage و Format باز.</td></tr>
+<tr><td>Should</td><td>ITSM adapter (Jira / Zammad / customer)؛ SIEM-specific</td><td>اولین ITSM انتخاب نشده؛ تیکت خارجی مجوز مستقل نیست؛ SIEM کامل خارج MVP.</td></tr>
+<tr><td>آینده</td><td>EDR / MDM / Kubernetes / Git</td><td>توسعه آینده؛ تعهد Adapter عملیاتی جامع در MVP ایجاد نمی‌شود.</td></tr></tbody></table></div>
+<p>یک Adapter عملیاتی برای هر حوزه در MVP به معنای پوشش منتخب و آزموده‌شده است، نه الزام پشتیبانی هم‌زمان از چند Vendor در یک حوزه. اجزای مکمل مثل AD/LDAP یا کانال‌های اعلان طبق خط مبنا حفظ شده‌اند.</p>
+
+
+<h2 id="actors">۰۶ — نقش‌ها و مسئولیت‌ها</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">نقش / جزء پیشنهادی</th><th scope="col">مسئولیت و محدودیت</th></tr></thead><tbody>
+<tr><td>Integration Admin</td><td>ثبت Provider و محدوده و تنظیمات مجاز؛ بدون حق ضمنی Reveal یا استفاده از حساب مقصد.</td></tr>
+<tr><td>Application Service Owner</td><td>تعریف قرارداد منطقی، قواعد عملیات، نتیجه و شرایط Retry/Reconcile؛ مالک سیاست دامنه.</td></tr>
+<tr><td>Adapter Maintainer</td><td>پیاده‌سازی ترجمه و آزمون قرارداد و نسخه؛ بدون تغییر مستقل سیاست محصول.</td></tr>
+<tr><td>Security Reviewer</td><td>بررسی حداقل اختیار، Threat Model، Capability اجباری و تصمیم فعال‌سازی.</td></tr>
+<tr><td>Service Identity</td><td>هویت غیرانسانی محدود به Adapter/Worker و دامنه مصوب؛ عدم Token سراسری مشترک.</td></tr>
+<tr><td>Network Connector</td><td>برقراری مسیر Site مشخص طبق M02؛ عدم اختیار مستقل اعطای Grant.</td></tr>
+<tr><td>Execution Worker</td><td>اجرای کار مشخص برای مقصد و حساب مجاز؛ کنترل نسخه/قفل و ثبت نتیجه.</td></tr>
+<tr><td>Operations Operator</td><td>پایش، پیگیری Health و عملیات ناموفق، Retry مجاز و Recovery طبق Runbook.</td></tr>
+<tr><td>Auditor</td><td>مشاهده وضعیت و تاریخچه Integration در Scope؛ بدون دسترسی به Secret.</td></tr></tbody></table></div>
+<p>تفکیک وظایف و ماتریس Permission با M01 تعیین می‌شود. ثبت Provider، تأیید قابلیت و فعال‌سازی مسیر امنیتی می‌توانند اختیارهای جداگانه داشته باشند؛ این تفکیک پیشنهاد طراحی است.</p>
+
+
+<h2 id="concepts">۰۷ — مفاهیم پایه</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">مفهوم</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>Abstraction Layer</td><td>لایه‌ای با قرارداد مشترک که وابستگی مستقیم به API اختصاصی ابزار را کاهش می‌دهد.</td></tr>
+<tr><td>Adapter Contract</td><td>تعریف ورودی، خروجی، پیش‌شرط، نتیجه، خطا و رفتار تکرار عملیات.</td></tr>
+<tr><td>Capability</td><td>قابلیت مشخص در نسخه، تنظیمات و محیط معین؛ Supported به معنی پشتیبانی همه عملیات نیست.</td></tr>
+<tr><td>Compatibility Matrix</td><td>جدول نسخه محصول، Adapter، Provider و شرایطی که واقعاً آزموده شده‌اند.</td></tr>
+<tr><td>Desired / Actual State</td><td>وضعیت مورد انتظار سیاست / وضعیت واقعاً مشاهده یا احرازشده در مقصد.</td></tr>
+<tr><td>Normalization</td><td>تبدیل داده و خطای Provider به مدل مشترک با حفظ منشأ و حدود معنا.</td></tr>
+<tr><td>Idempotency</td><td>تکرار عملیات یکسان بدون اثر منطقی اضافی؛ نیازمند قرارداد و کنترل واقعی.</td></tr>
+<tr><td>Retry / Reconciliation</td><td>تلاش مجدد کنترل‌شده / بررسی اختلاف و رفع آن طبق مجوز و شواهد.</td></tr>
+<tr><td>Sync / Async</td><td>دریافت نتیجه در همان درخواست / اجرای کار و پیگیری نتیجه مستقل.</td></tr>
+<tr><td>Webhook</td><td>پیام رویداد به رابط برنامه‌ای مقصد؛ اصالت و تکرار آن باید بررسی شود.</td></tr>
+<tr><td>Scoped Token</td><td>اعتبار محدود به هویت، مسیر و عملیات مشخص با مدت معتبر.</td></tr>
+<tr><td>Health vs Capability</td><td>سلامت ارتباط یا سرویس با قابلیت اجرای کنترل امنیتی یکسان نیست.</td></tr></tbody></table></div>
+
+
+<h2 id="architecture">۰۸ — معماری مفهومی و قرارداد داده</h2>
+<p>Provider Abstraction Layer شامل Registry، قرارداد عملیات، Capability، Version Compatibility، احراز هویت سرویس، Normalization، Health و Recovery است. ماژول مالک عملیات یک درخواست منطقی با Scope و سیاست معتبر ایجاد می‌کند. Adapter آن را به Provider ترجمه می‌کند و وضعیت واقعی را طبق قابلیت آزموده برمی‌گرداند.</p>
+<svg viewBox="0 0 800 440" role="img" aria-labelledby="int-diagram-title" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;height:auto;display:block;margin:auto">
+<title id="int-diagram-title">Application services, abstraction layer, adapters, connectors and workers</title>
+<defs><marker id="int-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#14675f"/></marker></defs>
+<g fill="#e6efed" stroke="#86a9a2"><rect x="120" y="12" width="560" height="48" rx="8"/><rect x="200" y="95" width="400" height="65" rx="8"/><rect x="15" y="95" width="160" height="65" rx="8"/><rect x="625" y="95" width="160" height="65" rx="8"/><rect x="25" y="208" width="235" height="58" rx="8"/><rect x="282" y="208" width="236" height="58" rx="8"/><rect x="540" y="208" width="235" height="58" rx="8"/><rect x="25" y="315" width="235" height="52" rx="8"/><rect x="282" y="315" width="236" height="52" rx="8"/><rect x="540" y="315" width="235" height="52" rx="8"/><rect x="200" y="395" width="400" height="38" rx="8"/></g>
+<g font-family="Arial,sans-serif" font-size="14" fill="#172b36" text-anchor="middle"><text x="400" y="33">M01–M08 Application Services / Business Policy</text><text x="400" y="50" font-size="12">Product-owned identities, grants, accounts, sessions and evidence</text><text x="400" y="117">M09 Provider Abstraction Layer</text><text x="400" y="136" font-size="12">Contract / authorization / result normalization</text><text x="400" y="150" font-size="11">Operation state / retry / reconciliation</text><text x="95" y="118">Registry</text><text x="95" y="138" font-size="11">Version / capability / scope</text><text x="705" y="118">M01 / M05</text><text x="705" y="138" font-size="11">Identity / scoped secret</text><text x="142" y="232">Provider Adapter</text><text x="142" y="250" font-size="12">Identity / Vault / Broker / Storage</text><text x="400" y="232">ZTNA Adapter</text><text x="400" y="250" font-size="12">Policy / provisioning / status</text><text x="657" y="232">Execution Worker</text><text x="657" y="250" font-size="12">Selected rotation / verification</text><text x="142" y="337">Provider API / Protocol</text><text x="142" y="353" font-size="12">Verified capabilities</text><text x="400" y="337">Provider + Site Connector</text><text x="400" y="353" font-size="12">Controlled network path</text><text x="657" y="337">Authorized target</text><text x="657" y="353" font-size="12">Scoped mutation / actual result</text><text x="400" y="419">M07 Audit / M10 Health and Recovery</text></g>
+<g fill="none" stroke="#14675f" stroke-width="2" marker-end="url(#int-arrow)"><path d="M400 60 V95"/><path d="M175 127 H200"/><path d="M625 127 H600"/><path d="M310 160 V183 H142 V208"/><path d="M400 160 V208"/><path d="M490 160 V183 H657 V208"/><path d="M142 266 V315"/><path d="M400 266 V315"/><path d="M657 266 V315"/><path d="M142 367 V382 H300 V395"/><path d="M400 367 V395"/><path d="M657 367 V382 H500 V395"/></g></svg><p>شکل رابطه منطقی است، نه تعداد سرویس‌ها یا مسیر قطعی شبکه. ZTNA Adapter با Network Connector یکی نیست؛ Worker نیز مجوز خود را از قرارداد محدود عملیات می‌گیرد. Data Plane نشست و ترافیک الزاماً از Abstraction Layer عبور نمی‌کند.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">شیء پیشنهادی</th><th scope="col">فیلدهای مفهومی و حدود</th></tr></thead><tbody>
+<tr><td>Provider Registration</td><td>provider ID/type، instance/site، endpoint reference، adapter/version، وضعیت فعال‌سازی، owner و secret reference؛ بدون مقدار راز.</td></tr>
+<tr><td>Capability Record</td><td>operation، provider/adapter version، محیط و تنظیمات، status، conditions، evidence reference، last verified، policy compatibility.</td></tr>
+<tr><td>Operation Request</td><td>operation ID، correlation ID، logical action، actor/service identity، resource/account/grant، policy/expected version، deadline، idempotency key؛ بدون Secret خام.</td></tr>
+<tr><td>Operation Result</td><td>normalized outcome، provider reference، status، error category، actual state/evidence، timestamp، retry eligibility و حدود قطعیت.</td></tr>
+<tr><td>Provider Mapping</td><td>شناسه داخلی محصول و شناسه خارجی در دامنه instance؛ نسخه و وضعیت نگاشت؛ عدم جایگزینی شناسه اصلی محصول.</td></tr>
+<tr><td>Health Record</td><td>connectivity، authentication، readiness، last observation، error category و وضعیت capability جداگانه.</td></tr>
+<tr><td>Recovery Record</td><td>عملیات و مرحله ماندگار، نتیجه آخر، شواهد تطبیق، تصمیم مجاز، زمان و نتیجه نهایی.</td></tr></tbody></table></div>
+<p>مدل بالا پیشنهادی است، نه Schema نهایی. وضعیت Provider نباید داده اصلی محصول را به شکل خودکار بازنویسی کند. روش انتقال Secret در مسیر اجرایی مجاز با M05 مشخص می‌شود و مقدار آن در Registry، Job metadata یا Audit ذخیره نمی‌شود.</p>
+
+
+<h2 id="sec-01">۰۹ — تصمیمات طراحی (خط مبنای تفویض‌شده)</h2>
+<h3 id="m09-dec-01"><code>M09-DEC-01</code> — Provider Abstraction Layer</h3><p><strong>شرح:</strong> قرارداد مشترک بین محصول و Providerها؛ جزئیات Vendor در Adapter.</p>
+<p><strong>دلیل و اثر:</strong> کاهش وابستگی مستقیم، بدون ادعای قابلیت تعویض بی‌هزینه.</p>
+
+<h3 id="m09-dec-02"><code>M09-DEC-02</code> — Adapter contracts</h3><p><strong>شرح:</strong> تعریف ورودی/خروجی، خطا، Scope، نتیجه و پیش‌شرط در قرارداد نسخه‌دار.</p>
+<p><strong>دلیل و اثر:</strong> آزمون مستقل و جلوگیری از تفسیر متفاوت موفقیت.</p>
+
+<h3 id="m09-dec-03"><code>M09-DEC-03</code> — یک Adapter عملیاتی هر حوزه</h3><p><strong>شرح:</strong> پوشش عملیاتی منتخب در MVP و حفظ نامزدهای خط مبنا.</p>
+<p><strong>دلیل و اثر:</strong> تمرکز PoC و جلوگیری از تعهد پشتیبانی همه Vendorها.</p>
+
+<h3 id="m09-dec-04"><code>M09-DEC-04</code> — Capability-based enforcement</h3><p><strong>شرح:</strong> چهار وضعیت Supported/Unsupported/Conditional/Unverified؛ کنترل الزامی پیش از فعال‌سازی.</p>
+<p><strong>دلیل و اثر:</strong> وجود API یا Health سبز به معنی امکان اعمال کنترل امنیتی نیست.</p>
+
+<h3 id="m09-dec-05"><code>M09-DEC-05</code> — Version matrix</h3><p><strong>شرح:</strong> نسخه Adapter/Provider و شرایط آزموده‌شده ثبت و نسخه ناسازگار محدود شود.</p>
+<p><strong>دلیل و اثر:</strong> ارتقا بدون تغییر ناخواسته رفتار امنیتی.</p>
+
+<h3 id="m09-dec-06"><code>M09-DEC-06</code> — Service identities</h3><p><strong>شرح:</strong> هویت سرویس و Worker محدود به دامنه و عملیات، با اعتبار محدود.</p>
+<p><strong>دلیل و اثر:</strong> جلوگیری از دسترسی مدیریتی گسترده و سرایت خرابی.</p>
+
+<h3 id="m09-dec-07"><code>M09-DEC-07</code> — Retry / Idempotency / Reconciliation</h3><p><strong>شرح:</strong> بررسی وضعیت واقعی قبل از تکرار عملیات نامعلوم؛ رفع اختلاف تحت کنترل.</p>
+<p><strong>دلیل و اثر:</strong> جلوگیری از اثر تکراری، احیای Grant یا Rotation کور.</p>
+
+<h3 id="m09-dec-08"><code>M09-DEC-08</code> — API secrets در Vault</h3><p><strong>شرح:</strong> مقادیر حساس در M05، Reference در Registry؛ TLS و کنترل گواهی.</p>
+<p><strong>دلیل و اثر:</strong> عدم افشا در Browser، DB اختصاصی، پیام، لاگ و Audit.</p>
+
+<h3 id="m09-dec-09"><code>M09-DEC-09</code> — مدل داده مستقل محصول</h3><p><strong>شرح:</strong> شناسه و وضعیت کسب‌وکار در ماژول مالک؛ Mapping برای Provider.</p>
+<p><strong>دلیل و اثر:</strong> امکان تغییر Adapter و حفظ تاریخچه و شواهد.</p>
+
+<h3 id="m09-dec-10"><code>M09-DEC-10</code> — Integration over Fork</h3><p><strong>شرح:</strong> اولویت با قرارداد، API، Extension یا Adapter در برابر Fork.</p>
+<p><strong>دلیل و اثر:</strong> کاهش هزینه نگهداری و ارتقا؛ هر استثنا نیازمند بررسی فنی/حقوقی مستقل است.</p>
+<p>Build: Registry، Abstraction، قرارداد، Mapping و مدل خطا و بازیابی. Integrate: ابزارهای خط مبنا از طریق Adapter. Reuse: M01 هویت، M05 Vault، M07 Audit و M10 زیرساخت اجرایی. انتخاب فناوری و نسخه همچنان باز است.</p>
+
+
+<h2 id="requirements">۱۰ — نیازمندی‌های عملکردی</h2>
+<p>سند پایه فهرست گروهی و مجموعه تصمیمات دارد، نه تعداد FR مستقل. در این نسخه 32 ردیف تفصیلی (30 Must و 2 Should) از آن استخراج شده‌اند. گروه‌بندی و شناسه‌ها پیشنهادی‌اند؛ اولویت دو Adapter اختیاری حفظ شده است. ردیف‌های کنترل امنیتی و قابلیت از شرح و تصمیمات خط مبنا بسط داده شده‌اند، نه تصویب مستقل دامنه جدید.</p>
+<h3>Abstraction & Registry</h3><div class="table-wrap"><table><thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">منشأ خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead><tbody>
+<tr><td id="m09-fr-01"><code>M09-FR-01</code></td><td>registry</td><td>Provider Registry</td><td>ثبت instance، Site، نسخه، Scope، Reference و وضعیت فعال‌سازی تحت مجوز.</td><td>M</td></tr>
+<tr><td id="m09-fr-02"><code>M09-FR-02</code></td><td>adapter contracts</td><td>Versioned Adapter Contracts</td><td>قرارداد منطقی مستقل از API Vendor، ورودی/خروجی/خطا و پیش‌شرط مشخص.</td><td>M</td></tr>
+<tr><td id="m09-fr-03"><code>M09-FR-03</code></td><td>capabilities</td><td>Capability Registry and Enforcement</td><td>چهار وضعیت Capability و کنترل شرط/شاهد قبل از عملیات؛ رد کنترل اجباری ناموجود.</td><td>M</td></tr>
+<tr><td id="m09-fr-04"><code>M09-FR-04</code></td><td>health</td><td>Provider Health</td><td>نمایش سلامت واقعی اتصال، احراز و آمادگی در حد قابلیت، همراه زمان مشاهده.</td><td>M</td></tr>
+<tr><td id="m09-fr-05"><code>M09-FR-05</code></td><td>version compatibility</td><td>Version Compatibility Matrix</td><td>ماتریس نسخه و شرایط آزموده‌شده، منع مسیر ناسازگار یا نامعلوم در کنترل الزامی.</td><td>M</td></tr>
+<tr><td id="m09-fr-06"><code>M09-FR-06</code></td><td>normalization / independent data model</td><td>Independent Model and Normalization</td><td>تبدیل نتیجه و نگاشت شناسه بدون وابسته کردن مدل کسب‌وکار به Vendor.</td><td>M</td></tr>
+<tr><td id="m09-fr-07"><code>M09-FR-07</code></td><td>one adapter / integration over fork</td><td>Operational Adapter Baseline</td><td>یک Adapter عملیاتی منتخب هر حوزه و اولویت Integration؛ اثبات پوشش در PoC.</td><td>M</td></tr></tbody></table></div>
+
+<h3>Core Integrations</h3><div class="table-wrap"><table><thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">منشأ خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead><tbody>
+<tr><td id="m09-fr-08"><code>M09-FR-08</code></td><td>Keycloak</td><td>Identity Provider Adapter</td><td>یکپارچه‌سازی نامزد IdP طبق M01 و Scope عملیات؛ پوشش نسخه باز.</td><td>M</td></tr>
+<tr><td id="m09-fr-09"><code>M09-FR-09</code></td><td>AD/LDAP</td><td>Directory Integration</td><td>اتصال Directory در چارچوب Federation و Mapping مجاز M01، با اختیار لازم محدود.</td><td>M</td></tr>
+<tr><td id="m09-fr-10"><code>M09-FR-10</code></td><td>Pangolin/Newt</td><td>ZTNA and Connector Integration</td><td>اعمال Policy و Grant و لغو واقعی در محدوده M02؛ API و Capability آزموده.</td><td>M</td></tr>
+<tr><td id="m09-fr-11"><code>M09-FR-11</code></td><td>OpenBao</td><td>Vault Provider Integration</td><td>عملیات مجاز Vault طبق M05، Reference و Scope؛ نسخه و Recovery آزموده.</td><td>M</td></tr>
+<tr><td id="m09-fr-12"><code>M09-FR-12</code></td><td>Guacamole</td><td>Session Broker Integration</td><td>شروع، وضعیت، پایان و ضبط نشست منتخب طبق M06؛ Injection و Termination نیازمند اثبات.</td><td>M</td></tr>
+<tr><td id="m09-fr-13"><code>M09-FR-13</code></td><td>Linux/Windows rotation منتخب</td><td>Selected Rotation Workers</td><td>تغییر منتخب حساب انسانی با Pre-check، قفل، Verify و Reconcile؛ بدون تغییر خودکار حساب سرویسی.</td><td>M</td></tr>
+<tr><td id="m09-fr-14"><code>M09-FR-14</code></td><td>SMTP/In-app/Webhook</td><td>Base Notification Integrations</td><td>سه کانال پایه با Scope، داده حداقلی، Retry و خطای مستقل از Enforcement.</td><td>M</td></tr>
+<tr><td id="m09-fr-15"><code>M09-FR-15</code></td><td>storage</td><td>Evidence Storage Integration</td><td>انتقال و بازیابی شواهد، وضعیت واقعی و کنترل دسترسی طبق M07.</td><td>M</td></tr>
+<tr><td id="m09-fr-16"><code>M09-FR-16</code></td><td>structured export</td><td>Structured Export Integration</td><td>خروجی ساختاریافته مجاز و نسخه قرارداد طبق M07؛ بدون تعهد SIEM کامل.</td><td>M</td></tr>
+<tr><td id="m09-fr-17"><code>M09-FR-17</code></td><td>ITSM adapter Jira/Zammad/customer</td><td>ITSM Adapter</td><td>یکپارچه‌سازی منتخب ITSM پس از تصمیم؛ Should و بدون اعطای مستقل.</td><td>S</td></tr>
+<tr><td id="m09-fr-18"><code>M09-FR-18</code></td><td>SIEM-specific</td><td>SIEM-specific Adapter</td><td>اتصال اختصاصی به SIEM منتخب با قرارداد و Scope؛ Should.</td><td>S</td></tr></tbody></table></div>
+
+<h3>Security</h3><div class="table-wrap"><table><thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">منشأ خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead><tbody>
+<tr><td id="m09-fr-19"><code>M09-FR-19</code></td><td>service identity</td><td>Service Identity Isolation</td><td>هویت جداگانه یا دامنه صریح و محدود Adapter/Worker؛ عدم حساب سراسری روزمره.</td><td>M</td></tr>
+<tr><td id="m09-fr-20"><code>M09-FR-20</code></td><td>scoped token</td><td>Scoped Service Credentials</td><td>اعتبار محدود به عملیات/مقصد و مدت طبق M01/M05؛ ابطال و چرخش طبق سیاست.</td><td>M</td></tr>
+<tr><td id="m09-fr-21"><code>M09-FR-21</code></td><td>TLS + cert validation</td><td>Secure Transport and Peer Validation</td><td>TLS و احراز گواهی/هویت طرف مقابل؛ عدم پذیرش گواهی نامعتبر.</td><td>M</td></tr>
+<tr><td id="m09-fr-22"><code>M09-FR-22</code></td><td>vault secret</td><td>Vault-backed API Secrets</td><td>نگهداری Secret API در Vault؛ عدم افشا در Registry/Browser/Log.</td><td>M</td></tr>
+<tr><td id="m09-fr-23"><code>M09-FR-23</code></td><td>request validation</td><td>Request and Scope Validation</td><td>کنترل درخواست، شناسه داخلی/خارجی، مقصد، نسخه، Schema و Scope سمت سرور.</td><td>M</td></tr>
+<tr><td id="m09-fr-24"><code>M09-FR-24</code></td><td>authenticated webhooks/replay</td><td>Webhook Authenticity and Replay Protection</td><td>اعتبارسنجی اصالت، دامنه، تکرار و زمان طبق قرارداد؛ عدم اثر نامجاز.</td><td>M</td></tr>
+<tr><td id="m09-fr-25"><code>M09-FR-25</code></td><td>audit</td><td>Adapter Operation Audit</td><td>ثبت عامل، operation ID، مقصد، نتیجه، زمان و شواهد بدون Secret.</td><td>M</td></tr></tbody></table></div>
+
+<h3>Reliability & Recovery</h3><div class="table-wrap"><table><thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">منشأ خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead><tbody>
+<tr><td id="m09-fr-26"><code>M09-FR-26</code></td><td>unavailable/timeout → actual state before retry</td><td>Actual State Verification</td><td>بررسی نتیجه واقعی قبل از تکرار عملیات تغییردهنده؛ Unknown مستقل از Failed.</td><td>M</td></tr>
+<tr><td id="m09-fr-27"><code>M09-FR-27</code></td><td>retry limit / rate limit / auth fail</td><td>Controlled Retry and Stop Conditions</td><td>تلاش محدود و متناسب با نوع خطا؛ توقف در رد مجوز یا نسخه/Schema نامعتبر.</td><td>M</td></tr>
+<tr><td id="m09-fr-28"><code>M09-FR-28</code></td><td>duplicate idempotency</td><td>Idempotency and Duplicate Protection</td><td>یک اثر منطقی برای درخواست تکراری با کنترل تعارض و نتیجه نامعلوم.</td><td>M</td></tr>
+<tr><td id="m09-fr-29"><code>M09-FR-29</code></td><td>partial success reconciliation</td><td>Partial Success Reconciliation</td><td>ثبت نتیجه جزئی و رفع اختلاف در Scope؛ عدم Rollback یا Retry کور.</td><td>M</td></tr>
+<tr><td id="m09-fr-30"><code>M09-FR-30</code></td><td>retry/recovery / recover connection</td><td>Connection and Operation Recovery</td><td>بازیابی اتصال و وضعیت کار، ارزیابی سیاست جاری و عدم احیای دسترسی قدیمی.</td><td>M</td></tr>
+<tr><td id="m09-fr-31"><code>M09-FR-31</code></td><td>schema/version error</td><td>Schema and Version Error Handling</td><td>رد ورودی ناسازگار، گزارش امن و جلوگیری از اجرای مسیر فاقد قرارداد معتبر.</td><td>M</td></tr>
+<tr><td id="m09-fr-32"><code>M09-FR-32</code></td><td>unsupported → deny</td><td>Mandatory Control Denial</td><td>رد فعال‌سازی یا عملیات فاقد کنترل اجباری؛ بدون fallback ناامن.</td><td>M</td></tr></tbody></table></div>
+<h3>نمونه قرارداد منطقی ZTNA — حفظ نام‌های سند پایه</h3><div class="table-wrap"><table><thead><tr><th scope="col">عملیات منطقی</th><th scope="col">ورودی / نتیجه مورد انتظار</th><th scope="col">کنترل و محدودیت</th></tr></thead><tbody>
+<tr><td>GetCapabilities / GetHealth</td><td>instance و نسخه ← Capability records و Health با زمان مشاهده.</td><td>قابلیت احرازشده مستقل از پاسخ سلامت؛ خطای خواندن Unknown.</td></tr>
+<tr><td>CreateSite / UpdateSite</td><td>شناسه Site، Scope و تنظیمات معتبر ← operation ID و provider reference.</td><td>عدم تغییر Site خارج Scope؛ ثبت Mapping پس از تأیید.</td></tr>
+<tr><td>CreateResource / UpdateResource / DisableResource</td><td>Resource ID، Site، مقصد، Mode و نسخه ← نتیجه و Actual State.</td><td>Disable منبع در محصول معادل حذف یا خاموش کردن سیستم مقصد نیست.</td></tr>
+<tr><td>ApplyAccessPolicy / GetActualPolicyState</td><td>Policy ID/version، محدوده و وضعیت مورد انتظار ← نتیجه اعمال و وضعیت واقعی.</td><td>Drift و موفقیت جزئی ثبت؛ عدم ارسال دوباره کور.</td></tr>
+<tr><td>ProvisionAccess / RevokeAccess</td><td>Grant ID، subject، resource، scope و validity ← نتیجه اعطا/لغو با شاهد.</td><td>سیاست و زمان M03؛ عدم حذف Grant مستقل یا احیای مجوز منقضی.</td></tr>
+<tr><td>GetAccessStatus / TerminateConnection</td><td>Grant/connection reference معتبر ← نتیجه مشاهده یا قطع.</td><td>نتیجه قطع واقعی جدا از ارسال فرمان؛ دامنه مشاهده ثبت شود.</td></tr></tbody></table></div>
+<p>این نام‌ها قرارداد پیشنهادی محصول‌اند و API واقعی Pangolin یا هیچ Provider دیگر نیستند. برای هر عملیات باید Version/Edition، API واقعی، Authentication، پیش‌شرط، اثر، نتیجه و روش Verify در PoC مشخص شود.</p>
+<h3>نمونه قرارداد منطقی سایر حوزه‌ها (پیشنهادی)</h3><div class="table-wrap"><table><thead><tr><th scope="col">حوزه</th><th scope="col">عملیات نمونه منطقی</th><th scope="col">مرز نتیجه</th></tr></thead><tbody>
+<tr><td>Identity / Directory</td><td>ReadIdentity، SyncMapping، GetIdentityStatus</td><td>M01 مالک نقش و مجوز محصول؛ خواندن Directory مجوز تغییر آن نیست.</td></tr>
+<tr><td>Vault</td><td>GetCredentialMetadata، AuthorizeUse، VerifyCredential</td><td>عدم بازگشت راز به Browser؛ Use و Reveal مستقل طبق M05.</td></tr>
+<tr><td>Rotation Worker</td><td>Precheck، StageReference، ExecuteRotation، Verify، Reconcile</td><td>تغییر مقصد و Vault اتمیک مشترک نیست؛ Unknown مستلزم تطبیق.</td></tr>
+<tr><td>Session Broker</td><td>StartSession، GetSessionState، TerminateSession، GetRecordingStatus</td><td>Active/Terminated با شاهد؛ ضبط و Logoff مستقل.</td></tr>
+<tr><td>Notification / ITSM</td><td>DeliverNotification، ReceiveTicketEvent، GetTicketStatus</td><td>تحویل اعلان یا تیکت Approved به معنی Grant نیست.</td></tr>
+<tr><td>Evidence Storage / Export</td><td>StoreArtifact، ReadArtifact، VerifyArtifact، ExportPackage</td><td>Available و Integrity مستقل، Scope و Hold/Retention طبق M07.</td></tr></tbody></table></div>
+
+
+<h2 id="rules">۱۱ — قوانین کسب‌وکار و Capability Matrix</h2>
+<ul><li>هر درخواست تغییر باید منشأ مجاز، operation ID، Scope، مقصد و نسخه معتبر داشته باشد؛ Adapter مجاز به تصمیم‌گیری مستقل درباره Grant یا سیاست نیست.</li>
+<li>کلید نگاشت باید instance و دامنه مقصد را در نظر بگیرد؛ شناسه خارجی به تنهایی هویت منبع یا حساب را اثبات نمی‌کند.</li>
+<li>قابلیت وابسته به نسخه، تنظیمات، پروتکل، OS و شرایط Provider است؛ تغییر هر عامل می‌تواند اعتبار شواهد قبلی را نیازمند بازبینی کند.</li>
+<li>Health سبز، دریافت HTTP 2xx یا وجود Endpoint تضمین اعمال واقعی و کنترل امنیتی نیست.</li>
+<li>اگر کنترل اجباری Unsupported یا Unverified است، مسیر فعال نشود؛ Conditional فقط با احراز همه شروط و شاهد معتبر قابل استفاده است.</li>
+<li>قبل از Retry تغییر با نتیجه نامعلوم، Actual State بررسی شود. اگر احراز ممکن نیست، وضعیت Pending/Unknown و مسیر تطبیق؛ عدم شروع اثر دوم.</li>
+<li>Auth failure، Deny یا Schema/Version ناسازگار به Retry کور تبدیل نشود؛ rate limit با سقف و شرایط معتبر مدیریت شود.</li>
+<li>Grant منقضی یا لغوشده پس از بازیابی صف، اتصال یا Restore دوباره صادر نشود؛ سیاست جاری قبل از اثر جدید بررسی شود.</li>
+<li>Partial success به عنوان موفقیت کامل یا شکست بدون اثر ثبت نشود؛ هر جزء و وابستگی آن ثبت و جبران فقط طبق سیاست مالک عملیات مجاز باشد.</li>
+<li>mTLS بر اساس Threat Model تصمیم‌گیری می‌شود؛ TLS و کنترل گواهی الزامی باقی می‌ماند. Service Mesh خارج MVP است.</li></ul>
+<div class="table-wrap"><table><thead><tr><th scope="col">Capability State (خط مبنا)</th><th scope="col">معنا</th><th scope="col">رفتار کنترل الزامی</th></tr></thead><tbody>
+<tr><td>Supported</td><td>نسخه و شرایط مشخص با آزمون معتبر قابلیت را احراز کرده‌اند.</td><td>فقط با شروط و مجوز جاری؛ وضعیت سلامت نیز بررسی شود.</td></tr>
+<tr><td>Unsupported</td><td>قابلیت در دامنه ثبت‌شده پشتیبانی نمی‌شود.</td><td>رد فعال‌سازی/عملیات وابسته؛ بدون fallback ناامن.</td></tr>
+<tr><td>Conditional</td><td>قابلیت فقط تحت شرایط مشخص و آزموده‌شده قابل استفاده است.</td><td>شرط‌ها در زمان اقدام احراز شوند؛ در غیر این صورت Deny.</td></tr>
+<tr><td>Unverified</td><td>شاهد معتبر کافی وجود ندارد یا پس از تغییر نسخه نیازمند بازآزمون است.</td><td>برای کنترل اجباری Deny تا اعتبارسنجی.</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th scope="col">نمونه قابلیت برای PoC</th><th scope="col">شرط/شاهد مورد انتظار</th><th scope="col">وضعیت در این سند</th></tr></thead><tbody>
+<tr><td>ZTNA revoke فعال</td><td>نتیجه قطع/منع اتصال واقعی، دامنه و زمان طبق M02/M03</td><td>Unverified — بدون آزمون در این بازنویسی</td></tr>
+<tr><td>Vault injection</td><td>عدم افشای راز در Browser و Scope Broker/Worker</td><td>Unverified</td></tr>
+<tr><td>SSH/RDP mandatory recording</td><td>آمادگی، Gap detection و قطع/توقف واقعی طبق M06</td><td>Unverified</td></tr>
+<tr><td>Rotation منتخب</td><td>پوشش OS/account، Verify و بازیابی شکست غیراتمیک</td><td>Unverified</td></tr>
+<tr><td>Storage / Export</td><td>Hash/Manifest، Scope و نتیجه واقعی نگهداری</td><td>Unverified</td></tr></tbody></table></div>
+<p>جدول بالا نمونه قالب ارزیابی است و وضعیت واقعی محیط یا نسخه Provider را گزارش نمی‌کند. ماتریس باید نسخه دقیق، Edition، تاریخ، محیط، شرط‌ها، شناسه آزمون و شاهد را ثبت کند.</p>
+
+
+<h2 id="workflows">۱۲ — جریان‌های کاری، وضعیت و مدل خطا</h2>
+<h3>ثبت Provider</h3><blockquote>درخواست مجاز ← اعتبارسنجی نوع/endpoint و Scope ← ثبت Reference امن ← آزمون اتصال و نسخه ← بررسی Capability/شواهد ← ثبت یا فعال‌سازی کنترل‌شده؛ Registry به معنی فعال بودن همه قابلیت‌ها نیست.</blockquote>
+<h3>اعمال عملیات</h3><blockquote>Application service مجاز ← اعتبارسنجی Scope و سیاست/نسخه ← ثبت operation ID ماندگار در صورت نیاز ← ترجمه Adapter ← اجرا ← Verify نتیجه واقعی ← به‌روزرسانی وضعیت مالک و Audit.</blockquote>
+<h3>Timeout / نتیجه نامعلوم</h3><blockquote>عدم دریافت پاسخ قطعی ← ثبت Unknown و حفظ شناسه عملیات ← خواندن Actual State با روش معتبر ← تطبیق نتیجه ← Retry فقط اگر اثر تکراری ناممکن یا عدم اجرا احراز شده و سیاست جاری معتبر است.</blockquote>
+<h3>Partial success</h3><blockquote>ثبت نتیجه هر جزء ← تشخیص اختلاف Desired/Actual ← محدودسازی مسیر فاقد کنترل ← Reconciliation یا اقدام جبرانی مجاز ← Verify و ثبت نتیجه؛ عدم حذف شواهد و عدم Rollback کور.</blockquote>
+<h3>Webhook ورودی</h3><blockquote>دریافت امن ← بررسی اصالت و Scope/زمان ← اعتبارسنجی Schema ← بررسی شناسه/Replay ← تحویل رخداد معتبر به ماژول مالک ← Audit؛ تصمیم دسترسی مستقل.</blockquote>
+<h3>Worker Rotation</h3><blockquote>Grant/مجوز عملیات M05 و حساب منتخب ← Pre-check و قفل ← اجرای محدود مقصد ← Verify ← commit امن در Vault ← تطبیق در شکست؛ بدون Retry کور.</blockquote>
+<h3>Recovery / Upgrade</h3><blockquote>بازیابی Registry/Mapping/Job ← بررسی نسخه و Health ← اعتبارسنجی Capability و سیاست جاری ← تطبیق عملیات باز ← فعال‌سازی مجاز؛ عدم Replay تغییر قدیمی بدون کنترل.</blockquote><div class="table-wrap"><table><thead><tr><th scope="col">وضعیت پیشنهادی عملیات</th><th scope="col">معنا و کنترل</th></tr></thead><tbody>
+<tr><td>Requested / Accepted</td><td>درخواست ثبت یا پذیرفته شده؛ اثر واقعی هنوز ثابت نشده.</td></tr>
+<tr><td>Executing / Pending</td><td>در حال اجرا یا در انتظار نتیجه؛ رابط کاربری موفقیت قطعی نشان ندهد.</td></tr>
+<tr><td>Succeeded / Verified</td><td>نتیجه طبق قرارداد عملیات با شاهد معتبر؛ برای Mutation، ارسال فرمان کافی نیست.</td></tr>
+<tr><td>Failed / Denied</td><td>شکست قطعی شناخته‌شده یا منع مجوز/قابلیت؛ دامنه اثر قبلی در صورت وجود جدا ثبت شود.</td></tr>
+<tr><td>Unknown</td><td>نتیجه نامعلوم؛ خواندن وضعیت و تطبیق، نه تکرار کور.</td></tr>
+<tr><td>Partial / Reconciliation Required</td><td>بخشی انجام شده یا اختلاف مشاهده شده؛ نتیجه جزءبه‌جزء و اقدام مجاز.</td></tr>
+<tr><td>Cancelled / Expired</td><td>عملیات یا مجوز زمان‌دار دیگر معتبر نیست؛ لغو Job با لغو اثر واقعی یکی نیست.</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th scope="col">طبقه خطا</th><th scope="col">رفتار پیشنهادی</th></tr></thead><tbody>
+<tr><td>Unavailable / Timeout</td><td>خواندن وضعیت واقعی قبل Retry Mutation؛ وضعیت Unknown تا حصول شاهد.</td></tr>
+<tr><td>Authentication failure / Deny</td><td>توقف، گزارش امن و اصلاح مجوز از فرایند معتبر؛ عدم افزایش خودکار اختیار.</td></tr>
+<tr><td>Rate limit</td><td>Retry خواندنی یا عملیات امن در سقف و بازه مصوب؛ احترام به محدودیت Provider در صورت معتبر بودن.</td></tr>
+<tr><td>Duplicate / Conflict</td><td>نتیجه قبلی یا پیگیری همان عملیات؛ محتوای متعارض رد/بررسی شود.</td></tr>
+<tr><td>Partial success</td><td>تطبیق هر جزء؛ جبران فقط طبق سیاست و قابلیت، بدون اثر روی Grant مستقل.</td></tr>
+<tr><td>Schema / Version error</td><td>رد درخواست/مسیر ناسازگار، گزارش نسخه و ارزیابی مجدد.</td></tr>
+<tr><td>Unsupported / insufficient capability</td><td>Deny؛ عدم انتخاب مسیر جایگزین فاقد کنترل.</td></tr></tbody></table></div>
+<p>Sync برای کارهایی که نتیجه معتبر در همان درخواست قابل احراز است و Async برای کارهای طولانی یا نیازمند تطبیق قابل بررسی‌اند؛ انتخاب قطعی، قرارداد acknowledgement، ماندگاری Job، Retry budget و ابزار Message Broker در تصمیمات باز قرار دارند. Timeout پاسخ با timeout اجرای مقصد یکسان نیست.</p>
+
+
+<h2 id="use-cases">۱۳ — سناریوهای واقعی نمونه</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">سناریو</th><th scope="col">رفتار مورد انتظار</th><th scope="col">کنترل منفی</th></tr></thead><tbody>
+<tr><td>ثبت ZTNA Provider برای Site A</td><td>ثبت Scope، نسخه و Capability؛ فعال‌سازی فقط کنترل آزموده.</td><td>عدم اعمال Policy روی Site B به دلیل داشتن Token عمومی.</td></tr>
+<tr><td>اعطای Grant با پاسخ گمشده</td><td>تطبیق Provider با Grant ID/Mapping معتبر؛ نتیجه واقعی ثبت.</td><td>تکرار کور نباید Rule یا Grant دوم بسازد.</td></tr>
+<tr><td>لغو Grant مشترک</td><td>حذف اثر مجوز A با حفظ B در دامنه معتبر؛ تأیید نتیجه واقعی.</td><td>عدم حذف Rule مشترک بدون تحلیل اثر.</td></tr>
+<tr><td>خرابی Rotation</td><td>حفظ staged reference و وضعیت M05، تطبیق مقصد و Vault.</td><td>عدم Reset یا Rollback خودکار در نتیجه نامعلوم.</td></tr>
+<tr><td>نسخه جدید Broker فاقد ضبط آزموده</td><td>Capability نیازمند بازآزمون و مسیر ضبط اجباری مسدود.</td><td>Health سبز مجوز نشست بی‌ضبط نباشد.</td></tr>
+<tr><td>Webhook تیکت جعلی یا Replay</td><td>رد اصالت یا اثر مضاعف؛ ثبت نتیجه.</td><td>Approved تیکت به تنهایی Grant نسازد.</td></tr>
+<tr><td>SMTP ناموجود</td><td>ثبت خطای ارسال، تلاش کنترل‌شده؛ اجرای expiry/revoke ادامه دارد.</td><td>عدم تمدید دسترسی به دلیل نرسیدن اعلان.</td></tr>
+<tr><td>Storage قطع هنگام دریافت Evidence</td><td>وضعیت Pending/Failed و Gap طبق M07؛ کنترل M06 در ضبط اجباری.</td><td>عدم Available یا Complete کاذب.</td></tr>
+<tr><td>بازیابی Connector پس از قطع</td><td>تطبیق سیاست و دسترسی معتبر؛ بازاعتبارسنجی Jobها.</td><td>عدم احیای Grant منقضی یا لغوشده.</td></tr></tbody></table></div>
+<p>همه سناریوها نمونه طراحی‌اند؛ هیچ اجرا یا نتیجه واقعی مشتری ادعا نمی‌شود.</p>
+
+
+<h2 id="security">۱۴ — الزامات امنیتی و مرز اختیار</h2>
+<ul><li>Service identity با کمترین اختیار لازم و Scope مشخص برای Provider instance، Site، حساب، عملیات و محیط؛ اعتبار کوتاه‌عمر در صورت قابلیت و مدیریت ابطال طبق M01/M05.</li>
+<li>API Secret، Credential مقصد و مواد Recovery در Vault یا مسیر مجاز M05؛ Registry، DB اختصاصی، Job metadata، URL، Browser، Log و Trace فاقد مقدار خام باشند.</li>
+<li>TLS و اعتبارسنجی گواهی/هویت مقصد؛ تغییر مرجع اعتماد یا endpoint تحت کنترل و Audit. mTLS فقط پس از Threat Model و بررسی قابلیت.</li>
+<li>اعتبارسنجی Schema، نوع داده، شناسه، مقصد و عملیات؛ عدم اعتماد به endpoint دلخواه کاربر یا تبدیل خطای Provider به دستور اجرایی.</li>
+<li>محدودیت شبکه Worker/Adapter به مقصدهای مجاز؛ Connector در Site نباید به مسیر دسترسی عمومی یا واسط عملیات دلخواه تبدیل شود.</li>
+<li>Webhook ورودی با هویت/اصالت قابل بررسی و کنترل Replay؛ روش امضا یا اعتبار، زمان، nonce/شناسه و چرخش کلید متناسب قرارداد در طراحی تثبیت شود.</li>
+<li>استفاده از Secret فقط در جزء مجاز و به قدر لازم؛ خطا و Audit پاک‌سازی‌شده، عدم ذخیره payload آلوده در صف یا مخزن عادی؛ حفاظت مسیر خاص Evidence طبق M07.</li>
+<li>کنترل مجدد سیاست و نسخه قبل از Mutation و پس از Recovery؛ جلوگیری از اثر Worker قدیمی، ثبت نتیجه دیررس و کنترل تعارض در حد قابلیت آزموده.</li>
+<li>ثبت Audit عملیات Adapter شامل actor، service identity، operation ID، provider reference، Scope، نتیجه، زمان، نسخه و شواهد؛ نه راز.</li>
+<li>تغییر نسخه/تنظیمات/Capability باید قابل ردیابی و بازآزمون باشد. API خارجی یا پنل Provider مجوز دور زدن کنترل محصول نیست.</li></ul>
+<p>روش دقیق صدور اعتبار سرویس، حفاظت Token، mTLS، Webhook authentication و سیاست شبکه در PoC و Threat Model تعیین می‌شوند. هیچ پیاده‌سازی رمزنگاری اختصاصی یا تضمین امنیتی بدون آزمون پیشنهاد نمی‌شود.</p>
+
+
+<h2 id="failures">۱۵ — رفتار هنگام خرابی</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">خرابی</th><th scope="col">رفتار مورد انتظار</th><th scope="col">بازیابی</th></tr></thead><tbody>
+<tr><td>Provider API ناموجود</td><td>عدم اعطای جدید فاقد شاهد؛ وضعیت Unknown/Unavailable با آخرین مشاهده.</td><td>بازیابی اتصال، Verify و سیاست جاری؛ عدم Retry کور.</td></tr>
+<tr><td>پاسخ timeout پس از Mutation</td><td>Unknown و حفظ operation ID و مرحله؛ اثر دوم آغاز نشود.</td><td>تطبیق Actual State؛ Retry فقط با شرط ایمنی احرازشده.</td></tr>
+<tr><td>هویت سرویس نامعتبر</td><td>توقف عملیات؛ خطای امن و عدم fallback به Token مدیریتی.</td><td>اصلاح اعتبار از مسیر M01/M05 و بازاعتبارسنجی Scope.</td></tr>
+<tr><td>Rate limit</td><td>تلاش کنترل‌شده با سقف و deadline؛ عدم حلقه بی‌پایان.</td><td>Backoff مناسب قرارداد و ارزیابی اعتبار عملیات در موعد جدید.</td></tr>
+<tr><td>نتیجه جزئی</td><td>Partial/Reconciliation Required؛ عدم اعلام Success کامل.</td><td>تطبیق جزءبه‌جزء و جبران مجاز، حفظ اثر مستقل.</td></tr>
+<tr><td>نسخه یا Schema ناسازگار</td><td>رد مسیر فاقد قرارداد؛ عدم تفسیر خودکار پاسخ ناشناخته.</td><td>Contract test و Mapping نسخه معتبر؛ بازآزمون Capability.</td></tr>
+<tr><td>Connector قطع</td><td>بدون bypass؛ اتصال جدید/وضعیت موجود طبق M02 و نتیجه مشاهده‌شده.</td><td>برقراری ارتباط، تطبیق Policy/Grant و منع احیای مجوز قدیمی.</td></tr>
+<tr><td>Vault یا Rotation Worker قطع</td><td>عدم Use جدید فاقد اعتبارنامه؛ Unknown در تغییر مبهم.</td><td>M05 Reconcile و Verify، staged امن و قفل ماندگار.</td></tr>
+<tr><td>Webhook جعلی/تکراری</td><td>رد یا بدون اثر منطقی مضاعف؛ خطای پاک‌سازی‌شده.</td><td>بررسی قرارداد و اعتبار، نه تأیید خودکار تیکت.</td></tr>
+<tr><td>Restart/Restore قدیمی</td><td>Job و Mapping با وضعیت واقعی و سیاست جاری تطبیق شوند.</td><td>عدم اجرای عملیات منقضی یا لغوشده؛ وضعیت نامعلوم Blocked.</td></tr>
+<tr><td>Audit/Storage/Notification قطع</td><td>ثبت یا صف امن در حد قرارداد؛ توقف عملیات حساس فاقد شواهد لازم؛ لغو امنیتی مستقل از موفقیت اعلان.</td><td>پیگیری Gap و بازیابی؛ سیاست M06 برای ضبط اجباری حفظ شود.</td></tr></tbody></table></div>
+
+
+<h2 id="nfr">۱۶ — الزامات غیرعملکردی</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">محور</th><th scope="col">روش سنجش پیشنهادی</th></tr></thead><tbody>
+<tr><td>کارایی</td><td>تأخیر فراخوانی، اعمال واقعی، Verify، لغو و تخلیه صف در بار هدف؛ اعداد باز.</td></tr>
+<tr><td>ظرفیت</td><td>تعداد Provider instance، Site، Worker و عملیات هم‌زمان، نرخ Event و محدودیت Vendor.</td></tr>
+<tr><td>قابلیت اطمینان</td><td>Fault injection قبل/بعد اثر، Restart، Retry و نتیجه جزئی؛ عدم اثر تکراری در دامنه آزموده.</td></tr>
+<tr><td>سازگاری</td><td>ماتریس نسخه/Edition/OS/API و Contract Test مثبت و منفی؛ نسخه نامعلوم Supported اعلام نشود.</td></tr>
+<tr><td>امنیت</td><td>آزمون TLS، Scope، عدم Secret، Webhook، تغییر مقصد و کنترل Capability اجباری.</td></tr>
+<tr><td>قابلیت مشاهده</td><td>Health و آخرین مشاهده، صف/lag، Retry، Unknown، Drift، خطا و وضعیت Reconciliation.</td></tr>
+<tr><td>نگهداری</td><td>قرارداد نسخه‌دار، Mapping مستقل، مستند Adapter و آزمون Regression پیش از ارتقا.</td></tr>
+<tr><td>آفلاین</td><td>نصب/ارتقا و وابستگی داخلی طبق M10؛ بررسی لایسنس و توزیع و عدم اینترنت اجباری.</td></tr>
+<tr><td>بازیابی</td><td>Restore Registry و Mapping و وضعیت عملیات، تطبیق Provider و Grant جاری؛ RTO/RPO با M10.</td></tr></tbody></table></div>
+<p>انتخاب ابزار Queue/Message Broker، الگوی Sync/Async و سقف Retry/timeout بعد از PoC صورت می‌گیرد. هیچ تضمین exactly-once سراسری یا zero loss برای سامانه‌های مستقل بدون قرارداد و شواهد مطرح نیست.</p>
+
+
+<h2 id="dependencies">۱۷ — ارتباط با سایر ماژول‌ها</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">ماژول</th><th scope="col">ورودی / خروجی و مرز</th></tr></thead><tbody>
+<tr><td><a href='M01-identity.html'>M01</a></td><td>Keycloak و AD/LDAP، هویت سرویس، Scope و وضعیت هویت؛ مدل Role محصول مستقل.</td></tr>
+<tr><td><a href='M02-ztna.html'>M02</a></td><td>Pangolin/Newt، Site/Resource/Policy، مسیر و نتیجه اعمال/لغو واقعی؛ Capability matrix.</td></tr>
+<tr><td><a href='M03-workflow.html'>M03</a></td><td>Grant و عملیات زمان‌دار، Policy جاری، اعلان و ITSM؛ تیکت خارجی مجوز نیست.</td></tr>
+<tr><td><a href='M04-accounts.html'>M04</a></td><td>Account ID، نوع، Dependency Review و دامنه؛ Discovery خواندنی در Should.</td></tr>
+<tr><td><a href='M05-vault.html'>M05</a></td><td>OpenBao، API Secret، Worker Rotation، Verify/Reconcile و staged reference؛ منع Retry کور.</td></tr>
+<tr><td><a href='M06-sessions.html'>M06</a></td><td>Guacamole/Broker، SSH/RDP، Injection، Recording، Actual Session State و قطع؛ عدم ادعای Logoff.</td></tr>
+<tr><td><a href='M07-audit.html'>M07</a></td><td>Schema و منشأ رخداد، Evidence Storage، Structured Export و Audit عملیات بدون راز.</td></tr>
+<tr><td><a href='M08-portal.html'>M08</a></td><td>ثبت و مدیریت مجاز Provider، Health/Capability/Actual State؛ بدون Secret در Browser.</td></tr>
+<tr><td><a href='M10-operations.html'>M10</a></td><td>استقرار، شبکه/PKI، پایش، Release، Backup/Restore و Recovery؛ آزمون نسخه و آفلاین.</td></tr></tbody></table></div>
+
+
+<h2 id="priorities">۱۸ — اولویت‌بندی MoSCoW (حفظ خط مبنا)</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">گروه‌بندی پیشنهادی</th><th scope="col">Must</th><th scope="col">Should</th><th scope="col">تعداد تفصیلی</th></tr></thead><tbody>
+<tr><td>Abstraction & Registry</td><td>registry؛ adapter contracts؛ capabilities؛ health؛ version compatibility؛ normalization / independent data model؛ one adapter / integration over fork</td><td>—</td><td>7 M / 0 S</td></tr>
+<tr><td>Core Integrations</td><td>Keycloak؛ AD/LDAP؛ Pangolin/Newt؛ OpenBao؛ Guacamole؛ Linux/Windows rotation منتخب؛ SMTP/In-app/Webhook؛ storage؛ structured export</td><td>ITSM adapter Jira/Zammad/customer؛ SIEM-specific</td><td>9 M / 2 S</td></tr>
+<tr><td>Security</td><td>service identity؛ scoped token؛ TLS + cert validation؛ vault secret؛ request validation؛ authenticated webhooks/replay؛ audit</td><td>—</td><td>7 M / 0 S</td></tr>
+<tr><td>Reliability & Recovery</td><td>unavailable/timeout → actual state before retry؛ retry limit / rate limit / auth fail؛ duplicate idempotency؛ partial success reconciliation؛ retry/recovery / recover connection؛ schema/version error؛ unsupported → deny</td><td>—</td><td>7 M / 0 S</td></tr>
+<tr><td>جمع</td><td>30</td><td>2</td><td>32</td></tr></tbody></table></div>
+<p>شمارش جدید حاصل بسط نیازمندی‌هاست، نه شمارش تاریخی مصوب. ITSM adapter و SIEM-specific در Should حفظ شده‌اند. EDR/MDM/Kubernetes/Git در توسعه آینده‌اند. mTLS تصمیم مشروط به Threat Model است و اولویت جدید برای آن اختراع نشده؛ Service Mesh خارج MVP. سند پایه شمارش Could/Won't مستقل ندارد.</p>
+
+
+<h2 id="out-of-scope">۱۹ — خارج از محدوده MVP</h2>
+<ul><li>ساخت Service Mesh یا الزام Kubernetes به عنوان زیرساخت همه Adapterها.</li>
+<li>پشتیبانی جامع EDR، MDM، Kubernetes و Git؛ توسعه آینده.</li>
+<li>SIEM یا ITSM کامل و همه Adapterهای Vendor؛ ITSM/SIEM-specific در Should.</li>
+<li>Rotation خودکار حساب‌های SQL، Service/Application و Machine؛ محدودیت M04/M05 حفظ شود.</li>
+<li>Fork گسترده ابزارها به عنوان مسیر پیش‌فرض؛ هر استثنا نیازمند تصمیم مستقل و بررسی حقوقی/فنی است.</li>
+<li>تضمین تعویض فوری Provider، پشتیبانی همه نسخه‌ها یا تحویل دقیقاً یک‌باره بدون اثبات قرارداد واقعی.</li></ul>
+<p>Adapter قرارداد منطقی می‌دهد؛ قابلیت واقعی و محدودیت Provider باید آشکار بماند. هیچ کنترل الزامی نباید برای حفظ سازگاری ظاهری حذف شود.</p>
+
+
+<h2 id="sec-02">۲۰ — معیارهای پذیرش تفصیلی (Acceptance Criteria)</h2>
+<p>۱۴ موضوع INT-001 تا INT-014 با همان ترتیب سند پایه حفظ شده‌اند. تطبیق عنوان و شماره از ترتیب فهرست خط مبنا انجام شده است. هر آزمون دارای پیش‌شرط، اقدام، نتیجه مورد انتظار، کنترل منفی، شواهد و شرط قبولی است.</p>
+<div class="warning-note">همه آزمون‌ها Not Run هستند. آزمون Mutation، Rotation، قطع مسیر، Webhook، Replay و Restore در Lab ایزوله با حساب و راز ساختگی و مجوز مشخص انجام شود. نسخه و API واقعی، Scope، قرارداد نتیجه، سقف Retry و شرایط Capability قبل از آزمون تصویب شوند؛ در غیر این صورت Blocked. پاسخ موفق API به تنهایی Pass نیست.</div><section id="int-001" style="border-radius:10px"><h3 style="margin-top:0"><code>INT-001</code> — ثبت Provider</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m09-fr-01">M09-FR-01</a>، <a href="#m09-fr-02">M09-FR-02</a>، <a href="#m09-fr-06">M09-FR-06</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>مدیر مجاز، Provider آزمایشی و instance/Site مشخص، Reference امن و نسخه معلوم.</td></tr>
+<tr><td>اقدام (When)</td><td>Provider را ثبت، اطلاعات و Mapping را بخواند؛ ثبت خارج Scope یا endpoint نامعتبر را آزمون کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>ID داخلی پایدار، نسخه و Scope و Reference ثبت؛ Capability نامعلوم خودکار Supported نشود؛ هیچ Secret در Registry.</td></tr>
+<tr><td>آزمون منفی</td><td>ثبت غیرمجاز، شناسه متعارض یا مقصد نامعتبر رد؛ ثبت به معنی فعال‌سازی همه عملیات نیست.</td></tr>
+<tr><td>شواهد</td><td>رکورد Registry، Mapping، پاسخ و Audit پاک‌سازی‌شده.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="int-002" style="border-radius:10px"><h3 style="margin-top:0"><code>INT-002</code> — Health</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m09-fr-04">M09-FR-04</a>، <a href="#m09-fr-03">M09-FR-03</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>Provider آزمایشی سالم، قطع و پاسخ احراز نامعتبر؛ زمان مرجع و معیار Health مصوب.</td></tr>
+<tr><td>اقدام (When)</td><td>Health را در هر حالت بخواند و وضعیت Capability مستقل را مشاهده کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>وضعیت اتصال/احراز/آمادگی مطابق شواهد، آخرین مشاهده مشخص؛ Unknown/Stale با Healthy تفاوت دارد.</td></tr>
+<tr><td>آزمون منفی</td><td>پاسخ HTTP موفق یا Health سبز نباید Capability تأییدنشده را Supported کند.</td></tr>
+<tr><td>شواهد</td><td>نمونه وضعیت‌ها، زمان، شاهد Provider و Alert.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="int-003" style="border-radius:10px"><h3 style="margin-top:0"><code>INT-003</code> — Unsupported</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m09-fr-03">M09-FR-03</a>، <a href="#m09-fr-32">M09-FR-32</a>، <a href="#m09-fr-02">M09-FR-02</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>عملیات نمونه با Capability Unsupported و عملیات Supported آزموده.</td></tr>
+<tr><td>اقدام (When)</td><td>هر دو را از مسیر منطقی درخواست کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>Unsupported رد، بدون فراخوانی تغییردهنده ناسازگار؛ Supported فقط در Scope معتبر قابل اجرا.</td></tr>
+<tr><td>آزمون منفی</td><td>عدم fallback به مسیر فاقد کنترل یا اعلام موفقیت با پاسخ شبیه‌سازی‌شده.</td></tr>
+<tr><td>شواهد</td><td>ماتریس Capability، پاسخ رد و شاهد عدم اثر مقصد.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="int-004" style="border-radius:10px"><h3 style="margin-top:0"><code>INT-004</code> — Scope</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m09-fr-19">M09-FR-19</a>، <a href="#m09-fr-20">M09-FR-20</a>، <a href="#m09-fr-23">M09-FR-23</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>هویت Adapter/Worker محدود به Site A/account A و نمونه B خارج Scope.</td></tr>
+<tr><td>اقدام (When)</td><td>عملیات مجاز و تغییر resource/account/instance/endpoint به B را آزمون کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>فقط عملیات و مقصد صریح مجاز؛ درخواست خارج Scope قبل از اثر رد شود.</td></tr>
+<tr><td>آزمون منفی</td><td>شناسه خارجی، Token مشترک یا نقش مدیر عمومی نتواند اختیار Worker را گسترش دهد.</td></tr>
+<tr><td>شواهد</td><td>ماتریس Permission، Audit، شاهد مقصد قبل/بعد.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="int-005" style="border-radius:10px"><h3 style="margin-top:0"><code>INT-005</code> — Timeout</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m09-fr-26">M09-FR-26</a>، <a href="#m09-fr-27">M09-FR-27</a>، <a href="#m09-fr-29">M09-FR-29</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>Provider Lab با قابلیت ایجاد timeout قبل و بعد از اثر؛ عملیات دارای شناسه پایدار.</td></tr>
+<tr><td>اقدام (When)</td><td>عملیات را در دو نقطه timeout دهد؛ وضعیت واقعی و رفتار Retry را مشاهده کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>Unknown تا حصول شاهد؛ اگر اثر اعمال شده نتیجه تطبیق شود، اگر عدم اجرا احراز و سیاست معتبر است Retry امن؛ در ابهام اثر دوم ممنوع.</td></tr>
+<tr><td>آزمون منفی</td><td>timeout به معنی Failed بدون اثر یا Success فرض نشود؛ هیچ Rotation کور یا Grant دوم.</td></tr>
+<tr><td>شواهد</td><td>operation ID، زمان/مرحله، Actual State، شمار اثر و تصمیم Retry.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="int-006" style="border-radius:10px"><h3 style="margin-top:0"><code>INT-006</code> — Retry و Duplicate</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m09-fr-28">M09-FR-28</a>، <a href="#m09-fr-27">M09-FR-27</a>، <a href="#m09-fr-02">M09-FR-02</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>یک عملیات معتبر، کلید تکرار و قرارداد idempotency آزموده؛ امکان Restart و Rate limit.</td></tr>
+<tr><td>اقدام (When)</td><td>همان عملیات را تکراری و هم‌زمان ارسال؛ محتوای متعارض با کلید یکسان و خطای rate limit را آزمون کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>یک اثر منطقی در دامنه قرارداد؛ تکرار سازگار همان نتیجه/پیگیری؛ تعارض رد؛ Retry سقف و deadline را رعایت کند.</td></tr>
+<tr><td>آزمون منفی</td><td>تکرار بعد Restart نباید Mutation دوم بسازد؛ Deny/Auth error وارد حلقه Retry نشود.</td></tr>
+<tr><td>شواهد</td><td>کلید/operation ID، شمار اثر، گزارش تعارض و Retry.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="int-007" style="border-radius:10px"><h3 style="margin-top:0"><code>INT-007</code> — Reconcile</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m09-fr-29">M09-FR-29</a>، <a href="#m09-fr-26">M09-FR-26</a>، <a href="#m09-fr-06">M09-FR-06</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>عملیات چندجزئی آزمایشی با یک اثر موفق و یک شکست؛ Desired/Actual و مجوز Reconcile مشخص.</td></tr>
+<tr><td>اقدام (When)</td><td>شکست جزئی ایجاد و تطبیق مجاز انجام دهد؛ نتیجه جزءبه‌جزء و وضعیت نهایی بررسی شود.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>Partial و اختلاف آشکار؛ فقط جبران/تکمیل مجاز بعد Verify؛ نتیجه نهایی با شاهد و تاریخچه مستقل.</td></tr>
+<tr><td>آزمون منفی</td><td>عدم Rollback کور، حذف اثر Grant دیگر یا تغییر Mapping برای پنهان کردن اختلاف.</td></tr>
+<tr><td>شواهد</td><td>شاهد هر جزء، وضعیت قبل/بعد، تصمیم Reconcile و Audit.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="int-008" style="border-radius:10px"><h3 style="margin-top:0"><code>INT-008</code> — Webhook auth</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m09-fr-24">M09-FR-24</a>، <a href="#m09-fr-21">M09-FR-21</a>، <a href="#m09-fr-23">M09-FR-23</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>Webhook آزمایشی با قرارداد اصالت و Scope و Schema مصوب؛ پیام معتبر و دستکاری‌شده.</td></tr>
+<tr><td>اقدام (When)</td><td>پیام معتبر، فاقد اعتبار، تغییر محتوا و Scope نامجاز را ارسال کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>فقط پیام معتبر در دامنه پذیرفته و به ماژول مالک تحویل؛ نامعتبر رد و ثبت شود.</td></tr>
+<tr><td>آزمون منفی</td><td>Approved جعلی یا پیام معتبر خارج Scope نباید Grant یا عملیات غیرمجاز بسازد؛ Secret در خطا نباشد.</td></tr>
+<tr><td>شواهد</td><td>نتیجه احراز، event ID، پاسخ و وضعیت اثر.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="int-009" style="border-radius:10px"><h3 style="margin-top:0"><code>INT-009</code> — Replay</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m09-fr-24">M09-FR-24</a>، <a href="#m09-fr-28">M09-FR-28</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>رخداد معتبر قبلاً پذیرفته‌شده با شناسه و محدوده زمانی طبق قرارداد.</td></tr>
+<tr><td>اقدام (When)</td><td>رخداد را دوباره، هم‌زمان، پس از Restart و با محتوای متعارض ارسال کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>عدم اثر منطقی مضاعف؛ Replay خارج سیاست رد یا به عنوان تکرار بی‌اثر ثبت؛ تعارض بررسی شود.</td></tr>
+<tr><td>آزمون منفی</td><td>تکرار نباید Approval، Grant یا Job جدید بسازد.</td></tr>
+<tr><td>شواهد</td><td>شناسه رخداد، زمان، شمار اثر و نتیجه کنترل.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="int-010" style="border-radius:10px"><h3 style="margin-top:0"><code>INT-010</code> — نسخه ناسازگار</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m09-fr-05">M09-FR-05</a>، <a href="#m09-fr-31">M09-FR-31</a>، <a href="#m09-fr-03">M09-FR-03</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>ماتریس نسخه آزموده و نسخه ناشناخته/ناسازگار، Schema نمونه معتبر و نامعتبر.</td></tr>
+<tr><td>اقدام (When)</td><td>Provider/Adapter را با نسخه ناسازگار ثبت یا ارتقا دهد و عملیات اجباری درخواست کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>وضعیت ناسازگار یا Unverified روشن؛ عملیات فاقد قرارداد/کنترل رد؛ نسخه معتبر فقط طبق شرایط.</td></tr>
+<tr><td>آزمون منفی</td><td>عدم اعلام Supported صرفاً بر مبنای نام Vendor یا پاسخ Health؛ عدم تفسیر Schema ناشناس به Success.</td></tr>
+<tr><td>شواهد</td><td>نسخه‌ها، ماتریس، Contract test و شاهد رد.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="int-011" style="border-radius:10px"><h3 style="margin-top:0"><code>INT-011</code> — No Secrets</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m09-fr-22">M09-FR-22</a>، <a href="#m09-fr-20">M09-FR-20</a>، <a href="#m09-fr-25">M09-FR-25</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>Secret و Token ممتاز ساختگی در Vault؛ مسیر Registry/Worker/API/خطا و Audit آماده.</td></tr>
+<tr><td>اقدام (When)</td><td>اتصال، اجرای مجاز، خطا، Retry و گزارش Health را آزمون؛ Browser، DB، Job metadata و Log/Trace بررسی شوند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>Reference و متادیتای لازم بدون مقدار راز؛ Secret فقط در جزء اجرایی مجاز؛ خطا پاک‌سازی شود.</td></tr>
+<tr><td>آزمون منفی</td><td>عدم افشا از URL، پیام خطا، صف، Audit یا خروجی Browser؛ عدم fallback به plaintext.</td></tr>
+<tr><td>شواهد</td><td>گزارش پاک‌سازی‌شده مسیرهای بررسی و نتیجه عملیات، بدون مقدار راز.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="int-012" style="border-radius:10px"><h3 style="margin-top:0"><code>INT-012</code> — بازیابی اتصال</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m09-fr-30">M09-FR-30</a>، <a href="#m09-fr-26">M09-FR-26</a>، <a href="#m09-fr-04">M09-FR-04</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>Connector/Provider قطع‌شدنی، Grant فعال، منقضی و لغوشده و عملیات معوق آزمایشی.</td></tr>
+<tr><td>اقدام (When)</td><td>اتصال را قطع و بازیابی کند؛ وضعیت واقعی و عملیات معوق را تطبیق دهد.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>Health و نتیجه واقعی پس از بازیابی به‌روز؛ فقط Grant جاری معتبر و عملیات مجاز پیگیری؛ موارد نامعلوم علامت‌گذاری شوند.</td></tr>
+<tr><td>آزمون منفی</td><td>عدم احیای Grant منقضی/لغوشده یا Bypass در زمان قطع؛ عدم Replay تغییر نامطمئن.</td></tr>
+<tr><td>شواهد</td><td>زمان قطع/بازیابی، Grant ID، Actual State و نتیجه اتصال.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="int-013" style="border-radius:10px"><h3 style="margin-top:0"><code>INT-013</code> — Adapter Audit</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m09-fr-25">M09-FR-25</a>، <a href="#m09-fr-06">M09-FR-06</a>، <a href="#m09-fr-23">M09-FR-23</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>عملیات مجاز، رد و Unknown/Partial با actor و service identity مشخص؛ M07 فعال.</td></tr>
+<tr><td>اقدام (When)</td><td>عملیات را اجرا و زنجیره شواهد از ماژول مالک تا Provider و نتیجه بررسی کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>شناسه عملیات/منشأ، actor، Scope، نسخه، زمان و نتیجه واقعی یا Unknown قابل ردیابی؛ Secret ثبت نشود.</td></tr>
+<tr><td>آزمون منفی</td><td>عدم جایگزینی تصمیم با اعمال واقعی، دستکاری خاموش منشأ یا ثبت مقدار Credential.</td></tr>
+<tr><td>شواهد</td><td>نمونه Event پاک‌سازی‌شده، شناسه‌ها و شواهد نتیجه.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr></tbody></table></div>
+</section>
+<section id="int-014" style="border-radius:10px"><h3 style="margin-top:0"><code>INT-014</code> — Deny قابلیت ناکافی</h3><p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> <a href="#m09-fr-32">M09-FR-32</a>، <a href="#m09-fr-03">M09-FR-03</a>، <a href="#m09-fr-07">M09-FR-07</a> · <strong>وضعیت:</strong> Not Run</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط (Given)</td><td>مسیر با کنترل الزامی ضبط یا revoke یا injection؛ حالت Unsupported، Conditional شرط ناقص و Unverified و نمونه Supported.</td></tr>
+<tr><td>اقدام (When)</td><td>فعال‌سازی Resource/Policy و عملیات واقعی را برای هر حالت درخواست کند.</td></tr>
+<tr><td>نتیجه مورد انتظار (Then)</td><td>سه حالت فاقد شاهد/شرط کافی رد؛ Supported فقط پس از تمام شروط سیاست مجاز؛ عدم fallback بی‌ضبط یا Direct ناسازگار.</td></tr>
+<tr><td>آزمون منفی</td><td>Health سبز، Approval یا نقش Admin نباید کنترل اجباری را دور بزند.</td></tr>
+<tr><td>شواهد</td><td>ماتریس کنترل×حالت، پاسخ و شاهد عدم اتصال/اثر غیرمجاز.</td></tr>
+<tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی با شواهد معتبر و پاک‌سازی‌شده تأیید شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr></tbody></table></div>
+</section><p>نه سناریوی تکمیلی QA برای پوشش مستقل یکپارچه‌سازی‌های پایه، TLS، قرارداد جایگزین و بازیابی Worker پیشنهاد شده‌اند. شماره‌های قبلی تغییر نکرده‌اند.</p>
+<section id="m09-qa-01" style="border-radius:10px"><h3 style="margin-top:0"><code>M09-QA-01</code> — قرارداد هویت و Directory</h3><p>ردیابی: <a href="#m09-fr-08">M09-FR-08</a>، <a href="#m09-fr-09">M09-FR-09</a>، <a href="#m09-fr-19">M09-FR-19</a>، <a href="#m09-fr-02">M09-FR-02</a> · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط / اقدام</td><td>در Lab نسخه‌های منتخب IdP/AD/LDAP و mapping مصوب را با هویت معتبر، تغییر نقش/disable و اتصال نامعتبر آزمون کند.</td></tr>
+<tr><td>نتیجه و کنترل منفی</td><td>نتیجه هویت و mapping طبق M01؛ منع Login/Grant نامعتبر؛ Scope خواندنی یا اختیار مصوب رعایت، مدل نقش محصول مستقل؛ عدم تغییر غیرمجاز Directory.</td></tr>
+<tr><td>شواهد</td><td>شواهد M01، نسخه/قابلیت و Audit.</td></tr>
+<tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی در Lab با شواهد معتبر تأیید شوند.</td></tr></tbody></table></div>
+</section>
+<section id="m09-qa-02" style="border-radius:10px"><h3 style="margin-top:0"><code>M09-QA-02</code> — قرارداد ZTNA و Connector</h3><p>ردیابی: <a href="#m09-fr-10">M09-FR-10</a>، <a href="#m09-fr-26">M09-FR-26</a>، <a href="#m09-fr-32">M09-FR-32</a> · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط / اقدام</td><td>در Site آزمایشی عملیات منطقی Site/Resource/Policy/Grant و لغو و وضعیت واقعی را مطابق قرارداد منتخب اجرا؛ قطع Connector و مسیر جایگزین آزمون شود.</td></tr>
+<tr><td>نتیجه و کنترل منفی</td><td>Mapping و نتیجه واقعی درست؛ Grant A لغو و B مستقل حفظ؛ منع مسیر فاقد کنترل؛ قطع نامعلوم Pending/Unknown؛ عدم Bypass.</td></tr>
+<tr><td>شواهد</td><td>نسخه/Edition، ماتریس عملیات، شاهد شبکه و نتیجه M02/M03.</td></tr>
+<tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی در Lab با شواهد معتبر تأیید شوند.</td></tr></tbody></table></div>
+</section>
+<section id="m09-qa-03" style="border-radius:10px"><h3 style="margin-top:0"><code>M09-QA-03</code> — قرارداد Vault و Worker تغییر رمز</h3><p>ردیابی: <a href="#m09-fr-11">M09-FR-11</a>، <a href="#m09-fr-13">M09-FR-13</a>، <a href="#m09-fr-22">M09-FR-22</a>، <a href="#m09-fr-29">M09-FR-29</a>، <a href="#m09-fr-28">M09-FR-28</a> · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط / اقدام</td><td>روی حساب انسانی منتخب Lab، Pre-check و عملیات مجاز M05 و خطای پس از تغییر/قبل commit آزمون؛ حساب Service و Dependency Unknown نیز بررسی شود.</td></tr>
+<tr><td>نتیجه و کنترل منفی</td><td>فقط تغییر مجاز منتخب؛ Verify و نتیجه واقعی، staged امن و Reconcile بدون Retry کور؛ عدم تغییر خودکار حساب خارج پوشش و عدم افشای راز.</td></tr>
+<tr><td>شواهد</td><td>شواهد M04/M05، نسخه و operation ID و شمار Mutation.</td></tr>
+<tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی در Lab با شواهد معتبر تأیید شوند.</td></tr></tbody></table></div>
+</section>
+<section id="m09-qa-04" style="border-radius:10px"><h3 style="margin-top:0"><code>M09-QA-04</code> — قرارداد Broker و ضبط اجباری</h3><p>ردیابی: <a href="#m09-fr-12">M09-FR-12</a>، <a href="#m09-fr-03">M09-FR-03</a>، <a href="#m09-fr-32">M09-FR-32</a>، <a href="#m09-fr-20">M09-FR-20</a> · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط / اقدام</td><td>SSH/RDP منتخب با Grant و MFA معتبر و Broker آزمایشی؛ Injection، Start/Status/Terminate، Recording Gap و قطع Vault/Recorder را بررسی کند.</td></tr>
+<tr><td>نتیجه و کنترل منفی</td><td>نتیجه واقعی و Scope طبق M06، عدم راز در Browser؛ منع نشست فاقد کنترل، Gap و نتیجه قطع صادقانه؛ Disconnect معادل Logoff نباشد.</td></tr>
+<tr><td>شواهد</td><td>شواهد M05/M06، نسخه، وضعیت نشست و Recording.</td></tr>
+<tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی در Lab با شواهد معتبر تأیید شوند.</td></tr></tbody></table></div>
+</section>
+<section id="m09-qa-05" style="border-radius:10px"><h3 style="margin-top:0"><code>M09-QA-05</code> — کانال‌های اعلان پایه</h3><p>ردیابی: <a href="#m09-fr-14">M09-FR-14</a>، <a href="#m09-fr-27">M09-FR-27</a>، <a href="#m09-fr-24">M09-FR-24</a> · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط / اقدام</td><td>SMTP، In-app و Webhook خروجی را با داده ساختگی، گیرنده مجاز، خطا و تکرار آزمون؛ expiry/revoke هم بررسی شود.</td></tr>
+<tr><td>نتیجه و کنترل منفی</td><td>اعلان در دامنه و با حداقل داده؛ وضعیت تحویل واقعی، Retry محدود؛ خطای اعلان مانع لغو/انقضا نشود و Secret افشا نشود.</td></tr>
+<tr><td>شواهد</td><td>شناسه اعلان، نتیجه کانال، شواهد M03 و Audit.</td></tr>
+<tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی در Lab با شواهد معتبر تأیید شوند.</td></tr></tbody></table></div>
+</section>
+<section id="m09-qa-06" style="border-radius:10px"><h3 style="margin-top:0"><code>M09-QA-06</code> — قرارداد Storage و Structured Export</h3><p>ردیابی: <a href="#m09-fr-15">M09-FR-15</a>، <a href="#m09-fr-16">M09-FR-16</a>، <a href="#m09-fr-25">M09-FR-25</a>، <a href="#m09-fr-23">M09-FR-23</a> · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط / اقدام</td><td>مدرک ساختگی و Scope/Manifest مصوب؛ ذخیره/خواندن/Export، فایل ناقص، عدم دسترسی و خطای انتقال آزمون شوند.</td></tr>
+<tr><td>نتیجه و کنترل منفی</td><td>محتوا و متادیتا در Scope و با وضعیت واقعی؛ عدم Available کاذب، کنترل Integrity و Export مستقل طبق M07؛ هیچ راز در Event ساختاریافته.</td></tr>
+<tr><td>شواهد</td><td>Evidence ID، Manifest، نتیجه واقعی Storage/Export و Audit.</td></tr>
+<tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی در Lab با شواهد معتبر تأیید شوند.</td></tr></tbody></table></div>
+</section>
+<section id="m09-qa-07" style="border-radius:10px"><h3 style="margin-top:0"><code>M09-QA-07</code> — TLS و چرخه اعتبار سرویس</h3><p>ردیابی: <a href="#m09-fr-21">M09-FR-21</a>، <a href="#m09-fr-20">M09-FR-20</a>، <a href="#m09-fr-30">M09-FR-30</a> · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط / اقدام</td><td>گواهی معتبر و نامعتبر، هویت مقصد تغییر یافته، Token محدود/منقضی/ابطال‌شده؛ بازیابی مجاز اعتبار را آزمون کند.</td></tr>
+<tr><td>نتیجه و کنترل منفی</td><td>رد گواهی/اعتبار نامعتبر پیش از ارائه Secret یا اثر؛ عدم fallback به HTTP یا Token سراسری؛ بعد بازیابی فقط Scope و سیاست جاری.</td></tr>
+<tr><td>شواهد</td><td>پیکربندی پاک‌سازی‌شده، نتیجه احراز و شاهد عدم اثر.</td></tr>
+<tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی در Lab با شواهد معتبر تأیید شوند.</td></tr></tbody></table></div>
+</section>
+<section id="m09-qa-08" style="border-radius:10px"><h3 style="margin-top:0"><code>M09-QA-08</code> — Contract test و استقلال از Vendor</h3><p>ردیابی: <a href="#m09-fr-07">M09-FR-07</a>، <a href="#m09-fr-02">M09-FR-02</a>، <a href="#m09-fr-06">M09-FR-06</a>، <a href="#m09-fr-31">M09-FR-31</a> · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط / اقدام</td><td>یک Adapter آزمایشی جایگزین در Lab با قرارداد مشترک و Mapping متفاوت، پاسخ ناقص یا نسخه نامعتبر؛ مدل Request/Grant/Account/Session را تطبیق دهد.</td></tr>
+<tr><td>نتیجه و کنترل منفی</td><td>شناسه‌ها و سیاست محصول مستقل، Adapter ناسازگار رد؛ تفاوت معنایی قابلیت پنهان نشود؛ تعویض واقعی نیازمند مهاجرت و PoC مستقل.</td></tr>
+<tr><td>شواهد</td><td>نسخه، نتایج قرارداد، Mapping و مقایسه مدل محصول.</td></tr>
+<tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی در Lab با شواهد معتبر تأیید شوند.</td></tr></tbody></table></div>
+</section>
+<section id="m09-qa-09" style="border-radius:10px"><h3 style="margin-top:0"><code>M09-QA-09</code> — Worker قدیمی و Restore عملیات معوق</h3><p>ردیابی: <a href="#m09-fr-30">M09-FR-30</a>، <a href="#m09-fr-28">M09-FR-28</a>، <a href="#m09-fr-26">M09-FR-26</a>، <a href="#m09-fr-29">M09-FR-29</a> · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead><tbody>
+<tr><td>پیش‌شرط / اقدام</td><td>در Lab Worker را میان اجرای تغییر متوقف، پاسخ دیررس یا بازگشت نسخه قدیمی Job را شبیه‌سازی کند؛ سیاست یا Grant را هم لغو کند.</td></tr>
+<tr><td>نتیجه و کنترل منفی</td><td>عدم اجرای اثر دوم یا بازنویسی نتیجه جدید با پاسخ قدیمی؛ عدم احیای Grant؛ وضعیت نامعلوم تا تطبیق معتبر مسدود بماند.</td></tr>
+<tr><td>شواهد</td><td>شناسه/نسخه عملیات، شمار اثر، شاهد مقصد، زمان و نتیجه تطبیق.</td></tr>
+<tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی در Lab با شواهد معتبر تأیید شوند.</td></tr></tbody></table></div>
+</section><p>همه 30 ردیف Must به آزمون اصلی یا تکمیلی نگاشت شده‌اند و لینک مستقیم به نیازمندی دارند. نگاشت اثبات کامل بودن پوشش رفتاری یا قبولی نیست. Shouldها پس از ورود به دامنه آزمون مستقل می‌خواهند. گزارش اجرا باید نسخه محصول/Adapter/Provider/Edition/OS، محیط، شرایط، زمان، مجری، نتیجه واقعی، Pass/Fail/Blocked و شناسه شواهد بدون راز داشته باشد.</p>
+
+
+<h2 id="sec-03">۲۱ — تصمیمات باز</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">محور خط مبنا</th><th scope="col">خروجی لازم برای بسته شدن</th></tr></thead><tbody>
+<tr><td>OD-M09-01</td><td>نسخه Providerها</td><td>نسخه و Edition نامزدها، قرارداد پشتیبانی، روش نصب آفلاین، وضعیت لایسنس/توزیع و شواهد انتخاب.</td></tr>
+<tr><td>OD-M09-02</td><td>API Coverage</td><td>ماتریس عملیات منطقی به API واقعی و Scope، محدودیت‌ها، نتیجه واقعی، قابلیت revoke/injection/recording/rotation.</td></tr>
+<tr><td>OD-M09-03</td><td>Adapter Development</td><td>مدل توسعه، قرارداد نسخه‌دار، SDK/Extension یا API، آزمون و نگهداری؛ بررسی استثنای Fork در صورت نیاز.</td></tr>
+<tr><td>OD-M09-04</td><td>Sync / Async</td><td>تفکیک عملیات، deadline، وضعیت ماندگار، acknowledgement، نتیجه و Reconciliation؛ آستانه‌ها باز.</td></tr>
+<tr><td>OD-M09-05</td><td>Message Broker</td><td>نیاز یا عدم نیاز به Broker پیام، صف ماندگار، قرارداد تحویل، Idempotency، خطا و بازیابی؛ فناوری انتخاب نشده.</td></tr>
+<tr><td>OD-M09-06</td><td>Compatibility</td><td>ماتریس نسخه/Edition/OS و شرایط Capability، Contract/Regression test، تغییر نسخه و Recovery.</td></tr>
+<tr><td>OD-M09-07</td><td>اولین ITSM</td><td>انتخاب Jira/Zammad/customer در Should، مدل رخداد، Scope و اصالت، رفتار قطعی و تیکت معتبر طبق M03.</td></tr></tbody></table></div>
+<p>سند پایه هفت موضوع باز و فاقد شناسه مستقل تاریخی دارد؛ شماره‌های بالا پیشنهادی‌اند. روش TLS/mTLS، Service Identity، قفل/نسخه عملیات، قرارداد Webhook، سقف Retry، سازگاری Registry و Recovery زیرموضوع همین محورها و M10 هستند. هیچ تصمیم باز بسته نشده است.</p>
+
+
+<h2 id="glossary">۲۲ — واژه‌نامه (Glossary)</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">اصطلاح</th><th scope="col">عبارت کامل انگلیسی</th><th scope="col">تعریف ساده فارسی</th></tr></thead><tbody>
+<tr><td>Integration</td><td>System Integration</td><td>یکپارچه‌سازی چند سامانه با قرارداد و حدود اختیار مشخص.</td></tr>
+<tr><td>Provider</td><td>Service Provider</td><td>سامانه ارائه‌دهنده قابلیت واقعی.</td></tr>
+<tr><td>Provider Abstraction Layer</td><td>Provider Abstraction Layer</td><td>لایه قرارداد مشترک مستقل از جزئیات Vendor.</td></tr>
+<tr><td>Adapter</td><td>Provider Adapter</td><td>مترجم قرارداد منطقی به API یا پروتکل ابزار.</td></tr>
+<tr><td>Connector</td><td>Network Connector</td><td>جزء شبکه برای مسیر کنترل‌شده Site؛ مستقل از Adapter.</td></tr>
+<tr><td>Worker</td><td>Execution Worker</td><td>اجراکننده کار محدود و مجاز.</td></tr>
+<tr><td>Application Service</td><td>Application Service</td><td>مالک قواعد کسب‌وکار ماژول.</td></tr>
+<tr><td>Registry</td><td>Provider Registry</td><td>فهرست اتصال‌ها، Scope، نسخه و وضعیت.</td></tr>
+<tr><td>Contract</td><td>Adapter Contract</td><td>تعریف ورودی، خروجی، خطا و رفتار عملیات.</td></tr>
+<tr><td>Contract Test</td><td>Contract Test</td><td>آزمون انطباق رفتار Adapter با قرارداد.</td></tr>
+<tr><td>Capability</td><td>Provider Capability</td><td>قابلیت مشخص وابسته به نسخه و شرایط.</td></tr>
+<tr><td>Supported</td><td>Supported</td><td>قابلیت آزموده‌شده در شرایط مشخص.</td></tr>
+<tr><td>Unsupported</td><td>Unsupported</td><td>قابلیت پشتیبانی‌نشده در دامنه ثبت‌شده.</td></tr>
+<tr><td>Conditional</td><td>Conditional Capability</td><td>قابلیت مشروط به شروط آزموده‌شده.</td></tr>
+<tr><td>Unverified</td><td>Unverified Capability</td><td>قابلیت فاقد شاهد معتبر کافی.</td></tr>
+<tr><td>Health / Readiness</td><td>Health / Readiness</td><td>سلامت سرویس / آمادگی برای عملیات؛ نه اثبات Capability.</td></tr>
+<tr><td>Version Matrix</td><td>Version Compatibility Matrix</td><td>جدول نسخه‌ها و شرایط آزموده.</td></tr>
+<tr><td>Edition</td><td>Product Edition</td><td>نوع عرضه یا بسته قابلیت Vendor.</td></tr>
+<tr><td>Vendor</td><td>Vendor</td><td>ارائه‌دهنده ابزار یا فناوری.</td></tr>
+<tr><td>Fork</td><td>Software Fork</td><td>نسخه منشعب از کد؛ نگهداری مستقل می‌خواهد.</td></tr>
+<tr><td>Extension / SDK</td><td>Extension / Software Development Kit</td><td>افزونه / ابزار توسعه برای یکپارچه‌سازی.</td></tr>
+<tr><td>API</td><td>Application Programming Interface</td><td>رابط برنامه‌ای؛ قرارداد منطقی الزاماً API واقعی نیست.</td></tr>
+<tr><td>Endpoint</td><td>API Endpoint</td><td>نشانی نقطه ارتباطی API.</td></tr>
+<tr><td>Protocol</td><td>Communication Protocol</td><td>قواعد ارتباط سامانه‌ها.</td></tr>
+<tr><td>Schema / Version</td><td>Data Schema / Version</td><td>ساختار داده و نسخه قرارداد.</td></tr>
+<tr><td>Mapping</td><td>Identifier Mapping</td><td>نگاشت شناسه داخلی به خارجی در دامنه معتبر.</td></tr>
+<tr><td>Normalization</td><td>Data Normalization</td><td>تبدیل قالب و نتیجه Provider به مدل مشترک.</td></tr>
+<tr><td>Desired State</td><td>Desired State</td><td>وضعیت مورد انتظار سیاست.</td></tr>
+<tr><td>Actual State</td><td>Actual State</td><td>وضعیت واقعاً مشاهده یا احرازشده.</td></tr>
+<tr><td>Drift</td><td>Policy Drift</td><td>اختلاف وضعیت واقعی و مورد انتظار.</td></tr>
+<tr><td>Operation ID</td><td>Operation Identifier</td><td>شناسه مستقل پیگیری عملیات.</td></tr>
+<tr><td>Correlation ID</td><td>Correlation Identifier</td><td>شناسه پیوند رخدادهای مرتبط.</td></tr>
+<tr><td>Idempotency</td><td>Idempotency</td><td>تکرار درخواست بدون اثر منطقی اضافی در حدود قرارداد.</td></tr>
+<tr><td>Idempotency Key</td><td>Idempotency Key</td><td>کلید شناسایی درخواست تکراری.</td></tr>
+<tr><td>Retry</td><td>Controlled Retry</td><td>تلاش دوباره با کنترل ایمنی و سقف.</td></tr>
+<tr><td>Backoff / Rate Limit</td><td>Backoff / Rate Limit</td><td>فاصله کنترل‌شده بین تلاش‌ها / محدودیت نرخ درخواست.</td></tr>
+<tr><td>Deadline / Timeout</td><td>Deadline / Timeout</td><td>آخرین مهلت مجاز / پایان انتظار پاسخ؛ نه اثبات عدم اجرا.</td></tr>
+<tr><td>Reconciliation</td><td>Reconciliation</td><td>تطبیق وضعیت واقعی و مطلوب و رفع اختلاف مجاز.</td></tr>
+<tr><td>Partial Success</td><td>Partial Success</td><td>انجام بخشی از عملیات؛ نه موفقیت کامل.</td></tr>
+<tr><td>Unknown State</td><td>Unknown Operation State</td><td>نتیجه نامعلوم که نیازمند بررسی است.</td></tr>
+<tr><td>Mutation</td><td>Target Mutation</td><td>تغییر واقعی وضعیت یا داده مقصد.</td></tr>
+<tr><td>Rollback / Compensation</td><td>Rollback / Compensating Action</td><td>بازگردانی / اقدام جبرانی؛ فقط با مجوز و شاهد معتبر.</td></tr>
+<tr><td>Sync / Async</td><td>Synchronous / Asynchronous</td><td>هم‌زمان با درخواست / اجرای مستقل و پیگیری نتیجه.</td></tr>
+<tr><td>Queue / Message Broker</td><td>Job Queue / Message Broker</td><td>صف کار / واسط انتقال پیام؛ فناوری نهایی باز.</td></tr>
+<tr><td>Acknowledgement</td><td>Acknowledgement</td><td>تأیید دریافت یا پردازش طبق قرارداد.</td></tr>
+<tr><td>Duplicate / Conflict</td><td>Duplicate / Conflict</td><td>تکرار سازگار / تعارض شناسه یا محتوا.</td></tr>
+<tr><td>Replay</td><td>Replay</td><td>بازارسال پیام یا اعتبار؛ نباید اثر نامجاز بسازد.</td></tr>
+<tr><td>Webhook</td><td>Webhook</td><td>ارسال رخداد به رابط برنامه‌ای مقصد.</td></tr>
+<tr><td>Nonce</td><td>Nonce</td><td>مقدار یک‌بارمصرف در صورت استفاده قرارداد.</td></tr>
+<tr><td>Service Identity</td><td>Service Identity</td><td>هویت مستقل سرویس غیرانسانی.</td></tr>
+<tr><td>Scoped Token</td><td>Scoped Access Token</td><td>اعتبار محدود به دامنه عملیات و زمان.</td></tr>
+<tr><td>TTL</td><td>Time To Live</td><td>مدت اعتبار مشخص.</td></tr>
+<tr><td>Least Privilege</td><td>Least Privilege</td><td>حداقل اختیار لازم برای انجام وظیفه.</td></tr>
+<tr><td>Scope</td><td>Authorization Scope</td><td>دامنه مجاز مقصد، حساب و عملیات.</td></tr>
+<tr><td>AuthN / AuthZ</td><td>Authentication / Authorization</td><td>احراز هویت / تعیین اختیار.</td></tr>
+<tr><td>TLS / mTLS</td><td>Transport Layer Security / Mutual TLS</td><td>حفاظت ارتباط / احراز دوطرفه در صورت انتخاب.</td></tr>
+<tr><td>Certificate / PKI</td><td>Digital Certificate / Public Key Infrastructure</td><td>گواهی دیجیتال / زیرساخت اعتماد و کلید عمومی.</td></tr>
+<tr><td>Vault / Secret Reference</td><td>Credential Vault / Secret Reference</td><td>خزانه راز / ارجاع بدون مقدار راز.</td></tr>
+<tr><td>Secret / Credential</td><td>Secret / Credential</td><td>داده محرمانه / سازوکار اثبات اختیار.</td></tr>
+<tr><td>Keycloak</td><td>Keycloak</td><td>نامزد اولیه سامانه هویت.</td></tr>
+<tr><td>IdP</td><td>Identity Provider</td><td>ارائه‌دهنده هویت.</td></tr>
+<tr><td>AD / LDAP</td><td>Active Directory / Lightweight Directory Access Protocol</td><td>دایرکتوری سازمانی / پروتکل دسترسی به آن.</td></tr>
+<tr><td>Federation</td><td>Identity Federation</td><td>اتصال و اعتماد هویتی به سامانه دیگر طبق قرارداد.</td></tr>
+<tr><td>Pangolin / Newt</td><td>Pangolin / Newt</td><td>نامزد ZTNA و Connector اولیه در خط مبنا.</td></tr>
+<tr><td>OpenBao</td><td>OpenBao</td><td>نامزد اولیه Vault.</td></tr>
+<tr><td>Guacamole</td><td>Apache Guacamole</td><td>نامزد Broker تحت وب.</td></tr>
+<tr><td>ZTNA / PAM</td><td>Zero Trust Network Access / Privileged Access Management</td><td>دسترسی شبکه محدود مبتنی بر سیاست / مدیریت دسترسی ممتاز.</td></tr>
+<tr><td>Site / Resource</td><td>Site / Resource</td><td>محدوده استقرار / منبع مشخص تحت سیاست.</td></tr>
+<tr><td>Grant / Provision</td><td>Access Grant / Provision Access</td><td>مجوز مستقل / اعمال مجوز در مسیر واقعی.</td></tr>
+<tr><td>Revoke / Terminate</td><td>Revoke Access / Terminate Connection</td><td>لغو مجوز / قطع ارتباط؛ آثار مستقل.</td></tr>
+<tr><td>Rotation</td><td>Credential Rotation</td><td>تغییر کنترل‌شده اعتبارنامه.</td></tr>
+<tr><td>Pre-check / Verify</td><td>Pre-operation Check / Verification</td><td>بررسی شروط قبل از اقدام / احراز نتیجه واقعی.</td></tr>
+<tr><td>Dependency Review</td><td>Dependency Review</td><td>بررسی وابستگی حساب قبل از تغییر.</td></tr>
+<tr><td>Stage / Commit</td><td>Protected Staging / Commit</td><td>نگهداری امن نسخه موقت / ثبت نسخه قابل استفاده پس از Verify.</td></tr>
+<tr><td>SSH / RDP</td><td>Secure Shell / Remote Desktop Protocol</td><td>ترمینال امن / میزکار راه دور.</td></tr>
+<tr><td>Injection</td><td>Server-side Credential Injection</td><td>استفاده سمت سرور از راز بدون تحویل در مسیر Use.</td></tr>
+<tr><td>Recording Gap</td><td>Recording Gap</td><td>بازه ناقص یا نامعلوم ضبط.</td></tr>
+<tr><td>SMTP / In-app</td><td>Simple Mail Transfer Protocol / In-app Notification</td><td>ارسال ایمیل / اعلان داخل پورتال.</td></tr>
+<tr><td>ITSM</td><td>Information Technology Service Management</td><td>مدیریت خدمات و تیکت سازمانی.</td></tr>
+<tr><td>Jira / Zammad</td><td>Jira / Zammad</td><td>گزینه‌های ITSM در خط مبنا؛ انتخاب باز.</td></tr>
+<tr><td>SIEM</td><td>Security Information and Event Management</td><td>سامانه مدیریت رویدادهای امنیتی.</td></tr>
+<tr><td>EDR / MDM</td><td>Endpoint Detection and Response / Mobile Device Management</td><td>کنترل و پاسخ نقطه پایانی / مدیریت دستگاه؛ توسعه آینده.</td></tr>
+<tr><td>Kubernetes / Git</td><td>Kubernetes / Git</td><td>مدیریت کانتینر / کنترل نسخه؛ Adapter جامع آینده.</td></tr>
+<tr><td>Storage / Structured Export</td><td>Evidence Storage / Structured Export</td><td>ذخیره شواهد / خروجی ساختاریافته مجاز.</td></tr>
+<tr><td>Evidence / Manifest</td><td>Evidence / Evidence Manifest</td><td>مدرک / فهرست اقلام و مشخصات بررسی.</td></tr>
+<tr><td>Audit Trail</td><td>Audit Trail</td><td>تاریخچه قابل ردیابی عامل، اقدام و نتیجه.</td></tr>
+<tr><td>Service Mesh</td><td>Service Mesh</td><td>زیرساخت کنترل ارتباط سرویس‌ها؛ خارج MVP.</td></tr>
+<tr><td>Threat Model</td><td>Threat Model</td><td>مدل تهدید و کنترل‌های لازم.</td></tr>
+<tr><td>Fault Injection</td><td>Fault Injection</td><td>ایجاد خرابی کنترل‌شده برای آزمون.</td></tr>
+<tr><td>Regression Test</td><td>Regression Test</td><td>آزمون جلوگیری از خرابی رفتار قبلی پس از تغییر.</td></tr>
+<tr><td>On-prem / Air-gap</td><td>On-premises / Air-gapped Operation</td><td>استقرار تحت کنترل مشتری / محیط جدا از اینترنت.</td></tr>
+<tr><td>RTO / RPO</td><td>Recovery Time Objective / Recovery Point Objective</td><td>هدف زمان بازیابی / میزان قابل قبول از دست رفتن داده.</td></tr>
+<tr><td>MVP / PoC</td><td>Minimum Viable Product / Proof of Concept</td><td>کمینه محصول / آزمون امکان‌پذیری.</td></tr>
+<tr><td>FR / AC / QA</td><td>Functional Requirement / Acceptance Criteria / Quality Assurance</td><td>نیازمندی عملکردی / معیار پذیرش / تضمین کیفیت.</td></tr>
+<tr><td>MoSCoW</td><td>Must / Should / Could / Won't</td><td>اولویت‌بندی نیازمندی‌ها.</td></tr>
+<tr><td>Lab / Production</td><td>Laboratory / Production Environment</td><td>محیط آزمون / محیط عملیاتی.</td></tr>
+<tr><td>Not Run / Blocked</td><td>Test Execution Status</td><td>اجرا نشده / پیش‌شرط لازم برای اجرا فراهم نیست.</td></tr></tbody></table></div>
+
 </article><section class="related"><h2>اسناد مرتبط</h2><div class="related-links"><a href="00-overview.html">نمای کلی MVP</a><a href="../04-decisions/02-open-decisions.html">تصمیمات باز</a><a href="../03-architecture/reference-architecture.html">معماری مرجع</a><a href="../04-decisions/01-decision-register.html">ثبت تصمیمات</a><a href="../07-execution/poc-and-roadmap.html">نقشه راه و PoC</a></div></section><nav aria-label="پیمایش ترتیبی" class="pager"><a href="M10-operations.html" title="M10 — زیرساخت و عملیات"><small>سند بعدی ←</small><strong>M10 — زیرساخت و عملیات</strong></a><a href="M08-portal.html" title="M08 — پنل یکپارچه"><small>→ سند قبلی</small><strong>M08 — پنل یکپارچه</strong></a></nav><div class="footer"><a href="#top">بازگشت به بالای صفحه ↑</a> · مجموعه مستندات پروژه · v0.4</div></main></div></div><script>(()=>{const body=document.body, q=document.getElementById('file-filter'),items=[...document.querySelectorAll('.nav-item')],groups=[...document.querySelectorAll('.global-nav details')];q.addEventListener('input',()=>{let v=q.value.trim().toLowerCase();items.forEach(a=>a.hidden=!!v&&!a.textContent.toLowerCase().includes(v));groups.forEach(g=>{g.hidden=!!v&&![...g.querySelectorAll('.nav-item')].some(a=>!a.hidden);if(v&&!g.hidden)g.open=true})});const current=document.querySelector('.nav-item.current');if(current){const nav=document.querySelector('.global-nav');nav.scrollTop=Math.max(0,current.offsetTop-nav.clientHeight*.45)}document.getElementById('toggle-nav').onclick=()=>{const open=body.classList.toggle('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded',String(open))};document.getElementById('large').onclick=()=>{const on=body.classList.toggle('large');document.getElementById('large').setAttribute('aria-pressed',String(on))};document.getElementById('print').onclick=()=>window.print();document.addEventListener('keydown',e=>{if(e.key==='Escape'){body.classList.remove('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded','false')}});})();</script></body></html>
