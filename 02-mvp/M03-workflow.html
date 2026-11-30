@@ -11,77 +11,1360 @@
 html body,html body .site-shell,html body .work,html body .global-nav,html body .doc-content,html body .doc-content table,html body .local-toc,html body .toolbar,html body .page-head,html body .related,html body .pager,html body .footer,html body button,html body input,html body select,html body textarea {font-family:Vazir,Vazirmatn,"Portal Vazir",Tahoma,"Segoe UI",Arial,sans-serif !important;}
 /* Keep commands and identifiers legible and aligned. */
 html body .doc-content pre,html body .doc-content code,html body .doc-content kbd,html body .doc-content samp {font-family:Consolas,"Courier New",monospace !important;}
-</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a class="nav-item" href="../00-original/enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a class="nav-item" href="M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a class="nav-item" href="M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a aria-current="page" class="nav-item current" href="M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a class="nav-item" href="M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a class="nav-item" href="M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a class="nav-item" href="M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a class="nav-item" href="M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a class="nav-item" href="M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a class="nav-item" href="M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="M04-accounts.html" title="M04 — حساب‌های ممتاز">← بعدی</a><a class="tool" href="M02-ztna.html" title="M02 — ZTNA و منابع">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">مشخصات محصول و MVP · 8/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 8 / 56 · مشخصات محصول و MVP</div><h1>M03 — Access Request &amp; Approval</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۳</span><span>نسخه تجمیعی / خط مبنای طراحی</span><span>۸ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:14.29%"></span></div></header><details class="local-toc" id="contents" open=""><summary>فهرست مطالب همین سند</summary><ul class="toc-links"><li><a class="" href="#sec-01">تصمیمات</a></li><li><a class="" href="#sec-02">مدل اجرایی</a></li><li><a class="" href="#sec-03">اولویت‌های کامل</a></li><li><a class="" href="#sec-04">پذیرش (WF-001..040 به ترتیب)</a></li><li><a class="" href="#sec-05">باز OD-M03-01..14</a></li></ul></details><article class="doc-content" id="doc">
-<p>وضعیت: ۱۰ تصمیم و ۶۱ اولویت تأییدشده (44 M / 10 S / 3 C / 4 W). قواعد تکمیلی طراحی‌اند.</p>
-<h2 id="sec-01">تصمیمات</h2>
-<ol>
-<li>مدل/منطق اختصاصی Workflow با امکان موتور آماده.</li>
-<li>Standing، On-demand، Approval-based، Emergency.</li>
-<li>بدون تأیید مجدد برای دسترسی مصوب، Policy-based، Single و Sequential.</li>
-<li>Access Request Center مستقل + ITSM adapter.</li>
-<li>الزام تأیید قابل تنظیم بر اساس Resource، Role، Mode و حساسیت.</li>
-<li>Approver: approve/reject/revise/restrict در چارچوب سیاست.</li>
-<li>HARD_TERMINATION، GRACE_PERIOD، FINISH_EXISTING_SESSION با سقف زمان و قابلیت Provider.</li>
-<li>Emergency زمان‌دار، کنترل‌شده، ثبت‌شده و بازبینی.</li>
-<li>In-app، SMTP، Webhook؛ بقیه آینده.</li>
-<li>Request، Grant، Session مستقل؛ تأیید اعطا و لغو واقعی.</li>
-</ol>
-<h2 id="sec-02">مدل اجرایی</h2>
-<p>Request: ID، identity، resource، account، method، reason، start، duration، ticket، owner، workflow، comment؛ attachment اختیاری. نمایش فقط منابع قابل درخواست. Approver: مالک، امنیت، کاربر یا گروه؛ عدم Self-approval، تفکیک وظایف، scope. تأیید به نسخه درخواست متصل؛ افزایش مدت/تغییر مقصد یا حساب/مسیر نیازمند ارزیابی مجدد. انقضا حتی در خرابی scheduler؛ هیچ تمدید نامحدود؛ سیاست جاری قبل از فعال‌سازی. مجوزهای هم‌پوشان بدون حذف اشتباه مجوز دیگر؛ نشست بدون ارزیابی به Grant دیگر منتقل نشود. Emergency workflow با Break-glass recovery متفاوت است. Webhook ITSM معتبر و replay-safe؛ تیکت تأییدشده به تنهایی مجوز نیست. قطع Notification مانع revoke نشود.</p>
-<p>Request status: Draft/Submitted/Pending Approval/Revision Required/Approved/Rejected/Cancelled/Expired. Grant status: Scheduled/Provisioning/Active/Provisioning Failed/Expired/Revocation Pending/Revocation Failed/Revoked. Approved ≠ Active؛ Expired ≠ Revoked. Immediate/Scheduled Must؛ First-use/Recurring Should. لغو امنیتی، کاربر غیرفعال و device compromised بر Grace عادی مقدم‌اند. قطع نشست الزاماً توقف process مقصد نیست.</p>
-<h2 id="sec-03">اولویت‌های کامل</h2>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th>گروه</th>
-<th>M</th>
-<th>S</th>
-<th>C</th>
-<th>W</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Request</td>
-<td>Internal Access Request Center; Resource-based Request; Business Justification; Requested Account Selection; Ticket Reference; Start Time &amp; Duration; Request History; Request Cancellation</td>
-<td>Request Templates; Request Attachments</td>
-<td>Bulk Access Requests</td>
-<td>—</td>
-</tr>
-<tr>
-<td>Approval</td>
-<td>Standing Access; Policy-based On-demand Access; Single-stage Approval; Sequential Multi-stage Approval; Role-based Approver Assignment; Resource Owner Approval; Approve / Reject / Revise; Approval Scope Validation; No Self-Approval; Approval Timeout</td>
-<td>Parallel Approval; Approver Delegation; Approval Escalation</td>
-<td>—</td>
-<td>Visual BPMN Workflow Designer</td>
-</tr>
-<tr>
-<td>Lifecycle</td>
-<td>Time-limited Access Grants; Immediate Access Activation; Scheduled Access Activation; Automatic Access Revocation; Manual Access Revocation; Grant State Management; Expiry Policy Enforcement; Emergency Access Workflow; Access Extension Request</td>
-<td>First-use Activation; Recurring Access Schedule</td>
-<td>—</td>
-<td>Dynamic Target Account Creation</td>
-</tr>
-<tr>
-<td>Ticketing</td>
-<td>Manual Ticket Linking; Ticketing Adapter Interface; In-app Notifications; SMTP Notifications; Webhook Notifications; Expiration Warning</td>
-<td>External Ticketing Connector; Ticket Status Synchronization</td>
-<td>Chat Platform Notifications; SMS Notification</td>
-<td>Full ITSM Platform</td>
-</tr>
-<tr>
-<td>Security</td>
-<td>Policy Revalidation; Approval Audit Trail; Grant Lifecycle Audit; Request Integrity Protection; Separation of Duties; Provisioning Verification; Revocation Verification; Failure Handling &amp; Retry; Idempotency &amp; Duplicate Protection; Durable Scheduler &amp; Recovery; Emergency Access Review</td>
-<td>Workflow Analytics</td>
-<td>—</td>
-<td>AI-based Automatic Approval</td>
-</tr>
-</tbody>
-</table></div>
-<h2 id="sec-04">پذیرش (WF-001..040 به ترتیب)</h2>
-<ol>
-<li>ثبت درخواست؛ 2. منبع غیرمجاز؛ 3. مدت خارج سیاست؛ 4. تأیید مالک؛ 5. Approver غیرمجاز؛ 6. Self-approval رد؛ 7. ترتیب چندمرحله؛ 8. رد در مرحله؛ 9. اصلاح و تأیید مجدد؛ 10. Active بعد تأیید Provider؛ 11. Scheduled؛ 12. انقضا؛ 13. Expiry نشست؛ 14. revoke دستی؛ 15. خطای اعطا؛ 16. خطای لغو؛ 17. duplicate API؛ 18. Restart؛ 19. خرابی scheduler؛ 20. تغییر policy؛ 21. تمدید؛ 22. emergency؛ 23. قطعی ITSM؛ 24. خطای اعلان؛ 25. Audit chain؛ 26. هم‌زمانی؛ 27. disable user؛ 28. عدم افشای secret؛ 29. هم‌پوشانی grant؛ 30. حفظ grant دیگر؛ 31. version request؛ 32. webhook جعلی؛ 33. replay؛ 34. security revoke در grace؛ 35. disable device؛ 36. تغییر account؛ 37. approver خارج scope؛ 38. emergency review؛ 39. بازیابی scheduler؛ 40. تضاد approval و policy.</li>
-</ol>
-<h2 id="sec-05">باز OD-M03-01..14</h2>
-<p>Workflow engine؛ Scheduler/Job processor؛ DB؛ اولین ITSM؛ max duration؛ grace؛ notification timing؛ ظرفیت؛ SLA اعطا/لغو؛ expiry در خرابی provider؛ recovery؛ break-glass؛ conflict resolution؛ webhook authentication/replay.</p>
+</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a class="nav-item" href="../00-original/enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a class="nav-item" href="M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a class="nav-item" href="M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a aria-current="page" class="nav-item current" href="M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a class="nav-item" href="M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a class="nav-item" href="M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a class="nav-item" href="M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a class="nav-item" href="M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a class="nav-item" href="M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a class="nav-item" href="M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="M04-accounts.html" title="M04 — حساب‌های ممتاز">← بعدی</a><a class="tool" href="M02-ztna.html" title="M02 — ZTNA و منابع">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">مشخصات محصول و MVP · 8/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 8 / 56 · مشخصات محصول و MVP</div><h1>M03 — Access Request &amp; Approval</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۴</span><span>مشخصات عملکردی M03 / بازنویسی</span><span>۹ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:14.29%"></span></div></header><details class="local-toc" id="contents" open="">
+  <summary>فهرست مطالب همین سند</summary>
+  <ul class="toc-links">
+    <li><a href="#summary">۰۱ — خلاصه مدیریتی</a></li>
+    <li><a href="#intro">۰۲ — معرفی به زبان ساده</a></li>
+    <li><a href="#problem">۰۳ — مسئله و نیاز سازمان</a></li>
+    <li><a href="#objectives">۰۴ — اهداف و شاخص‌های موفقیت</a></li>
+    <li><a href="#scope">۰۵ — محدوده مسئولیت</a></li>
+    <li><a href="#actors">۰۶ — کاربران، نقش‌ها و مسئولیت‌ها</a></li>
+    <li><a href="#concepts">۰۷ — مفاهیم پایه و مدل دسترسی</a></li>
+    <li><a href="#sec-02">۰۸ — معماری مفهومی</a></li>
+    <li><a href="#sec-01">۰۹ — تصمیمات طراحی (تأییدشده)</a></li>
+    <li><a href="#requirements">۱۰ — نیازمندی‌های عملکردی</a></li>
+    <li><a href="#rules">۱۱ — قوانین کسب‌وکار و سیاست انقضا</a></li>
+    <li><a href="#workflows">۱۲ — جریان‌های کاری و وضعیت‌ها</a></li>
+    <li><a href="#use-cases">۱۳ — سناریوهای واقعی</a></li>
+    <li><a href="#security">۱۴ — الزامات امنیتی</a></li>
+    <li><a href="#failures">۱۵ — رفتار هنگام خرابی</a></li>
+    <li><a href="#nfr">۱۶ — الزامات غیرعملکردی</a></li>
+    <li><a href="#dependencies">۱۷ — ارتباط با سایر ماژول‌ها</a></li>
+    <li><a href="#sec-03">۱۸ — اولویت‌بندی MoSCoW (مصوب)</a></li>
+    <li><a href="#out-of-scope">۱۹ — خارج از محدوده MVP</a></li>
+    <li><a href="#sec-04">۲۰ — معیارهای پذیرش تفصیلی (Acceptance Criteria)</a></li>
+    <li><a href="#sec-05">۲۱ — تصمیمات باز</a></li>
+    <li><a href="#glossary">۲۲ — واژه‌نامه (Glossary)</a></li>
+  </ul>
+</details><article class="doc-content" id="doc">
+  <h2 id="summary">۰۱ — خلاصه مدیریتی</h2>
+  <p>ماژول M03 مسئول مدیریت درخواست، تأیید، اعطا، انقضا و لغو دسترسی است. مسئله فقط گرفتن تأیید مدیر نیست؛ محصول باید بتواند نشان دهد چه فردی برای چه منبعی، در چه زمانی، با چه دلیل و چه سطحی از اختیار درخواست داده و آیا مجوز واقعاً در مسیر اتصال اعمال و در پایان لغو شده است.</p>
+<p>برای مثال پیمانکار نگهداری تنها برای دو ساعت، روی یک سرور و با یک حساب مشخص مجوز می‌گیرد؛ تأیید مدیر به معنی اتصال فوری یا موفق نیست. پس از اعمال واقعی مجوز، نشست تحت کنترل سیاست برقرار می‌شود و پس از پایان بازه، وضعیت لغو با شواهد واقعی پیگیری می‌شود.</p>
+<div class="warning-note">خط مبنا: ۱۰ تصمیم و ۶۱ اولویت مصوب (۴۴ Must، ۱۰ Should، ۳ Could، ۴ Won't). شناسه و ترتیب ۴۰ معیار پذیرش و ۱۴ تصمیم باز قبلی حفظ شده‌اند. جزئیات تکمیلی و شناسه‌های FR در این بازنویسی پیشنهادی‌اند؛ هیچ قابلیت پیاده‌سازی یا آزمون عملی نشده است.</div>
+
+  <h2 id="intro">۰۲ — معرفی به زبان ساده</h2>
+  <p>گردش‌کار (Workflow) مسیر مرحله‌به‌مرحله رسیدگی به یک درخواست است. برای دسترسی امنیتی باید سه شیء مستقل را از هم جدا کنیم: درخواست (Request)، مجوز صادرشده (Grant) و نشست واقعی (Session).</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">مفهوم</th><th scope="col">مثال ساده</th><th scope="col">مسئولیت</th></tr></thead>
+    <tbody>
+      <tr><td>Request — درخواست</td><td>پیمانکار درخواست دسترسی دو ساعته به سرور A می‌دهد.</td><td>ثبت نیاز، دلیل و رسیدگی.</td></tr>
+      <tr><td>Approval — تأیید</td><td>مالک سرور تنها یک ساعت را می‌پذیرد.</td><td>تصمیم در محدوده اختیار و سیاست.</td></tr>
+      <tr><td>Grant — مجوز</td><td>محصول مجوز یک‌ساعته را به مسیر اتصال اعمال می‌کند.</td><td>اعطا، اعتبار زمانی و لغو.</td></tr>
+      <tr><td>Session — نشست</td><td>پیمانکار واقعاً از طریق SSH متصل می‌شود.</td><td>اجرای اتصال و شواهد توسط M02/M06.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>ممکن است درخواست Approved باشد ولی اعطای مجوز شکست خورده باشد. همچنین ممکن است زمان مجوز پایان یافته باشد ولی قطع اتصال هنوز تأیید نشده باشد. رابط کاربری باید این تفاوت‌ها را صادقانه نشان دهد.</p>
+
+
+  <h2 id="problem">۰۳ — مسئله و نیاز سازمان</h2>
+  <ul>
+  <li>تأییدهای شفاهی یا پراکنده در پیام‌رسان و تیکت، بدون پیوند معتبر به دسترسی واقعی.</li>
+  <li>مجوزهای دائمی برای کارهای موقت؛ باقی ماندن دسترسی پیمانکار پس از پایان کار.</li>
+  <li>تخصیص اختیار بدون بررسی مقصد، حساب، روش اتصال یا مدت.</li>
+  <li>تأیید خود توسط متقاضی، یا تأیید توسط مدیر خارج از دامنه اختیار.</li>
+  <li>تغییر محتوای درخواست پس از تأیید، بدون ارزیابی مجدد.</li>
+  <li>اشتباه گرفتن بسته شدن تیکت یا پایان زمان با قطع واقعی نشست.</li>
+  <li>ایجاد مجوز تکراری یا احیای مجوز لغوشده در اثر تلاش مجدد و بازیابی.</li>
+</ul>
+<p>M03 برای این مسائل چرخه مستقل مجوز، کنترل نسخه درخواست، ارزیابی سیاست جاری و پیگیری نتیجه واقعی Provider را تعریف می‌کند.</p>
+
+
+  <h2 id="objectives">۰۴ — اهداف و شاخص‌های موفقیت</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">هدف</th><th scope="col">روش سنجش پیشنهادی</th></tr></thead>
+    <tbody>
+      <tr><td>درخواست شفاف و قابل ردیابی</td><td>وجود هویت، منبع، مدت، دلیل و نسخه قابل استناد در هر درخواست.</td></tr>
+      <tr><td>تأیید معتبر</td><td>آزمون ترتیب مراحل، عدم خودتأییدی، Scope و رد تأیید نامعتبر.</td></tr>
+      <tr><td>اعطای واقعی</td><td>Active فقط پس از شاهد معتبر اعمال سیاست در مسیر لازم.</td></tr>
+      <tr><td>دسترسی زمان‌دار</td><td>رد اتصال جدید پس از انقضا حتی در خرابی زمان‌بند؛ پیگیری نشست موجود طبق سیاست.</td></tr>
+      <tr><td>لغو قابل اثبات</td><td>اندازه‌گیری زمان منع اتصال جدید و قطع نشست مشمول؛ عدم اعلام Revoked پیش از تأیید.</td></tr>
+      <tr><td>بازیابی مطمئن</td><td>آزمون Restart، تکرار عملیات و بازیابی بدون احیای مجوز منقضی یا لغوشده.</td></tr>
+      <tr><td>شواهد ممیزی</td><td>پیوند درخواست، نسخه، تأیید، Grant، Session و نتیجه اعمال/لغو.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>آستانه‌های کارایی، ظرفیت و زمان اعطا/لغو هنوز در تصمیمات باز هستند؛ قبل از آزمون پذیرش عملی باید تصویب شوند.</p>
+
+
+  <h2 id="scope">۰۵ — محدوده مسئولیت</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">در محدوده M03</th><th scope="col">مسئولیت ماژول دیگر</th></tr></thead>
+    <tbody>
+      <tr><td>Access Request Center، مدل Request، Workflow و Approval</td><td>M08 رابط ارائه؛ M01 هویت، Role و اختیار.</td></tr>
+      <tr><td>صدور و زمان‌بندی Grant، انقضا، لغو و تمدید</td><td>M02/M06 اعمال واقعی مجوز و قطع اتصال.</td></tr>
+      <tr><td>تعیین منبع، حساب و روش درخواست‌شده</td><td>M02 موجودی منبع؛ M04 حساب مقصد؛ M05 نگهداری و استفاده از رمز.</td></tr>
+      <tr><td>ارتباط با ITSM و اعلان</td><td>M09 قرارداد Adapter و M10 زیرساخت/پایش.</td></tr>
+      <tr><td>تولید رخداد چرخه و ارجاع شواهد</td><td>M07 نگهداری، جست‌وجو و کنترل شواهد.</td></tr>
+      <tr><td>Emergency Workflow</td><td>Break-glass بازیابی زیرساخت در M01/M10 با کنترل مستقل.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>M03 جایگزین ITSM کامل، موتور هویت، خزانه اعتبارنامه یا Broker نشست نیست. مدل داده و قواعد کسب‌وکار مستقل‌اند؛ استفاده از موتور آماده گردش‌کار مجاز است.</p>
+
+
+  <h2 id="actors">۰۶ — کاربران، نقش‌ها و مسئولیت‌ها</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">نقش</th><th scope="col">مسئولیت و محدودیت</th></tr></thead>
+    <tbody>
+      <tr><td>Requester — متقاضی</td><td>انتخاب منبع قابل درخواست، دلیل، حساب مجاز، زمان و روش؛ حق تأیید درخواست خود را ندارد.</td></tr>
+      <tr><td>Resource Owner — مالک منبع</td><td>تأیید/رد/اصلاح یا محدودکردن درخواست در دامنه منابع تحت مالکیت.</td></tr>
+      <tr><td>Security Approver — تأییدکننده امنیت</td><td>ارزیابی حساسیت و شرایط امنیتی؛ بدون عبور از سیاست قطعی.</td></tr>
+      <tr><td>Role-based Approver</td><td>کاربر یا گروه تعیین‌شده با اختیار مرحله و دامنه؛ هویت عامل تصمیم ثبت شود.</td></tr>
+      <tr><td>Access Admin</td><td>تعریف سیاست مجاز و پیگیری اعطا/لغو؛ نمی‌تواند تأیید معتبر را جعل کند.</td></tr>
+      <tr><td>Emergency Reviewer</td><td>بازبینی استفاده اضطراری، دلیل، مدت، نتیجه لغو و شواهد؛ تفکیک وظایف رعایت شود.</td></tr>
+      <tr><td>Operator</td><td>پایش کارهای ناموفق، Retry مجاز و پیگیری وضعیت؛ نه اعطای مستقل.</td></tr>
+      <tr><td>Auditor</td><td>مشاهده تاریخچه مجاز و شواهد؛ بدون تغییر غیرمجاز تصمیمات.</td></tr>
+      <tr><td>Service Identity / ITSM Adapter</td><td>ارسال رخداد محدود و معتبر؛ تیکت خارجی به‌تنهایی مجوز صادر نمی‌کند.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="concepts">۰۷ — مفاهیم پایه و مدل دسترسی</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">نوع دسترسی مصوب</th><th scope="col">شرح</th><th scope="col">مثال</th></tr></thead>
+    <tbody>
+      <tr><td>Standing — از پیش مجاز</td><td>دسترسی در چارچوب سیاست مصوب بدون تأیید مجدد هر بار؛ وضعیت هویت، سیاست و زمان همچنان کنترل شود.</td><td>کارمند مالی به سامانه گزارش‌های روزانه.</td></tr>
+      <tr><td>On-demand — حسب نیاز</td><td>دسترسی موقت پس از ارزیابی خودکار سیاست مصوب، بدون تأیید انسانی در موارد مجاز.</td><td>اپراتور برای بررسی سرویس تست درخواست یک ساعت می‌دهد.</td></tr>
+      <tr><td>Approval-based — مبتنی بر تأیید</td><td>تأیید انسانی در یک مرحله یا چند مرحله ترتیبی طبق سیاست.</td><td>پیمانکار پس از مالک و سپس امنیت.</td></tr>
+      <tr><td>Emergency — اضطراری</td><td>مسیر سریع ولی محدود، زمان‌دار، ثبت‌شده و دارای بازبینی پس از رخداد.</td><td>رفع حادثه بحرانی در بازه مصوب.</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">اصطلاح</th><th scope="col">توضیح ساده</th></tr></thead>
+    <tbody>
+      <tr><td>Single-stage / Sequential</td><td>یک تأیید / چند تأیید به ترتیب؛ مرحله بعد پیش از تأیید معتبر قبلی فعال نیست.</td></tr>
+      <tr><td>Policy-based</td><td>تصمیم با قانون از پیش مصوب، نه تشخیص آزاد نرم‌افزار یا AI.</td></tr>
+      <tr><td>Provisioning / Revocation</td><td>اعمال مجوز در مسیر واقعی / لغو آن و پیگیری نتیجه.</td></tr>
+      <tr><td>Idempotency</td><td>تکرار درخواست یکسان نباید مجوز دوم یا اثر اضافی بسازد.</td></tr>
+      <tr><td>Durable Scheduler</td><td>زمان‌بندی ماندگار که پس از Restart کارهای موعدرسیده را بازیابی می‌کند.</td></tr>
+      <tr><td>Expiry Policy</td><td>رفتار نشست در پایان مدت؛ با لغو امنیتی متفاوت است.</td></tr>
+      <tr><td>ITSM</td><td>سامانه مدیریت خدمات و تیکت سازمان؛ ورودی معتبر برای گردش‌کار، نه مرجع نهایی امنیت.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="sec-02">۰۸ — معماری مفهومی</h2>
+  <p>هسته اختصاصی M03 مدل درخواست، نسخه، تصمیم تأیید، سیاست و Grant را نگهداری می‌کند. موتور گردش‌کار، زمان‌بند و پایگاه داده هنوز انتخاب نشده‌اند. اتصال به ابزارهای موجود از طریق Adapter انجام می‌شود.</p>
+<svg viewBox="0 0 800 460" role="img" aria-labelledby="wf-diagram-title" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;height:auto;display:block;margin:auto">
+  <title id="wf-diagram-title">Access request approval grant and session lifecycle</title>
+  <defs><marker id="wf-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#14675f"/></marker></defs>
+  <g fill="#e6efed" stroke="#86a9a2"><rect x="240" y="10" width="320" height="42" rx="8"/><rect x="240" y="76" width="320" height="45" rx="8"/><rect x="30" y="76" width="175" height="45" rx="8"/><rect x="595" y="76" width="175" height="45" rx="8"/><rect x="240" y="150" width="320" height="48" rx="8"/><rect x="240" y="225" width="320" height="48" rx="8"/><rect x="30" y="225" width="175" height="48" rx="8"/><rect x="595" y="225" width="175" height="48" rx="8"/><rect x="240" y="305" width="320" height="48" rx="8"/><rect x="240" y="387" width="320" height="54" rx="8"/></g>
+  <g font-family="Arial,sans-serif" font-size="14" fill="#172b36" text-anchor="middle"><text x="400" y="36">Requester / M08 Portal</text><text x="400" y="103">Request Center / Versioned Request</text><text x="117" y="103">ITSM Adapter</text><text x="682" y="103">M01 / M02 / M04</text><text x="400" y="170">Policy + Approval Workflow</text><text x="400" y="187" font-size="12">Standing / On-demand / Approval / Emergency</text><text x="400" y="245">Grant Lifecycle</text><text x="400" y="262" font-size="12">Schedule / Provision / Expire / Revoke</text><text x="117" y="245">Durable Scheduler</text><text x="117" y="262" font-size="12">Retry / Recovery</text><text x="682" y="245">M07 Audit</text><text x="682" y="262" font-size="12">Notifications</text><text x="400" y="325">M02 / M05 / M06 via Adapter</text><text x="400" y="342" font-size="12">Enforcement and verification</text><text x="400" y="407">Actual Grant / Session State</text><text x="400" y="427" font-size="12">Verified or pending / failed</text></g>
+  <g stroke="#14675f" stroke-width="2" fill="none" marker-end="url(#wf-arrow)"><path d="M400 52 V76"/><path d="M205 98 H240"/><path d="M595 98 H560"/><path d="M400 121 V150"/><path d="M400 198 V225"/><path d="M205 249 H240"/><path d="M560 249 H595"/><path d="M400 273 V305"/><path d="M400 353 V387"/><path d="M560 414 H580 V284 H545 V273"/></g>
+</svg><p>شکل وابستگی منطقی را نشان می‌دهد؛ مسیر داده و تعداد سرویس‌ها نهایی نیست. Adapter باید نتیجه اعمال یا لغو را بازگرداند. ثبت فرمان یا دریافت پاسخ مبهم به‌معنای موفقیت نیست.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شیء</th><th scope="col">فیلدهای مفهومی پیشنهادی</th></tr></thead>
+    <tbody>
+      <tr><td>Request</td><td>ID، identity، resource، account، method، reason، start، duration، ticket، owner، workflow، comment، version؛ attachment اختیاری (Should).</td></tr>
+      <tr><td>Approval Decision</td><td>request ID/version، stage، approver identity/scope، decision، reason، approved scope/duration، timestamp.</td></tr>
+      <tr><td>Grant</td><td>grant ID، request/version یا منشأ Standing مصوب، subject، resource/account/method، policy، validity، state، provider reference، verification.</td></tr>
+      <tr><td>Session Reference</td><td>session ID، grant ID، identity، target، method، start/end، وضعیت و ارجاع شواهد M06/M07.</td></tr>
+      <tr><td>Job / Event</td><td>job/event ID، action، موعد UTC، idempotency key، تعداد تلاش، آخرین نتیجه، correlation ID.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>فیلدهای فوق مدل منطقی برای بحث‌اند و Schema پایگاه داده یا انتخاب فناوری قطعی محسوب نمی‌شوند.</p>
+
+
+  <h2 id="sec-01">۰۹ — تصمیمات طراحی (تأییدشده)</h2>
+  <h3 id="m03-dec-01"><code>M03-DEC-01</code> — مدل و منطق اختصاصی Workflow، با امکان استفاده از موتور آماده</h3>
+<p><strong>شرح:</strong> تعریف Request، Approval، Grant و قواعد امنیتی در محصول؛ موتور اجرایی فقط طبق قرارداد عمل کند.</p>
+<p><strong>دلیل و اثر:</strong> حفظ مالکیت مدل و قابلیت جایگزینی بدون واگذاری سیاست به ابزار خارجی.</p>
+
+<h3 id="m03-dec-02"><code>M03-DEC-02</code> — چهار نوع دسترسی</h3>
+<p><strong>شرح:</strong> Standing، On-demand، Approval-based و Emergency در محصول قابل تعریف باشند.</p>
+<p><strong>دلیل و اثر:</strong> نیاز روزانه کارمند، کار موقت پیمانکار و حادثه اضطراری یک مسیر یکسان ندارند.</p>
+
+<h3 id="m03-dec-03"><code>M03-DEC-03</code> — چهار الگوی رسیدگی</h3>
+<p><strong>شرح:</strong> دسترسی مصوب بدون تأیید مجدد، Policy-based، Single-stage و Sequential Multi-stage.</p>
+<p><strong>دلیل و اثر:</strong> کاهش اصطکاک دسترسی کم‌خطر و افزایش کنترل در کار حساس؛ Parallel فقط Should.</p>
+
+<h3 id="m03-dec-04"><code>M03-DEC-04</code> — Access Request Center مستقل و ITSM Adapter</h3>
+<p><strong>شرح:</strong> درخواست داخلی حتی بدون سامانه تیکت قابل مدیریت باشد؛ لینک و اتصال ITSM اختیاری طبق اولویت.</p>
+<p><strong>دلیل و اثر:</strong> تیکت تأییدشده به‌تنهایی مجوز نیست و قطعی ITSM نباید کنترل امنیت را خاموش کند.</p>
+
+<h3 id="m03-dec-05"><code>M03-DEC-05</code> — الزام تأیید قابل تنظیم</h3>
+<p><strong>شرح:</strong> سیاست تأیید بر اساس Resource، Role، Mode و حساسیت تنظیم شود.</p>
+<p><strong>دلیل و اثر:</strong> نیازهای متفاوت منابع و عملیات، بدون اعطای اختیار خارج از سیاست.</p>
+
+<h3 id="m03-dec-06"><code>M03-DEC-06</code> — اختیار محدود Approver</h3>
+<p><strong>شرح:</strong> Approve، Reject، Revise و Restrict در حدود اختیار؛ محدودسازی مدت یا دامنه بدون افزایش اختیار.</p>
+<p><strong>دلیل و اثر:</strong> مدیر می‌تواند نیاز را کوچک‌تر کند؛ افزایش مدت یا تغییر مقصد/حساب/مسیر نیازمند ارزیابی مجدد است.</p>
+
+<h3 id="m03-dec-07"><code>M03-DEC-07</code> — سه رفتار انقضای نشست</h3>
+<p><strong>شرح:</strong> HARD_TERMINATION، GRACE_PERIOD، FINISH_EXISTING_SESSION با سقف زمان و قابلیت Provider.</p>
+<p><strong>دلیل و اثر:</strong> تعادل تداوم کار و امنیت؛ لغو امنیتی بر مهلت عادی مقدم است. اگر قابلیت لازم وجود ندارد، سیاست ناسازگار نباید فعال شود.</p>
+
+<h3 id="m03-dec-08"><code>M03-DEC-08</code> — Emergency زمان‌دار و بازبینی‌شده</h3>
+<p><strong>شرح:</strong> مسیر اضطراری محدود و قابل ردیابی با ثبت دلیل، کنترل و بازبینی پس از رخداد.</p>
+<p><strong>دلیل و اثر:</strong> سرعت پاسخ بدون تبدیل مسیر اضطراری به مجوز دائمی یا Break-glass نامحدود.</p>
+
+<h3 id="m03-dec-09"><code>M03-DEC-09</code> — سه کانال اعلان پایه</h3>
+<p><strong>شرح:</strong> In-app، SMTP و Webhook؛ Chat و SMS در Could.</p>
+<p><strong>دلیل و اثر:</strong> اطلاع‌رسانی مستقل از اجرای کنترل؛ خطای اعلان مانع انقضا یا لغو نشود.</p>
+
+<h3 id="m03-dec-10"><code>M03-DEC-10</code> — استقلال Request، Grant و Session</h3>
+<p><strong>شرح:</strong> تأیید درخواست با اعطای واقعی یکسان نیست؛ نتیجه اعمال و لغو Provider بررسی شود.</p>
+<p><strong>دلیل و اثر:</strong> جلوگیری از گزارش موفقیت کاذب و امکان ممیزی زنجیره تصمیم تا اتصال.</p>
+
+
+  <h2 id="requirements">۱۰ — نیازمندی‌های عملکردی</h2>
+  <p>۶۱ قابلیت زیر از فهرست مصوب قبلی استخراج شده‌اند. شناسه‌های M03-FR برای ردیابی جدیدند؛ اولویت و عنوان انگلیسی هیچ ردیفی تغییر نکرده است.</p>
+<h3>Request</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه</th><th scope="col">قابلیت مصوب</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M03-FR-01</code></td><td>Internal Access Request Center</td><td>ثبت و پیگیری درخواست در پورتال مستقل از ITSM.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-02</code></td><td>Resource-based Request</td><td>انتخاب فقط منابع قابل درخواست در چارچوب سیاست جاری.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-03</code></td><td>Business Justification</td><td>ثبت دلیل کسب‌وکار یا عملیاتی قابل استناد.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-04</code></td><td>Requested Account Selection</td><td>انتخاب حساب مقصد مجاز از M04، نه مشاهده رمز آن.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-05</code></td><td>Ticket Reference</td><td>ثبت مرجع تیکت مرتبط با درخواست.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-06</code></td><td>Start Time & Duration</td><td>ثبت شروع و مدت، اعتبارسنجی زمان و سقف مجاز.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-07</code></td><td>Request History</td><td>نمایش تاریخچه و نسخه‌ها به اشخاص مجاز.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-08</code></td><td>Request Cancellation</td><td>لغو درخواست در وضعیت مجاز؛ لغو Grant فعال عملیات جداگانه.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-09</code></td><td>Request Templates</td><td>الگوی درخواست برای موارد تکراری بدون دورزدن اعتبارسنجی.</td><td>S</td></tr>
+      <tr><td><code>M03-FR-10</code></td><td>Request Attachments</td><td>پیوست کنترل‌شده با سیاست نوع/دسترسی/نگهداری.</td><td>S</td></tr>
+      <tr><td><code>M03-FR-11</code></td><td>Bulk Access Requests</td><td>درخواست گروهی با کنترل مستقل هر منبع؛ اختیاری.</td><td>C</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Approval</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه</th><th scope="col">قابلیت مصوب</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M03-FR-12</code></td><td>Standing Access</td><td>استفاده از دسترسی از پیش مصوب بدون تأیید هر بار، با ارزیابی جاری.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-13</code></td><td>Policy-based On-demand Access</td><td>اعطای حسب نیاز در محدوده قانون مصوب.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-14</code></td><td>Single-stage Approval</td><td>یک مرحله تأیید توسط شخص مجاز.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-15</code></td><td>Sequential Multi-stage Approval</td><td>فعال‌سازی مراحل به ترتیب؛ همه مراحل لازم تأیید شوند.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-16</code></td><td>Role-based Approver Assignment</td><td>انتساب تأییدکننده از نقش، فرد یا گروه مجاز در دامنه مرحله.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-17</code></td><td>Resource Owner Approval</td><td>ارجاع به مالک معتبر منبع مطابق سیاست.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-18</code></td><td>Approve / Reject / Revise</td><td>تأیید، رد یا درخواست اصلاح؛ Restrict در محدوده سیاست و اختیار.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-19</code></td><td>Approval Scope Validation</td><td>کنترل مقصد، حساب، مسیر، مدت، نسخه و دامنه اختیار.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-20</code></td><td>No Self-Approval</td><td>عدم تأیید درخواست توسط متقاضی حتی در نقش یا گروه Approver.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-21</code></td><td>Approval Timeout</td><td>انقضای انتظار طبق سیاست؛ عدم تبدیل سکوت به تأیید.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-22</code></td><td>Parallel Approval</td><td>تأیید موازی؛ جزئیات quorum و تعارض بعداً.</td><td>S</td></tr>
+      <tr><td><code>M03-FR-23</code></td><td>Approver Delegation</td><td>تفویض موقت و محدود با ثبت عامل اصلی و عامل تصمیم.</td><td>S</td></tr>
+      <tr><td><code>M03-FR-24</code></td><td>Approval Escalation</td><td>ارجاع در تأخیر طبق سیاست بدون دورزدن مرحله لازم.</td><td>S</td></tr>
+      <tr><td><code>M03-FR-25</code></td><td>Visual BPMN Workflow Designer</td><td>طراح بصری عمومی گردش‌کار؛ خارج MVP.</td><td>W</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Lifecycle</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه</th><th scope="col">قابلیت مصوب</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M03-FR-26</code></td><td>Time-limited Access Grants</td><td>Grant دارای بازه زمانی مشخص و بدون تمدید نامحدود.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-27</code></td><td>Immediate Access Activation</td><td>اعمال پس از احراز شروط و تأیید واقعی Provider.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-28</code></td><td>Scheduled Access Activation</td><td>شروع در موعد مصوب، با بازاعتبارسنجی و عدم فعال‌سازی زودهنگام.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-29</code></td><td>Automatic Access Revocation</td><td>منع اتصال جدید در انقضا و پیگیری لغو واقعی.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-30</code></td><td>Manual Access Revocation</td><td>لغو توسط عامل مجاز با ثبت دلیل و دامنه.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-31</code></td><td>Grant State Management</td><td>وضعیت مستقل Grant و ثبت نتیجه واقعی.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-32</code></td><td>Expiry Policy Enforcement</td><td>اجرای یکی از سه رفتار انقضای مصوب با سقف و قابلیت Provider.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-33</code></td><td>Emergency Access Workflow</td><td>درخواست اضطراری محدود با ثبت دلیل و شرایط.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-34</code></td><td>Access Extension Request</td><td>درخواست تمدید با ارزیابی مجدد؛ نه تغییر مخفی پایان زمان.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-35</code></td><td>First-use Activation</td><td>شروع اعتبار با اولین استفاده در محدوده سیاست؛ Should.</td><td>S</td></tr>
+      <tr><td><code>M03-FR-36</code></td><td>Recurring Access Schedule</td><td>بازه‌های تکرارشونده محدود و بازبینی‌شده؛ Should.</td><td>S</td></tr>
+      <tr><td><code>M03-FR-37</code></td><td>Dynamic Target Account Creation</td><td>ساخت حساب مقصد پویا؛ خارج MVP.</td><td>W</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Ticketing</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه</th><th scope="col">قابلیت مصوب</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M03-FR-38</code></td><td>Manual Ticket Linking</td><td>ثبت دستی شناسه یا لینک تیکت بدون اعطای خودکار.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-39</code></td><td>Ticketing Adapter Interface</td><td>قرارداد مستقل برای دریافت/ارسال رخدادهای تیکت.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-40</code></td><td>In-app Notifications</td><td>اعلان وضعیت درخواست و مجوز در پورتال.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-41</code></td><td>SMTP Notifications</td><td>ارسال ایمیل به گیرنده مجاز با حداقل داده.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-42</code></td><td>Webhook Notifications</td><td>ارسال رخداد به مقصد مجاز، با کنترل اصالت و تکرار.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-43</code></td><td>Expiration Warning</td><td>هشدار پیش از انقضا طبق سیاست؛ عدم وابستگی لغو به ارسال موفق.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-44</code></td><td>External Ticketing Connector</td><td>اتصال واقعی به ITSM منتخب؛ Should.</td><td>S</td></tr>
+      <tr><td><code>M03-FR-45</code></td><td>Ticket Status Synchronization</td><td>تطبیق وضعیت تیکت و درخواست بدون یکی‌انگاری مجوز.</td><td>S</td></tr>
+      <tr><td><code>M03-FR-46</code></td><td>Chat Platform Notifications</td><td>اعلان پیام‌رسان؛ اختیاری.</td><td>C</td></tr>
+      <tr><td><code>M03-FR-47</code></td><td>SMS Notification</td><td>اعلان پیامک؛ اختیاری.</td><td>C</td></tr>
+      <tr><td><code>M03-FR-48</code></td><td>Full ITSM Platform</td><td>ساخت پلتفرم کامل مدیریت خدمات؛ خارج MVP.</td><td>W</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Security</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه</th><th scope="col">قابلیت مصوب</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M03-FR-49</code></td><td>Policy Revalidation</td><td>ارزیابی سیاست جاری پیش از فعال‌سازی و تغییر مهم.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-50</code></td><td>Approval Audit Trail</td><td>ثبت نسخه، مرحله، عامل، تصمیم و زمان تأیید.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-51</code></td><td>Grant Lifecycle Audit</td><td>ثبت چرخه اعطا/انقضا/لغو و نتیجه واقعی.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-52</code></td><td>Request Integrity Protection</td><td>حفاظت نسخه درخواست و عدم تغییر محتوای مصوب بدون ارزیابی.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-53</code></td><td>Separation of Duties</td><td>تفکیک متقاضی، تأییدکننده و اجرای دسترسی طبق اختیار.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-54</code></td><td>Provisioning Verification</td><td>Active فقط بعد از احراز اعمال واقعی مجوز.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-55</code></td><td>Revocation Verification</td><td>Revoked فقط بعد از تأیید دامنه مشمول در مسیر واقعی.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-56</code></td><td>Failure Handling & Retry</td><td>مدیریت شکست، تلاش محدود، تطبیق نتیجه نامعلوم و هشدار.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-57</code></td><td>Idempotency & Duplicate Protection</td><td>جلوگیری از اثر تکراری درخواست، تأیید، اعطا یا لغو.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-58</code></td><td>Durable Scheduler & Recovery</td><td>نگهداری موعد و بازیابی کارهای معوق پس از Restart؛ انقضا مستقل از سلامت Scheduler.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-59</code></td><td>Emergency Access Review</td><td>بازبینی ثبت‌شده پس از رخداد اضطراری.</td><td>M</td></tr>
+      <tr><td><code>M03-FR-60</code></td><td>Workflow Analytics</td><td>تحلیل زمان رسیدگی و گلوگاه‌ها؛ Should.</td><td>S</td></tr>
+      <tr><td><code>M03-FR-61</code></td><td>AI-based Automatic Approval</td><td>اعطای خودکار بر اساس تصمیم AI؛ خارج MVP.</td><td>W</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="rules">۱۱ — قوانین کسب‌وکار و سیاست انقضا</h2>
+  <ul>
+  <li>درخواست فقط برای منابع قابل درخواست و حساب/روش مجاز ثبت شود؛ نمایش در UI به معنی اجازه اتصال نیست.</li>
+  <li>تأیید به نسخه مشخص درخواست و حدود دقیق آن وابسته است. کاهش مدت/دامنه فقط در اختیار تأییدکننده مجاز؛ تغییر مقصد، حساب، مسیر یا افزایش مدت نیازمند ارزیابی مجدد است.</li>
+  <li>متقاضی حتی در صورت عضویت گروه Approver حق تأیید درخواست خود را ندارد. اختیار تأییدکننده در زمان تصمیم کنترل شود.</li>
+  <li>تأیید، سیاست جاری و وضعیت هویت/منبع را جایگزین نمی‌کند. قبل از فعال‌سازی دوباره بررسی انجام شود؛ Deny بر تأیید قبلی مقدم است.</li>
+  <li>همه بازه‌های زمانی با زمان مرجع معتبر (پیشنهاد UTC) نگهداری شوند؛ نمایش محلی فقط برای کاربر. هیچ تمدید بدون درخواست/ارزیابی و سقف معتبر نباشد.</li>
+  <li>انقضا حتی در خرابی Scheduler باید در مسیر تصمیم جدید اعمال شود. فرمان لغو یا پایان زمان، اثبات قطع واقعی نشست نیست.</li>
+  <li>در هم‌پوشانی Grantها، لغو یکی نباید مجوز معتبر دیگری را حذف کند؛ نشست بدون ارزیابی و ثبت تصمیم به Grant دیگر منتقل نشود.</li>
+  <li>تیکت خارجی و اعلان صرفاً ورودی یا اطلاع‌رسانی‌اند؛ نه جایگزین Policy، Grant یا شاهد واقعی.</li>
+  <li>لغو امنیتی، کاربر غیرفعال یا دستگاه Compromised بر Grace عادی مقدم است؛ نتیجه قطع باید از مسیر واقعی پیگیری شود.</li>
+</ul>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">Expiry Policy</th><th scope="col">اتصال جدید پس از پایان</th><th scope="col">نشست موجود</th></tr></thead>
+    <tbody>
+      <tr><td>HARD_TERMINATION</td><td>رد</td><td>در انقضا فرمان قطع و بررسی نتیجه؛ تا تأیید، وضعیت صادقانه Pending/Failed.</td></tr>
+      <tr><td>GRACE_PERIOD</td><td>رد</td><td>مهلت محدود و مصوب برای نشست موجود؛ پس از سقف، قطع و تأیید. امنیت مقدم.</td></tr>
+      <tr><td>FINISH_EXISTING_SESSION</td><td>رد</td><td>اتمام طبیعی فقط تا سقف مصوب و با قابلیت Provider؛ نه ادامه نامحدود. امنیت مقدم.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>اگر Provider نتواند رفتار انتخاب‌شده را اعمال یا نتیجه را احراز کند، سیاست نباید به‌عنوان قابلیت پشتیبانی‌شده فعال شود. قطع نشست لزوماً به معنی توقف Process مقصد، Logoff یا لغو اعتبارنامه نیست.</p>
+
+
+  <h2 id="workflows">۱۲ — جریان‌های کاری و وضعیت‌ها</h2>
+  <h3>Standing</h3>
+<blockquote>ورود M01 ← تشخیص دسترسی از پیش مصوب ← بررسی سیاست جاری ← مجوز معتبر در مسیر M02/M06 ← ثبت شواهد؛ بدون تأیید مجدد هر استفاده.</blockquote>
+<h3>On-demand</h3>
+<blockquote>ثبت دلیل/مدت ← بررسی قانون مصوب ← در صورت مجاز بودن، Grant محدود ← اعمال و تأیید Provider ← امکان اتصال.</blockquote>
+<h3>Approval-based</h3>
+<blockquote>ثبت نسخه درخواست ← تعیین Approver و مرحله ← تصمیم در Scope ← همه مراحل لازم تکمیل ← بازاعتبارسنجی سیاست ← اعطای فوری یا زمان‌بندی‌شده ← تأیید واقعی.</blockquote>
+<h3>Revision / Restrict</h3>
+<blockquote>درخواست اصلاح یا محدودسازی معتبر ← نسخه/دامنه جدید ثبت ← ارزیابی مجدد و مراحل لازم ← جلوگیری از استفاده از تأیید قدیمی برای دامنه توسعه‌یافته.</blockquote>
+<h3>Expiry / Manual revoke</h3>
+<blockquote>انقضا یا دستور عامل مجاز ← رد اتصال جدید مشمول ← پیگیری قطع نشست طبق سیاست ← تطبیق Provider ← Revoked فقط پس از شاهد معتبر.</blockquote>
+<h3>Emergency</h3>
+<blockquote>ثبت علت و دامنه اضطراری ← اجرای کنترل اضطراری مصوب ← Grant محدود ← ثبت شواهد و لغو ← بازبینی پس از رخداد.</blockquote>
+<h3>Recovery</h3>
+<blockquote>Restart ← بازیابی کارهای موعدرسیده و وضعیت نامعلوم ← بررسی زمان و سیاست جاری ← Retry یا تطبیق بدون اثر تکراری ← عدم احیای Grant منقضی.</blockquote><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">Request State</th><th scope="col">معنی و کنترل</th></tr></thead>
+    <tbody>
+      <tr><td>Draft</td><td>پیش‌نویس قابل ویرایش؛ مجوز صادر نمی‌کند.</td></tr>
+      <tr><td>Submitted</td><td>ارسال شده و آماده ارزیابی.</td></tr>
+      <tr><td>Pending Approval</td><td>در انتظار تصمیم مراحل لازم.</td></tr>
+      <tr><td>Revision Required</td><td>نیازمند اصلاح؛ نسخه جدید باید ارزیابی شود.</td></tr>
+      <tr><td>Approved</td><td>تأیید معتبر تکمیل شده؛ به معنی Active نیست.</td></tr>
+      <tr><td>Rejected</td><td>رد شده؛ اعطای مرتبط نباید آغاز شود.</td></tr>
+      <tr><td>Cancelled</td><td>درخواست در مرحله مجاز لغو شده؛ Grant فعال نیازمند فرایند جداگانه است.</td></tr>
+      <tr><td>Expired</td><td>مهلت درخواست/تأیید طبق سیاست پایان یافته؛ تأیید دیرهنگام معتبر نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">Grant State</th><th scope="col">معنی و کنترل</th></tr></thead>
+    <tbody>
+      <tr><td>Scheduled</td><td>برای شروع آینده آماده شده؛ هنوز قابل استفاده نیست.</td></tr>
+      <tr><td>Provisioning</td><td>اعمال مجوز در حال انجام؛ اتصال جدید بدون تأیید مجاز نیست.</td></tr>
+      <tr><td>Active</td><td>اعطای واقعی تأیید شده و بازه و سیاست جاری معتبرند.</td></tr>
+      <tr><td>Provisioning Failed</td><td>اعطا شکست خورده یا نتیجه نیازمند تطبیق؛ Active اعلام نشود.</td></tr>
+      <tr><td>Expired</td><td>زمان اعتبار پایان یافته؛ اتصال جدید ممنوع، قطع واقعی ممکن است هنوز تأیید نشده باشد.</td></tr>
+      <tr><td>Revocation Pending</td><td>لغو در جریان یا نتیجه نامعلوم؛ نه موفقیت قطعی.</td></tr>
+      <tr><td>Revocation Failed</td><td>لغو شکست خورده و نیازمند هشدار/تطبیق/اقدام است.</td></tr>
+      <tr><td>Revoked</td><td>لغو دامنه مربوط با شواهد معتبر تأیید شده است.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>وضعیت‌ها مطابق سند قبلی‌اند. نگاشت دقیق Transitionها و مدل ذخیره‌سازی، همراه موتور و Scheduler در مرحله طراحی تفصیلی تثبیت می‌شود.</p>
+
+
+  <h2 id="use-cases">۱۳ — سناریوهای واقعی</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">سناریو</th><th scope="col">مسیر مورد انتظار</th><th scope="col">کنترل منفی</th></tr></thead>
+    <tbody>
+      <tr><td>کارمند مالی</td><td>Standing به گزارش‌ها، بدون تأیید دوباره در چارچوب سیاست.</td><td>نقش یا منبع غیرمجاز رد شود.</td></tr>
+      <tr><td>اپراتور تست</td><td>On-demand برای TCP مجاز، مدت محدود و سیاست خودکار.</td><td>مدت بیش از سقف یا مقصد Production رد شود.</td></tr>
+      <tr><td>پیمانکار Production</td><td>Approval ترتیبی مالک سپس امنیت؛ PAM_ONLY، MFA و ضبط طبق M02/M06.</td><td>خودتأییدی، حساب دیگر یا Direct ممنوع.</td></tr>
+      <tr><td>تعمیر با تأخیر</td><td>درخواست تمدید قبل از پایان، ارزیابی و اعمال مستقل.</td><td>در صورت عدم تأیید، پایان قبلی پابرجاست.</td></tr>
+      <tr><td>حادثه بحرانی</td><td>Emergency محدود و ثبت دلیل؛ بازبینی پس از خاتمه.</td><td>دسترسی دائمی یا استفاده خارج Scope رد شود.</td></tr>
+      <tr><td>دو Grant هم‌پوشان</td><td>لغو Grant A و حفظ Grant B برای دامنه معتبر.</td><td>نشست A خودکار به B منتقل نشود.</td></tr>
+      <tr><td>قطعی ITSM/اعلان</td><td>درخواست داخلی و کنترل انقضا طبق سیاست مستقل.</td><td>تیکت یا ارسال ایمیل موفق جایگزین نتیجه Provider نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="security">۱۴ — الزامات امنیتی</h2>
+  <ul>
+  <li>کنترل سمت سرور هویت و اختیار متقاضی/تأییدکننده/مدیر در هر تغییر؛ رعایت جدایی وظایف و منع Self-approval.</li>
+  <li>حفاظت از نسخه درخواست و پیوند تصمیم به نسخه و دامنه مصوب؛ ثبت تغییرات قبل/بعد و نتیجه.</li>
+  <li>اعتبارسنجی سیاست، MFA، Resource/Account/Mode و وضعیت هویت/دستگاه پیش از فعال‌سازی؛ Default Deny در وضعیت نامطمئن.</li>
+  <li>مدیریت هم‌زمانی، شناسه عملیات و جلوگیری از اثر تکراری؛ نتیجه مبهم ابتدا تطبیق شود.</li>
+  <li>احراز اصالت و مجوز Webhook؛ کنترل Replay (مثلاً شناسه رخداد و زمان معتبر، روش نهایی باز) و محدودسازی داده ورودی.</li>
+  <li>عدم ذخیره یا نمایش رمز، کلید، Token کامل یا Secret حساب مقصد در درخواست، اعلان، تیکت و شواهد؛ ارجاع امن به M05.</li>
+  <li>Audit تصمیمات، نسخه، زمان، عامل، دلیل، شناسه Grant/Session و پاسخ Provider؛ کنترل دسترسی M07 به شواهد.</li>
+  <li>عدم اتکا به سالم بودن Scheduler برای معتبر دانستن Grant؛ زمان مرجع، محدودیت مسیر واقعی و بازیابی ایمن.</li>
+</ul>
+
+
+  <h2 id="failures">۱۵ — رفتار هنگام خرابی</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">خرابی</th><th scope="col">رفتار مورد انتظار</th><th scope="col">بازیابی</th></tr></thead>
+    <tbody>
+      <tr><td>Provider در اعطا قطع</td><td>Grant در Provisioning/Provisioning Failed؛ Active اعلام نشود و مسیر جدید فاقد مجوز رد شود.</td><td>تطبیق نتیجه واقعی؛ Retry محدود در صورت ایمنی.</td></tr>
+      <tr><td>Provider در لغو قطع</td><td>منع اتصال جدید در اجزای قابل کنترل؛ Revocation Pending/Failed و هشدار.</td><td>تطبیق پس از بازگشت؛ Revoked فقط بعد از تأیید واقعی.</td></tr>
+      <tr><td>Scheduler قطع</td><td>زمان انقضا در مسیر تصمیم جدید همچنان معتبر؛ کارهای موعدرسیده ثبت و پیگیری شوند.</td><td>بازیابی کارها، بررسی زمان جاری و عدم احیای Grant.</td></tr>
+      <tr><td>Restart یا Crash</td><td>وضعیت پایدار و نتیجه نامعلوم حفظ شود؛ هیچ اعطای تکراری.</td><td>بارگذاری و تطبیق Jobها و Provider.</td></tr>
+      <tr><td>ITSM قطع</td><td>درخواست داخلی مستقل بماند؛ سیاست الزام تیکت در وضعیت نامطمئن دور زده نشود.</td><td>تطبیق وضعیت خارجی و ثبت اختلاف؛ عدم اعطای خودکار.</td></tr>
+      <tr><td>SMTP/Webhook اعلان قطع</td><td>خطا و تلاش مجدد ثبت شود؛ انقضا و لغو ادامه یابند.</td><td>ارسال کنترل‌شده در صورت امکان؛ بدون تکرار اثر امنیتی.</td></tr>
+      <tr><td>تغییر سیاست/هویت</td><td>تأیید قدیمی بر سیاست جاری مقدم نیست؛ مسیر مشمول مجدداً بررسی شود.</td><td>اعطا/تمدید فقط طبق شرایط معتبر جدید.</td></tr>
+      <tr><td>Restore قدیمی</td><td>پیش از فعال‌سازی مسیر، زمان و وضعیت معتبر Grant بررسی شود؛ دسترسی نامطمئن بسته بماند.</td><td>Reconciliation با شواهد و وضعیت واقعی.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="nfr">۱۶ — الزامات غیرعملکردی</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">محور</th><th scope="col">معیار و روش سنجش</th></tr></thead>
+    <tbody>
+      <tr><td>کارایی</td><td>اندازه‌گیری زمان ثبت درخواست، تصمیم، اعمال و لغو در بار هدف؛ آستانه باز.</td></tr>
+      <tr><td>ظرفیت</td><td>تعداد درخواست، مراحل، Grant فعال و کارهای زمان‌بندی‌شده هم‌زمان در پایلوت.</td></tr>
+      <tr><td>پایداری</td><td>آزمون Restart، Crash و نتیجه نامعلوم؛ ماندگاری Job و وضعیت بدون اثر تکراری.</td></tr>
+      <tr><td>زمان</td><td>استفاده از مرجع زمان معتبر، ثبت UTC و آزمون انقضا در مرز زمانی/اختلاف ساعت.</td></tr>
+      <tr><td>قابلیت مشاهده</td><td>اندازه‌گیری صف کار، تأخیر Job، خطای Provider، وضعیت Pending/Failed و هشدار.</td></tr>
+      <tr><td>آفلاین</td><td>عملیات داخلی بدون وابستگی اجباری اینترنتی؛ بررسی SMTP و ITSM داخلی در M10.</td></tr>
+      <tr><td>حریم خصوصی</td><td>دلیل و تیکت فقط برای افراد مجاز؛ نگهداری و خروجی تابع سیاست M07.</td></tr>
+      <tr><td>قابلیت استفاده</td><td>پیام روشن برای Approved در برابر Active و Expired در برابر Revoked؛ فارسی/انگلیسی.</td></tr>
+      <tr><td>بازیابی</td><td>RTO/RPO و حداکثر تأخیر اعطا/لغو در PoC تصویب و آزموده شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="dependencies">۱۷ — ارتباط با سایر ماژول‌ها</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">ماژول</th><th scope="col">ورودی / خروجی و مرز</th></tr></thead>
+    <tbody>
+      <tr><td><a href='M01-identity.html'>M01</a></td><td>هویت، نقش، MFA، وضعیت کاربر و اختیار Approver؛ تغییر وضعیت موجب ارزیابی/لغو.</td></tr>
+      <tr><td><a href='M02-ztna.html'>M02</a></td><td>Resource/Mode، وضعیت دستگاه، اعمال و لغو واقعی مسیر Direct؛ نتیجه Provider.</td></tr>
+      <tr><td><a href='M04-accounts.html'>M04</a></td><td>حساب مقصد مجاز، حساسیت و مالکیت؛ تغییر حساب مستلزم ارزیابی.</td></tr>
+      <tr><td><a href='M05-vault.html'>M05</a></td><td>استفاده از اعتبارنامه فقط با مجوز معتبر؛ عدم افشای Secret.</td></tr>
+      <tr><td><a href='M06-sessions.html'>M06</a></td><td>Session مستقل، ضبط، Expiry Policy و نتیجه قطع واقعی.</td></tr>
+      <tr><td><a href='M07-audit.html'>M07</a></td><td>Request/version، Approval، Grant، Session و شواهد اعمال/لغو.</td></tr>
+      <tr><td><a href='M08-portal.html'>M08</a></td><td>Access Request Center، صف Approver، اعلان و نمایش وضعیت واقعی.</td></tr>
+      <tr><td><a href='M09-integration.html'>M09</a></td><td>Adapter ITSM/Provider، صحت رخداد، Retry، Idempotency و قرارداد نتیجه.</td></tr>
+      <tr><td><a href='M10-operations.html'>M10</a></td><td>Scheduler، زمان مرجع، پایش، استقرار و Backup/Restore.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="sec-03">۱۸ — اولویت‌بندی MoSCoW (مصوب)</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">گروه</th><th scope="col">Must</th><th scope="col">Should</th><th scope="col">Could</th><th scope="col">Won't</th></tr></thead>
+    <tbody>
+      <tr><td>Request</td><td>8</td><td>2</td><td>1</td><td>0</td></tr>
+      <tr><td>Approval</td><td>10</td><td>3</td><td>0</td><td>1</td></tr>
+      <tr><td>Lifecycle</td><td>9</td><td>2</td><td>0</td><td>1</td></tr>
+      <tr><td>Ticketing</td><td>6</td><td>2</td><td>2</td><td>1</td></tr>
+      <tr><td>Security</td><td>11</td><td>1</td><td>0</td><td>1</td></tr>
+      <tr><td>جمع</td><td>44</td><td>10</td><td>3</td><td>4</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Must الزامی برای MVP، Should مهم و قابل تعویق، Could اختیاری، Won't خارج از MVP. تمام عناوین در بخش نیازمندی‌ها آمده‌اند. هیچ اولویتی تغییر نکرده است.</p>
+
+
+  <h2 id="out-of-scope">۱۹ — خارج از محدوده MVP</h2>
+  <ul>
+  <li>Visual BPMN Workflow Designer — طراح عمومی بصری گردش‌کار.</li>
+  <li>Dynamic Target Account Creation — ایجاد خودکار حساب مقصد پویا.</li>
+  <li>Full ITSM Platform — ساخت سامانه جامع خدمات سازمانی.</li>
+  <li>AI-based Automatic Approval — واگذاری تأیید خودکار به AI.</li>
+</ul>
+<p>Parallel Approval، تفویض و Escalation، First-use و Recurring، اتصال‌دهنده اختصاصی ITSM، پیوست/الگو و Analytics در Should باقی مانده‌اند. Bulk، Chat و SMS در Could هستند؛ از خط مبنا حذف نشده‌اند. مدل اختصاصی Workflow به معنی الزام ساخت موتور عمومی از صفر نیست.</p>
+
+
+  <h2 id="sec-04">۲۰ — معیارهای پذیرش تفصیلی (Acceptance Criteria)</h2>
+  <p>شناسه و ترتیب ۴۰ آزمون WF-001 تا WF-040 مطابق سند قبلی حفظ شده‌اند. برای هر آزمون، پیش‌شرط، اقدام، نتیجه، آزمون منفی، شواهد و شرط قبولی ثبت شده است. آزمون‌ها در Lab با داده آزمایشی و Provider قابل مشاهده اجرا شوند.</p>
+<div class="warning-note">همه آزمون‌ها Not Run هستند. پیش‌شرط‌های وابسته به تصمیم باز (مثلاً سقف Grace، تأخیر لغو، قابلیت Provider یا قاعده تعارض) باید پیش از آزمون تصویب شوند؛ در غیر این صورت نتیجه Blocked است. وضعیت Approved، Expired یا ارسال فرمان به‌تنهایی شاهد موفقیت اعطا/لغو نیست.</div><section id="wf-001" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-001</code> — ثبت درخواست</h3>
+  <p><strong>ردیابی:</strong> M03-FR-01، M03-FR-02، M03-FR-03، M03-FR-04، M03-FR-06، M03-FR-05، M03-FR-07 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاربر فعال، منبع و حساب قابل درخواست، سیاست زمان و دلیل مشخص.</td></tr>
+      <tr><td>اقدام (When)</td><td>درخواست معتبر با دلیل، زمان، روش و مرجع تیکت (در صورت نیاز) ثبت کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>شناسه و نسخه یکتا، داده صحیح، وضعیت Submitted/Pending مطابق سیاست؛ هیچ Grant زودهنگام ایجاد نشود.</td></tr>
+      <tr><td>آزمون منفی</td><td>فیلد الزامی نامعتبر/خالی یا تغییر غیرمجاز رد شود.</td></tr>
+      <tr><td>شواهد</td><td>رکورد Request/version، پاسخ و Audit.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-002" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-002</code> — رد منبع غیرمجاز</h3>
+  <p><strong>ردیابی:</strong> M03-FR-02، M03-FR-19 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>A فقط مجاز به درخواست R1؛ R2 غیرقابل درخواست.</td></tr>
+      <tr><td>اقدام (When)</td><td>R2 را از UI و API مستقیم درخواست کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>رد سمت سرور، عدم ایجاد درخواست قابل اعطا یا Grant.</td></tr>
+      <tr><td>آزمون منفی</td><td>تغییر شناسه منبع نباید کنترل را دور بزند.</td></tr>
+      <tr><td>شواهد</td><td>پاسخ رد، Audit و عدم Grant.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-003" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-003</code> — مدت خارج سیاست</h3>
+  <p><strong>ردیابی:</strong> M03-FR-06، M03-FR-26، M03-FR-19 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>سقف مدت مصوب D و زمان معتبر.</td></tr>
+      <tr><td>اقدام (When)</td><td>مدت در سقف و مدت بیش از D یا شروع نامعتبر ثبت شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط بازه معتبر پذیرفته شود؛ مقدار خارج سیاست رد یا برای اصلاح بازگردد؛ اعطا نشود.</td></tr>
+      <tr><td>آزمون منفی</td><td>Approver یا API نتواند سقف را بدون سیاست معتبر دور بزند.</td></tr>
+      <tr><td>شواهد</td><td>سیاست و نتیجه هر درخواست.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-004" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-004</code> — تأیید مالک منبع</h3>
+  <p><strong>ردیابی:</strong> M03-FR-17، M03-FR-14، M03-FR-50 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>منبع R مالک O و Workflow تک‌مرحله‌ای دارد.</td></tr>
+      <tr><td>اقدام (When)</td><td>O درخواست نسخه جاری را در دامنه خود تأیید کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>تصمیم معتبر و ثبت شود؛ سپس بررسی سیاست و اعطا مستقل انجام شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>مالک منبع دیگر نتواند همین مرحله را تأیید کند.</td></tr>
+      <tr><td>شواهد</td><td>نسخه، عامل، Scope و نتیجه.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-005" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-005</code> — Approver غیرمجاز</h3>
+  <p><strong>ردیابی:</strong> M03-FR-16، M03-FR-19 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>درخواست منتظر Approver مشخص؛ کاربر X خارج نقش.</td></tr>
+      <tr><td>اقدام (When)</td><td>X از UI/API تصمیم ثبت کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>رد تصمیم و عدم تغییر وضعیت تأیید.</td></tr>
+      <tr><td>آزمون منفی</td><td>دستکاری stage یا شناسه Approver مؤثر نباشد.</td></tr>
+      <tr><td>شواهد</td><td>رویداد رد و وضعیت قبل/بعد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-006" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-006</code> — رد Self-approval</h3>
+  <p><strong>ردیابی:</strong> M03-FR-20، M03-FR-53 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>متقاضی A عضو گروه Approver هم هست.</td></tr>
+      <tr><td>اقدام (When)</td><td>A تلاش کند درخواست خود را تأیید کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>تصمیم رد و مرحله همچنان منتظر شخص مجاز مستقل.</td></tr>
+      <tr><td>آزمون منفی</td><td>نقش دیگر یا عضویت گروه مانع کنترل نشود.</td></tr>
+      <tr><td>شواهد</td><td>هویت متقاضی/عامل، رد و Audit.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-007" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-007</code> — ترتیب چندمرحله‌ای</h3>
+  <p><strong>ردیابی:</strong> M03-FR-15، M03-FR-16 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Workflow مالک سپس امنیت؛ هر دو مجاز.</td></tr>
+      <tr><td>اقدام (When)</td><td>امنیت پیش از مالک تلاش کند؛ سپس ترتیب صحیح اجرا شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>مرحله دوم فقط پس از تأیید معتبر اول فعال؛ اعطا فقط بعد از تکمیل همه و سیاست.</td></tr>
+      <tr><td>آزمون منفی</td><td>عبور مستقیم به مرحله آخر رد شود.</td></tr>
+      <tr><td>شواهد</td><td>تاریخچه مراحل و وضعیت Grant.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-008" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-008</code> — رد در مرحله</h3>
+  <p><strong>ردیابی:</strong> M03-FR-18، M03-FR-15 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>درخواست چندمرحله‌ای، مرحله جاری فعال.</td></tr>
+      <tr><td>اقدام (When)</td><td>Approver مرحله جاری Reject ثبت کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>درخواست Rejected؛ اعطا آغاز نشود و مراحل بعدی بی‌اثر باشند.</td></tr>
+      <tr><td>آزمون منفی</td><td>تأیید دیرهنگام مرحله دیگر درخواست ردشده را احیا نکند.</td></tr>
+      <tr><td>شواهد</td><td>تصمیم رد، وضعیت و عدم Grant.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-009" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-009</code> — اصلاح و تأیید مجدد</h3>
+  <p><strong>ردیابی:</strong> M03-FR-18، M03-FR-52، M03-FR-49 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>نسخه V1 در حال رسیدگی یا دارای تأیید؛ درخواست اصلاح مجاز.</td></tr>
+      <tr><td>اقدام (When)</td><td>Revise ثبت و نسخه V2 با تغییر مؤثر ارسال شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>نسخه‌ها مستقل ثبت؛ تأییدهای غیرقابل اعمال به V2 کافی نباشند و مراحل لازم دوباره انجام شوند.</td></tr>
+      <tr><td>آزمون منفی</td><td>تغییر مستقیم V1 یا استفاده از تأیید قدیمی رد شود.</td></tr>
+      <tr><td>شواهد</td><td>نسخه‌ها، اختلاف و تاریخچه مراحل.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-010" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-010</code> — Active فقط بعد تأیید Provider</h3>
+  <p><strong>ردیابی:</strong> M03-FR-54، M03-FR-31، M03-FR-27 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>درخواست Approved و Provider آزمون با پاسخ موفق/مبهم.</td></tr>
+      <tr><td>اقدام (When)</td><td>اعطا را اجرا و نتیجه واقعی را بخواند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>قبل از تأیید Provisioning؛ فقط پس از مشاهده اعمال صحیح Active و قابل اتصال.</td></tr>
+      <tr><td>آزمون منفی</td><td>timeout/پاسخ مبهم/فرمان ارسال‌شده به Active منجر نشود.</td></tr>
+      <tr><td>شواهد</td><td>وضعیت قبل/بعد، شاهد Provider و اتصال.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-011" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-011</code> — فعال‌سازی Scheduled</h3>
+  <p><strong>ردیابی:</strong> M03-FR-28، M03-FR-49، M03-FR-26 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>درخواست تأییدشده با شروع آینده و سیاست معتبر.</td></tr>
+      <tr><td>اقدام (When)</td><td>پیش از موعد و بعد از موعد تلاش اتصال؛ وضعیت را بررسی کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>پیش از شروع رد؛ در موعد پس از بررسی سیاست و اعمال تأییدشده فعال.</td></tr>
+      <tr><td>آزمون منفی</td><td>لغو یا تغییر سیاست قبل از موعد مانع فعال‌سازی شود.</td></tr>
+      <tr><td>شواهد</td><td>زمان مرجع، Job، تصمیم و Provider.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-012" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-012</code> — انقضای Grant</h3>
+  <p><strong>ردیابی:</strong> M03-FR-29، M03-FR-26، M03-FR-31 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Grant با پایان مشخص و مسیر اتصال فعال.</td></tr>
+      <tr><td>اقدام (When)</td><td>پس از پایان زمان درخواست اتصال جدید و وضعیت Grant بررسی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>اتصال جدید رد؛ Expired و لغو واقعی مستقل پیگیری شوند.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم سلامت Scheduler یا ساعت Client اعتبار را تمدید نکند.</td></tr>
+      <tr><td>شواهد</td><td>زمان پایان، رد و نتیجه ابطال.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-013" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-013</code> — Expiry نشست</h3>
+  <p><strong>ردیابی:</strong> M03-FR-32، M03-FR-55 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>سه Grant/نشست آزمون برای سه سیاست با سقف و قابلیت Provider مصوب.</td></tr>
+      <tr><td>اقدام (When)</td><td>از انقضا عبور و رفتار نشست موجود و اتصال جدید بررسی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Hard: قطع پیگیری شود؛ Grace: تا سقف محدود؛ Finish: تا پایان یا سقف؛ اتصال جدید همه رد و نتیجه واقعی ثبت شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم قابلیت Provider یا سقف نامشخص باعث پذیرش سیاست ناسازگار نشود.</td></tr>
+      <tr><td>شواهد</td><td>زمان، Policy، نتیجه نشست و شاهد قطع.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-014" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-014</code> — لغو دستی</h3>
+  <p><strong>ردیابی:</strong> M03-FR-30، M03-FR-55 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Grant فعال، مدیر مجاز، نشست مرتبط.</td></tr>
+      <tr><td>اقدام (When)</td><td>عامل مجاز revoke صادر و اتصال جدید/نشست موجود آزموده شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>دلیل ثبت، اتصال جدید رد؛ قطع مشمول طبق سیاست لغو و نتیجه واقعی تأیید یا Pending/Failed.</td></tr>
+      <tr><td>آزمون منفی</td><td>عامل نامجاز نتواند Grant را لغو کند؛ UI به تنهایی کافی نیست.</td></tr>
+      <tr><td>شواهد</td><td>فرمان، زمان و شاهد واقعی.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-015" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-015</code> — خطای اعطا</h3>
+  <p><strong>ردیابی:</strong> M03-FR-54، M03-FR-56، M03-FR-31 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>درخواست تأییدشده و Provider قابل شبیه‌سازی خطا.</td></tr>
+      <tr><td>اقدام (When)</td><td>اعطا با خطا/timeout اجرا و Retry یا تطبیق انجام شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Provisioning Failed یا وضعیت در جریان صادقانه؛ عدم Active بدون شاهد؛ Retry محدود.</td></tr>
+      <tr><td>آزمون منفی</td><td>خطا نباید fallback دسترسی آزاد یا اعطای تکراری ایجاد کند.</td></tr>
+      <tr><td>شواهد</td><td>خطا، Job و نتیجه تطبیق.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-016" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-016</code> — خطای لغو</h3>
+  <p><strong>ردیابی:</strong> M03-FR-55، M03-FR-56، M03-FR-31 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Grant فعال و Provider لغو غیرقابل دسترس یا پاسخ مبهم.</td></tr>
+      <tr><td>اقدام (When)</td><td>دستور لغو صادر و سپس Provider بازیابی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Pending/Failed و هشدار؛ اتصال جدید در اجزای قابل کنترل رد؛ بعد از تأیید واقعی Revoked.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم اعلام موفقیت صرفاً با ارسال فرمان.</td></tr>
+      <tr><td>شواهد</td><td>خطا، هشدار، شاهد قطع و زمان.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-017" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-017</code> — Duplicate API</h3>
+  <p><strong>ردیابی:</strong> M03-FR-57، M03-FR-52 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>API با کلید یکسان و درخواست معتبر.</td></tr>
+      <tr><td>اقدام (When)</td><td>درخواست/اعطا یکسان را چندبار ارسال و پاسخ‌ها مقایسه کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>یک اثر منطقی، شناسه قابل پیگیری؛ وضعیت تکرار امن.</td></tr>
+      <tr><td>آزمون منفی</td><td>کلید یکسان با محتوای متعارض نباید بی‌صدا اعمال شود.</td></tr>
+      <tr><td>شواهد</td><td>شناسه عملیات و تعداد Grant.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-018" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-018</code> — Restart</h3>
+  <p><strong>ردیابی:</strong> M03-FR-58، M03-FR-57 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Job زمان‌بندی یا اعمال در جریان، وضعیت پایدار.</td></tr>
+      <tr><td>اقدام (When)</td><td>سرویس را در Lab Restart کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Job و وضعیت بازیابی؛ نتیجه نامعلوم تطبیق؛ نه اثر تکراری.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم اعطای Grant منقضی هنگام Restart.</td></tr>
+      <tr><td>شواهد</td><td>وضعیت پایدار، لاگ بازیابی و شمار اثر.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-019" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-019</code> — خرابی Scheduler</h3>
+  <p><strong>ردیابی:</strong> M03-FR-58، M03-FR-29، M03-FR-32 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Grant با انقضا نزدیک و Scheduler قابل توقف.</td></tr>
+      <tr><td>اقدام (When)</td><td>Scheduler را متوقف کند و از موعد عبور کند؛ اتصال جدید امتحان شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>اعتبار زمانی در مسیر تصمیم اعمال و اتصال جدید رد؛ لغو واقعی پیگیری و وضعیت صادقانه.</td></tr>
+      <tr><td>آزمون منفی</td><td>نباید Grant صرفاً به دلیل عدم اجرای Job معتبر بماند.</td></tr>
+      <tr><td>شواهد</td><td>زمان، نتیجه اتصال و وضعیت کار معوق.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-020" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-020</code> — تغییر Policy</h3>
+  <p><strong>ردیابی:</strong> M03-FR-49، M03-FR-19 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>درخواست تأییدشده ولی هنوز Active نشده؛ سیاست قابل تغییر.</td></tr>
+      <tr><td>اقدام (When)</td><td>قبل از فعال‌سازی سیاست را محدود یا Deny کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>سیاست جاری دوباره ارزیابی؛ عدم اعطا خارج از سیاست.</td></tr>
+      <tr><td>آزمون منفی</td><td>تأیید قبلی نتواند Deny جاری را دور بزند.</td></tr>
+      <tr><td>شواهد</td><td>نسخه‌های سیاست، رد و عدم Grant فعال.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-021" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-021</code> — تمدید دسترسی</h3>
+  <p><strong>ردیابی:</strong> M03-FR-34، M03-FR-49، M03-FR-26 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Grant فعال با پایان E و فرایند تمدید مصوب.</td></tr>
+      <tr><td>اقدام (When)</td><td>درخواست تمدید با دلیل و مدت جدید ثبت و تأیید/رد شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط تمدید مجاز پس از ارزیابی و اعمال واقعی؛ تاریخچه حفظ؛ در رد یا عدم تکمیل E پابرجا.</td></tr>
+      <tr><td>آزمون منفی</td><td>تغییر خام تاریخ پایان یا تمدید نامحدود رد شود.</td></tr>
+      <tr><td>شواهد</td><td>درخواست تمدید، تصمیم و بازه قبل/بعد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-022" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-022</code> — دسترسی اضطراری</h3>
+  <p><strong>ردیابی:</strong> M03-FR-33، M03-FR-26، M03-FR-51 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>سیاست Emergency، عامل مجاز و سقف مشخص.</td></tr>
+      <tr><td>اقدام (When)</td><td>درخواست اضطراری با دلیل/دامنه ثبت، اعمال و پایان بررسی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Grant محدود، شواهد و لغو طبق سیاست؛ بازبینی پس از رخداد ایجاد شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>کاربر خارج اختیار یا مدت نامحدود رد؛ مسیر اضطراری جایگزین همه کنترل‌ها نشود.</td></tr>
+      <tr><td>شواهد</td><td>دلیل، زمان، دامنه، اعمال و لغو.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-023" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-023</code> — قطعی ITSM</h3>
+  <p><strong>ردیابی:</strong> M03-FR-39، M03-FR-38، M03-FR-01 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>ITSM قطع، دو سیاست با/بدون الزام تیکت معتبر.</td></tr>
+      <tr><td>اقدام (When)</td><td>درخواست داخلی در هر دو حالت آزموده و سپس ارتباط بازیابی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>درخواست مستقل ممکن؛ سیاست الزام تیکت در نبود احراز معتبر رعایت؛ وضعیت خارجی نامعلوم ثبت شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>قطعی ITSM نباید تأیید خودکار یا bypass ایجاد کند.</td></tr>
+      <tr><td>شواهد</td><td>وضعیت درخواست، خطای Adapter و نتیجه سیاست.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-024" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-024</code> — خطای اعلان</h3>
+  <p><strong>ردیابی:</strong> M03-FR-40، M03-FR-41، M03-FR-42، M03-FR-43، M03-FR-29 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Grant نزدیک انقضا و کانال‌های اعلان آزمون.</td></tr>
+      <tr><td>اقدام (When)</td><td>SMTP/Webhook را با خطا مواجه کند و انقضا را بسنجد.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>خطای اعلان ثبت و Retry محدود؛ انقضا و لغو مستقل ادامه یابند.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم ارسال پیام نباید تمدید یا لغو را متوقف کند.</td></tr>
+      <tr><td>شواهد</td><td>لاگ اعلان و نتیجه زمان/لغو.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-025" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-025</code> — زنجیره Audit</h3>
+  <p><strong>ردیابی:</strong> M03-FR-50، M03-FR-51، M03-FR-52 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>درخواست و نشست آزمون با چرخه کامل.</td></tr>
+      <tr><td>اقدام (When)</td><td>ثبت، تأیید، اعطا، اتصال، پایان و لغو اجرا شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>پیوند ID و نسخه درخواست، عامل تصمیم، Grant، Session، زمان و نتیجه اعمال/لغو در M07 قابل دنبال‌کردن باشد.</td></tr>
+      <tr><td>آزمون منفی</td><td>حذف پیوند یا تغییر غیرمجاز تاریخچه رد/آشکار شود؛ راز ثبت نشود.</td></tr>
+      <tr><td>شواهد</td><td>نمونه رویداد مرتبط و گزارش تطبیق.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-026" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-026</code> — هم‌زمانی</h3>
+  <p><strong>ردیابی:</strong> M03-FR-57، M03-FR-31، M03-FR-19 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>دو درخواست تصمیم هم‌زمان برای یک مرحله/Grant؛ امکان تعارض.</td></tr>
+      <tr><td>اقدام (When)</td><td>Approve/Reject یا دو عملیات اعمال هم‌زمان ارسال شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>نتیجه قطعی طبق قاعده تعارض مصوب؛ یک Transition معتبر و Audit هر تلاش.</td></tr>
+      <tr><td>آزمون منفی</td><td>نباید وضعیت دوگانه یا دو Grant ناخواسته ایجاد شود.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه هم‌زمانی، نسخه و شمار اثر.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-027" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-027</code> — غیرفعال‌سازی کاربر</h3>
+  <p><strong>ردیابی:</strong> M03-FR-49، M03-FR-30، M03-FR-55 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاربر فعال با درخواست آینده و Grant فعال.</td></tr>
+      <tr><td>اقدام (When)</td><td>کاربر در M01 غیرفعال و اتصال/فعال‌سازی آینده بررسی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>اعطای جدید/آینده رد؛ لغو دسترسی فعال و نتیجه قطع مشمول پیگیری.</td></tr>
+      <tr><td>آزمون منفی</td><td>تأیید قبلی یا Grace عادی بر غیرفعال‌سازی مقدم نشود.</td></tr>
+      <tr><td>شواهد</td><td>رخداد M01، وضعیت Grant و شاهد مسیر.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-028" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-028</code> — عدم افشای Secret</h3>
+  <p><strong>ردیابی:</strong> M03-FR-52، M03-FR-51، M03-FR-42 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>حساب مقصد در M05 و درخواست/اعلان آزمایشی؛ داده ساختگی.</td></tr>
+      <tr><td>اقدام (When)</td><td>نمایش درخواست، تیکت، اعلان و خروجی Audit بررسی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط شناسه/ارجاع لازم؛ رمز، کلید و Token کامل افشا یا ذخیره نشوند.</td></tr>
+      <tr><td>آزمون منفی</td><td>ورود تصادفی راز یا دریافت خطای Provider نباید به انتشار راز منجر شود؛ کنترل طبق طرح.</td></tr>
+      <tr><td>شواهد</td><td>نمونه پاک‌سازی‌شده خروجی‌ها و گزارش بررسی.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-029" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-029</code> — هم‌پوشانی Grant</h3>
+  <p><strong>ردیابی:</strong> M03-FR-31، M03-FR-19، M03-FR-49 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>دو Grant مستقل A/B با دامنه و زمان هم‌پوشان.</td></tr>
+      <tr><td>اقدام (When)</td><td>اتصال با A و B طبق سیاست برقرار و ارتباط هر نشست بررسی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>هر Grant و نشست به منشأ معتبر خود قابل ردیابی؛ تصمیم فعلی Deny را رعایت کند.</td></tr>
+      <tr><td>آزمون منفی</td><td>نشست A نباید بدون ارزیابی به B منتقل شود.</td></tr>
+      <tr><td>شواهد</td><td>ID و دامنه Grantها، نسبت Session و تصمیم.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-030" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-030</code> — حفظ Grant دیگر</h3>
+  <p><strong>ردیابی:</strong> M03-FR-29، M03-FR-30، M03-FR-55، M03-FR-31 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>A و B مستقل، بخش مشترک مجاز؛ نشست‌های قابل ردیابی.</td></tr>
+      <tr><td>اقدام (When)</td><td>A را لغو کند؛ B و نشست‌های منتسب بررسی شوند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>A دیگر معتبر نیست؛ B در محدوده معتبر خود حفظ؛ نشست A طبق سیاست پیگیری شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>لغو کلی Rule نباید B را بی‌دلیل حذف کند؛ انتقال خودکار نشست A ممنوع.</td></tr>
+      <tr><td>شواهد</td><td>Desired/Actual و نتیجه A/B.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-031" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-031</code> — نسخه Request</h3>
+  <p><strong>ردیابی:</strong> M03-FR-52، M03-FR-50، M03-FR-19 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>V1 تأیید شده؛ امکان ویرایش/ارسال V2.</td></tr>
+      <tr><td>اقدام (When)</td><td>مدت یا مقصد V2 تغییر کند و با تأیید V1 درخواست اعطا شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>تصمیم V1 به همان نسخه محدود؛ V2 نیازمند ارزیابی مجدد لازم.</td></tr>
+      <tr><td>آزمون منفی</td><td>دستکاری نسخه از API یا UI نباید اعطای جدید بسازد.</td></tr>
+      <tr><td>شواهد</td><td>نسخه، تصمیم مرتبط و پاسخ رد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-032" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-032</code> — Webhook جعلی</h3>
+  <p><strong>ردیابی:</strong> M03-FR-39، M03-FR-52، M03-FR-49 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Webhook ورودی ITSM آزمون با هویت/امضای معتبر تعریف شده.</td></tr>
+      <tr><td>اقدام (When)</td><td>رخداد فاقد احراز یا دستکاری‌شده ارسال شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>رد و ثبت؛ عدم تغییر درخواست، تأیید یا Grant.</td></tr>
+      <tr><td>آزمون منفی</td><td>تیکت ظاهراً Approved جعلی نباید اعطا ایجاد کند.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه اعتبارسنجی و وضعیت قبل/بعد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-033" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-033</code> — Replay</h3>
+  <p><strong>ردیابی:</strong> M03-FR-57، M03-FR-39 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>رخداد معتبر با شناسه و زمان تعریف‌شده، یکبار پردازش شده.</td></tr>
+      <tr><td>اقدام (When)</td><td>رخداد را تکرار و نسخه خارج مهلت آزموده شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>تکرار بدون اثر مجدد؛ رخداد غیرمعتبر/خارج سیاست رد یا ثبت شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>هیچ Grant یا تصمیم مضاعف ایجاد نشود.</td></tr>
+      <tr><td>شواهد</td><td>شناسه رخداد، تعداد اثر و Audit.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-034" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-034</code> — Security revoke در Grace</h3>
+  <p><strong>ردیابی:</strong> M03-FR-32، M03-FR-30، M03-FR-55 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>نشست در Grace عادی و رخداد لغو امنیتی معتبر.</td></tr>
+      <tr><td>اقدام (When)</td><td>لغو امنیتی صادر و وضعیت نشست و اتصال جدید بررسی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Grace عادی کنار گذاشته؛ قطع امنیتی مشمول و منع اتصال جدید پیگیری؛ نتیجه واقعی گزارش شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم ادامه به دلیل مهلت Grace یا Finish Existing.</td></tr>
+      <tr><td>شواهد</td><td>زمان رخداد، سیاست و نتیجه قطع.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-035" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-035</code> — غیرفعال‌سازی دستگاه</h3>
+  <p><strong>ردیابی:</strong> M03-FR-49، M03-FR-30، M03-FR-55 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>دستگاه D در M02 دارای Grant/نشست مشمول؛ دستگاه مستقل دیگر در سیاست معتبر.</td></tr>
+      <tr><td>اقدام (When)</td><td>D revoke/compromised اعلام و درخواست فعال‌سازی/اتصال آزموده شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>مسیر مشمول D رد و لغو امنیتی پیگیری؛ دستگاه دیگر فقط طبق سیاست خودش.</td></tr>
+      <tr><td>آزمون منفی</td><td>Grace عادی یا Grant قدیمی دستگاه باطل را معتبر نکند.</td></tr>
+      <tr><td>شواهد</td><td>رخداد M02 و نتیجه مسیر/Grant.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-036" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-036</code> — تغییر Account</h3>
+  <p><strong>ردیابی:</strong> M03-FR-04، M03-FR-19، M03-FR-52 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>درخواست برای حساب A تأیید شده؛ حساب B متفاوت.</td></tr>
+      <tr><td>اقدام (When)</td><td>تغییر حساب مقصد به B و استفاده از تأیید A آزموده شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>اعطا برای B بدون ارزیابی و تأیید لازم رد؛ نسخه جدید ثبت شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>تغییر شناسه حساب یا ارجاع Vault کنترل را دور نزند.</td></tr>
+      <tr><td>شواهد</td><td>نسخه، حساب‌ها و رد/تصمیم جدید.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-037" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-037</code> — Approver خارج Scope</h3>
+  <p><strong>ردیابی:</strong> M03-FR-19، M03-FR-16، M03-FR-53 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Approver مجاز برای Site/Resource A ولی نه B.</td></tr>
+      <tr><td>اقدام (When)</td><td>تصمیم B یا Restrict/Approve خارج دامنه ثبت کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>رد سمت سرور و عدم تغییر وضعیت معتبر.</td></tr>
+      <tr><td>آزمون منفی</td><td>عضویت عمومی گروه یا نقش مدیر محدود دامنه را گسترش ندهد.</td></tr>
+      <tr><td>شواهد</td><td>Scope، تصمیم رد و Audit.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-038" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-038</code> — Emergency Review</h3>
+  <p><strong>ردیابی:</strong> M03-FR-59، M03-FR-33، M03-FR-51 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Emergency استفاده‌شده، خاتمه یا لغو در حال پیگیری؛ بازبین مجاز مستقل طبق سیاست.</td></tr>
+      <tr><td>اقدام (When)</td><td>بازبین دلیل، دامنه، شواهد و نتیجه لغو را بررسی و تصمیم ثبت کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>بازبینی مستند و مرتبط با رخداد؛ وضعیت قطع نامعلوم به‌عنوان موفق ثبت نشود.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم بازبینی یا عامل نامجاز به بسته‌شدن کاذب منجر نشود.</td></tr>
+      <tr><td>شواهد</td><td>رکورد review، عامل، دلیل و نتیجه.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-039" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-039</code> — بازیابی Scheduler</h3>
+  <p><strong>ردیابی:</strong> M03-FR-58، M03-FR-29، M03-FR-57 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Scheduler قطع؛ یک Job شروع آینده و یک Grant منقضی؛ داده پایدار.</td></tr>
+      <tr><td>اقدام (When)</td><td>Scheduler بازیابی و کارهای موعدرسیده تطبیق شوند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>لغو معوق پیگیری؛ شروع فقط در بازه معتبر و بعد بررسی سیاست؛ اثر تکراری نباشد.</td></tr>
+      <tr><td>آزمون منفی</td><td>Grant منقضی یا لغوشده نباید احیا شود.</td></tr>
+      <tr><td>شواهد</td><td>زمان و وضعیت Job، تطبیق و شاهد Provider.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="wf-040" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>WF-040</code> — تضاد Approval و Policy</h3>
+  <p><strong>ردیابی:</strong> M03-FR-49، M03-FR-19، M03-FR-54 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>درخواست با همه تأییدها ولی سیاست جاری Deny یا Mode ناسازگار.</td></tr>
+      <tr><td>اقدام (When)</td><td>فعال‌سازی از UI/API و مسیر Provider درخواست شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Deny مقدم؛ هیچ Active یا اتصال جدید خارج سیاست شکل نگیرد؛ دلیل ثبت شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>تأیید سطح بالاتر یا تیکت Approved نباید کنترل را خاموش کند.</td></tr>
+      <tr><td>شواهد</td><td>نسخه سیاست، تصمیم رد، شاهد عدم اعطا.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی برقرار و شواهد مرتبط با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section><p><strong>ردیابی تکمیلی:</strong> ۴۰ آزمون مصوب به‌تنهایی تمام رفتارهای الزامی را با سناریوی مستقل پوشش نمی‌دهند. موارد زیر پیشنهاد آزمون تکمیلی QA هستند؛ شماره‌های مصوب تغییر نکرده‌اند.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">نیازمندی</th><th scope="col">سناریوی تکمیلی پیشنهادی (Not Run)</th></tr></thead>
+    <tbody>
+      <tr><td>M03-FR-12 — Standing Access</td><td>کاربر دارای سیاست Standing مصوب بدون تأیید هر بار، با هویت معتبر به منبع مجاز درخواست اتصال می‌کند؛ مجوز جاری ارزیابی و دسترسی معتبر ثبت شود. پس از تغییر نقش یا Deny، اتصال جدید رد شود. شواهد: سیاست، تصمیم، نتیجه مسیر.</td></tr>
+      <tr><td>M03-FR-13 — Policy-based On-demand Access</td><td>درخواست مدت و منبع در قانون مصوب، بدون Approver انسانی در موارد مجاز ارزیابی شود؛ فقط پس از تأیید واقعی Provider قابل استفاده است. مدت یا دامنه خارج قانون رد شود. شواهد: قاعده، نتیجه و Grant.</td></tr>
+      <tr><td>M03-FR-08 — Request Cancellation</td><td>درخواست در وضعیت قابل لغو توسط عامل مجاز Cancel شود؛ نباید اعطای جدید از همان درخواست آغاز شود. اگر Grant فعال وجود دارد، وضعیت آن از مسیر لغو مستقل پیگیری شود. لغو غیرمجاز رد شود. شواهد: وضعیت و رویداد.</td></tr>
+      <tr><td>M03-FR-21 — Approval Timeout</td><td>درخواست Pending از مهلت مصوب عبور کند؛ مرحله منقضی و تأیید دیرهنگام بی‌اثر باشد. هیچ اعطای مبتنی بر سکوت رخ ندهد. شواهد: زمان، وضعیت و رد تصمیم دیرهنگام.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>این آزمون‌های تکمیلی جایگزین برنامه جامع QA نیستند. قابلیت‌های Should/Could بعد از ورود به دامنه آزمون مستقل می‌خواهند. گزارش اجرا شامل نسخه محصول و Provider، محیط، داده، زمان، مجری، نتیجه واقعی، Pass/Fail/Blocked و شناسه شواهد باشد.</p>
+
+
+  <h2 id="sec-05">۲۱ — تصمیمات باز</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه مصوب</th><th scope="col">موضوع باز</th><th scope="col">خروجی لازم برای بسته شدن</th></tr></thead>
+    <tbody>
+      <tr><td>OD-M03-01</td><td>Workflow Engine</td><td>مقایسه موتور آماده و اجرای اختصاصی مدل؛ تضمین نسخه درخواست، ترتیب و قابلیت بازیابی.</td></tr>
+      <tr><td>OD-M03-02</td><td>Scheduler / Job Processor</td><td>ماندگاری کار، موعد UTC، Retry و جلوگیری از اثر تکراری.</td></tr>
+      <tr><td>OD-M03-03</td><td>Database</td><td>مدل تراکنش، نسخه و هم‌زمانی؛ سازگاری Backup/Restore.</td></tr>
+      <tr><td>OD-M03-04</td><td>اولین ITSM</td><td>انتخاب اتصال‌دهنده Should، دامنه رخداد و قرارداد API.</td></tr>
+      <tr><td>OD-M03-05</td><td>Maximum Duration</td><td>سقف مدت به تفکیک منبع/نقش/حساسیت؛ سقف Emergency و تمدید.</td></tr>
+      <tr><td>OD-M03-06</td><td>Grace Period</td><td>حداکثر Grace و Finish Existing، قابلیت Provider و تقدم لغو امنیتی.</td></tr>
+      <tr><td>OD-M03-07</td><td>Notification Timing</td><td>زمان هشدار و سیاست تلاش مجدد بدون وابستگی کنترل امنیت.</td></tr>
+      <tr><td>OD-M03-08</td><td>Capacity</td><td>تعداد درخواست، مراحل، Grant و Job هم‌زمان؛ آزمون بار.</td></tr>
+      <tr><td>OD-M03-09</td><td>SLA اعطا/لغو</td><td>حداکثر تأخیر و روش اندازه‌گیری تأیید واقعی؛ عدد توافقی.</td></tr>
+      <tr><td>OD-M03-10</td><td>Expiry در خرابی Provider</td><td>منع اتصال جدید، رفتار نشست موجود و وضعیت Pending/Failed.</td></tr>
+      <tr><td>OD-M03-11</td><td>Recovery</td><td>تطبیق کارها و مجوزها پس از Restore؛ جلوگیری از احیای دسترسی قدیمی.</td></tr>
+      <tr><td>OD-M03-12</td><td>Break-glass</td><td>مرز Emergency Workflow با بازیابی زیرساخت؛ هویت و کنترل مستقل.</td></tr>
+      <tr><td>OD-M03-13</td><td>Conflict Resolution</td><td>ترتیب تصمیم هم‌زمان، سیاست مقدم و هم‌پوشانی Grantها.</td></tr>
+      <tr><td>OD-M03-14</td><td>Webhook Authentication / Replay</td><td>روش احراز اصالت، زمان، شناسه رخداد، Replay و مدیریت کلید.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>ترتیب ۱۴ موضوع قبلی حفظ شده است. انتخاب فناوری، مقادیر عددی و نحوه اجرایی موارد باز هنوز نهایی نیستند.</p>
+
+
+  <h2 id="glossary">۲۲ — واژه‌نامه (Glossary)</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">اصطلاح</th><th scope="col">عبارت کامل انگلیسی</th><th scope="col">تعریف ساده فارسی</th></tr></thead>
+    <tbody>
+      <tr><td>Workflow</td><td>Workflow</td><td>گردش‌کار؛ ترتیب رسیدگی، تصمیم و اقدام.</td></tr>
+      <tr><td>Workflow Engine</td><td>Workflow Engine</td><td>موتور اجرای مراحل و وضعیت‌ها، نه لزوماً مالک سیاست امنیت.</td></tr>
+      <tr><td>Request</td><td>Access Request</td><td>درخواست دسترسی با دلیل، زمان، منبع و حساب.</td></tr>
+      <tr><td>Requester</td><td>Requester</td><td>فرد درخواست‌دهنده.</td></tr>
+      <tr><td>Approval</td><td>Approval</td><td>تأیید معتبر در چارچوب اختیار و نسخه درخواست.</td></tr>
+      <tr><td>Approver</td><td>Approver</td><td>شخص مجاز به تصمیم درباره مرحله مشخص.</td></tr>
+      <tr><td>Resource Owner</td><td>Resource Owner</td><td>مالک پاسخگو و مجاز برای منبع مشخص.</td></tr>
+      <tr><td>Scope</td><td>Authorization Scope</td><td>دامنه اختیار یا منابع و عملیات مجاز.</td></tr>
+      <tr><td>Grant</td><td>Access Grant</td><td>مجوز صادرشده مستقل از درخواست و نشست.</td></tr>
+      <tr><td>Session</td><td>Session</td><td>ارتباط واقعی فعال با منبع؛ ممکن است پس از لغو نیازمند قطع مستقل باشد.</td></tr>
+      <tr><td>Standing</td><td>Standing Access</td><td>دسترسی از پیش مصوب، بدون تأیید دوباره هر استفاده در چارچوب سیاست.</td></tr>
+      <tr><td>On-demand</td><td>On-demand Access</td><td>دسترسی موقت حسب نیاز با ارزیابی قانون مصوب.</td></tr>
+      <tr><td>Approval-based</td><td>Approval-based Access</td><td>دسترسی پس از مراحل تأیید لازم.</td></tr>
+      <tr><td>Emergency</td><td>Emergency Access</td><td>دسترسی اضطراری محدود، ثبت‌شده و بازبینی‌شده.</td></tr>
+      <tr><td>Break Glass</td><td>Break-glass Recovery</td><td>مسیر اضطراری بازیابی کنترل‌شده؛ با گردش‌کار عادی اضطرار یکسان نیست.</td></tr>
+      <tr><td>Policy</td><td>Access Policy</td><td>قانون شرایط مجاز و غیرمجاز دسترسی.</td></tr>
+      <tr><td>Policy-based</td><td>Policy-based Decision</td><td>تصمیم مبتنی بر قانون مصوب.</td></tr>
+      <tr><td>Policy Revalidation</td><td>Policy Revalidation</td><td>بررسی دوباره سیاست جاری قبل از اقدام حساس.</td></tr>
+      <tr><td>Default Deny</td><td>Default Deny</td><td>رد درخواست در نبود مجوز معتبر.</td></tr>
+      <tr><td>Deny Precedence</td><td>Deny Precedence</td><td>مقدم بودن منع معتبر بر تأیید قبلی.</td></tr>
+      <tr><td>Single-stage</td><td>Single-stage Approval</td><td>تأیید تک‌مرحله‌ای.</td></tr>
+      <tr><td>Sequential</td><td>Sequential Multi-stage Approval</td><td>تأیید چندمرحله‌ای ترتیبی.</td></tr>
+      <tr><td>Parallel</td><td>Parallel Approval</td><td>تأیید چند مرحله یا عامل به صورت موازی.</td></tr>
+      <tr><td>Delegation</td><td>Approver Delegation</td><td>تفویض موقت و محدود اختیار تأیید.</td></tr>
+      <tr><td>Escalation</td><td>Approval Escalation</td><td>ارجاع طبق سیاست در صورت تأخیر یا نیاز.</td></tr>
+      <tr><td>Self-approval</td><td>Self-approval</td><td>تأیید درخواست توسط خود متقاضی؛ ممنوع.</td></tr>
+      <tr><td>SoD</td><td>Separation of Duties</td><td>تفکیک وظایف حساس برای جلوگیری از تمرکز اختیار.</td></tr>
+      <tr><td>Approve / Reject</td><td>Approve / Reject</td><td>پذیرش یا رد درخواست در دامنه اختیار.</td></tr>
+      <tr><td>Revise / Restrict</td><td>Request Revision / Restriction</td><td>درخواست اصلاح / محدودکردن دامنه یا مدت معتبر.</td></tr>
+      <tr><td>Request Version</td><td>Request Version</td><td>نسخه ثابت و قابل ردیابی محتوای درخواست.</td></tr>
+      <tr><td>Integrity</td><td>Request Integrity</td><td>حفاظت از تغییر غیرمجاز محتوای درخواست یا تاریخچه.</td></tr>
+      <tr><td>Timeout</td><td>Approval Timeout</td><td>پایان مهلت انتظار؛ سکوت تأیید محسوب نمی‌شود.</td></tr>
+      <tr><td>Provisioning</td><td>Access Provisioning</td><td>اعمال مجوز در مسیر یا سامانه واقعی.</td></tr>
+      <tr><td>Verification</td><td>Verification</td><td>احراز نتیجه واقعی، نه صرف ارسال فرمان.</td></tr>
+      <tr><td>Activation</td><td>Access Activation</td><td>فعال‌شدن مجوز پس از تحقق شرایط و تأیید اعمال.</td></tr>
+      <tr><td>Immediate / Scheduled</td><td>Immediate / Scheduled Activation</td><td>اعطای فوری مشروط / شروع در موعد آینده.</td></tr>
+      <tr><td>First-use</td><td>First-use Activation</td><td>شروع اعتبار با اولین استفاده در محدوده مجاز.</td></tr>
+      <tr><td>Recurring</td><td>Recurring Access Schedule</td><td>بازه‌های تکرارشونده کنترل‌شده.</td></tr>
+      <tr><td>Expiry</td><td>Access Expiry</td><td>پایان مدت اعتبار؛ با قطع تأییدشده یکسان نیست.</td></tr>
+      <tr><td>Revocation</td><td>Access Revocation</td><td>لغو دسترسی و پیگیری نتیجه اعمال در مسیر واقعی.</td></tr>
+      <tr><td>HARD_TERMINATION</td><td>Hard Termination</td><td>پیگیری قطع نشست در پایان مدت بدون Grace عادی.</td></tr>
+      <tr><td>GRACE_PERIOD</td><td>Grace Period</td><td>مهلت محدود نشست موجود پس از انقضا، بدون اتصال جدید.</td></tr>
+      <tr><td>FINISH_EXISTING_SESSION</td><td>Finish Existing Session</td><td>اجازه پایان طبیعی نشست موجود تا سقف تعیین‌شده، بدون اتصال جدید.</td></tr>
+      <tr><td>Extension</td><td>Access Extension Request</td><td>درخواست افزایش مدت با ارزیابی مجدد.</td></tr>
+      <tr><td>Overlap</td><td>Overlapping Grants</td><td>دو مجوز با بخش مشترک زمان/دامنه؛ هر کدام مستقل است.</td></tr>
+      <tr><td>Grant State</td><td>Grant State</td><td>وضعیت مستقل چرخه مجوز.</td></tr>
+      <tr><td>Approved / Active</td><td>Approved / Active</td><td>تأیید درخواست / اعمال واقعی و اعتبار مجوز.</td></tr>
+      <tr><td>Expired / Revoked</td><td>Expired / Revoked</td><td>انقضای اعتبار / لغو تأییدشده در مسیر.</td></tr>
+      <tr><td>Pending / Failed</td><td>Pending / Failed</td><td>در انتظار نتیجه / شکست ثبت‌شده.</td></tr>
+      <tr><td>Scheduler</td><td>Scheduler</td><td>جزء اجرای کارها در زمان مقرر.</td></tr>
+      <tr><td>Durable Scheduler</td><td>Durable Scheduler</td><td>زمان‌بند با اطلاعات ماندگار و قابلیت بازیابی.</td></tr>
+      <tr><td>Job / Queue</td><td>Job / Job Queue</td><td>کار اجرایی ثبت‌شده / صف کارهای آماده اجرا.</td></tr>
+      <tr><td>UTC</td><td>Coordinated Universal Time</td><td>زمان مرجع هماهنگ برای ذخیره و مقایسه موعدها.</td></tr>
+      <tr><td>Idempotency</td><td>Idempotency</td><td>تکرار درخواست یکسان نباید اثر اضافی ایجاد کند.</td></tr>
+      <tr><td>Retry</td><td>Retry</td><td>تلاش مجدد کنترل‌شده.</td></tr>
+      <tr><td>Reconciliation</td><td>Reconciliation</td><td>تطبیق وضعیت مورد انتظار و وضعیت واقعی.</td></tr>
+      <tr><td>ITSM</td><td>Information Technology Service Management</td><td>مدیریت خدمات فناوری اطلاعات و تیکت.</td></tr>
+      <tr><td>Ticket</td><td>Service Ticket</td><td>رکورد درخواست/حادثه/کار سازمانی، نه مجوز امنیتی مستقل.</td></tr>
+      <tr><td>Adapter</td><td>Integration Adapter</td><td>جزء رابط با سرویس خارجی طبق قرارداد.</td></tr>
+      <tr><td>Provider</td><td>Service Provider</td><td>موتور ارائه‌دهنده قابلیت واقعی اعطا/اتصال.</td></tr>
+      <tr><td>Webhook</td><td>Webhook</td><td>ارسال رخداد به رابط برنامه‌ای مقصد.</td></tr>
+      <tr><td>Replay</td><td>Replay Attack</td><td>ارسال دوباره پیام معتبر برای ایجاد اثر غیرمجاز.</td></tr>
+      <tr><td>SMTP</td><td>Simple Mail Transfer Protocol</td><td>پروتکل ارسال ایمیل.</td></tr>
+      <tr><td>In-app</td><td>In-app Notification</td><td>اعلان داخل پورتال.</td></tr>
+      <tr><td>SMS</td><td>Short Message Service</td><td>پیامک.</td></tr>
+      <tr><td>BPMN</td><td>Business Process Model and Notation</td><td>استاندارد نمایش فرایند کسب‌وکار.</td></tr>
+      <tr><td>Audit Trail</td><td>Audit Trail</td><td>تاریخچه قابل پیگیری رخدادها و تصمیمات.</td></tr>
+      <tr><td>Correlation ID</td><td>Correlation Identifier</td><td>شناسه پیوند رویدادهای مرتبط در سامانه‌های مختلف.</td></tr>
+      <tr><td>MFA</td><td>Multi-Factor Authentication</td><td>احراز هویت با بیش از یک نوع عامل مستقل.</td></tr>
+      <tr><td>Secret</td><td>Secret / Credential</td><td>رمز یا کلید محرمانه که نباید در درخواست و اعلان افشا شود.</td></tr>
+      <tr><td>Vault</td><td>Credential Vault</td><td>خزانه نگهداری و کنترل اعتبارنامه.</td></tr>
+      <tr><td>PAM / ZTNA</td><td>Privileged Access Management / Zero Trust Network Access</td><td>مدیریت دسترسی ممتاز / دسترسی شبکه محدود مبتنی بر سیاست.</td></tr>
+      <tr><td>API / UI</td><td>Application Programming Interface / User Interface</td><td>رابط نرم‌افزاری / رابط کاربری.</td></tr>
+      <tr><td>RBAC</td><td>Role-Based Access Control</td><td>کنترل دسترسی بر اساس نقش.</td></tr>
+      <tr><td>AI</td><td>Artificial Intelligence</td><td>هوش مصنوعی؛ تصمیم خودکار تأیید با آن خارج MVP.</td></tr>
+      <tr><td>DB</td><td>Database</td><td>پایگاه داده.</td></tr>
+      <tr><td>RTO / RPO</td><td>Recovery Time Objective / Recovery Point Objective</td><td>هدف زمان بازیابی / میزان قابل قبول از دست‌رفتن داده.</td></tr>
+      <tr><td>SLA</td><td>Service Level Agreement</td><td>توافق سطح خدمات؛ اعداد هنوز باز هستند.</td></tr>
+      <tr><td>MVP / PoC</td><td>Minimum Viable Product / Proof of Concept</td><td>کمینه محصول / آزمون امکان‌پذیری.</td></tr>
+      <tr><td>FR / AC / QA</td><td>Functional Requirement / Acceptance Criteria / Quality Assurance</td><td>نیازمندی عملکردی / معیار پذیرش / تضمین کیفیت.</td></tr>
+      <tr><td>MoSCoW</td><td>Must / Should / Could / Won't</td><td>اولویت‌بندی قابلیت‌ها.</td></tr>
+      <tr><td>Lab / Production</td><td>Laboratory / Production Environment</td><td>محیط آزمون / محیط عملیاتی.</td></tr>
+      <tr><td>Not Run / Blocked</td><td>Test Execution Status</td><td>اجرا نشده / پیش‌شرط اجرای آزمون فراهم نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
 </article><section class="related"><h2>اسناد مرتبط</h2><div class="related-links"><a href="00-overview.html">نمای کلی MVP</a><a href="../04-decisions/02-open-decisions.html">تصمیمات باز</a><a href="../03-architecture/reference-architecture.html">معماری مرجع</a><a href="../04-decisions/01-decision-register.html">ثبت تصمیمات</a><a href="../07-execution/poc-and-roadmap.html">نقشه راه و PoC</a></div></section><nav aria-label="پیمایش ترتیبی" class="pager"><a href="M04-accounts.html" title="M04 — حساب‌های ممتاز"><small>سند بعدی ←</small><strong>M04 — حساب‌های ممتاز</strong></a><a href="M02-ztna.html" title="M02 — ZTNA و منابع"><small>→ سند قبلی</small><strong>M02 — ZTNA و منابع</strong></a></nav><div class="footer"><a href="#top">بازگشت به بالای صفحه ↑</a> · مجموعه مستندات پروژه · v0.4</div></main></div></div><script>(()=>{const body=document.body, q=document.getElementById('file-filter'),items=[...document.querySelectorAll('.nav-item')],groups=[...document.querySelectorAll('.global-nav details')];q.addEventListener('input',()=>{let v=q.value.trim().toLowerCase();items.forEach(a=>a.hidden=!!v&&!a.textContent.toLowerCase().includes(v));groups.forEach(g=>{g.hidden=!!v&&![...g.querySelectorAll('.nav-item')].some(a=>!a.hidden);if(v&&!g.hidden)g.open=true})});const current=document.querySelector('.nav-item.current');if(current){const nav=document.querySelector('.global-nav');nav.scrollTop=Math.max(0,current.offsetTop-nav.clientHeight*.45)}document.getElementById('toggle-nav').onclick=()=>{const open=body.classList.toggle('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded',String(open))};document.getElementById('large').onclick=()=>{const on=body.classList.toggle('large');document.getElementById('large').setAttribute('aria-pressed',String(on))};document.getElementById('print').onclick=()=>window.print();document.addEventListener('keydown',e=>{if(e.key==='Escape'){body.classList.remove('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded','false')}});})();</script></body></html>
