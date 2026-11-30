@@ -11,66 +11,1033 @@
 html body,html body .site-shell,html body .work,html body .global-nav,html body .doc-content,html body .doc-content table,html body .local-toc,html body .toolbar,html body .page-head,html body .related,html body .pager,html body .footer,html body button,html body input,html body select,html body textarea {font-family:Vazir,Vazirmatn,"Portal Vazir",Tahoma,"Segoe UI",Arial,sans-serif !important;}
 /* Keep commands and identifiers legible and aligned. */
 html body .doc-content pre,html body .doc-content code,html body .doc-content kbd,html body .doc-content samp {font-family:Consolas,"Courier New",monospace !important;}
-</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a class="nav-item" href="../00-original/enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a class="nav-item" href="M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a class="nav-item" href="M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a class="nav-item" href="M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a class="nav-item" href="M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a class="nav-item" href="M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a class="nav-item" href="M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a aria-current="page" class="nav-item current" href="M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a class="nav-item" href="M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a class="nav-item" href="M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="M08-portal.html" title="M08 — پنل یکپارچه">← بعدی</a><a class="tool" href="M06-sessions.html" title="M06 — نشست ممتاز">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">مشخصات محصول و MVP · 12/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 12 / 56 · مشخصات محصول و MVP</div><h1>M07 — Audit &amp; Evidence Management</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۳</span><span>نسخه تجمیعی / خط مبنای طراحی</span><span>۸ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:21.43%"></span></div></header><details class="local-toc" id="contents" open=""><summary>فهرست مطالب همین سند</summary><ul class="toc-links"><li><a class="" href="#sec-01">M07-DEC-01..10</a></li><li><a class="" href="#sec-02">AUD-001..015</a></li><li><a class="" href="#sec-03">باز</a></li></ul></details><article class="doc-content" id="doc">
-<p>Audit Event، Operational Log، Session Metadata/Recording/Transcript، Security Event، Evidence Case و Analytical Finding جدا؛ تحلیل جایگزین اصل مدرک نیست. Collect/normalize/validate/correlate/dedup از Keycloak/Pangolin/Workflow/OpenBao/Guacamole/platform؛ DB متادیتا + storage مستقل شواهد؛ OpenSearch/OCR/SIEM/AI بعداً.</p>
-<p>Event schema نمونه: schema_version، event_id/type/time، organization/user/device/resource/target_account/request/grant/session IDs، ticket_reference، policy_id/version، decision، source provider/collector version، evidence recording required/status؛ time received، clock status، provenance/parser. Secret/token در event ممنوع.</p>
-<p>Evidence chain: درخواست → تأییدها → grant → نشست → recording/transcript → credential usage → لغو تأییدشده. Evidence ID، source، collection time، hash، size/format، session، storage ref، retention، integrity، access history. Append-only و manifest و محدودیت حذف؛ hash به تنهایی صحت/کامل بودن مدرک را ثابت نمی‌کند. Recording ممکن است اطلاعات محرمانه داشته باشد. Legal Hold پایه مانع حذف طبق retention شود.</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th>گروه</th>
-<th>Must</th>
-<th>Should</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Audit</td>
-<td>schema/unified/admin audit</td>
-<td>analytics</td>
-</tr>
-<tr>
-<td>Evidence</td>
-<td>registry/hash</td>
-<td>immutable/WORM</td>
-</tr>
-<tr>
-<td>Search</td>
-<td>user/resource/ticket/session/time</td>
-<td>full-text</td>
-</tr>
-<tr>
-<td>Case</td>
-<td>evidence correlation پایه</td>
-<td>collaboration</td>
-</tr>
-<tr>
-<td>Security</td>
-<td>RBAC، view/download audit، export limits</td>
-<td>watermark</td>
-</tr>
-<tr>
-<td>Privacy</td>
-<td>retention/legal hold/delete control</td>
-<td>redaction</td>
-</tr>
-<tr>
-<td>Export</td>
-<td>structured/evidence package</td>
-<td>SIEM adapters</td>
-</tr>
-<tr>
-<td>Reliability</td>
-<td>queue/retry/dedup/gap</td>
-<td>advanced streaming</td>
-</tr>
-</tbody>
-</table></div>
-<p>نمونه retention: operational logs و recordings ۳۰ روز، access audit ۱۸۰، admin audit ۳۶۵، security events طبق مشتری، legal hold تا رفع مجاز. اعداد نمونه نه قانون. ظرفیت نمونه: ۵۰ کاربر × ۲ ساعت × ۱۰۰ MB/h = ۱۰ GB/day؛ ۳۰ روز = ۳۰۰ GB؛ دو کپی و ۲۰٪ اضافه = ۷۲۰ GB؛ index/log/snapshot جدا. حجم واقعی باید اندازه‌گیری شود.</p>
-<h2 id="sec-01">M07-DEC-01..10</h2>
-<p>schema اختصاصی؛ تفکیک داده؛ metadata جدا؛ correlation؛ provenance/hash/history؛ حفظ اصل؛ retention مستقل؛ legal hold؛ structured export؛ OCR/AI بعد MVP.</p>
-<h2 id="sec-02">AUD-001..015</h2>
-<p>تمام event اجباری؛ correlation؛ duplicate؛ recovery؛ gap؛ integrity؛ deny recording view؛ audit auditor؛ export؛ retention؛ legal hold؛ restore؛ no secret؛ timestamp failure؛ evidence case.</p>
-<h2 id="sec-03">باز</h2>
-<p>storage/search، format، integrity manifest، capacity، retention حقوقی، انتقال رخداد.</p>
+</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a class="nav-item" href="../00-original/enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a class="nav-item" href="M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a class="nav-item" href="M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a class="nav-item" href="M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a class="nav-item" href="M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a class="nav-item" href="M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a class="nav-item" href="M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a aria-current="page" class="nav-item current" href="M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a class="nav-item" href="M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a class="nav-item" href="M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="M08-portal.html" title="M08 — پنل یکپارچه">← بعدی</a><a class="tool" href="M06-sessions.html" title="M06 — نشست ممتاز">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">مشخصات محصول و MVP · 12/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 12 / 56 · مشخصات محصول و MVP</div><h1>M07 — Audit &amp; Evidence Management</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۴</span><span>مشخصات عملکردی M07 / بازنویسی</span><span>۹ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:21.43%"></span></div></header><details class="local-toc" id="contents" open="">
+  <summary>فهرست مطالب همین سند</summary>
+  <ul class="toc-links">
+    <li><a href="#summary">۰۱ — خلاصه مدیریتی</a></li>
+    <li><a href="#intro">۰۲ — معرفی به زبان ساده</a></li>
+    <li><a href="#problem">۰۳ — مسئله و نیاز سازمان</a></li>
+    <li><a href="#objectives">۰۴ — اهداف و شاخص‌های موفقیت</a></li>
+    <li><a href="#scope">۰۵ — محدوده مسئولیت</a></li>
+    <li><a href="#actors">۰۶ — نقش‌ها و مسئولیت‌ها</a></li>
+    <li><a href="#concepts">۰۷ — مفاهیم پایه</a></li>
+    <li><a href="#architecture">۰۸ — معماری مفهومی و مدل اطلاعات</a></li>
+    <li><a href="#sec-01">۰۹ — تصمیمات طراحی (خط مبنای تفویض‌شده)</a></li>
+    <li><a href="#requirements">۱۰ — نیازمندی‌های عملکردی</a></li>
+    <li><a href="#rules">۱۱ — قوانین کسب‌وکار و حفاظت شواهد</a></li>
+    <li><a href="#workflows">۱۲ — جریان‌های کاری و چرخه شواهد</a></li>
+    <li><a href="#use-cases">۱۳ — سناریوهای واقعی نمونه</a></li>
+    <li><a href="#security">۱۴ — الزامات امنیتی و حریم خصوصی</a></li>
+    <li><a href="#failures">۱۵ — رفتار هنگام خرابی</a></li>
+    <li><a href="#nfr">۱۶ — الزامات غیرعملکردی و ظرفیت</a></li>
+    <li><a href="#dependencies">۱۷ — ارتباط با سایر ماژول‌ها</a></li>
+    <li><a href="#priorities">۱۸ — اولویت‌بندی MoSCoW (حفظ خط مبنا)</a></li>
+    <li><a href="#out-of-scope">۱۹ — خارج از محدوده MVP</a></li>
+    <li><a href="#sec-02">۲۰ — معیارهای پذیرش تفصیلی (Acceptance Criteria)</a></li>
+    <li><a href="#sec-03">۲۱ — تصمیمات باز</a></li>
+    <li><a href="#glossary">۲۲ — واژه‌نامه (Glossary)</a></li>
+  </ul>
+</details><article class="doc-content" id="doc">
+  <h2 id="summary">۰۱ — خلاصه مدیریتی</h2>
+  <p>M07 مسئول جمع‌آوری، نگهداری، ارتباط‌دهی، حفاظت و ارائه شواهد قابل ردیابی درباره دسترسی‌های سازمان است. هدف فقط ذخیره Log نیست؛ سازمان باید بتواند پاسخ دهد چه کسی، با چه مجوزی، در چه زمانی، به کدام منبع و حساب متصل شده، چه شواهدی از نشست وجود دارد و آیا لغو دسترسی واقعاً تأیید شده است.</p>
+<p>برای مثال، در بررسی اتصال یک پیمانکار به سرور، کارشناس ممیزی از شناسه تیکت به درخواست، تصمیم تأییدکنندگان، Grant، نشست SSH یا RDP، استفاده از Credential و نتیجه واقعی لغو دسترسی می‌رسد. اگر بخشی از شواهد ضبط نشده یا ساعت یکی از سامانه‌ها نامعتبر بوده، این محدودیت باید آشکار باشد؛ نه اینکه نرم‌افزار با یک گزارش ظاهراً کامل آن را پنهان کند.</p>
+<p>محصول در MVP یک زنجیره شواهد قابل پیگیری و کنترل‌شده می‌سازد، نه SIEM یا موتور تحلیل هوشمند کامل. Hash امکان بررسی تغییر بایت‌های مدرک را نسبت به مرجع معتبر فراهم می‌کند، اما به‌تنهایی صحت رخداد، کامل بودن ضبط یا هویت واقعی عامل را اثبات نمی‌کند.</p>
+<div class="warning-note">وضعیت: خط مبنای تفویض‌شده M07 شامل ۱۰ تصمیم، ۸ گروه Must/Should و ۱۵ موضوع معیار پذیرش است. شناسه‌های FR و جزئیات اجرایی جدید پیشنهاد طراحی‌اند. فناوری ذخیره‌سازی/جست‌وجو، قالب‌ها، اعداد نگهداری و ظرفیت و سیاست حقوقی هنوز نهایی نیستند. هیچ قابلیت یا آزمون عملی اجراشده ادعا نمی‌شود.</div>
+
+  <h2 id="intro">۰۲ — معرفی به زبان ساده</h2>
+  <p>ممیزی (Audit) یعنی نگهداری سابقه قابل پیگیری از تصمیم‌ها و اقدامات. مدرک (Evidence) داده‌ای است که برای بررسی یک رخداد حفظ می‌شود. مانند پرونده‌ای که شامل درخواست ورود، مجوز نگهبانی، زمان ورود و خروج و فیلم دوربین است؛ هرکدام پاسخ متفاوتی می‌دهند و نبود یکی نباید با حدس پر شود.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">نوع داده خط مبنا</th><th scope="col">معنی و مثال</th><th scope="col">مرز اعتبار</th></tr></thead>
+    <tbody>
+      <tr><td>Audit Event</td><td>رویداد ثبت تصمیم یا عملیات؛ تغییر نقش یا رد دسترسی.</td><td>ثبت تصمیم با اعمال واقعی آن یکی نیست.</td></tr>
+      <tr><td>Operational Log</td><td>لاگ فنی برای عیب‌یابی؛ مانند timeout یک Adapter.</td><td>همه لاگ‌ها شواهد امنیتی معتبر یا دائمی نیستند.</td></tr>
+      <tr><td>Session Metadata</td><td>مشخصات نشست؛ هویت، مقصد، زمان و وضعیت.</td><td>متادیتا محتوای نشست را نشان نمی‌دهد.</td></tr>
+      <tr><td>Recording / Transcript</td><td>ضبط گرافیکی RDP یا جریان ترمینال SSH در M06.</td><td>همه اعمال OS و فعالیت خارج Broker را پوشش نمی‌دهد.</td></tr>
+      <tr><td>Security Event</td><td>رخداد مرتبط با امنیت؛ تلاش ردشده یا هشدار خرابی ضبط.</td><td>هشدار لزوماً اثبات حمله نیست.</td></tr>
+      <tr><td>Evidence Case</td><td>پرونده بررسی با پیوند به مدارک مرتبط.</td><td>پرونده اصل مدارک را بازنویسی نمی‌کند.</td></tr>
+      <tr><td>Analytical Finding</td><td>برداشت یا نتیجه تحلیلی بر پایه شواهد و روش معلوم.</td><td>تحلیل جایگزین مدرک اصلی نیست؛ OCR/AI بعد MVP.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>مفهوم Log، Audit، Evidence و Finding نباید در مدل داده یا رابط کاربری یکسان تلقی شود.</p>
+
+
+  <h2 id="problem">۰۳ — مسئله و نیاز سازمان</h2>
+  <ul>
+  <li>رویدادهای پراکنده در سامانه هویت، موتور دسترسی، Vault، Broker و گردش‌کار که شناسه مشترک ندارند.</li>
+  <li>تفاوت قالب و ساعت رخدادها و دشواری تشخیص ترتیب واقعی.</li>
+  <li>نمایش Approved یا دستور Revoke به جای اثبات اعطا یا قطع واقعی.</li>
+  <li>دریافت تکراری رویداد، تأخیر انتقال و از دست رفتن بخشی از ضبط یا لاگ در قطعی.</li>
+  <li>تغییر یا حذف مدرک بدون ثبت سابقه و نبود راه تشخیص ناسازگاری فایل.</li>
+  <li>دسترسی بیش از حد ممیز یا مدیر به ضبط‌ها و خروجی‌ها که ممکن است داده خصوصی یا محرمانه داشته باشند.</li>
+  <li>نگهداری بی‌انتها یا حذف زودهنگام مدرک در حالی که پرونده بررسی یا دستور حفظ معتبر وجود دارد.</li>
+</ul>
+<p>M07 با مدل مشترک رویداد، ثبت منشأ، ارتباط شناسه‌ها، تفکیک Storage و Metadata، مدیریت وضعیت کیفیت، کنترل دسترسی و چرخه نگهداری به این نیاز پاسخ می‌دهد؛ با این حال نمی‌تواند رخداد تولیدنشده در منبع یا فعالیت خارج مسیر مشاهده را بازسازی قطعی کند.</p>
+
+
+  <h2 id="objectives">۰۴ — اهداف و شاخص‌های موفقیت</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">هدف</th><th scope="col">روش سنجش پیشنهادی</th></tr></thead>
+    <tbody>
+      <tr><td>پوشش رویدادهای اجباری</td><td>مقایسه کاتالوگ رویداد هر ماژول با رویدادهای دریافت‌شده در آزمون مثبت/منفی؛ ثبت موارد فاقد پوشش.</td></tr>
+      <tr><td>ردیابی زنجیره دسترسی</td><td>جست‌وجو از User/Ticket/Session تا تصمیم، Grant و شواهد اعمال/لغو؛ عدم اتصال حدسی.</td></tr>
+      <tr><td>تشخیص تغییر مدرک</td><td>محاسبه و بازبینی Hash نسبت به Manifest معتبر؛ آزمون فایل دستکاری‌شده و مرجع نامعتبر.</td></tr>
+      <tr><td>انتقال پایدار</td><td>قطعی، Restart، Replay و Duplicate؛ ثبت Gap و بازیابی بدون اثر منطقی مضاعف.</td></tr>
+      <tr><td>حفاظت از حریم خصوصی</td><td>آزمون Scope، View/Download/Export مستقل، Audit ممیز و منع ثبت Secret در Event.</td></tr>
+      <tr><td>چرخه نگهداری صحیح</td><td>آزمون Retention مستقل، Legal Hold و حذف کنترل‌شده در رقابت با Hold.</td></tr>
+      <tr><td>آمادگی بازیابی</td><td>Restore ایزوله Metadata و Evidence، بررسی Integrity و تطبیق Retention/Hold جاری.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>نرخ رخداد، تأخیر دریافت، مدت جست‌وجو و بازپخش، ظرفیت Storage و اهداف RTO/RPO در PoC تصویب می‌شوند. پوشش عددی بدون کاتالوگ رویداد و آزمون معتبر اعلام نمی‌شود.</p>
+
+
+  <h2 id="scope">۰۵ — محدوده مسئولیت</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">در محدوده M07</th><th scope="col">مسئولیت ماژول دیگر</th></tr></thead>
+    <tbody>
+      <tr><td>Schema اختصاصی، دریافت و نرمال‌سازی رویدادهای هویت/دسترسی/مدیریت</td><td>M01 تا M06 تولید رخداد و اجرای واقعی کنترل‌ها.</td></tr>
+      <tr><td>Evidence Registry، Hash، Manifest، Storage مستقل، وضعیت کیفیت</td><td>M06 تولید Recording/Transcript و کنترل خرابی ضبط.</td></tr>
+      <tr><td>ارتباط پایه شواهد، جست‌وجوی شناسه‌ای و زمانی، پرونده پایه</td><td>M08 رابط جست‌وجو، نمایش و Viewer؛ تحلیل پیشرفته بعد MVP.</td></tr>
+      <tr><td>RBAC شواهد، ممیزی مشاهده/دانلود، Export محدود</td><td>M01 هویت و Permission؛ M08 کنترل UI و API؛ M07 اعمال دامنه داده.</td></tr>
+      <tr><td>Retention، Legal Hold و حذف کنترل‌شده</td><td>M10 عملیات، Backup/Restore و حفاظت Storage؛ سیاست حقوقی با مشتری.</td></tr>
+      <tr><td>Queue/Retry/Dedup/Gap و خروجی ساختاریافته</td><td>M09 قرارداد Collector/Adapter و اتصال Provider؛ SIEM adapter اختصاصی Should.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>در MVP پایگاه متادیتا و محل ذخیره شواهد مستقل منطقی‌اند؛ تعداد سرویس‌ها و فناوری انتخاب نشده است. جست‌وجوی ساختاریافته Must است، Full-text در Should و OpenSearch/OCR/SIEM/AI به عنوان توسعه بعدی در خط مبنا ذکر شده‌اند. این سند تعهد عرضه SIEM کامل یا موتور تحلیل رفتار نیست.</p>
+
+
+  <h2 id="actors">۰۶ — نقش‌ها و مسئولیت‌ها</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">نقش پیشنهادی</th><th scope="col">مسئولیت و محدودیت</th></tr></thead>
+    <tbody>
+      <tr><td>Event Producer / Provider</td><td>تولید رخداد در دامنه عملیات خود؛ شناسه، زمان، نتیجه و محدودیت مشاهده را اعلام کند.</td></tr>
+      <tr><td>Collector / Ingestion Service</td><td>هویت محدود برای دریافت و ثبت؛ حق تغییر آزاد مدارک یا خواندن همه Secretها ندارد.</td></tr>
+      <tr><td>Auditor</td><td>جست‌وجو و مشاهده مدرک طبق Scope؛ مشاهده خود او نیز ممیزی شود.</td></tr>
+      <tr><td>SOC Analyst</td><td>پیگیری رخداد و ساخت پرونده پایه با ارجاع به شواهد؛ برداشت تحلیلی را به‌جای اصل ثبت نکند.</td></tr>
+      <tr><td>Security Admin</td><td>اداره سیاست شواهد و دامنه دسترسی در حدود اختیار؛ نه مجوز خودکار خواندن همه ضبط‌ها.</td></tr>
+      <tr><td>Evidence Custodian</td><td>مسئول عملیات ثبت، تمامیت، نگهداری و پیگیری خرابی؛ اختیار حذف و Export جداگانه.</td></tr>
+      <tr><td>Legal Hold Authority</td><td>عامل مجاز سازمان برای ثبت و رفع دستور حفظ طبق سیاست حقوقی مصوب؛ نه صرفاً مدیر Storage.</td></tr>
+      <tr><td>Platform / Storage Operator</td><td>پایش، Backup و Restore؛ عدم اعطای ضمنی دسترسی محتوایی و عدم حذف خارج فرایند.</td></tr>
+      <tr><td>Data Owner / Resource Owner</td><td>تعیین دامنه و حساسیت اطلاعات، هماهنگی نگهداری و دسترسی طبق سیاست مشتری.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>ریزنقش‌ها و تفکیک وظایف پیشنهاد طراحی‌اند و با M01 و سیاست مشتری نهایی می‌شوند. ثبت دستور حفظ در محصول به معنی احراز مستقل اعتبار قانونی آن نیست؛ مرجع و اختیار سازمانی لازم است.</p>
+
+
+  <h2 id="concepts">۰۷ — مفاهیم پایه</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">مفهوم</th><th scope="col">توضیح ساده</th></tr></thead>
+    <tbody>
+      <tr><td>Event Schema</td><td>قالب مشترک داده رویداد؛ مشخص می‌کند هر فیلد چه معنی و نوعی دارد.</td></tr>
+      <tr><td>Normalization</td><td>تبدیل قالب‌های متفاوت به مدل مشترک، با حفظ پیوند به منبع و نسخه Parser.</td></tr>
+      <tr><td>Correlation</td><td>ربط دادن رویدادهای مرتبط با شناسه‌های معتبر، نه صرفاً نزدیک بودن زمان.</td></tr>
+      <tr><td>Deduplication</td><td>جلوگیری از اثر مضاعف رویداد تکراری؛ رویدادهای متفاوت با متن مشابه نباید حذف شوند.</td></tr>
+      <tr><td>Provenance</td><td>منشأ، روش جمع‌آوری، نسخه تبدیل و تاریخچه مدرک.</td></tr>
+      <tr><td>Integrity / Hash</td><td>بررسی تغییر محتوا نسبت به مرجع حفاظت‌شده؛ نه اثبات حقیقت یا کامل بودن.</td></tr>
+      <tr><td>Manifest</td><td>فهرست شناسه، مسیر منطقی، اندازه و Hash اجزای مدرک یا بسته، همراه اطلاعات نسخه و منشأ.</td></tr>
+      <tr><td>Append-only</td><td>ثبت رخداد یا اصلاحیه جدید به جای بازنویسی آزاد سابقه؛ حذف مجاز تابع Retention/Hold.</td></tr>
+      <tr><td>WORM / Immutable</td><td>نگهداری مقاوم‌تر در برابر بازنویسی/حذف در محدوده قابلیت و سیاست Storage؛ Should.</td></tr>
+      <tr><td>Retention / Legal Hold</td><td>مدت نگهداری / جلوگیری از حذف مدرک مشمول دستور حفظ معتبر.</td></tr>
+      <tr><td>Gap / Clock Status</td><td>فقدان یا عدم تأیید بخشی از داده / وضعیت اعتماد به زمان منبع.</td></tr>
+      <tr><td>Chain of Custody</td><td>تاریخچه قابل پیگیری دریافت، دسترسی، انتقال، بررسی و تغییر وضعیت نگهداری مدرک.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="architecture">۰۸ — معماری مفهومی و مدل اطلاعات</h2>
+  <p>معماری خط مبنا: Collect → Normalize → Validate → Correlate → Dedup. در پیاده‌سازی، بررسی شناسه تکراری می‌تواند پیش از پردازش پرهزینه انجام شود، اما حفظ ارتباط منشأ و ثبت تعارض الزامی است. Keycloak، Pangolin، Workflow اختصاصی، OpenBao، Guacamole و Platform منابع منطقی رویدادند؛ فناوری‌ها همچنان نامزد و قابل جایگزینی‌اند.</p>
+<svg viewBox="0 0 800 435" role="img" aria-labelledby="aud-diagram-title" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;height:auto;display:block;margin:auto">
+  <title id="aud-diagram-title">Event collection, metadata and evidence storage, authorized search and export</title>
+  <defs><marker id="aud-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#14675f"/></marker></defs>
+  <g fill="#e6efed" stroke="#86a9a2"><rect x="25" y="12" width="750" height="48" rx="8"/><rect x="225" y="92" width="350" height="54" rx="8"/><rect x="225" y="178" width="350" height="54" rx="8"/><rect x="25" y="265" width="350" height="62" rx="8"/><rect x="425" y="265" width="350" height="62" rx="8"/><rect x="225" y="365" width="350" height="54" rx="8"/></g>
+  <g font-family="Arial,sans-serif" font-size="14" fill="#172b36" text-anchor="middle"><text x="400" y="33">M01 Identity / M02 ZTNA / M03 Workflow / M04 Account</text><text x="400" y="50" font-size="12">M05 Vault / M06 Broker / Platform administration</text><text x="400" y="115">Scoped Collectors / Durable Queue</text><text x="400" y="134" font-size="12">Retry / acknowledgement / gap detection</text><text x="400" y="201">Normalize / Validate / Correlate / Dedup</text><text x="400" y="219" font-size="12">Provenance / schema / clock status</text><text x="200" y="289">Metadata DB / Evidence Registry</text><text x="200" y="309" font-size="12">IDs / manifest / state / access history</text><text x="600" y="289">Independent Evidence Storage</text><text x="600" y="309" font-size="12">Original recording / transcript / artifact</text><text x="400" y="387">Authorized Search / Case / Playback / Export</text><text x="400" y="405" font-size="12">RBAC / retention / hold / audit of access</text></g>
+  <g stroke="#14675f" stroke-width="2" fill="none" marker-end="url(#aud-arrow)"><path d="M400 60 V92"/><path d="M400 146 V178"/><path d="M400 232 V248 H200 V265"/><path d="M400 232 V248 H600 V265"/><path d="M375 297 H425"/><path d="M200 327 V345 H325 V365"/><path d="M600 327 V345 H475 V365"/></g>
+</svg><p>شکل وابستگی منطقی است؛ فایل حجیم می‌تواند از مسیر انتقال مجاز مستقل از صف رویداد عبور کند. Metadata DB محتوا را با Reference و وضعیت نگهداری پیوند می‌دهد؛ ثبت Reference بدون تأیید ذخیره‌سازی نباید به معنای Available یا Complete باشد. جست‌وجوی مجاز فقط از مسیر کنترل‌شده انجام شود، نه URL خام Storage.</p>
+<h3>مدل نمونه Event Schema (خط مبنا و شرح)</h3><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">فیلد یا گروه فیلد</th><th scope="col">توضیح و قاعده پیشنهادی</th></tr></thead>
+    <tbody>
+      <tr><td>schema_version</td><td>نسخه قرارداد؛ نسخه ناشناخته باید قابل تشخیص و پیگیری باشد.</td></tr>
+      <tr><td>event_id / event_type</td><td>شناسه رویداد و نوع آن؛ دامنه یکتایی و کلید Dedup به قرارداد منبع وابسته است.</td></tr>
+      <tr><td>event_time / received_time / clock_status</td><td>زمان رخداد از منبع، زمان دریافت مستقل و وضعیت اعتماد ساعت؛ زمان منبع بدون علامت بازنویسی نشود.</td></tr>
+      <tr><td>organization_id / user_id / device_id</td><td>سازمان و هویت/دستگاه در صورت ارتباط؛ سازمان واحد با چند Site، نه تعهد Multi-tenant.</td></tr>
+      <tr><td>resource_id / target_account_id</td><td>منبع و حساب واقعی مقصد؛ هویت کاربر و حساب مقصد مستقل.</td></tr>
+      <tr><td>request_id / grant_id / session_id / ticket_reference</td><td>پیوند معتبر به اشیای M03/M06 و تیکت در صورت وجود؛ مقدار اختیاری جعل نشود.</td></tr>
+      <tr><td>policy_id / policy_version / decision</td><td>سیاست مورد ارزیابی و نتیجه تصمیم؛ نتیجه اعمال واقعی جدا از تصمیم ثبت شود.</td></tr>
+      <tr><td>source provider / collector version / parser / provenance</td><td>منبع، نسخه دریافت/تبدیل و مرجع منشأ؛ روش جمع‌آوری قابل ردیابی.</td></tr>
+      <tr><td>recording_required / recording_status</td><td>آیا ضبط الزامی بوده و وضعیت واقعی/نامعلوم آن؛ ارجاع M06.</td></tr>
+      <tr><td>پیشنهاد تکمیلی: operation_id / result / reason / correlation_id</td><td>پیوند عملیات، نتیجه واقعی و دلیل پاک‌سازی‌شده؛ طراحی نام و نوع نهایی باز است.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>فیلدهای متناسب با نوع رخداد اجباری می‌شوند؛ همه رخدادها Grant یا Session ندارند. Secret، رمز، OTP و Token خام در Event ممنوع است. کاتالوگ دقیق نوع رخداد، فیلدهای ضروری، نسخه قرارداد و روش پاک‌سازی پیش از پیاده‌سازی تثبیت می‌شوند.</p>
+<h3>مدل Evidence Registry و Case</h3><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شیء</th><th scope="col">فیلدها و کنترل</th></tr></thead>
+    <tbody>
+      <tr><td>Evidence Record</td><td>Evidence ID، source، collection time، hash، size/format، session، storage ref، retention، integrity و access history مطابق خط مبنا؛ status و policy version پیشنهاد تکمیلی.</td></tr>
+      <tr><td>Manifest</td><td>فهرست اجزا و Hash/size/format، شناسه‌ها و نسخه؛ حفاظت مستقل مرجع و روش تأیید در تصمیمات باز.</td></tr>
+      <tr><td>Case</td><td>شناسه پرونده، موضوع، عامل مجاز، توضیح، پیوند شواهد و تاریخچه؛ یادداشت بررسی اصل مدرک را تغییر ندهد.</td></tr>
+      <tr><td>Retention / Hold Record</td><td>نوع داده، سیاست و موعد، hold ID، Scope، مرجع، عامل و وضعیت رفع؛ پیشنهاد مدل تفصیلی.</td></tr>
+      <tr><td>Export Record</td><td>عامل، Scope، شناسه بسته، فهرست اقلام، زمان و نتیجه خروجی؛ انتقال بعد از Export خارج کنترل مستقیم محصول است.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>مدل منطقی بالاست؛ Database Schema، قالب ذخیره و الگوریتم/حفاظت Manifest انتخاب نشده‌اند. محاسبه Hash بدون مرجع مستقل و قابل اعتماد ممکن است با تغییر هم‌زمان فایل و Hash دور زده شود.</p>
+
+
+  <h2 id="sec-01">۰۹ — تصمیمات طراحی (خط مبنای تفویض‌شده)</h2>
+  <h3 id="m07-dec-01"><code>M07-DEC-01</code> — Schema اختصاصی رویداد</h3>
+<p><strong>شرح:</strong> قرارداد مستقل از فرمت Provider، نسخه‌دار و دارای شناسه و منشأ.</p>
+<p><strong>دلیل و اثر:</strong> جست‌وجو و ارتباط چند ابزار بدون وابستگی کامل به یک Vendor.</p>
+
+<h3 id="m07-dec-02"><code>M07-DEC-02</code> — تفکیک نوع داده</h3>
+<p><strong>شرح:</strong> Audit، Operational Log، Session Metadata/Recording/Transcript، Security Event، Case و Finding مستقل.</p>
+<p><strong>دلیل و اثر:</strong> جلوگیری از تفسیر تحلیل یا لاگ فنی به عنوان مدرک اصلی.</p>
+
+<h3 id="m07-dec-03"><code>M07-DEC-03</code> — Metadata جدا از Storage شواهد</h3>
+<p><strong>شرح:</strong> DB برای شناسه، روابط و وضعیت؛ Storage مستقل برای داده حجیم و اصل مدرک.</p>
+<p><strong>دلیل و اثر:</strong> مقیاس و حفاظت متناسب هر نوع داده؛ Backup و Restore باید سازگار باشند.</p>
+
+<h3 id="m07-dec-04"><code>M07-DEC-04</code> — Correlation بر اساس زنجیره دسترسی</h3>
+<p><strong>شرح:</strong> ارتباط Request، Approval، Grant، Session، Evidence، Credential Usage و لغو تأییدشده.</p>
+<p><strong>دلیل و اثر:</strong> پاسخ به پرسش چه کسی و تحت کدام مجوز؛ ارتباط نامعلوم نباید جعل شود.</p>
+
+<h3 id="m07-dec-05"><code>M07-DEC-05</code> — Provenance، Hash و Access History</h3>
+<p><strong>شرح:</strong> منشأ، روش دریافت، نسخه تبدیل، وضعیت تمامیت و تاریخچه دسترسی ثبت شود.</p>
+<p><strong>دلیل و اثر:</strong> تشخیص تغییر و امکان بررسی منشأ، بدون ادعای حقیقت یا کامل بودن بر مبنای Hash.</p>
+
+<h3 id="m07-dec-06"><code>M07-DEC-06</code> — حفظ اصل مدرک</h3>
+<p><strong>شرح:</strong> مدرک اصلی و اصلاحیه/نسخه مشتق مستقل؛ Append-only و محدودیت حذف طبق سیاست.</p>
+<p><strong>دلیل و اثر:</strong> قابلیت بررسی مجدد؛ WORM/Immutable در Should و نه تضمین MVP.</p>
+
+<h3 id="m07-dec-07"><code>M07-DEC-07</code> — Retention مستقل به تفکیک نوع داده</h3>
+<p><strong>شرح:</strong> قواعد متفاوت برای ضبط، لاگ عملیاتی، Audit دسترسی/مدیریت و رخداد امنیتی.</p>
+<p><strong>دلیل و اثر:</strong> کاهش هزینه و نگهداری بی‌دلیل داده حساس؛ اعداد نمونه نه تعهد یا قانون.</p>
+
+<h3 id="m07-dec-08"><code>M07-DEC-08</code> — Legal Hold پایه</h3>
+<p><strong>شرح:</strong> جلوگیری از حذف مدرک مشمول دستور حفظ معتبر تا رفع مجاز؛ Audit اعمال/رفع.</p>
+<p><strong>دلیل و اثر:</strong> جلوگیری از حذف زمان‌بندی‌شده مدارک تحت بررسی؛ نیازمند کنترل رقابت حذف/Hold.</p>
+
+<h3 id="m07-dec-09"><code>M07-DEC-09</code> — Structured Export و Evidence Package</h3>
+<p><strong>شرح:</strong> خروجی ساختاریافته و بسته شواهد با کنترل Scope و ثبت دسترسی.</p>
+<p><strong>دلیل و اثر:</strong> استفاده مستقل برای ممیزی و بررسی؛ Export مجوز انتشار نامحدود نیست.</p>
+
+<h3 id="m07-dec-10"><code>M07-DEC-10</code> — OCR و AI بعد از MVP</h3>
+<p><strong>شرح:</strong> حفظ اصل و قرارداد مناسب برای توسعه تحلیل در آینده؛ بدون تصمیم یا تحلیل خودکار به عنوان مدرک اصلی.</p>
+<p><strong>دلیل و اثر:</strong> کنترل دامنه و جلوگیری از اتکا به نتیجه احتمالی OCR/AI بدون شواهد.</p>
+<p>Build: Schema، Evidence Registry، Correlation، Case، سیاست دسترسی/Retention و کنترل چرخه. Integrate: Collectorهای Provider و Storage. Reuse: هویت و RBAC، مدل Grant، Session و قرارداد Adapter. انتخاب موتور ذخیره‌سازی، جست‌وجو و انتقال رویداد باز است.</p>
+
+
+  <h2 id="requirements">۱۰ — نیازمندی‌های عملکردی</h2>
+  <p>۸ گروه Must/Should سند پایه به ۳۱ ردیف قابل ردیابی (۲۳ Must و ۸ Should) بسط داده شده‌اند. پنج فیلتر Search به ردیف‌های مستقل تبدیل شده‌اند؛ immutable/WORM و view/download audit هرکدام یک ردیف ترکیبی باقی مانده‌اند. این شمارش حاصل بازنویسی است، نه تعداد تاریخی مصوب.</p>
+<h3>Audit</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M07-FR-01</code></td><td>schema</td><td>Unified Event Schema</td><td>قرارداد نسخه‌دار با فیلدهای لازم به تفکیک نوع، منشأ، زمان و نتیجه؛ منع راز.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-02</code></td><td>unified</td><td>Unified Audit Collection</td><td>دریافت و نمایش رخدادهای اجباری ماژول‌ها در مدل مشترک؛ حفظ منشأ و وضعیت پوشش.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-03</code></td><td>admin audit</td><td>Administrative Audit</td><td>ثبت تغییر نقش/سیاست/منبع/حساب/تنظیمات و نتیجه، عامل و قبل/بعد لازم بدون Secret.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-04</code></td><td>analytics</td><td>Audit Analytics</td><td>تحلیل روندها و شاخص‌ها با ارجاع به داده؛ Should.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Evidence</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M07-FR-05</code></td><td>registry</td><td>Evidence Registry</td><td>ثبت شناسه، source، زمان، format، size، storage ref، وضعیت، retention و access history.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-06</code></td><td>hash</td><td>Evidence Integrity Verification</td><td>Hash و Manifest حفاظت‌شده، بررسی در دریافت/بازبینی/خروجی طبق سیاست؛ اعلام ناسازگاری.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-07</code></td><td>immutable/WORM</td><td>Immutable / WORM Storage</td><td>بررسی قابلیت منع بازنویسی/حذف Storage و محدودیت‌های Recovery/Hold؛ Should.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Search</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M07-FR-08</code></td><td>user</td><td>Search by User</td><td>جست‌وجوی هویت پایدار در Scope مجاز، نه فقط نام نمایشی.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-09</code></td><td>resource</td><td>Search by Resource</td><td>فیلتر منبع و Site در دامنه مجاز.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-10</code></td><td>ticket</td><td>Search by Ticket</td><td>جست‌وجوی مرجع تیکت معتبر در صورت وجود؛ مرجع نامعلوم جعل نشود.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-11</code></td><td>session</td><td>Search by Session</td><td>دسترسی به رویداد/مدرک مرتبط با Session ID معتبر تحت مجوز.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-12</code></td><td>time</td><td>Search by Time</td><td>فیلتر بازه زمان با Timezone و معنای زمان مشخص، همراه Clock Status.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-13</code></td><td>full-text</td><td>Full-text Search</td><td>جست‌وجوی متنی منتخب پس از تعیین داده قابل index و سیاست حریم خصوصی؛ Should، نه OCR ویدئو.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Case</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M07-FR-14</code></td><td>evidence correlation پایه</td><td>Basic Evidence Correlation / Case</td><td>پرونده پایه با پیوند مدارک و زنجیره شناسه‌ها؛ وضعیت ارتباط نامعلوم یا ناقص مشخص.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-15</code></td><td>collaboration</td><td>Case Collaboration</td><td>همکاری و یادداشت چند کاربر با مجوز و تاریخچه؛ Should.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Security</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M07-FR-16</code></td><td>RBAC</td><td>Evidence RBAC</td><td>کنترل سمت سرور View/Download/Export/Management به تفکیک Scope و Permission؛ عدم نشت داده در نتایج.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-17</code></td><td>view/download audit</td><td>Evidence Access Audit</td><td>ثبت مشاهده، بازپخش، دانلود و رد دسترسی؛ عامل، مدرک، زمان و نتیجه.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-18</code></td><td>export limits</td><td>Export Limits</td><td>محدودیت خروجی بر اساس Scope، نوع، حجم/زمان و اختیار مصوب؛ بررسی دوباره هنگام تحویل.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-19</code></td><td>watermark</td><td>Watermark</td><td>برچسب دیداری نسخه ارائه‌شده برای بازدارندگی و انتساب؛ Should، نه تضمین جلوگیری از کپی.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Privacy</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M07-FR-20</code></td><td>retention</td><td>Data-class Retention</td><td>سیاست مدت و مبدأ محاسبه نگهداری به تفکیک نوع؛ بدون حذف خارج کنترل.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-21</code></td><td>legal hold</td><td>Basic Legal Hold</td><td>ثبت و اعمال حفظ مدرک مشخص تا رفع مجاز؛ مقدم بر حذف Retention.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-22</code></td><td>delete control</td><td>Controlled Deletion</td><td>حذف مجاز و قابل ردیابی بعد از بررسی Hold و سیاست؛ مدیریت شکست و نسخه‌های باقی‌مانده.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-23</code></td><td>redaction</td><td>Evidence Redaction</td><td>ساخت نسخه مشتق پوشانده‌شده با ارتباط به اصل و Scope؛ Should.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Export</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M07-FR-24</code></td><td>structured</td><td>Structured Export</td><td>خروجی داده ساختاریافته با Schema و محدوده معلوم؛ نوع و قالب نهایی باز.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-25</code></td><td>evidence package</td><td>Evidence Package</td><td>بسته مدارک مجاز و Manifest، شناسه، provenance و محدودیت کیفیت برای بررسی مستقل.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-26</code></td><td>SIEM adapters</td><td>SIEM Adapters</td><td>اتصال اختصاصی به SIEM منتخب پس از بررسی قرارداد و Scope؛ Should.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Reliability</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M07-FR-27</code></td><td>queue</td><td>Durable Event Queue</td><td>ثبت ماندگار کار دریافت و انتقال، تأیید دریافت فقط مطابق تضمین قرارداد.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-28</code></td><td>retry</td><td>Controlled Retry / Recovery</td><td>بازیابی بعد قطعی و Retry محدود؛ تفکیک خطای قابل تکرار از نامعتبر یا نتیجه نامعلوم.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-29</code></td><td>dedup</td><td>Event Deduplication</td><td>جلوگیری از اثر تکراری بر اساس شناسه معتبر و دامنه منبع؛ تعارض محتوا گزارش شود.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-30</code></td><td>gap</td><td>Gap Detection</td><td>تشخیص داده مفقود یا عدم تأیید پوشش در حد قابلیت منبع، ثبت هشدار و وضعیت ناقص.</td><td>M</td></tr>
+      <tr><td><code>M07-FR-31</code></td><td>advanced streaming</td><td>Advanced Streaming</td><td>پردازش جریان پیشرفته و مقیاس‌پذیر بعد از اعتبارسنجی؛ Should.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+<h3>کاتالوگ اولیه رویدادهای اجباری برای تطبیق بین ماژول‌ها (پیشنهادی)</h3><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">منشأ</th><th scope="col">نمونه انواع رخداد مورد انتظار</th><th scope="col">نکته</th></tr></thead>
+    <tbody>
+      <tr><td>M01</td><td>Auth success/failure، MFA، تغییر نقش، غیرفعال‌سازی و تصمیم AuthZ</td><td>هویت و نتیجه؛ بدون رمز/Token.</td></tr>
+      <tr><td>M02</td><td>Connection allow/deny، policy apply/drift، connector health، revoke pending/result</td><td>تصمیم از اعمال واقعی جدا.</td></tr>
+      <tr><td>M03</td><td>Request/version، approval/reject، grant provisioning/active/expired/revoked/failed</td><td>ثبت نتیجه Provider و Scope.</td></tr>
+      <tr><td>M04</td><td>ثبت/طبقه‌بندی، تغییر مالک، dependency review، onboarding/suspend/offboarding</td><td>بدون Secret؛ تغییر Inventory معادل Mutation مقصد نیست.</td></tr>
+      <tr><td>M05</td><td>Use/Reveal، Rotate/Verify/Reconcile، Checkout، خطا و Recovery</td><td>فقط شناسه/نسخه/نتیجه؛ بدون راز.</td></tr>
+      <tr><td>M06</td><td>Start/end، terminate/reconnect، recording status/gap، محدودیت‌های نشست</td><td>وضعیت واقعی و نوع مسیر؛ Direct فاقد ضبط تضمین‌شده.</td></tr>
+      <tr><td>M07/M08</td><td>View/playback/download/export، case، retention/hold/delete، تغییرات مدیریت و رد Scope</td><td>ثبت ممیزی خود ممیز؛ جلوگیری از حلقه ثبت خودکار بی‌پایان.</td></tr>
+      <tr><td>M09/M10</td><td>Adapter/collector health، Retry، schema error، backup/restore و رخداد مدیریتی حساس</td><td>خطا و Gap، بدون داده حساس در Trace.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>این فهرست نقطه آغاز قرارداد آزمون AUD-001 است. نوع رخداد، فیلدها، نتیجه، مسئول تولید و پوشش نسخه هر Provider باید پیش از پذیرش نهایی ثبت شوند؛ پوشش قطعی هیچ Provider ادعا نشده است.</p>
+
+
+  <h2 id="rules">۱۱ — قوانین کسب‌وکار و حفاظت شواهد</h2>
+  <ul>
+  <li>رویداد و مدرک باید به منشأ و شناسه معتبر مرتبط باشند. اتصال صرفاً بر اساس زمان، نام مشترک یا متن مشابه نمی‌تواند به عنوان رابطه قطعی ثبت شود.</li>
+  <li>Audit decision از نتیجه واقعی عملیات مستقل است؛ Approved، Active، Expired، Revocation Pending و Revoked نباید در گزارش یکسان شوند.</li>
+  <li>مدرک اصلی در محدوده سیاست حفظ شود؛ تغییر توضیح، Parser یا Finding با ثبت نسخه/اصلاحیه و ارتباط به اصل انجام شود، نه بازنویسی بی‌ردپا.</li>
+  <li>Hash تطابق بایت‌ها با مرجع معتبر را بررسی می‌کند؛ نه صحت تولید، ترتیب زمانی، پوشش همه فعالیت‌ها یا کامل بودن ضبط. در فقدان مرجع معتبر وضعیت Unknown است.</li>
+  <li>رویداد تکراری معتبر اثر منطقی دوم ندارد؛ شناسه یکسان با محتوای متعارض باید بررسی و ثبت شود، نه حذف خاموش یا جایگزینی خودکار.</li>
+  <li>نرمال‌سازی داده و پاک‌سازی Secret پیش از ذخیره Event انجام شود؛ اصل مدرک ضبط‌شده M06 که ممکن است حاوی داده حساس باشد با مسیر حفاظت و مجوز مستقل نگهداری می‌شود. Raw event حاوی Secret نباید به بهانه حفظ اصل در مخزن عادی ذخیره شود.</li>
+  <li>مجوز View، Playback، Download، Export، Case و مدیریت نگهداری مستقل و Scope-bound است؛ فهرست، تعداد نتایج و لینک مستقیم نباید داده غیرمجاز افشا کنند.</li>
+  <li>Legal Hold معتبر بر حذف زمان‌بندی‌شده مقدم است؛ قبل از حذف نهایی وضعیت Hold دوباره کنترل شود. رفع Hold مجوز حذف فوری خارج از سیاست نیست.</li>
+  <li>حذف منطقی از فهرست به معنی پاک شدن نسخه‌های Storage، Backup و Export نیست؛ وضعیت واقعی و موارد باقیمانده ثبت شوند.</li>
+  <li>ممیزی مشاهده و تغییر توسط خود ممیز و مدیر الزامی است؛ نقش زیرساختی اختیار ضمنی مشاهده محتوا نمی‌دهد.</li>
+</ul>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">نوع داده</th><th scope="col">مدت نمونه خط مبنا</th><th scope="col">توضیح</th></tr></thead>
+    <tbody>
+      <tr><td>Operational Logs</td><td>۳۰ روز</td><td>برای عیب‌یابی؛ سیاست مستقل.</td></tr>
+      <tr><td>Session Recordings</td><td>۳۰ روز</td><td>شواهد نشست؛ حجم و حریم خصوصی.</td></tr>
+      <tr><td>Access Audit</td><td>۱۸۰ روز</td><td>رخدادهای دسترسی.</td></tr>
+      <tr><td>Admin Audit</td><td>۳۶۵ روز</td><td>تغییرات مدیریتی.</td></tr>
+      <tr><td>Security Events</td><td>طبق مشتری</td><td>با توجه به نیاز، ریسک و سیاست مصوب.</td></tr>
+      <tr><td>Legal Hold</td><td>تا رفع مجاز</td><td>حذف مشمول را متوقف می‌کند؛ پس از رفع، ارزیابی Retention.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>تمام اعداد صرفاً مثال سند پایه هستند، نه مدت قانونی یا پیش‌فرض نهایی. مبدأ محاسبه، نگهداری Transcript/Metadata، نسخه‌ها، Backup، Hold و سیاست حذف باید با مشتری و مسئول حقوقی تعیین شود. اگر قواعد متعارض یا نامطمئن‌اند، حذف مدرک مشمول تا تعیین تکلیف متوقف و گزارش شود.</p>
+
+
+  <h2 id="workflows">۱۲ — جریان‌های کاری و چرخه شواهد</h2>
+  <h3>دریافت رخداد</h3>
+<blockquote>تولید با Event ID و منشأ ← انتقال امن Collector ← ثبت ماندگار طبق قرارداد ← اعتبارسنجی Schema و زمان ← نرمال‌سازی/پاک‌سازی ← Dedup و Correlation ← ثبت Audit و وضعیت پوشش.</blockquote>
+<h3>ثبت Evidence</h3>
+<blockquote>پایان/انتقال مدرک M06 ← ثبت شناسه و اطلاعات اولیه ← ذخیره حفاظت‌شده ← اندازه/Hash و Manifest ← تأیید ذخیره و ارتباط Session ← نمایش کیفیت و Integrity واقعی.</blockquote>
+<h3>زنجیره شواهد</h3>
+<blockquote>Request/version → Approval → Grant → Session → Recording/Transcript → Credential Usage → Verified Revocation. این ترتیب نمایش روابط است؛ Use ممکن است پیش از شروع واقعی Session رخ دهد و لغو ممکن است Pending بماند. زمان و رابطه معتبر ثبت شوند، نه ترتیب مصنوعی.</blockquote>
+<h3>رسیدگی Case</h3>
+<blockquote>جست‌وجوی مجاز ← انتخاب مدارک و ثبت پیوند ← بررسی منشأ/کیفیت ← یادداشت و نتیجه مستقل ← خروجی مجاز در صورت نیاز؛ اصل مدرک ثابت بماند.</blockquote>
+<h3>مشاهده و خروجی</h3>
+<blockquote>بررسی هویت، Scope و Permission ← ثبت اقدام ← دریافت مجاز محتوا/بسته ← اعلام Gap/Integrity و حدود مدرک ← ثبت نتیجه مشاهده/دانلود/Export.</blockquote>
+<h3>Retention و Hold</h3>
+<blockquote>محاسبه موعد طبق نوع و سیاست ← ارزیابی Hold جاری ← ثبت Hold یا درخواست حذف مجاز ← بازبینی مجدد پیش از اثر غیرقابل برگشت ← تأیید نتیجه Storage و ثبت سابقه حذف/شکست.</blockquote>
+<h3>Recovery</h3>
+<blockquote>بازیابی Metadata و Storage ← بررسی مرجع و Hash و اقلام گمشده/یتیم ← تطبیق Event queue، Retention/Hold و سیاست جاری ← ثبت Gap/خطا ← بازگشایی کنترل‌شده جست‌وجو و خروجی.</blockquote><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">وضعیت پیشنهادی انتقال</th><th scope="col">معنی</th></tr></thead>
+    <tbody>
+      <tr><td>Received / Pending Validation</td><td>دریافت ثبت شده؛ معتبر یا پردازش نهایی نشده.</td></tr>
+      <tr><td>Accepted / Correlated</td><td>اعتبار قرارداد بررسی و اثر منطقی ثبت شده؛ رابطه فقط در حد شناسه معتبر.</td></tr>
+      <tr><td>Duplicate</td><td>تکرار سازگار بدون اثر مضاعف؛ سابقه فنی لازم حفظ شود.</td></tr>
+      <tr><td>Conflict / Rejected</td><td>تعارض شناسه یا داده نامعتبر؛ عدم ثبت به عنوان رخداد معتبر، دلیل و رسیدگی.</td></tr>
+      <tr><td>Gap / Unknown</td><td>عدم دریافت مورد انتظار یا پوشش نامعلوم؛ هشدار و پیگیری.</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">وضعیت پیشنهادی مدرک</th><th scope="col">معنی</th></tr></thead>
+    <tbody>
+      <tr><td>Pending / Available</td><td>در انتظار تأیید ذخیره / قابل بازیابی تحت مجوز.</td></tr>
+      <tr><td>Complete / Partial / Failed / Unknown</td><td>کیفیت و پوشش گزارش‌شده در محدوده M06؛ مستقل از Integrity.</td></tr>
+      <tr><td>Verified / Mismatch / Unverified</td><td>نتیجه تطابق محتوا با مرجع معتبر / اختلاف / هنوز احراز نشده.</td></tr>
+      <tr><td>Hold Active</td><td>حذف مشمول مسدود؛ مستقل از وضعیت کیفیت و تمامیت.</td></tr>
+      <tr><td>Deletion Pending / Deleted / Deletion Failed</td><td>در انتظار حذف / حذف تأییدشده در دامنه اعلام‌شده / شکست یا وضعیت ناقص.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>این وضعیت‌ها ابعاد مستقل‌اند؛ مدرک Partial می‌تواند Hash معتبر داشته باشد و مدرک Available ممکن است Integrity نامعلوم داشته باشد. نام دقیق State و قرارداد Transition پیشنهادی است و در طراحی تفصیلی تثبیت می‌شود.</p>
+
+
+  <h2 id="use-cases">۱۳ — سناریوهای واقعی نمونه</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">سناریو</th><th scope="col">رفتار مطلوب</th><th scope="col">کنترل منفی</th></tr></thead>
+    <tbody>
+      <tr><td>بررسی دسترسی پیمانکار</td><td>از Ticket به Request، Grant، Session، Use و نتیجه لغو برسد.</td><td>Ticket موجود بدون Grant به معنی دسترسی مجاز نیست.</td></tr>
+      <tr><td>نشست RDP با ضبط ناقص</td><td>نمایش Gap، زمان در حد شواهد و Playback قسمت موجود با برچسب کیفیت.</td><td>Hash معتبر فایل ناقص نباید Complete را نتیجه دهد.</td></tr>
+      <tr><td>حساب مشترک Linux</td><td>رویدادها با Identity شخصی و Account ID مشترک، Grant و Session مستقل جست‌وجو شوند.</td><td>نام root به‌تنهایی هویت شخص را ثابت نکند.</td></tr>
+      <tr><td>تأخیر دریافت رخداد</td><td>زمان اصلی و زمان دریافت جدا؛ ارتباط بر اساس ID و نمایش Clock Status.</td><td>ترتیب قطعی از ساعت نامعتبر ساخته نشود.</td></tr>
+      <tr><td>ممیز خارج Scope</td><td>جست‌وجو، URL مستقیم، Playback و Export رد و ثبت شود.</td><td>مخفی بودن دکمه کافی نیست؛ تعداد نتایج غیرمجاز هم افشا نشود.</td></tr>
+      <tr><td>تحویل پرونده</td><td>بسته شواهد مجاز با Manifest، منشأ و محدودیت‌های داده تحویل شود.</td><td>فایل خارج Scope یا راز در Export ساختاریافته نباشد.</td></tr>
+      <tr><td>پایان مدت نگهداری در پرونده باز</td><td>Hold معتبر مانع حذف مدرک مشمول؛ سایر اقلام طبق سیاست مستقل.</td><td>صرف پایان Retention یا نقش Storage Admin نباید Hold را دور بزند.</td></tr>
+      <tr><td>Restore بعد از حادثه</td><td>تطبیق فایل/Metadata/Manifest و سیاست Hold جاری؛ اعلام مدارک مفقود.</td><td>Backup قدیمی Hold را بی‌اثر یا مدرک گمشده را Available نکند.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>سناریوها فرضی‌اند و برای طراحی/QA در Lab با داده ساختگی نوشته شده‌اند. گزارش حادثه واقعی یا نتیجه آزمون محسوب نمی‌شوند.</p>
+
+
+  <h2 id="security">۱۴ — الزامات امنیتی و حریم خصوصی</h2>
+  <ul>
+  <li>RBAC سمت سرور و کنترل سطح شیء روی Event، Case، Evidence، Playback و Download/Export؛ محدودیت دامنه در جست‌وجو، نتایج و لینک دریافت.</li>
+  <li>حفاظت انتقال با TLS و هویت محدود Collector/Producer/Storage؛ اعتبارسنجی اصالت در چارچوب قرارداد و ثبت provenance، نه اعتماد صرف به نام منبع.</li>
+  <li>عدم ذخیره Secret، OTP، رمز و Token کامل در Event یا Operational Log. پیام خطا، Trace، payload نامعتبر و گزارش Retry نیز نباید راز را بازتاب دهند.</li>
+  <li>ذخیره محتوا و Metadata تحت کنترل دسترسی و حفاظت داده؛ ضبط ممکن است داده حساس واقعی را نمایش دهد و باید محدودتر از گزارش عادی مدیریت شود.</li>
+  <li>Hash و Manifest با مرجع قابل اعتماد و محدودیت تغییر؛ Audit تغییر وضعیت، عدم بازنویسی آزاد اصل؛ WORM در Should و نه ادعای ضد دستکاری مطلق.</li>
+  <li>تفکیک Permission مشاهده/دانلود/Export، تغییر سیاست Retention، اعمال/رفع Hold و حذف؛ عدم اعطای ضمنی از نقش عمومی Admin.</li>
+  <li>ثبت اقدامات ممیزی از جمله خواندن و Export و رد دسترسی؛ رخداد ثبت خودکار داخلی نباید حلقه بی‌نهایت تولید کند.</li>
+  <li>کنترل TTL لینک تحویل و Scope در صورت استفاده از لینک موقت؛ روش نهایی باز است. خروجی منتقل‌شده به محیط خارج از کنترل محصول نیازمند حفاظت سازمانی است.</li>
+  <li>ثبت کیفیت داده، Gap و وضعیت ساعت؛ عدم استنتاج غیاب رخداد به عنوان غیاب قطعی فعالیت یا تهدید.</li>
+  <li>رفتار نبود امکان ثبت شواهد الزامی با سیاست ماژول اجرا هماهنگ شود؛ برای ضبط اجباری M06 منع شروع و توقف/قطع محدود در خرابی رعایت شود. لغو امنیتی نباید برای موفقیت Audit یا اعلان به تأخیر افتد.</li>
+</ul>
+
+
+  <h2 id="failures">۱۵ — رفتار هنگام خرابی</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">خرابی</th><th scope="col">رفتار مورد انتظار</th><th scope="col">مسیر بازیابی</th></tr></thead>
+    <tbody>
+      <tr><td>Collector یا شبکه قطع</td><td>Queue/Retry ماندگار در محدوده قابلیت منبع؛ هشدار و عدم ادعای پوشش کامل.</td><td>تطبیق cursor/شناسه و دریافت مجدد؛ ثبت Gap حل‌نشده.</td></tr>
+      <tr><td>Schema/Parser نامعتبر</td><td>عدم ثبت به عنوان رخداد معتبر؛ گزارش خطا و ارجاع پاک‌سازی‌شده، بدون ذخیره راز.</td><td>تأیید نسخه Parser و پردازش مجدد مجاز با provenance.</td></tr>
+      <tr><td>Duplicate یا شناسه متعارض</td><td>تکرار سازگار بی‌اثر؛ اختلاف محتوای شناسه یکسان Conflict.</td><td>رسیدگی بدون بازنویسی خاموش رخداد معتبر.</td></tr>
+      <tr><td>Metadata ذخیره شد ولی فایل نرسید</td><td>Pending/Failed یا Missing؛ عدم نمایش Available/Complete.</td><td>تطبیق و تکمیل انتقال مجاز یا اعلام فقدان.</td></tr>
+      <tr><td>فایل ذخیره شد ولی Registry ثبت نشد</td><td>فایل یتیم در وضعیت حفاظت‌شده، بدون انتشار خودکار.</td><td>تطبیق شناسه و Manifest؛ ثبت معتبر یا رسیدگی طبق سیاست حذف/Hold.</td></tr>
+      <tr><td>Hash ناسازگار یا مرجع نامعلوم</td><td>Mismatch/Unverified و هشدار؛ عدم ادعای مدرک تأییدشده؛ حفظ نسخه برای بررسی مجاز.</td><td>بررسی منشأ و مرجع معتبر؛ عدم جایگزینی Hash برای پنهان کردن اختلاف.</td></tr>
+      <tr><td>ساعت منبع نامعتبر</td><td>حفظ زمان ادعایی و received time؛ Clock Status و عدم قطعیت ترتیب.</td><td>رفع همگام‌سازی و ثبت اصلاحیه؛ عدم بازنویسی زمان اصلی.</td></tr>
+      <tr><td>Storage پر/Recorder قطع</td><td>ثبت Gap و هشدار؛ برای نشست ضبط اجباری رفتار M06 اجرا شود.</td><td>رفع ظرفیت، تطبیق فایل/Registry و ثبت Partial/Failed.</td></tr>
+      <tr><td>حذف نیمه‌تمام یا Hold هم‌زمان</td><td>بررسی مجدد Hold قبل اثر غیرقابل برگشت؛ نتیجه حذف نامعلوم یا ناقص گزارش شود.</td><td>تطبیق نسخه‌ها و Hold، تلاش مجدد فقط پس از کنترل مجاز؛ اعلام مورد غیرقابل بازیابی.</td></tr>
+      <tr><td>Restore نسخه قدیمی</td><td>عدم نادیده گرفتن Hold/Retention و Permission جاری؛ عدم اعلام تمامیت یا دسترسی کاذب.</td><td>Restore ایزوله، تطبیق با اطلاعات معتبر جدیدتر و قرنطینه موارد نامطمئن.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="nfr">۱۶ — الزامات غیرعملکردی و ظرفیت</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">محور</th><th scope="col">روش سنجش پیشنهادی</th></tr></thead>
+    <tbody>
+      <tr><td>کارایی دریافت</td><td>اندازه‌گیری EPS، تأخیر دریافت/ثبت، عمق صف و زمان تخلیه پس از قطعی؛ آستانه باز.</td></tr>
+      <tr><td>جست‌وجو و Playback</td><td>زمان فیلترهای ترکیبی و بازیابی مدرک در بار و حجم هدف؛ دسترسی خارج Scope هم آزموده شود.</td></tr>
+      <tr><td>ظرفیت Storage</td><td>نرخ واقعی ضبط SSH/RDP، تعداد/مدت نشست، Retention، کپی‌ها، Index، Log و Backup جدا اندازه‌گیری شوند.</td></tr>
+      <tr><td>پایداری</td><td>آزمون قطعی، Retry، Duplicate، Replay، Restart و Gap؛ تضمین تحویل وابسته به منبع و قرارداد است.</td></tr>
+      <tr><td>تمامیت و امنیت</td><td>آزمون تغییر فایل/Manifest، دسترسی مستقیم، حفاظت داده، حذف و Hold هم‌زمان.</td></tr>
+      <tr><td>قابلیت مشاهده</td><td>سلامت Collector، Queue lag، خطا/Conflict/Gap، ظرفیت و شکست Integrity/Export/Delete.</td></tr>
+      <tr><td>حریم خصوصی</td><td>حداقل داده لازم، سیاست مستقل Retention، دسترسی به ضبط، حفاظت Backup و خروجی.</td></tr>
+      <tr><td>آفلاین</td><td>Storage و جست‌وجو و Collector در زیرساخت داخلی بدون اینترنت اجباری طبق M10.</td></tr>
+      <tr><td>بازیابی</td><td>Restore سازگار Metadata و فایل، Retention/Hold و Queue؛ RPO/RTO و آزمون Gap مصوب.</td></tr>
+    </tbody>
+  </table>
+</div>
+<h3>نمونه محاسبه ظرفیت (همان مثال خط مبنا)</h3><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">عامل فرضی</th><th scope="col">مقدار</th></tr></thead>
+    <tbody>
+      <tr><td>کاربران دارای ضبط روزانه</td><td>۵۰</td></tr>
+      <tr><td>مدت متوسط ضبط هر کاربر</td><td>۲ ساعت در روز</td></tr>
+      <tr><td>حجم فرضی هر ساعت</td><td>۱۰۰ MB/h</td></tr>
+      <tr><td>حجم خام روزانه</td><td>۵۰ × ۲ × ۱۰۰ = ۱۰٬۰۰۰ MB ≈ ۱۰ GB</td></tr>
+      <tr><td>۳۰ روز نگهداری</td><td>۳۰۰ GB</td></tr>
+      <tr><td>دو کپی و ۲۰٪ سربار</td><td>۳۰۰ × ۲ × ۱٫۲ = ۷۲۰ GB</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>واحدها در این مثال ده‌دهی‌اند. دو کپی و سربار صرفاً فرض نمونه هستند؛ Index، Log، Snapshot و Backup جدا محاسبه می‌شوند. حجم ناشی از Legal Hold، رشد داده و هم‌زمانی ممکن است بیشتر باشد. نرخ ۱۰۰ MB/h نه نرخ اندازه‌گیری‌شده SSH/RDP است و نه تضمین فشرده‌سازی. پیشنهاد PoC: نمونه‌های با فعالیت کم/زیاد، نرخ متوسط و اوج و مدت انتقال پس از قطع سنجیده شوند.</p>
+
+
+  <h2 id="dependencies">۱۷ — ارتباط با سایر ماژول‌ها</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">ماژول</th><th scope="col">ورودی / خروجی و مرز</th></tr></thead>
+    <tbody>
+      <tr><td><a href='M01-identity.html'>M01</a></td><td>شناسه پایدار هویت، AuthN/AuthZ/MFA، RBAC و وضعیت؛ Audit هویت و مدیر.</td></tr>
+      <tr><td><a href='M02-ztna.html'>M02</a></td><td>Resource/Device/Site، Direct metadata، policy apply/drift و نتیجه لغو؛ Direct معادل ضبط PAM نیست.</td></tr>
+      <tr><td><a href='M03-workflow.html'>M03</a></td><td>Request/version، Approval، Grant، Ticket و نتیجه provisioning/revocation؛ زنجیره تصمیم تا اجرا.</td></tr>
+      <tr><td><a href='M04-accounts.html'>M04</a></td><td>Account ID و تغییر مالک/نوع/وابستگی/چرخه؛ بدون مقدار راز.</td></tr>
+      <tr><td><a href='M05-vault.html'>M05</a></td><td>Use/Reveal/Rotate/Verify/Reconcile و Recovery، نسخه و نتیجه؛ عدم ثبت Credential.</td></tr>
+      <tr><td><a href='M06-sessions.html'>M06</a></td><td>Session، Recording/Transcript، Gap، start/end/termination و حدود مشاهده؛ کنترل ضبط پیش از/حین نشست.</td></tr>
+      <tr><td><a href='M08-portal.html'>M08</a></td><td>جست‌وجو، Case، Playback و وضعیت کیفیت واقعی؛ عدم اتکا به UI برای مجوز.</td></tr>
+      <tr><td><a href='M09-integration.html'>M09</a></td><td>Collector/Adapter، نسخه Schema و قرارداد Retry/Dedup/Gap؛ SIEM adapter اختصاصی Should.</td></tr>
+      <tr><td><a href='M10-operations.html'>M10</a></td><td>Storage، Backup/Restore، زمان مرجع، ظرفیت، پایش، آفلاین و حفاظت داده.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="priorities">۱۸ — اولویت‌بندی MoSCoW (حفظ خط مبنا)</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">گروه</th><th scope="col">Must — عبارت‌های خط مبنا</th><th scope="col">Should — عبارت خط مبنا</th><th scope="col">شمارش تفصیلی</th></tr></thead>
+    <tbody>
+      <tr><td>Audit</td><td>schema؛ unified؛ admin audit</td><td>analytics</td><td>3 M / 1 S</td></tr>
+      <tr><td>Evidence</td><td>registry؛ hash</td><td>immutable/WORM</td><td>2 M / 1 S</td></tr>
+      <tr><td>Search</td><td>user؛ resource؛ ticket؛ session؛ time</td><td>full-text</td><td>5 M / 1 S</td></tr>
+      <tr><td>Case</td><td>evidence correlation پایه</td><td>collaboration</td><td>1 M / 1 S</td></tr>
+      <tr><td>Security</td><td>RBAC؛ view/download audit؛ export limits</td><td>watermark</td><td>3 M / 1 S</td></tr>
+      <tr><td>Privacy</td><td>retention؛ legal hold؛ delete control</td><td>redaction</td><td>3 M / 1 S</td></tr>
+      <tr><td>Export</td><td>structured؛ evidence package</td><td>SIEM adapters</td><td>2 M / 1 S</td></tr>
+      <tr><td>Reliability</td><td>queue؛ retry؛ dedup؛ gap</td><td>advanced streaming</td><td>4 M / 1 S</td></tr>
+      <tr><td>جمع</td><td>۲۳ ردیف بسط‌یافته</td><td>۸ ردیف بسط‌یافته</td><td>۳۱ ردیف</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>سند پایه شمارش مستقل Could/Won't ندارد؛ عدد تاریخی جدیدی برای آن‌ها ساخته نشده است. Analytics، Immutable/WORM، Full-text، Collaboration، Watermark، Redaction، SIEM adapters و Advanced Streaming در Should باقی می‌مانند. این موارد به تعهد Must تبدیل نشده‌اند.</p>
+
+
+  <h2 id="out-of-scope">۱۹ — خارج از محدوده MVP</h2>
+  <ul>
+  <li>OCR تصویر/ویدئو، جست‌وجوی محتوای ضبط با OCR و AI Analyst؛ توسعه بعد از MVP.</li>
+  <li>SIEM/SOAR/UEBA کامل، تحلیل رفتاری و تصمیم‌گیری خودکار امنیتی؛ Structured Export پایه در MVP و SIEM adapters در Should باقی می‌مانند.</li>
+  <li>ادعای ثبت همه فرمان‌ها یا فعالیت OS خارج Broker؛ Host Audit در Should M06.</li>
+  <li>تضمین حقوقی پذیرش مدارک در دادگاه، اثبات قطعی حقیقت یا اصالت منبع فقط با Hash، یا حفاظت مطلق در برابر مدیر زیرساخت.</li>
+  <li>تضمین پاک شدن همه نسخه‌های بیرونی پس از Export یا حذف از Storage؛ دامنه واقعی حذف ثبت شود.</li>
+  <li>WORM، Full-text، Redaction و تحلیل پیشرفته به‌عنوان تعهد الزامی MVP پایه.</li>
+</ul>
+<p>انتخاب OpenSearch یا هر موتور دیگر در این بازنویسی قطعی نشده است. قابلیت پایه جست‌وجوی ساختاریافته مستقل از انتخاب نهایی موتور باقی می‌ماند.</p>
+
+
+  <h2 id="sec-02">۲۰ — معیارهای پذیرش تفصیلی (Acceptance Criteria)</h2>
+  <p>۱۵ موضوع AUD-001 تا AUD-015 با همان ترتیب فهرست سند پایه حفظ شده‌اند. تطبیق عنوان با شماره از ترتیب همان فهرست استخراج شده است. هر آزمون مستقل شامل Given/When/Then، آزمون منفی، شواهد و شرط قبولی است.</p>
+<div class="warning-note">همه آزمون‌ها Not Run هستند. اجرا در Lab با داده ساختگی، مدرک غیرحساس و مجوز مشخص انجام شود. آزمون حذف، Hold، خرابی، دستکاری کپی و Restore در محیط ایزوله است. کاتالوگ Event، آستانه Gap/Retry/ظرفیت، روش Hash/Manifest، قرارداد زمان و Retention باید پیش از آزمون مربوط تصویب شوند؛ در غیر این صورت Blocked. عدم قطعیت و مدرک ناقص نباید Pass کاذب ایجاد کنند.</div><section id="aud-001" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>AUD-001</code> — ثبت تمام Eventهای اجباری</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M07-FR-01، M07-FR-02، M07-FR-03 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاتالوگ رخداد اجباری و فیلدها برای نسخه‌های آزمون مصوب؛ ماژول‌های M01 تا M06 و عملیات مدیریتی با داده ساختگی.</td></tr>
+      <tr><td>اقدام (When)</td><td>برای هر نوع رخداد حداقل مسیر موفق/رد/خطای مرتبط را اجرا و فهرست دریافت‌شده را با کاتالوگ تطبیق دهد.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>تمام رخدادهای اجباری آزمون با شناسه، نوع، منشأ، زمان و نتیجه لازم موجود باشند؛ موارد فاقد فیلد یا پوشش مشخص رد/Gap و Fail شوند.</td></tr>
+      <tr><td>آزمون منفی</td><td>حذف رخداد یا فیلد ضروری، پاسخ Provider نامعلوم و تغییر Admin نباید به شکل موفقیت یا پوشش کامل نمایش داده شوند.</td></tr>
+      <tr><td>شواهد</td><td>ماتریس کاتالوگ × نتیجه، نمونه Event پاک‌سازی‌شده، شناسه و شاهد تولید/دریافت.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند؛ فقدان شواهد یا نتیجه نامعلوم Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="aud-002" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>AUD-002</code> — Correlation زنجیره شواهد</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M07-FR-14، M07-FR-02، M07-FR-08، M07-FR-09، M07-FR-10، M07-FR-11، M07-FR-12 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>دو کاربر و دو Grant/Session مستقل با حساب مشترک، Ticket نمونه و یک دسترسی بدون Ticket؛ رویدادهای دارای شناسه معتبر.</td></tr>
+      <tr><td>اقدام (When)</td><td>چرخه درخواست، تأیید، اعطا، Use، نشست، مدرک و لغو را اجرا و با هر پنج فیلتر و ترکیب آن‌ها جست‌وجو کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>همه روابط معتبر و نتیجه واقعی قابل ردیابی؛ زمان‌ها و منشأ مستقل؛ موارد بدون رابطه یا Ticket با وضعیت واقعی نمایش داده شوند.</td></tr>
+      <tr><td>آزمون منفی</td><td>نام مشترک، زمان نزدیک یا Ticket اشتباه موجب اتصال کاذب شواهد دو نشست نشود؛ داده خارج Scope نمایش داده نشود.</td></tr>
+      <tr><td>شواهد</td><td>نمونه زنجیره، شناسه‌ها و نتایج پنج فیلتر، شاهد لغو واقعی یا Pending.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند؛ فقدان شواهد یا نتیجه نامعلوم Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="aud-003" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>AUD-003</code> — Duplicate</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M07-FR-29، M07-FR-01، M07-FR-28 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>رخداد معتبر با شناسه/دامنه منبع معلوم، رخداد مستقل با متن مشابه و نمونه شناسه متعارض.</td></tr>
+      <tr><td>اقدام (When)</td><td>رخداد یکسان را چند بار و پس از Retry/Restart ارسال؛ سپس نمونه مشابه مستقل و تعارض محتوا را آزمون کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>یک اثر منطقی برای تکرار سازگار؛ رویداد مستقل محفوظ؛ تعارض جدا ثبت و بررسی شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم حذف رویداد مستقل به دلیل شباهت متن و عدم بازنویسی خاموش رخداد به دلیل شناسه متعارض.</td></tr>
+      <tr><td>شواهد</td><td>شناسه‌ها، تعداد اثر منطقی، گزارش Duplicate/Conflict و وضعیت قبل/بعد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند؛ فقدان شواهد یا نتیجه نامعلوم Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="aud-004" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>AUD-004</code> — Recovery انتقال رخداد</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M07-FR-27، M07-FR-28، M07-FR-29 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Collector و Queue آزمون با قرارداد acknowledgement مصوب؛ تعداد رخداد نمونه قابل شمارش.</td></tr>
+      <tr><td>اقدام (When)</td><td>قطع شبکه/Collector و Restart در نقاط قبل/بعد acknowledgement ایجاد؛ سپس بازیابی و Retry انجام دهد.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>رویدادهای قابل بازیابی طبق قرارداد بدون اثر مضاعف ثبت شوند؛ موارد از دست‌رفته/نامعلوم Gap باشند؛ هیچ ادعای بازیابی کامل بی‌شاهد نباشد.</td></tr>
+      <tr><td>آزمون منفی</td><td>حذف داده به دلیل Restart یا Retry نامحدود رخ ندهد؛ رخداد نامعتبر در حلقه Retry باقی نماند.</td></tr>
+      <tr><td>شواهد</td><td>شمار تولید/دریافت/تأیید، cursor/شناسه، لاگ بازیابی و وضعیت موارد حل‌نشده.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند؛ فقدان شواهد یا نتیجه نامعلوم Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="aud-005" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>AUD-005</code> — Gap detection</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M07-FR-30، M07-FR-02، M07-FR-05 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>منبع دارای سیگنال پوشش معتبر و نشست ضبط‌شده؛ یک وقفه قابل مشاهده و یک منبع بدون قابلیت احراز کامل پوشش.</td></tr>
+      <tr><td>اقدام (When)</td><td>بخشی از جریان/Recording را در Lab قطع و هشدار، وضعیت و ارتباط Session را بررسی کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Gap شناخته‌شده با بازه در حد شواهد و علت ثبت شود؛ پوشش غیرقابل احراز Unknown بماند؛ M06 سیاست ضبط اجباری را اجرا کند.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم ادعای Complete یا اثبات نبود فعالیت از نبود Event؛ نبود قابلیت سیگنال باید آشکار باشد.</td></tr>
+      <tr><td>شواهد</td><td>شاهد خرابی، زمان کشف، Alert، وضعیت مدرک و نتیجه M06.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند؛ فقدان شواهد یا نتیجه نامعلوم Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="aud-006" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>AUD-006</code> — Integrity مدرک</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M07-FR-06، M07-FR-05 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>مدرک آزمایشی، Manifest/Hash حفاظت‌شده و نمونه Partial؛ مسیر بررسی مجاز.</td></tr>
+      <tr><td>اقدام (When)</td><td>Hash هنگام ثبت و بازخوانی/Export طبق سیاست بررسی؛ نسخه کپی دستکاری‌شده و مرجع نامعتبر نیز آزموده شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>اصل مطابق مرجع Verified؛ نمونه تغییر یافته Mismatch؛ مرجع فاقد اعتماد Unverified؛ Partial مستقل از Integrity نمایش داده شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم تغییر مرجع برای پنهان کردن ناسازگاری و عدم تفسیر Hash معتبر به عنوان اثبات حقیقت یا کامل بودن.</td></tr>
+      <tr><td>شواهد</td><td>شناسه Evidence، Hash/Manifest، نتیجه بررسی و گزارش کیفیت بدون داده حساس.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند؛ فقدان شواهد یا نتیجه نامعلوم Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="aud-007" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>AUD-007</code> — رد مشاهده Recording غیرمجاز</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M07-FR-16، M07-FR-17، M07-FR-11 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاربر A مجاز به E1 ولی نه E2؛ نقش بدون Playback/Download و ممیز محدود.</td></tr>
+      <tr><td>اقدام (When)</td><td>جست‌وجو، ID مستقیم، Viewer و لینک دریافت E2 و تلاش Download بدون مجوز انجام شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط E1 و عملیات صریح قابل دسترسی؛ موارد خارج Scope رد و ثبت؛ عدم افشای محتوا یا اطلاعات توصیفی غیرمجاز.</td></tr>
+      <tr><td>آزمون منفی</td><td>تغییر ID/URL و پنهان بودن دکمه امنیت را دور نزند؛ View نباید Download/Export ضمنی ایجاد کند.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه UI/API/Storage، تصمیم Permission و Audit رد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند؛ فقدان شواهد یا نتیجه نامعلوم Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="aud-008" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>AUD-008</code> — Audit ممیز</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M07-FR-17، M07-FR-03، M07-FR-16 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Auditor مجاز، مدیر محدود و دو مدرک آزمایشی؛ M07 فعال.</td></tr>
+      <tr><td>اقدام (When)</td><td>مشاهده، Playback، Download مجاز و تلاش ردشده؛ سپس بررسی Audit توسط شخص مجاز دیگر.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>عامل، مدرک، عملیات، زمان و نتیجه ثبت و قابل پیگیری؛ تغییر سیاست و مدیریت نیز ثبت شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>ممیز نتواند سابقه مشاهده خود را بی‌ردپا تغییر/حذف کند؛ ثبت رخداد حلقه بی‌انتها تولید نکند.</td></tr>
+      <tr><td>شواهد</td><td>Access history، رخدادهای موفق/رد و نتیجه کنترل تغییر.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند؛ فقدان شواهد یا نتیجه نامعلوم Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="aud-009" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>AUD-009</code> — Export ساختاریافته و بسته شواهد</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M07-FR-24، M07-FR-25، M07-FR-18، M07-FR-06 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Scope و سقف خروجی مصوب؛ اقلام مجاز، غیرمجاز و Partial، قالب آزمایشی و Manifest.</td></tr>
+      <tr><td>اقدام (When)</td><td>Structured Export و Evidence Package بسازد؛ بسته را مستقل بررسی و خروجی خارج Scope/سقف یا لغو مجوز پیش از تحویل را آزمون کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط اقلام مجاز، Schema/Manifest و شناسه/منشأ/کیفیت روشن؛ نتیجه Export و بررسی Hash ثبت؛ مجوز هنگام تحویل رعایت شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم افشای راز در خروجی ساختاریافته یا مدرک خارج Scope؛ View مجوز Export نباشد؛ مدرک ناقص پنهان نشود.</td></tr>
+      <tr><td>شواهد</td><td>نمونه بسته پاک‌سازی‌شده، Manifest، فهرست اقلام و Audit خروجی/رد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند؛ فقدان شواهد یا نتیجه نامعلوم Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="aud-010" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>AUD-010</code> — Retention مستقل</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M07-FR-20، M07-FR-22 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>چند نوع داده با موعدهای آزمایشی مستقل و سیاست مصوب؛ نمونه بدون Hold و نمونه تحت Hold.</td></tr>
+      <tr><td>اقدام (When)</td><td>از موعد نوع اول عبور و کار حذف را اجرا؛ وضعیت سایر نوع‌ها و نتیجه واقعی Storage بررسی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط اقلام واجد شرایط و فاقد Hold طبق سیاست حذف شوند؛ سایر نوع‌ها باقی؛ نتیجه و دامنه حذف ثبت.</td></tr>
+      <tr><td>آزمون منفی</td><td>یکسان‌سازی همه مدت‌ها، حذف پیش از موعد یا ادعای پاک شدن Backup/Export بدون شاهد ممنوع.</td></tr>
+      <tr><td>شواهد</td><td>نسخه سیاست، موعد، فهرست اقلام قبل/بعد و شاهد حذف/عدم حذف.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند؛ فقدان شواهد یا نتیجه نامعلوم Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="aud-011" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>AUD-011</code> — Legal Hold</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M07-FR-21، M07-FR-22، M07-FR-20 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>مدرک نزدیک حذف با دستور حفظ معتبر و عامل مجاز؛ مدرک مستقل بدون Hold.</td></tr>
+      <tr><td>اقدام (When)</td><td>Hold را ثبت، از موعد بگذرد، حذف دستی/زمان‌بندی‌شده و رقابت Hold/delete را آزمون کند؛ سپس رفع مجاز و ارزیابی مجدد.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Hold معتبر پیش از اثر غیرقابل برگشت مانع حذف مشمول؛ علت و Scope ثبت؛ رفع فقط مجاز و سپس ارزیابی Retention؛ سایر اقلام مستقل.</td></tr>
+      <tr><td>آزمون منفی</td><td>عامل فاقد اختیار نتواند Hold رفع یا دور بزند؛ اگر حذف قبلاً رخ داده، عدم ادعای بازیابی یا Hold موفق کاذب.</td></tr>
+      <tr><td>شواهد</td><td>Hold ID، ترتیب عملیات، نسخه سیاست، شاهد وجود مدرک و Audit.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند؛ فقدان شواهد یا نتیجه نامعلوم Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="aud-012" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>AUD-012</code> — Restore</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M07-FR-05، M07-FR-06، M07-FR-27، M07-FR-21، M07-FR-22 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Backup سازگار آزمایشی، Manifest و Metadata، مدرک موجود/گمشده و Hold جدیدتر از Backup؛ اطلاعات معتبر فعلی در دسترس.</td></tr>
+      <tr><td>اقدام (When)</td><td>Restore ایزوله انجام، فایل‌ها و مرجع‌ها و Queue تطبیق، Hold/Retention/Permission جاری قبل از بازگشایی بررسی شوند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>مدارک بازیابی‌شده با وضعیت صحیح، موارد مفقود/ناسازگار مشخص، Hold جاری حفظ و اثر تکراری کنترل شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم Available کاذب، حذف به دلیل سیاست قدیمی یا اعطای دسترسی قبلاً لغوشده؛ در نبود اطلاعات معتبر حذف/بازگشایی مشمول Blocked.</td></tr>
+      <tr><td>شواهد</td><td>گزارش Restore، Hash/Manifest، شمار فایل/Metadata، Gap و وضعیت Hold.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند؛ فقدان شواهد یا نتیجه نامعلوم Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="aud-013" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>AUD-013</code> — No Secret</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M07-FR-01، M07-FR-03، M07-FR-02، M07-FR-24 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>داده ساختگی شامل نمونه رمز/OTP/Token در خطای Provider و رخداد ورودی؛ مسیرهای Log/Queue/Export آماده.</td></tr>
+      <tr><td>اقدام (When)</td><td>ورودی و خطا را از مسیر مجاز ایجاد و Event ذخیره‌شده، پیام خطا، Trace، Queue و Export ساختاریافته را بررسی کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>مقدار Secret در مسیرهای Event/Log و خروجی ساختاریافته ذخیره/بازتاب نشود؛ متادیتای لازم و دلیل پاک‌سازی باقی بماند.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم ذخیره payload آلوده به بهانه حفظ اصل؛ مدرک نشست ممکن است داده حساس داشته باشد و با Scope مستقل محافظت شود.</td></tr>
+      <tr><td>شواهد</td><td>گزارش بررسی داده ساختگی، مسیرهای بررسی و رخداد پاک‌سازی؛ خود گزارش فاقد راز.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند؛ فقدان شواهد یا نتیجه نامعلوم Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="aud-014" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>AUD-014</code> — Timestamp failure</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M07-FR-01، M07-FR-12، M07-FR-30 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>دو منبع آزمایشی با ساعت معتبر و ساعت منحرف/نامعتبر، زمان دریافت معتبر؛ شناسه ارتباط مشخص.</td></tr>
+      <tr><td>اقدام (When)</td><td>رخدادهای دیررس و ساعت نامعتبر را دریافت و جست‌وجوی زمان و Timeline را بررسی کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>زمان ادعایی، received time و clock status حفظ شوند؛ عدم قطعیت ترتیب آشکار و روابط ID معتبر باقی بمانند.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم جایگزینی خاموش زمان اصلی، ساخت ترتیب قطعی کاذب یا حذف رخداد صرفاً به دلیل ساعت نامعتبر.</td></tr>
+      <tr><td>شواهد</td><td>نمونه زمان‌ها، وضعیت ساعت، نتایج فیلتر و شواهد خطا.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند؛ فقدان شواهد یا نتیجه نامعلوم Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="aud-015" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>AUD-015</code> — Evidence Case پایه</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M07-FR-14، M07-FR-05، M07-FR-16، M07-FR-17 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>ممیز مجاز، دو مدرک مرتبط و مدرک خارج Scope؛ یکی Partial.</td></tr>
+      <tr><td>اقدام (When)</td><td>Case ایجاد، مدارک معتبر پیوند، توضیح/یادداشت ثبت و تلاش افزودن مدرک غیرمجاز انجام شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>پرونده با ID و تاریخچه، روابط و محدودیت کیفیت قابل بررسی؛ اصل مدارک بدون تغییر؛ دسترسی خارج Scope رد.</td></tr>
+      <tr><td>آزمون منفی</td><td>حذف پیوند یا یادداشت نباید اصل مدرک را بازنویسی کند؛ تحلیل به جای اصل ثبت نشود.</td></tr>
+      <tr><td>شواهد</td><td>Case ID، Evidence IDs، وضعیت و Audit تغییر/رد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند؛ فقدان شواهد یا نتیجه نامعلوم Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section><p><strong>سناریوهای تکمیلی پیشنهادی QA:</strong> شش آزمون تکمیلی برای بررسی نقاط شکست و جزئیات امنیتی پیشنهاد شده‌اند، بدون تغییر شناسه معیارهای پایه.</p>
+<section id="m07-qa-01" style="border-radius:10px"><h3 style="margin-top:0"><code>M07-QA-01</code> — سازگاری فایل و Metadata در شکست غیراتمیک</h3><p>ردیابی: M07-FR-05، M07-FR-06، M07-FR-28 · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط / اقدام</td><td>در Lab انتقال فایل را بعد ثبت Metadata و نیز ثبت Registry را بعد ذخیره فایل قطع کند؛ سپس Retry/Restart و تطبیق.</td></tr>
+      <tr><td>نتیجه و کنترل منفی</td><td>فایل مفقود Available نباشد؛ فایل یتیم بدون اختیار منتشر/حذف نشود؛ Retry اثر تکراری ندهد و Hash/مرجع معتبر کنترل شود.</td></tr>
+      <tr><td>شواهد</td><td>شناسه فایل/Registry، وضعیت قبل/بعد، نتیجه تطبیق و Integrity.</td></tr>
+      <tr><td>شرط قبولی</td><td>نتایج و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="m07-qa-02" style="border-radius:10px"><h3 style="margin-top:0"><code>M07-QA-02</code> — حفظ منشأ و اصل در تغییر Parser</h3><p>ردیابی: M07-FR-01، M07-FR-02، M07-FR-05 · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط / اقدام</td><td>رخداد پاک‌سازی‌شده و مدرک ساختگی با نسخه Parser اولیه دریافت؛ تبدیل جدید و اصلاحیه مجاز اجرا و دستکاری اصل آزموده شود.</td></tr>
+      <tr><td>نتیجه و کنترل منفی</td><td>نسخه، provenance و رابطه به مدرک اصلی حفظ؛ اصلاحیه مستقل و ثبت‌شده؛ اصل بدون بازنویسی آزاد، داده حساس جدید وارد Event نشود.</td></tr>
+      <tr><td>شواهد</td><td>نسخه Parser، Hash اصل، روابط و Audit.</td></tr>
+      <tr><td>شرط قبولی</td><td>نتایج و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="m07-qa-03" style="border-radius:10px"><h3 style="margin-top:0"><code>M07-QA-03</code> — نشت متادیتا و لغو مجوز در Export</h3><p>ردیابی: M07-FR-16، M07-FR-18، M07-FR-17 · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط / اقدام</td><td>با دو Scope، جست‌وجوی فیلتر، شمارش، Case و لینک مستقیم آزموده؛ مجوز هنگام آماده‌سازی بسته لغو شود.</td></tr>
+      <tr><td>نتیجه و کنترل منفی</td><td>عدم افشای اقلام/تعداد خارج Scope؛ تحویل بعد لغو رد شود؛ نتیجه واقعی ثبت شود؛ خروجی قبلاً منتقل‌شده قابل پس‌گرفتن فرض نشود.</td></tr>
+      <tr><td>شواهد</td><td>پاسخ API، شمارش مجاز، نتیجه تحویل و Audit.</td></tr>
+      <tr><td>شرط قبولی</td><td>نتایج و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="m07-qa-04" style="border-radius:10px"><h3 style="margin-top:0"><code>M07-QA-04</code> — حذف ناقص و رقابت Hold/Deletion</h3><p>ردیابی: M07-FR-20، M07-FR-21، M07-FR-22 · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط / اقدام</td><td>مدرک چندکپی در Lab؛ یکی از حذف‌ها شکست بخورد، Hold پیش از مرحله نهایی ثبت شود؛ Restore قدیمی هم آزموده شود.</td></tr>
+      <tr><td>نتیجه و کنترل منفی</td><td>حذف در صورت Hold متوقف، موارد قبلاً حذف‌شده صادقانه گزارش؛ Deletion Failed/Pending تا تأیید همه اجزای دامنه؛ سیاست قدیمی Hold را دور نزند.</td></tr>
+      <tr><td>شواهد</td><td>شاهد هر نسخه، ترتیب زمانی، Hold ID و نتیجه Storage.</td></tr>
+      <tr><td>شرط قبولی</td><td>نتایج و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="m07-qa-05" style="border-radius:10px"><h3 style="margin-top:0"><code>M07-QA-05</code> — اشباع ظرفیت و منبع فاقد تضمین تحویل</h3><p>ردیابی: M07-FR-30، M07-FR-27، M07-FR-28 · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط / اقدام</td><td>Queue/Storage را در Lab به حد آزمون برساند و قطع Producer دارای buffer و بدون buffer را مقایسه کند.</td></tr>
+      <tr><td>نتیجه و کنترل منفی</td><td>هشدار و ثبت ظرفیت/Gap؛ Replay فقط تا پوشش قابل اثبات؛ ضبط اجباری مطابق M06؛ هیچ تضمین zero loss یا پوشش کامل بدون شاهد.</td></tr>
+      <tr><td>شواهد</td><td>نرخ و شمار رخداد، lag، Gap و تصمیم M06.</td></tr>
+      <tr><td>شرط قبولی</td><td>نتایج و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="m07-qa-06" style="border-radius:10px"><h3 style="margin-top:0"><code>M07-QA-06</code> — فیلترهای مستقل و ترکیبی با زمان محلی</h3><p>ردیابی: M07-FR-08، M07-FR-09، M07-FR-10، M07-FR-11، M07-FR-12 · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط / اقدام</td><td>داده چند کاربر/منبع و Ticket اختیاری در دو بازه زمانی با نمایش Timezone متفاوت؛ فیلترهای پنج‌گانه جدا و ترکیبی آزموده شوند.</td></tr>
+      <tr><td>نتیجه و کنترل منفی</td><td>نتایج منطبق با شناسه‌ها و معنای زمان/بازه مصوب؛ مرز زمان و موارد ساعت نامطمئن مشخص، بدون نتیجه خارج Scope.</td></tr>
+      <tr><td>شواهد</td><td>داده مرجع، پارامتر جست‌وجو، مجموعه نتایج و کنترل Scope.</td></tr>
+      <tr><td>شرط قبولی</td><td>نتایج و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section><p>هر ۲۳ ردیف Must به آزمون اصلی یا تکمیلی نگاشت شده است؛ این ردیابی به معنی پوشش کامل همه حالت‌ها یا موفقیت اجرای آزمون نیست. قابلیت‌های Should پس از ورود به دامنه آزمون مستقل می‌خواهند. گزارش اجرا شامل نسخه محصول/Provider/Collector/Storage، محیط، زمان، مجری، داده آزمایشی، نتیجه واقعی، Pass/Fail/Blocked و شناسه شواهد بدون راز باشد.</p>
+
+
+  <h2 id="sec-03">۲۱ — تصمیمات باز</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">موضوع خط مبنا</th><th scope="col">خروجی لازم برای بسته شدن</th></tr></thead>
+    <tbody>
+      <tr><td>OD-M07-01</td><td>Storage / Search</td><td>انتخاب Storage مستقل شواهد، DB متادیتا، روش جست‌وجوی ساختاریافته و طراحی دسترسی/Backup؛ فناوری نهایی باز.</td></tr>
+      <tr><td>OD-M07-02</td><td>Format</td><td>قالب Event و نسخه قرارداد، Recording/Transcript، Evidence Package و Structured Export؛ امکان Playback و بررسی مستقل.</td></tr>
+      <tr><td>OD-M07-03</td><td>Integrity Manifest</td><td>الگوریتم و حفاظت مرجع Hash/Manifest، منشأ، زمان بررسی، ثبت اصلاحیه و نحوه رسیدگی ناسازگاری؛ WORM در Should.</td></tr>
+      <tr><td>OD-M07-04</td><td>Capacity</td><td>EPS، تأخیر دریافت، ظرفیت Queue و Storage، حجم واقعی ضبط، Index و Backup و رشد Hold؛ آزمون بار و هشدار.</td></tr>
+      <tr><td>OD-M07-05</td><td>Retention حقوقی</td><td>مدت و مبدأ به تفکیک داده، Scope/اختیار Hold، رفع، حذف واقعی و Backup/Export، حریم خصوصی و مسئول تأیید مشتری.</td></tr>
+      <tr><td>OD-M07-06</td><td>انتقال رخداد</td><td>قرارداد منبع/Collector، شناسه و acknowledgement، Retry/Dedup، Gap، رفتار قطعی، زمان/Clock Status و کاتالوگ رویداد اجباری.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>سند پایه شش محور باز دارد و شناسه مستقل برای هر محور ثبت نشده است؛ شماره‌های بالا پیشنهادی‌اند. مدل State، آستانه‌ها، روش Export، Hold و تفکیک Permission در همین محورها تعیین می‌شوند. هیچ تصمیم باز در این بازنویسی بسته نشده است.</p>
+
+
+  <h2 id="glossary">۲۲ — واژه‌نامه (Glossary)</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">اصطلاح</th><th scope="col">عبارت کامل انگلیسی</th><th scope="col">تعریف ساده فارسی</th></tr></thead>
+    <tbody>
+      <tr><td>Audit</td><td>Audit</td><td>ممیزی؛ ثبت قابل پیگیری تصمیم و اقدام.</td></tr>
+      <tr><td>Audit Event</td><td>Audit Event</td><td>رویداد ساختاریافته مربوط به تصمیم یا عملیات.</td></tr>
+      <tr><td>Audit Trail</td><td>Audit Trail</td><td>تاریخچه قابل پیگیری رخدادها و تغییرات.</td></tr>
+      <tr><td>Operational Log</td><td>Operational Log</td><td>لاگ فنی سلامت و عیب‌یابی.</td></tr>
+      <tr><td>Security Event</td><td>Security Event</td><td>رخداد مرتبط با امنیت؛ نه لزوماً اثبات حمله.</td></tr>
+      <tr><td>Admin Audit</td><td>Administrative Audit</td><td>ثبت تغییرات و اقدامات مدیریتی.</td></tr>
+      <tr><td>Access Audit</td><td>Access Audit</td><td>ثبت تصمیم، استفاده و لغو دسترسی.</td></tr>
+      <tr><td>Evidence</td><td>Evidence</td><td>مدرک حفظ‌شده برای بررسی، با حدود مشاهده معلوم.</td></tr>
+      <tr><td>Evidence ID</td><td>Evidence Identifier</td><td>شناسه مستقل مدرک.</td></tr>
+      <tr><td>Evidence Registry</td><td>Evidence Registry</td><td>فهرست ساختاریافته مدارک، منشأ، محل، وضعیت و تاریخچه.</td></tr>
+      <tr><td>Evidence Case</td><td>Evidence Case</td><td>پرونده بررسی با پیوند به مدارک.</td></tr>
+      <tr><td>Analytical Finding</td><td>Analytical Finding</td><td>نتیجه تحلیلی مستقل از اصل مدرک.</td></tr>
+      <tr><td>Session Metadata</td><td>Session Metadata</td><td>اطلاعات توصیفی نشست، نه تمام محتوا.</td></tr>
+      <tr><td>Recording</td><td>Session Recording</td><td>ضبط داده مشاهده‌شده در مسیر نشست.</td></tr>
+      <tr><td>Transcript</td><td>SSH Transcript</td><td>جریان متنی ترمینال؛ نه اثبات همه فرمان‌های OS.</td></tr>
+      <tr><td>Playback</td><td>Session Playback</td><td>بازپخش مجاز شواهد ضبط‌شده.</td></tr>
+      <tr><td>SSH / RDP</td><td>Secure Shell / Remote Desktop Protocol</td><td>پروتکل ترمینال امن / میزکار راه دور.</td></tr>
+      <tr><td>Broker</td><td>Session Broker</td><td>واسط اجرای نشست در M06.</td></tr>
+      <tr><td>Direct Access</td><td>Direct Access</td><td>مسیر مستقیم مجاز M02؛ معادل ضبط PAM نیست.</td></tr>
+      <tr><td>PAM / ZTNA</td><td>Privileged Access Management / Zero Trust Network Access</td><td>مدیریت دسترسی ممتاز / دسترسی محدود مبتنی بر هویت و سیاست.</td></tr>
+      <tr><td>Request / Approval</td><td>Access Request / Approval</td><td>درخواست و تصمیم تأیید.</td></tr>
+      <tr><td>Grant / Session</td><td>Access Grant / Session</td><td>مجوز مستقل / ارتباط واقعی.</td></tr>
+      <tr><td>Credential Usage</td><td>Credential Usage</td><td>رخداد استفاده از اعتبارنامه، بدون مقدار راز.</td></tr>
+      <tr><td>Revocation</td><td>Access Revocation</td><td>لغو دسترسی و پیگیری اعمال واقعی.</td></tr>
+      <tr><td>Ticket Reference</td><td>Ticket Reference</td><td>مرجع تیکت مرتبط در صورت وجود.</td></tr>
+      <tr><td>Event Schema</td><td>Event Schema</td><td>قرارداد نوع و معنی فیلدهای رویداد.</td></tr>
+      <tr><td>Schema Version</td><td>Schema Version</td><td>نسخه قرارداد داده.</td></tr>
+      <tr><td>Event ID / Type</td><td>Event Identifier / Type</td><td>شناسه و نوع رویداد.</td></tr>
+      <tr><td>Collector</td><td>Event Collector</td><td>جزء دریافت و انتقال رویداد.</td></tr>
+      <tr><td>Producer</td><td>Event Producer</td><td>سامانه تولیدکننده رویداد.</td></tr>
+      <tr><td>Ingestion</td><td>Event Ingestion</td><td>فرایند ورود رویداد به سامانه.</td></tr>
+      <tr><td>Normalization</td><td>Normalization</td><td>تبدیل داده منبع به قالب مشترک.</td></tr>
+      <tr><td>Parser</td><td>Parser</td><td>جزء تفسیر و تبدیل قالب ورودی.</td></tr>
+      <tr><td>Validation</td><td>Schema / Data Validation</td><td>بررسی داده در برابر قرارداد معتبر.</td></tr>
+      <tr><td>Correlation</td><td>Event / Evidence Correlation</td><td>ارتباط داده‌ها از طریق شناسه و رابطه معتبر.</td></tr>
+      <tr><td>Correlation ID</td><td>Correlation Identifier</td><td>شناسه ارتباط رخدادهای مرتبط.</td></tr>
+      <tr><td>Dedup</td><td>Deduplication</td><td>جلوگیری از اثر منطقی تکرار یک رخداد.</td></tr>
+      <tr><td>Conflict</td><td>Event Conflict</td><td>تعارض داده برای شناسه یا رابطه مورد انتظار.</td></tr>
+      <tr><td>Queue</td><td>Event Queue</td><td>صف دریافت یا انتقال کار و رویداد.</td></tr>
+      <tr><td>Durable Queue</td><td>Durable Event Queue</td><td>صف دارای اطلاعات ماندگار طبق تضمین طراحی.</td></tr>
+      <tr><td>Acknowledgement</td><td>Acknowledgement</td><td>تأیید دریافت یا پردازش طبق قرارداد؛ معنای دقیق باید مشخص شود.</td></tr>
+      <tr><td>Cursor</td><td>Collection Cursor</td><td>نشانگر محل پیشرفت دریافت از منبع.</td></tr>
+      <tr><td>Retry / Replay</td><td>Retry / Replay</td><td>تلاش دوباره / بازفرستادن رخداد؛ اثر مضاعف باید کنترل شود.</td></tr>
+      <tr><td>Gap</td><td>Evidence / Event Gap</td><td>بخش مفقود یا غیرقابل تأیید از پوشش.</td></tr>
+      <tr><td>Lag</td><td>Ingestion Lag</td><td>تأخیر بین تولید و پردازش/دریافت رخداد.</td></tr>
+      <tr><td>EPS</td><td>Events Per Second</td><td>تعداد رویداد در ثانیه.</td></tr>
+      <tr><td>Provenance</td><td>Data Provenance</td><td>منشأ، روش دریافت و تاریخچه تبدیل داده.</td></tr>
+      <tr><td>Integrity</td><td>Data Integrity</td><td>تمامیت محتوا نسبت به مرجع معتبر؛ نه صحت ادعا.</td></tr>
+      <tr><td>Hash</td><td>Cryptographic Hash</td><td>اثر انگشت محاسباتی بایت‌ها برای بررسی تطابق.</td></tr>
+      <tr><td>Manifest</td><td>Evidence Manifest</td><td>فهرست اقلام و مشخصات و Hash برای بررسی.</td></tr>
+      <tr><td>Chain of Custody</td><td>Chain of Custody</td><td>تاریخچه نگهداری، انتقال و دسترسی مدرک.</td></tr>
+      <tr><td>Append-only</td><td>Append-only</td><td>افزودن رخداد/اصلاحیه به جای بازنویسی آزاد سابقه.</td></tr>
+      <tr><td>Immutable</td><td>Immutable Storage</td><td>نگهداری مقاوم در برابر تغییر در محدوده کنترل فنی؛ Should.</td></tr>
+      <tr><td>WORM</td><td>Write Once Read Many</td><td>نوشتن یک‌باره و خواندن چندباره در مدت/شرایط پشتیبانی‌شده.</td></tr>
+      <tr><td>Metadata</td><td>Metadata</td><td>اطلاعات توصیفی درباره داده یا مدرک.</td></tr>
+      <tr><td>Storage Reference</td><td>Storage Reference</td><td>ارجاع کنترل‌شده به محل مدرک؛ نه URL عمومی.</td></tr>
+      <tr><td>Object Storage</td><td>Object Storage</td><td>ذخیره‌سازی شیء برای فایل و متادیتا؛ گزینه فنی نهایی نشده.</td></tr>
+      <tr><td>DB / Index</td><td>Database / Search Index</td><td>پایگاه داده / ساختار کمکی جست‌وجو.</td></tr>
+      <tr><td>Full-text</td><td>Full-text Search</td><td>جست‌وجوی محتوای متنی؛ Should.</td></tr>
+      <tr><td>OpenSearch</td><td>OpenSearch</td><td>نامزد توسعه جست‌وجو در مراحل بعد؛ انتخاب نهایی باز.</td></tr>
+      <tr><td>RBAC / Scope</td><td>Role-Based Access Control / Authorization Scope</td><td>کنترل بر اساس نقش / دامنه مجاز اشیا و عملیات.</td></tr>
+      <tr><td>Permission</td><td>Permission</td><td>اختیار صریح عملیات مشخص.</td></tr>
+      <tr><td>View / Download</td><td>View / Download</td><td>مشاهده / دریافت نسخه مدرک؛ مجوزهای مستقل پیشنهادی.</td></tr>
+      <tr><td>Export</td><td>Data Export</td><td>خروجی کنترل‌شده اطلاعات از سامانه.</td></tr>
+      <tr><td>Evidence Package</td><td>Evidence Package</td><td>بسته مدارک و Manifest و اطلاعات منشأ و کیفیت.</td></tr>
+      <tr><td>Watermark</td><td>Watermark</td><td>نشان دیداری برای انتساب نسخه؛ Should.</td></tr>
+      <tr><td>Redaction</td><td>Evidence Redaction</td><td>پوشاندن داده حساس در نسخه مشتق؛ Should.</td></tr>
+      <tr><td>Retention</td><td>Data Retention</td><td>مدت و قواعد نگهداری داده.</td></tr>
+      <tr><td>Legal Hold</td><td>Legal Hold</td><td>منع حذف مدرک مشمول دستور حفظ معتبر تا رفع مجاز.</td></tr>
+      <tr><td>Deletion / Tombstone</td><td>Deletion / Deletion Marker</td><td>حذف داده / رکورد نشان‌دهنده حذف یا وضعیت آن؛ مدل نهایی باز.</td></tr>
+      <tr><td>Clock Status</td><td>Clock Status</td><td>وضعیت اعتماد به زمان گزارش‌شده منبع.</td></tr>
+      <tr><td>Event Time / Received Time</td><td>Event Time / Received Time</td><td>زمان اعلام‌شده رخداد / زمان دریافت مستقل.</td></tr>
+      <tr><td>UTC / Timezone</td><td>Coordinated Universal Time / Time Zone</td><td>زمان مرجع هماهنگ / منطقه زمانی نمایش.</td></tr>
+      <tr><td>NTP</td><td>Network Time Protocol</td><td>پروتکل همگام‌سازی ساعت سامانه‌ها.</td></tr>
+      <tr><td>Partial / Complete</td><td>Partial / Complete Evidence</td><td>مدرک ناقص / نهایی‌شده در محدوده مشاهده‌شده.</td></tr>
+      <tr><td>Mismatch / Unverified</td><td>Integrity Mismatch / Unverified</td><td>عدم تطابق محتوا با مرجع / تمامیت تأییدنشده.</td></tr>
+      <tr><td>Orphan Artifact</td><td>Orphan Artifact</td><td>فایل فاقد رکورد Registry منطبق؛ نیازمند تطبیق.</td></tr>
+      <tr><td>Secret / Token</td><td>Secret / Access Token</td><td>راز یا اعتبار حساس؛ مقدار خام در Event ممنوع.</td></tr>
+      <tr><td>OTP / MFA</td><td>One-Time Password / Multi-Factor Authentication</td><td>رمز یک‌بارمصرف / احراز با چند نوع عامل مستقل.</td></tr>
+      <tr><td>TLS</td><td>Transport Layer Security</td><td>حفاظت انتقال و اعتبارسنجی ارتباط.</td></tr>
+      <tr><td>SIEM / SOAR</td><td>Security Information and Event Management / Security Orchestration, Automation and Response</td><td>مدیریت رخداد امنیتی / هماهنگی و خودکارسازی پاسخ؛ پلتفرم کامل خارج MVP.</td></tr>
+      <tr><td>UEBA</td><td>User and Entity Behavior Analytics</td><td>تحلیل رفتار کاربران و موجودیت‌ها؛ خارج MVP.</td></tr>
+      <tr><td>OCR / AI</td><td>Optical Character Recognition / Artificial Intelligence</td><td>استخراج متن تصویر / هوش مصنوعی؛ تحلیل بعد MVP.</td></tr>
+      <tr><td>SOC</td><td>Security Operations Center</td><td>مرکز عملیات امنیت.</td></tr>
+      <tr><td>Adapter / Provider</td><td>Integration Adapter / Service Provider</td><td>واسط یکپارچه‌سازی / موتور یا سامانه واقعی قابلیت.</td></tr>
+      <tr><td>API / UI</td><td>Application Programming Interface / User Interface</td><td>رابط برنامه‌نویسی / رابط کاربری.</td></tr>
+      <tr><td>Backup / Restore</td><td>Backup / Restore</td><td>پشتیبان‌گیری / بازیابی کنترل‌شده.</td></tr>
+      <tr><td>Reconciliation</td><td>Reconciliation</td><td>تطبیق وضعیت واقعی و مورد انتظار.</td></tr>
+      <tr><td>RPO / RTO</td><td>Recovery Point Objective / Recovery Time Objective</td><td>هدف میزان از دست‌رفتن داده / زمان بازیابی.</td></tr>
+      <tr><td>MVP / PoC</td><td>Minimum Viable Product / Proof of Concept</td><td>کمینه محصول / آزمون امکان‌پذیری.</td></tr>
+      <tr><td>FR / AC / QA</td><td>Functional Requirement / Acceptance Criteria / Quality Assurance</td><td>نیازمندی عملکردی / معیار پذیرش / تضمین کیفیت.</td></tr>
+      <tr><td>MoSCoW</td><td>Must / Should / Could / Won't</td><td>روش اولویت‌بندی قابلیت‌ها.</td></tr>
+      <tr><td>Lab / Production</td><td>Laboratory / Production Environment</td><td>محیط آزمون / محیط عملیاتی.</td></tr>
+      <tr><td>Not Run / Blocked</td><td>Test Execution Status</td><td>اجرا نشده / پیش‌شرط لازم برای اجرا فراهم نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
 </article><section class="related"><h2>اسناد مرتبط</h2><div class="related-links"><a href="00-overview.html">نمای کلی MVP</a><a href="../04-decisions/02-open-decisions.html">تصمیمات باز</a><a href="../03-architecture/reference-architecture.html">معماری مرجع</a><a href="../04-decisions/01-decision-register.html">ثبت تصمیمات</a><a href="../07-execution/poc-and-roadmap.html">نقشه راه و PoC</a></div></section><nav aria-label="پیمایش ترتیبی" class="pager"><a href="M08-portal.html" title="M08 — پنل یکپارچه"><small>سند بعدی ←</small><strong>M08 — پنل یکپارچه</strong></a><a href="M06-sessions.html" title="M06 — نشست ممتاز"><small>→ سند قبلی</small><strong>M06 — نشست ممتاز</strong></a></nav><div class="footer"><a href="#top">بازگشت به بالای صفحه ↑</a> · مجموعه مستندات پروژه · v0.4</div></main></div></div><script>(()=>{const body=document.body, q=document.getElementById('file-filter'),items=[...document.querySelectorAll('.nav-item')],groups=[...document.querySelectorAll('.global-nav details')];q.addEventListener('input',()=>{let v=q.value.trim().toLowerCase();items.forEach(a=>a.hidden=!!v&&!a.textContent.toLowerCase().includes(v));groups.forEach(g=>{g.hidden=!!v&&![...g.querySelectorAll('.nav-item')].some(a=>!a.hidden);if(v&&!g.hidden)g.open=true})});const current=document.querySelector('.nav-item.current');if(current){const nav=document.querySelector('.global-nav');nav.scrollTop=Math.max(0,current.offsetTop-nav.clientHeight*.45)}document.getElementById('toggle-nav').onclick=()=>{const open=body.classList.toggle('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded',String(open))};document.getElementById('large').onclick=()=>{const on=body.classList.toggle('large');document.getElementById('large').setAttribute('aria-pressed',String(on))};document.getElementById('print').onclick=()=>window.print();document.addEventListener('keydown',e=>{if(e.key==='Escape'){body.classList.remove('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded','false')}});})();</script></body></html>
