@@ -11,69 +11,1117 @@
 html body,html body .site-shell,html body .work,html body .global-nav,html body .doc-content,html body .doc-content table,html body .local-toc,html body .toolbar,html body .page-head,html body .related,html body .pager,html body .footer,html body button,html body input,html body select,html body textarea {font-family:Vazir,Vazirmatn,"Portal Vazir",Tahoma,"Segoe UI",Arial,sans-serif !important;}
 /* Keep commands and identifiers legible and aligned. */
 html body .doc-content pre,html body .doc-content code,html body .doc-content kbd,html body .doc-content samp {font-family:Consolas,"Courier New",monospace !important;}
-</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a class="nav-item" href="../00-original/enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a class="nav-item" href="M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a class="nav-item" href="M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a class="nav-item" href="M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a class="nav-item" href="M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a class="nav-item" href="M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a aria-current="page" class="nav-item current" href="M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a class="nav-item" href="M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a class="nav-item" href="M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a class="nav-item" href="M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="M07-audit.html" title="M07 — ممیزی و شواهد">← بعدی</a><a class="tool" href="M05-vault.html" title="M05 — خزانه و اعتبارنامه">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">مشخصات محصول و MVP · 11/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 11 / 56 · مشخصات محصول و MVP</div><h1>M06 — Privileged Session Management</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۳</span><span>نسخه تجمیعی / خط مبنای طراحی</span><span>۸ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:19.64%"></span></div></header><details class="local-toc" id="contents" open=""><summary>فهرست مطالب همین سند</summary><ul class="toc-links"><li><a class="" href="#sec-01">M06-DEC-01..10</a></li><li><a class="" href="#sec-02">SES-001..020</a></li><li><a class="" href="#sec-03">باز</a></li></ul></details><article class="doc-content" id="doc">
-<p>Guacamole نامزد Broker تحت وب؛ SSH/RDP هسته MVP. User → Request → Grant → Account → Session → Evidence. Orchestrator اختصاصی grant/MFA/account/recording/target validation، token کوتاه‌عمر و پیکربندی امن؛ Vault به Broker سمت سرور؛ Broker به مقصد از شبکه مجاز. Native direct در <a href="M02-ztna.html">M02</a>؛ native PAM proxy در Should/PoC؛ direct ≠ PAM. کنترل هویت SSH host / RDP certificate ضروری.</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th>گروه</th>
-<th>Must</th>
-<th>Should</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Protocol</td>
-<td>SSH/RDP</td>
-<td>VNC</td>
-</tr>
-<tr>
-<td>Session</td>
-<td>start/end/timeout/termination</td>
-<td>live observation</td>
-</tr>
-<tr>
-<td>Authorization</td>
-<td>grant/MFA/account</td>
-<td>native PAM client</td>
-</tr>
-<tr>
-<td>Credential</td>
-<td>injection، session-bound</td>
-<td>SSH certificate</td>
-</tr>
-<tr>
-<td>Recording</td>
-<td>RDP graphical، SSH transcript، playback</td>
-<td>host audit</td>
-</tr>
-<tr>
-<td>Restrictions</td>
-<td>clipboard/file transfer/target validation</td>
-<td>file inspection</td>
-</tr>
-<tr>
-<td>Security</td>
-<td>one-time authorization، bypass prevention</td>
-<td>JEA پیشرفته</td>
-</tr>
-<tr>
-<td>Lifecycle</td>
-<td>سه سیاست expiry <a href="M03-workflow.html">M03</a></td>
-<td>collaboration</td>
-</tr>
-<tr>
-<td>Evidence</td>
-<td>ID/recording status/failure</td>
-<td>advanced timeline</td>
-</tr>
-</tbody>
-</table></div>
-<p>Transcript اثبات فرمان سیستم‌عامل نیست؛ recording فعالیت پس‌زمینه را تضمین نمی‌کند. اگر ضبط اجباری پیش از start ناممکن است، deny؛ در حین نشست gap/alert و توقف/قطع طبق policy؛ ادامه نامحدود ممنوع. End Session، Revoke Grant، Revoke Credential، Disconnect RDP، Logoff RDP، Stop Process، Disable Account مستقل هستند. توقف همه processها، DB query proxy، OCR، تحلیل دستورات و DLP کامل خارج MVP.</p>
-<h2 id="sec-01">M06-DEC-01..10</h2>
-<p>Guacamole PoC؛ SSH/RDP؛ orchestrator؛ revalidate grant؛ server-side secret؛ deny recording failure؛ clipboard/file policy؛ سه expiry قابل اجرا؛ validate target؛ عدم ادعای ضبط خارج broker.</p>
-<h2 id="sec-02">SES-001..020</h2>
-<p>SSH؛ RDP؛ grant نامعتبر؛ account غیرمجاز؛ injection؛ target verification؛ RDP recording؛ SSH transcript؛ playback؛ deny قبل خرابی recording؛ detect حین؛ clipboard؛ file transfer؛ idle timeout؛ max duration؛ security revoke؛ expiry سه‌گانه؛ PAM bypass؛ link user/grant/account/ticket؛ re-evaluate reconnect.</p>
-<h2 id="sec-03">باز</h2>
-<p>Guacamole API/integration، injection واقعی، native client، ظرفیت، اندازه recording، failure detection، termination و compatibility.</p>
+</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a class="nav-item" href="../00-original/enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a class="nav-item" href="M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a class="nav-item" href="M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a class="nav-item" href="M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a class="nav-item" href="M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a class="nav-item" href="M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a aria-current="page" class="nav-item current" href="M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a class="nav-item" href="M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a class="nav-item" href="M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a class="nav-item" href="M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="M07-audit.html" title="M07 — ممیزی و شواهد">← بعدی</a><a class="tool" href="M05-vault.html" title="M05 — خزانه و اعتبارنامه">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">مشخصات محصول و MVP · 11/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 11 / 56 · مشخصات محصول و MVP</div><h1>M06 — Privileged Session Management</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۴</span><span>مشخصات عملکردی M06 / بازنویسی</span><span>۹ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:19.64%"></span></div></header><details class="local-toc" id="contents" open="">
+  <summary>فهرست مطالب همین سند</summary>
+  <ul class="toc-links">
+    <li><a href="#summary">۰۱ — خلاصه مدیریتی</a></li>
+    <li><a href="#intro">۰۲ — معرفی به زبان ساده</a></li>
+    <li><a href="#problem">۰۳ — مسئله و نیاز سازمان</a></li>
+    <li><a href="#objectives">۰۴ — اهداف و شاخص‌های موفقیت</a></li>
+    <li><a href="#scope">۰۵ — محدوده مسئولیت و پوشش پروتکل</a></li>
+    <li><a href="#actors">۰۶ — نقش‌ها و مسئولیت‌ها</a></li>
+    <li><a href="#concepts">۰۷ — مفاهیم پایه</a></li>
+    <li><a href="#architecture">۰۸ — معماری مفهومی و مدل اطلاعات</a></li>
+    <li><a href="#sec-01">۰۹ — تصمیمات طراحی (خط مبنای تفویض‌شده)</a></li>
+    <li><a href="#requirements">۱۰ — نیازمندی‌های عملکردی</a></li>
+    <li><a href="#rules">۱۱ — قوانین کسب‌وکار و حدود کنترل</a></li>
+    <li><a href="#workflows">۱۲ — جریان‌های کاری و چرخه نشست</a></li>
+    <li><a href="#use-cases">۱۳ — سناریوهای واقعی نمونه</a></li>
+    <li><a href="#security">۱۴ — الزامات امنیتی</a></li>
+    <li><a href="#failures">۱۵ — رفتار هنگام خرابی</a></li>
+    <li><a href="#nfr">۱۶ — الزامات غیرعملکردی</a></li>
+    <li><a href="#dependencies">۱۷ — ارتباط با سایر ماژول‌ها</a></li>
+    <li><a href="#priorities">۱۸ — اولویت‌بندی MoSCoW (حفظ خط مبنا)</a></li>
+    <li><a href="#out-of-scope">۱۹ — خارج از محدوده MVP</a></li>
+    <li><a href="#sec-02">۲۰ — معیارهای پذیرش تفصیلی (Acceptance Criteria)</a></li>
+    <li><a href="#sec-03">۲۱ — تصمیمات باز</a></li>
+    <li><a href="#glossary">۲۲ — واژه‌نامه (Glossary)</a></li>
+  </ul>
+</details><article class="doc-content" id="doc">
+  <h2 id="summary">۰۱ — خلاصه مدیریتی</h2>
+  <p>M06 مسئول ایجاد، کنترل، پایش وضعیت و پایان نشست ممتاز (Privileged Session) است. هدف این است که کاربر مجاز بتواند از طریق مسیر کنترل‌شده به حساب و مقصد مشخص متصل شود، بدون دریافت غیرضروری رمز حساب، و سازمان بتواند شواهد مرتبط با نشست را در چارچوب سیاست امنیتی و حریم خصوصی بررسی کند.</p>
+<p>برای مثال پیمانکار با هویت شخصی وارد پورتال می‌شود، درخواست دسترسی دو ساعته به سرور مشخص را ثبت می‌کند و پس از تأیید و اعطای واقعی مجوز، یک نشست SSH از مرورگر باز می‌کند. کارگزار نشست (Broker) اعتبارنامه را از M05 دریافت می‌کند؛ مقصد و حساب از سیاست معتبر تعیین می‌شوند، نه پارامتر دلخواه مرورگر. نشست طبق سیاست ضبط شده و پایان آن به نتیجه واقعی متصل می‌شود.</p>
+<p>سه مرز مهم طراحی: Direct Access در M02 معادل PAM نیست؛ ضبط نشست مدرک محدودی از مسیر مشاهده‌شده است، نه تضمین تمام فعالیت سیستم‌عامل؛ قطع نشست کارگزار نیز الزاماً توقف فرایندهای مقصد یا لغو اعتبارنامه نیست.</p>
+<div class="warning-note">وضعیت: خط مبنای تفویض‌شده M06 شامل ۱۰ تصمیم، ۹ گروه Must/Should و ۲۰ معیار پذیرش است. جزئیات تکمیلی و شناسه‌های FR در این بازنویسی پیشنهادی‌اند. Guacamole نامزد PoC است، نه فناوری قطعی یا ادعای پوشش تمام قابلیت‌ها. هیچ پیاده‌سازی یا آزمون عملی انجام نشده است.</div>
+
+  <h2 id="intro">۰۲ — معرفی به زبان ساده</h2>
+  <p>نشست (Session) دوره‌ای از ارتباط واقعی کاربر با یک سامانه است. در دسترسی ممتاز، حساسیت حساب و عملیات مقصد بیشتر است؛ بنابراین فقط دادن مجوز کافی نیست. محصول باید بررسی کند آیا این نشست با حساب و مقصد درست، مجوز معتبر، سطح احراز مناسب و شواهد موردنیاز برقرار شده است.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">مفهوم</th><th scope="col">توضیح</th><th scope="col">مثال</th></tr></thead>
+    <tbody>
+      <tr><td>SSH</td><td>ارتباط امن با ترمینال و عملیات راه دور.</td><td>مدیریت سرور Linux.</td></tr>
+      <tr><td>RDP</td><td>ارتباط میزکار راه دور با محیط گرافیکی.</td><td>مدیریت سرور Windows.</td></tr>
+      <tr><td>Session Broker</td><td>واسط اجرای اتصال کنترل‌شده بین کاربر و مقصد.</td><td>کاربر از مرورگر استفاده می‌کند و Broker به مقصد وصل می‌شود.</td></tr>
+      <tr><td>Session Recording</td><td>ثبت محتوای مشاهده‌شده در مسیر نشست.</td><td>ثبت گرافیکی RDP یا متن ترمینال SSH.</td></tr>
+      <tr><td>Playback</td><td>بازپخش شواهد ذخیره‌شده توسط فرد مجاز.</td><td>بررسی رخداد یک نشست ثبت‌شده.</td></tr>
+      <tr><td>Direct Access</td><td>اتصال از مسیر M02 بدون الزام عبور از Broker ممتاز.</td><td>ابزار بومی SSH برای منبعی که Direct مجاز است.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Clientless PAM یعنی کاربر می‌تواند از مرورگر به نشست کنترل‌شده دسترسی داشته باشد؛ به معنی اتصال مستقیم مرورگر به SSH/RDP مقصد یا حذف کنترل هویت نیست. Native PAM Proxy مسیر ممتاز کنترل‌شده برای Client بومی است و با Native Direct تفاوت دارد.</p>
+
+
+  <h2 id="problem">۰۳ — مسئله و نیاز سازمان</h2>
+  <ul>
+  <li>اتصال مستقیم به سرورهای حساس با حساب مشترک و عدم امکان انتساب دقیق نشست به هویت شخصی.</li>
+  <li>انتقال رمز مقصد به کاربر یا مرورگر برای اتصال؛ امکان استفاده مجدد خارج از مسیر کنترل‌شده.</li>
+  <li>برقراری نشست با Grant منقضی، حساب اشتباه، مقصد جایگزین یا MFA ناکافی.</li>
+  <li>باقی ماندن نشست پس از پایان زمان مجاز یا لغو امنیتی.</li>
+  <li>از دست رفتن ضبط نشست در حین اتصال و ادامه بدون محدودیت، بدون اطلاع مسئول امنیت.</li>
+  <li>استفاده از Clipboard، انتقال فایل یا قابلیت‌های جانبی بدون سیاست مشخص.</li>
+  <li>تفسیر نادرست Transcript یا Recording به‌عنوان گزارش تمام فرمان‌ها و فرایندهای واقعی مقصد.</li>
+  <li>اعلام موفقیت قطع ارتباط در حالی که وضعیت کارگزار یا مقصد نامعلوم است.</li>
+</ul>
+<p>M06 با Orchestration اختصاصی، اعتبارسنجی مجدد، تزریق سمت سرور، کنترل مسیر، محدودیت‌های نشست و پیگیری شواهد این مسائل را در محدوده تعریف‌شده حل می‌کند. کنترل فرایندهای خارج Broker مستلزم قابلیت مستقل میزبان است و در MVP تضمین نمی‌شود.</p>
+
+
+  <h2 id="objectives">۰۴ — اهداف و شاخص‌های موفقیت</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">هدف</th><th scope="col">روش سنجش پیشنهادی</th></tr></thead>
+    <tbody>
+      <tr><td>نشست SSH/RDP مجاز</td><td>اتصال نمونه به مقصد و حساب صحیح در Lab و آزمون رد Grant/MFA/account نامعتبر.</td></tr>
+      <tr><td>عدم افشای اعتبارنامه در Use</td><td>بررسی پاسخ مرورگر، API، تنظیمات و لاگ‌ها؛ راز صرفاً در اجزای مجاز سمت سرور پردازش شود.</td></tr>
+      <tr><td>جلوگیری از مقصد یا مسیر جایگزین</td><td>آزمون تغییر پارامتر درخواست، هویت نامعتبر Host و اتصال مستقیم PAM_ONLY در محدوده کنترل‌شده.</td></tr>
+      <tr><td>ضبط قابل اتکا</td><td>آزمون شروع، بازپخش، وضعیت کامل/ناقص و تشخیص Gap هنگام خرابی؛ عدم ادعای پوشش خارج Broker.</td></tr>
+      <tr><td>پایان کنترل‌شده</td><td>اندازه‌گیری idle، max duration، expiry و revoke امنیتی؛ تأیید نتیجه واقعی.</td></tr>
+      <tr><td>شواهد قابل ردیابی</td><td>پیوند Identity، Request، Ticket در صورت وجود، Grant، Account، Session و Evidence.</td></tr>
+      <tr><td>حریم خصوصی و قابلیت نگهداری</td><td>آزمون مجوز مشاهده/بازپخش، ثبت مشاهده، محدودیت Export و نگهداری در M07.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>زمان قطع، تأخیر شروع، ظرفیت Broker، حجم ضبط، مهلت کشف خرابی و سازگاری Client/OS در PoC تعیین می‌شوند؛ هیچ عددی در این سند تعهد SLA نیست.</p>
+
+
+  <h2 id="scope">۰۵ — محدوده مسئولیت و پوشش پروتکل</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">قابلیت</th><th scope="col">دامنه MVP</th></tr></thead>
+    <tbody>
+      <tr><td>SSH از مرورگر</td><td>Must؛ نشست ترمینال کنترل‌شده و Transcript طبق سیاست.</td></tr>
+      <tr><td>RDP از مرورگر</td><td>Must؛ نشست گرافیکی و ضبط/بازپخش طبق سیاست.</td></tr>
+      <tr><td>VNC</td><td>Should؛ پس از ارزیابی نیاز، سازگاری و کنترل ضبط.</td></tr>
+      <tr><td>Native Direct</td><td>مسئولیت M02؛ نه PAM و نه ضبط محتوای تضمین‌شده.</td></tr>
+      <tr><td>Native PAM Client / Proxy</td><td>Should/PoC؛ اعمال همان کنترل‌ها در مسیر بومی باید اثبات شود.</td></tr>
+      <tr><td>DB-native PAM، DB query proxy</td><td>خارج MVP؛ TCP به پایگاه داده در M02 معادل کنترل Query نیست.</td></tr>
+      <tr><td>SSH Certificate</td><td>Should؛ روش و زیرساخت صدور نیازمند ارزیابی.</td></tr>
+      <tr><td>Live observation / collaboration</td><td>Should؛ کنترل مجوز، حریم خصوصی و نقش مشاهده‌گر باید تعریف شود.</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">در محدوده M06</th><th scope="col">مرز سایر ماژول‌ها</th></tr></thead>
+    <tbody>
+      <tr><td>Start/End/Timeout/Termination و Session Orchestration</td><td>M03 صدور و انقضا/لغو Grant؛ M01 هویت و MFA.</td></tr>
+      <tr><td>انتخاب حساب و مقصد مجاز، تزریق و کنترل Session-bound</td><td>M04 موجودی حساب، M05 نگهداری و Use اعتبارنامه؛ M02 Resource/Mode.</td></tr>
+      <tr><td>ضبط SSH/RDP، تولید متادیتا، پخش کنترل‌شده</td><td>M07 ثبت، نگهداری، تمامیت، مجوز شواهد و تاریخچه مشاهده.</td></tr>
+      <tr><td>Clipboard و File Transfer و اعتبارسنجی مقصد</td><td>M02/M09 اعمال مسیر/قابلیت؛ بازرسی پیشرفته فایل در Should.</td></tr>
+      <tr><td>وضعیت واقعی نشست و خطای ضبط/قطع</td><td>M08 نمایش؛ M09 قرارداد Adapter؛ M10 پایش و بازیابی.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="actors">۰۶ — نقش‌ها و مسئولیت‌ها</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">نقش</th><th scope="col">مسئولیت و محدودیت</th></tr></thead>
+    <tbody>
+      <tr><td>Privileged User / Contractor</td><td>درخواست و استفاده از نشست با هویت شخصی، Grant و MFA معتبر؛ بدون اختیار ضمنی Reveal یا تغییر مقصد.</td></tr>
+      <tr><td>Resource / Account Owner</td><td>تعیین نیاز، حساب و محدودیت مجاز در M02/M04؛ تأیید در حدود M03.</td></tr>
+      <tr><td>Security Admin</td><td>تعریف سیاست ضبط، مدت، فایل و Clipboard در Scope مجاز؛ قطع امنیتی با Permission مستقل.</td></tr>
+      <tr><td>Session Operator</td><td>پایش وضعیت و پیگیری شکست Broker/Recording؛ اختیار اتصال یا بازپخش از نقش عملیاتی خودکار حاصل نشود.</td></tr>
+      <tr><td>Session Broker</td><td>هویت سرویس محدود، دریافت Credential فقط برای نشست مجاز، اجرای پروتکل و گزارش وضعیت واقعی.</td></tr>
+      <tr><td>Session Orchestrator</td><td>بازاعتبارسنجی و هماهنگی Grant، حساب، ضبط، مقصد و چرخه نشست؛ مالک سیاست، نه محل ذخیره Secret.</td></tr>
+      <tr><td>Auditor</td><td>بازپخش و بررسی شواهد با مجوز مستقل و Audit مشاهده/خروجی.</td></tr>
+      <tr><td>Live Observer / Collaborator</td><td>در Should؛ هویت مستقل، اختیار صریح و کنترل اثر مشاهده یا همکاری در نشست.</td></tr>
+      <tr><td>Recovery Operator</td><td>رسیدگی مجاز به نشست/ضبط نامعلوم بعد خرابی؛ عدم احیای نشست بدون سیاست جاری.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>این نقش‌ها بسط پیشنهادی‌اند؛ ریز Permissionها، تفکیک وظایف و نقش مشاهده زنده در طراحی تفصیلی تثبیت می‌شوند.</p>
+
+
+  <h2 id="concepts">۰۷ — مفاهیم پایه</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">مفهوم</th><th scope="col">شرح ساده</th></tr></thead>
+    <tbody>
+      <tr><td>Session-bound Authorization</td><td>مجوز محدود به نشست، حساب، مقصد و شرایط مشخص؛ نه دسترسی عمومی به Broker.</td></tr>
+      <tr><td>One-time Authorization</td><td>اعتبار آغاز نشست که فقط یک بار در شرایط معتبر مصرف می‌شود.</td></tr>
+      <tr><td>Short-lived Token</td><td>اعتبار کوتاه‌عمر برای مرحله شروع یا جزء مجاز؛ پایان Token به‌تنهایی قطع نشست نیست.</td></tr>
+      <tr><td>Host Identity Verification</td><td>احراز هویت سیستم مقصد؛ برای SSH کنترل Host Key و برای RDP کنترل گواهی/هویت معتبر مقصد.</td></tr>
+      <tr><td>SSH Transcript</td><td>متن یا جریان ورودی/خروجی مشاهده‌شده ترمینال؛ نه گزارش قطعی فرمان اجراشده در OS.</td></tr>
+      <tr><td>RDP Graphical Recording</td><td>ثبت تغییرات گرافیکی مشاهده‌شده در مسیر کنترل‌شده؛ نه الزاماً ویدیوی همه نمایشگرها و عملیات پس‌زمینه.</td></tr>
+      <tr><td>Recording Gap</td><td>بخشی از نشست که شواهد مورد انتظار در آن ناقص یا نامعلوم است.</td></tr>
+      <tr><td>Idle Timeout</td><td>حد مجاز بی‌فعالیتی بر اساس تعریف مصوب؛ مستقل از سقف کل مدت.</td></tr>
+      <tr><td>Max Duration</td><td>حداکثر مدت مجاز نشست، مستقل از فعالیت کاربر.</td></tr>
+      <tr><td>Reconnect</td><td>تلاش برای ارتباط دوباره؛ نیازمند ارزیابی سیاست جاری، نه ادامه خودکار مجوز قدیمی.</td></tr>
+      <tr><td>Disconnect / Logoff</td><td>قطع مسیر نمایش RDP / خروج واقعی از حساب Windows؛ آثار متفاوت دارند.</td></tr>
+      <tr><td>Host Audit</td><td>ثبت رخداد در خود مقصد، مستقل از ضبط Broker؛ در Should.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="architecture">۰۸ — معماری مفهومی و مدل اطلاعات</h2>
+  <p>Guacamole در خط مبنا نامزد Broker تحت وب است. محصول مالک منطق Session Orchestration و سیاست است؛ نقش دقیق API، روش Injection، Recording و Termination در PoC سنجیده می‌شوند. نباید فرض شود همه الزامات امنیتی به‌صورت Native در نسخه نامزد قابل تحقق‌اند.</p>
+<svg viewBox="0 0 800 440" role="img" aria-labelledby="ses-diagram-title" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;height:auto;display:block;margin:auto">
+  <title id="ses-diagram-title">Session authorization, server-side credential use, broker and evidence</title>
+  <defs><marker id="ses-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#14675f"/></marker></defs>
+  <g fill="#e6efed" stroke="#86a9a2"><rect x="245" y="12" width="310" height="48" rx="8"/><rect x="20" y="93" width="205" height="60" rx="8"/><rect x="245" y="93" width="310" height="60" rx="8"/><rect x="575" y="93" width="205" height="60" rx="8"/><rect x="245" y="194" width="310" height="61" rx="8"/><rect x="20" y="194" width="205" height="61" rx="8"/><rect x="575" y="194" width="205" height="61" rx="8"/><rect x="30" y="335" width="340" height="58" rx="8"/><rect x="430" y="335" width="340" height="58" rx="8"/></g>
+  <g font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#172b36"><text x="400" y="33">User / M08 Browser Portal</text><text x="400" y="49" font-size="12">Request / authorized launch</text><text x="122" y="116">M01 / M03</text><text x="122" y="136" font-size="12">Identity / MFA / Grant</text><text x="400" y="116">M06 Session Orchestrator</text><text x="400" y="136" font-size="12">Policy / target / session state</text><text x="677" y="116">M02 / M04</text><text x="677" y="136" font-size="12">Resource / mode / account</text><text x="122" y="218">M05 Vault</text><text x="122" y="237" font-size="12">Scoped server-side secret</text><text x="400" y="218">Session Broker (Guacamole candidate)</text><text x="400" y="237" font-size="12">SSH / RDP / restrictions / recording</text><text x="677" y="218">M07 Evidence</text><text x="677" y="237" font-size="12">Recording / status / references</text><text x="200" y="358">Authorized SSH target</text><text x="200" y="378" font-size="12">Host identity verified</text><text x="600" y="358">Authorized RDP target</text><text x="600" y="378" font-size="12">Target certificate / identity verified</text></g>
+  <g fill="none" stroke="#14675f" stroke-width="2" marker-end="url(#ses-arrow)"><path d="M400 60 V93"/><path d="M225 123 H245"/><path d="M575 123 H555"/><path d="M400 153 V194"/><path d="M225 224 H245"/><path d="M555 224 H575"/><path d="M400 255 V290 H200 V335"/><path d="M400 255 V290 H600 V335"/></g>
+</svg><p>شکل روابط منطقی را نشان می‌دهد؛ مسیر واقعی ترافیک و توپولوژی استقرار هنوز نهایی نیستند. مرورگر از مسیر امن Broker با مقصد تعامل می‌کند؛ کنترل‌پلین اختصاصی نباید بی‌دلیل گلوگاه جریان گرافیکی یا ترمینال باشد. Vault مقدار راز را فقط به جزء سمت سرور مجاز برای همان نشست می‌دهد. Broker فقط به مقصدهای مجاز در شبکه مشتری دسترسی دارد.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شیء مفهومی پیشنهادی</th><th scope="col">فیلدها و حدود</th></tr></thead>
+    <tbody>
+      <tr><td>Session Request</td><td>identity، request/ticket reference در صورت وجود، grant، account، resource، protocol/mode، policy version؛ بدون مقدار راز.</td></tr>
+      <tr><td>Launch Authorization</td><td>authorization ID، session binding، مقصد و حساب مورد انتظار، expiry، nonce/consumption state، نتیجه بررسی؛ Token خام در Audit ذخیره نشود.</td></tr>
+      <tr><td>Session Record</td><td>session ID، provider session ref، identity/grant/account/resource/site، زمان شروع/پایان، وضعیت، علت خاتمه، آخرین مشاهده.</td></tr>
+      <tr><td>Recording Reference</td><td>evidence ID، session ID، required flag، format، شروع/پایان، وضعیت Recording، gap، reference و ارجاع integrity از M07.</td></tr>
+      <tr><td>Termination Operation</td><td>operation ID، session/grant، علت و عامل، دستور مورد انتظار، وضعیت واقعی یا unknown، زمان و شواهد.</td></tr>
+      <tr><td>Policy Snapshot</td><td>مرجع نسخه سیاست هنگام شروع و تغییرات/تصمیمات جدید؛ Snapshot جایگزین ارزیابی سیاست جاری نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>این مدل، پیشنهاد طراحی و نه Schema فیزیکی قطعی است. اعتبار اتصال و پیکربندی Broker نباید به صورت قابل دستکاری توسط مرورگر برای انتخاب مقصد/حساب دیگر عرضه شود. نحوه صدور، مصرف اتمیک و بازیابی مجوز یک‌بارمصرف در PoC مشخص می‌شود.</p>
+
+
+  <h2 id="sec-01">۰۹ — تصمیمات طراحی (خط مبنای تفویض‌شده)</h2>
+  <h3 id="m06-dec-01"><code>M06-DEC-01</code> — Guacamole نامزد PoC برای Broker تحت وب</h3>
+<p><strong>شرح:</strong> ارزیابی Broker موجود از طریق Adapter و قرارداد اختصاصی پلتفرم.</p>
+<p><strong>دلیل و اثر:</strong> کاهش توسعه موتور پروتکل؛ Injection، ضبط، API و قطع واقعی باید اثبات شوند، نه فرض.</p>
+
+<h3 id="m06-dec-02"><code>M06-DEC-02</code> — SSH و RDP هسته MVP</h3>
+<p><strong>شرح:</strong> دو مسیر ترمینال و گرافیکی کنترل‌شده در مرورگر؛ VNC در Should.</p>
+<p><strong>دلیل و اثر:</strong> پوشش سناریوهای پایه Linux/Windows؛ جلوگیری از توسعه بیش از حد دامنه.</p>
+
+<h3 id="m06-dec-03"><code>M06-DEC-03</code> — Session Orchestrator اختصاصی</h3>
+<p><strong>شرح:</strong> هماهنگی Grant، MFA، Account، Recording، Target validation و وضعیت نشست در محصول.</p>
+<p><strong>دلیل و اثر:</strong> مالکیت سیاست و قابلیت جایگزینی Broker؛ دریافت پاسخ API به معنی اتصال واقعی نیست.</p>
+
+<h3 id="m06-dec-04"><code>M06-DEC-04</code> — Revalidate Grant پیش از اتصال و Reconnect</h3>
+<p><strong>شرح:</strong> بررسی سیاست جاری، وضعیت هویت، حساب، Mode، مدت و مجوز پیش از صدور مجوز آغاز.</p>
+<p><strong>دلیل و اثر:</strong> Grant قدیمی یا تأیید قبلی نباید محدودیت جدید را دور بزند.</p>
+
+<h3 id="m06-dec-05"><code>M06-DEC-05</code> — Secret فقط سمت سرور برای Use</h3>
+<p><strong>شرح:</strong> Broker اعتبارنامه را از M05 تحت Scope و Session binding دریافت کند؛ بدون انتقال راز به مرورگر.</p>
+<p><strong>دلیل و اثر:</strong> تفکیک Use از Reveal و جلوگیری از استفاده غیرضروری از رمز مقصد.</p>
+
+<h3 id="m06-dec-06"><code>M06-DEC-06</code> — Deny در خرابی ضبط اجباری پیش از شروع</h3>
+<p><strong>شرح:</strong> اگر Recorder لازم آماده نیست، نشست شروع نشود؛ خرابی حین نشست ثبت و طبق سیاست متوقف/قطع شود.</p>
+<p><strong>دلیل و اثر:</strong> شواهد الزامی نباید قربانی دسترس‌پذیری یا fallback بی‌ضبط شوند.</p>
+
+<h3 id="m06-dec-07"><code>M06-DEC-07</code> — Clipboard / File Transfer Policy</h3>
+<p><strong>شرح:</strong> کنترل مستقل و جهت‌دار قابلیت‌های انتقال در مسیر آزموده؛ رفتار قابلیت پشتیبانی‌نشده مشخص باشد.</p>
+<p><strong>دلیل و اثر:</strong> کاهش خروج یا ورود داده غیرمجاز؛ ادعای DLP کامل مطرح نیست.</p>
+
+<h3 id="m06-dec-08"><code>M06-DEC-08</code> — اجرای سه سیاست Expiry</h3>
+<p><strong>شرح:</strong> HARD_TERMINATION، GRACE_PERIOD و FINISH_EXISTING_SESSION طبق M03 با سقف و قابلیت Broker.</p>
+<p><strong>دلیل و اثر:</strong> انقضا و قطع واقعی مستقل‌اند؛ لغو امنیتی بر Grace عادی مقدم است.</p>
+
+<h3 id="m06-dec-09"><code>M06-DEC-09</code> — اعتبارسنجی هویت مقصد</h3>
+<p><strong>شرح:</strong> کنترل SSH Host Key و RDP certificate/identity مطابق سیاست و مسیر معتبر؛ بدون پذیرش کور تغییر هویت.</p>
+<p><strong>دلیل و اثر:</strong> جلوگیری از ارسال اعتبارنامه به مقصد نادرست یا واسط نامعتبر.</p>
+
+<h3 id="m06-dec-10"><code>M06-DEC-10</code> — عدم ادعای ضبط خارج Broker</h3>
+<p><strong>شرح:</strong> شواهد فقط محدوده و کیفیت مسیر مشاهده‌شده را پوشش می‌دهند؛ Host Audit در Should.</p>
+<p><strong>دلیل و اثر:</strong> Transcript اثبات تمام فرمان‌ها نیست؛ ضبط فعالیت پس‌زمینه یا Direct را تضمین نمی‌کند.</p>
+<p>Build: Session Orchestrator، سیاست، مدل مجوز آغاز، چرخه نشست و ارجاع شواهد. Integrate: Broker و Vault/Adapter. Reuse: M01 تا M05 و M07. انتخاب فناوری و جزئیات اجرا باز است.</p>
+
+
+  <h2 id="requirements">۱۰ — نیازمندی‌های عملکردی</h2>
+  <p>۹ گروه Must/Should سند پایه به ۳۲ ردیف قابل ردیابی (۲۳ Must و ۹ Should) بسط داده شده‌اند. SSH و RDP، مراحل start/end/timeout/termination و اجزای عبارت‌های ترکیبی به ردیف مستقل تقسیم شده‌اند؛ سه سیاست Expiry یک ردیف مشترک باقی مانده‌اند. شمارش تفصیلی جدید است، نه تعداد تاریخی مصوب.</p>
+<h3>Protocol</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M06-FR-01</code></td><td>SSH</td><td>Browser SSH Session</td><td>نشست ترمینال SSH برای مقصد منتخب، با کنترل هویت Host، Grant و Credential معتبر.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-02</code></td><td>RDP</td><td>Browser RDP Session</td><td>نشست RDP گرافیکی با اعتبارسنجی مقصد، سیاست نشست و Credential معتبر.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-03</code></td><td>VNC</td><td>VNC Session</td><td>ارزیابی اتصال VNC تحت سیاست و ضبط؛ Should.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Session</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M06-FR-04</code></td><td>start</td><td>Session Start</td><td>شروع پس از کنترل همه شروط و تأیید اتصال واقعی؛ وضعیت Pending از Active متمایز.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-05</code></td><td>end</td><td>Session End</td><td>پایان عادی و ثبت دلیل/زمان و وضعیت واقعی؛ تکمیل چرخه شواهد و Checkout طبق سیاست.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-06</code></td><td>timeout</td><td>Session Timeout</td><td>Idle timeout و Max duration مستقل؛ تعریف فعالیت و آستانه مصوب.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-07</code></td><td>termination</td><td>Session Termination</td><td>فرمان قطع مجاز و تأیید نتیجه واقعی مسیر؛ Pending/Failed در عدم قطعیت.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-08</code></td><td>live observation</td><td>Live Observation</td><td>مشاهده زنده با Permission و Audit؛ نیازمند PoC و کنترل حریم خصوصی.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Authorization</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M06-FR-09</code></td><td>grant</td><td>Grant Validation</td><td>بازاعتبارسنجی Grant و سیاست جاری هنگام شروع و Reconnect؛ عدم استفاده از مجوز منقضی/لغوشده.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-10</code></td><td>MFA</td><td>MFA Enforcement</td><td>کنترل سطح و تازگی احراز موردنیاز M01 و Step-up طبق سیاست ممتاز.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-11</code></td><td>account</td><td>Account Authorization</td><td>کنترل Account ID و Resource و Scope مصوب؛ عدم انتخاب آزاد حساب مقصد.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-12</code></td><td>native PAM client</td><td>Native PAM Client</td><td>مسیر بومی کنترل‌شده ممتاز فقط پس از اثبات کنترل‌های معادل؛ Should/PoC.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Credential</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M06-FR-13</code></td><td>injection</td><td>Server-side Credential Injection</td><td>استفاده از Credential معتبر M05 توسط Broker مجاز؛ عدم Reveal در مسیر Use.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-14</code></td><td>session-bound</td><td>Session-bound Credential Use</td><td>دریافت محدود به همان نشست/حساب/مقصد با اعتبار کوتاه‌عمر؛ منع reuse خارج Scope.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-15</code></td><td>SSH certificate</td><td>SSH Certificate Support</td><td>بررسی صدور و استفاده از گواهی SSH محدود؛ Should.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Recording</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M06-FR-16</code></td><td>RDP graphical</td><td>RDP Graphical Recording</td><td>ضبط گرافیکی مسیر Broker طبق سیاست؛ کنترل آمادگی پیش از شروع و وضعیت ناقص/شکست.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-17</code></td><td>SSH transcript</td><td>SSH Transcript</td><td>ثبت جریان ترمینال مشاهده‌شده طبق سیاست، بدون ادعای ثبت قطعی فرمان OS.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-18</code></td><td>playback</td><td>Authorized Playback</td><td>بازپخش شواهد مجاز با Scope، وضعیت کامل/ناقص و Audit مشاهده؛ نگهداری در M07.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-19</code></td><td>host audit</td><td>Host Audit Integration</td><td>هم‌بستگی شواهد میزبان و نشست در صورت امکان؛ Should.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Restrictions</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M06-FR-20</code></td><td>clipboard</td><td>Clipboard Policy</td><td>کنترل مجاز/غیرمجاز بودن کپی در هر جهت مورد پشتیبانی؛ تست مسیر واقعی.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-21</code></td><td>file transfer</td><td>File Transfer Policy</td><td>کنترل مسیر و جهت انتقال فایل در قابلیت آزموده؛ عدم ادعای DLP یا بازرسی کامل.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-22</code></td><td>target validation</td><td>Target Identity Validation</td><td>اعتبارسنجی مقصد و هویت SSH Host/RDP certificate قبل از ارائه Secret؛ تغییر نامعتبر رد شود.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-23</code></td><td>file inspection</td><td>File Inspection</td><td>بازرسی پیشرفته فایل در مسیر کنترل‌شده پس از ارزیابی؛ Should.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Security</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M06-FR-24</code></td><td>one-time authorization</td><td>One-time Session Authorization</td><td>اعتبار آغاز کوتاه‌عمر و محدود به زمینه، مصرف یک‌بار و کنترل هم‌زمانی؛ replay رد شود.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-25</code></td><td>bypass prevention</td><td>PAM Bypass Prevention</td><td>اعمال PAM_ONLY در مسیر واقعی و در صورت نیاز کنترل حساب مقصد با M02/M04؛ عدم اتکا به UI.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-26</code></td><td>JEA پیشرفته</td><td>Advanced JEA</td><td>کنترل سطح فرمان/عملیات منتخب در مقصدهای آزموده؛ Should، نه تعهد کنترل جامع فرمان.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Lifecycle</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M06-FR-27</code></td><td>سه سیاست expiry M03</td><td>Expiry Policy Enforcement</td><td>اجرای سه رفتار مصوب M03 با سقف و قابلیت واقعی؛ لغو امنیتی مقدم بر Grace/Finish عادی.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-28</code></td><td>collaboration</td><td>Session Collaboration</td><td>همکاری کنترل‌شده با هویت و اختیار مستقل در نشست؛ Should.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Evidence</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M06-FR-29</code></td><td>ID</td><td>Session / Evidence Identification</td><td>شناسه‌های یکتا و ارتباط User/Request/Grant/Account/Session/Evidence؛ ticket در صورت وجود.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-30</code></td><td>recording status</td><td>Recording Status</td><td>وضعیت ضبط و آخرین مشاهده واقعی از Recorder؛ عدم گزارش کامل بودن بدون شواهد.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-31</code></td><td>failure</td><td>Recording Failure Handling</td><td>Deny قبل از start در خرابی ضبط اجباری؛ کشف Gap/هشدار و توقف/قطع طبق سیاست محدود.</td><td>M</td></tr>
+      <tr><td><code>M06-FR-32</code></td><td>advanced timeline</td><td>Advanced Session Timeline</td><td>خط زمانی تحلیلی و هم‌بستگی پیشرفته پس از MVP؛ Should.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="rules">۱۱ — قوانین کسب‌وکار و حدود کنترل</h2>
+  <ul>
+  <li>نشست جدید فقط پس از احراز Identity، MFA لازم، Grant معتبر، Account/Resource/Mode و قابلیت موردنیاز Provider مجاز است؛ UI یا تأیید قبلی کافی نیست.</li>
+  <li>مجوز آغاز کوتاه‌عمر، یک‌بارمصرف و محدود به Session/Identity/Account/Resource/Protocol و زمینه معتبر باشد؛ مصرف رقابتی نباید دو نشست ناخواسته بسازد.</li>
+  <li>Reconnect باید سیاست جاری را دوباره ارزیابی کند؛ اتصال مجدد به نشست موجود یا ایجاد نشست جدید تابع قابلیت Broker و مجوز معتبر است.</li>
+  <li>Credential در مسیر Use فقط سمت سرور و بعد از اعتبارسنجی مقصد مصرف شود. تغییر Host Key یا گواهی نامعتبر نباید خودکار پذیرفته شود.</li>
+  <li>اگر ضبط لازم است، قبل از شروع باید آمادگی واقعی مسیر ضبط احراز شود. در حین نشست هر Gap شناخته‌شده یا عدم امکان تأیید سلامت باید ثبت و هشدار داده شود؛ توقف تعامل یا قطع طبق سیاست محدود، بدون ادامه نامحدود.</li>
+  <li>Idle timeout با تعریف روشن فعالیت (نوع رویدادهای مجاز، زمان آخرین فعالیت) و Max duration مستقل اجرا شوند؛ فعالیت یا Reconnect نباید سقف کل مدت را ناخواسته تمدید کند.</li>
+  <li>Clipboard و انتقال فایل قابلیت‌های مستقل و در صورت پشتیبانی جهت‌دار هستند؛ اگر اجرای الزام ممکن نیست، مسیر ناسازگار مجاز نشود. کنترل Clipboard معادل جلوگیری از عکس گرفتن از صفحه یا همه راه‌های انتقال نیست.</li>
+  <li>لغو امنیتی (از جمله disable user/device مشمول) بر Grace و Finish Existing عادی مقدم است؛ نشست جدید رد و قطع مشمول با شاهد واقعی پیگیری شود.</li>
+  <li>پایان نشست به معنای لغو تمام Grantها یا تغییر Credential نیست. آزادسازی Checkout و Rotation پس از نشست فقط طبق سیاست M05 و بررسی وضعیت واقعی.</li>
+  <li>هر مشاهده یا بازپخش شواهد با مجوز مستقل و ثبت دسترسی در M07؛ Recording ممکن است اطلاعات حساس نمایش‌داده‌شده توسط کاربر را شامل شود. عدم ثبت Secret در Audit ساختاریافته با ادعای پاک بودن همه فریم‌ها/Transcript فرق دارد.</li>
+</ul>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">عملیات مستقل</th><th scope="col">معنی</th><th scope="col">آنچه به تنهایی اثبات نمی‌کند</th></tr></thead>
+    <tbody>
+      <tr><td>End Session</td><td>پایان نشست ثبت‌شده در مسیر Broker.</td><td>لغو تمام Grantها، تغییر رمز یا توقف همه Processها.</td></tr>
+      <tr><td>Revoke Grant</td><td>لغو اجازه دسترسی در M03 و پیگیری اجرا.</td><td>قطع نشست واقعی تا وقتی شاهد M06/M02 ثبت نشده.</td></tr>
+      <tr><td>Revoke Credential</td><td>لغو اعتبار یا قابلیت استفاده از Credential طبق M05.</td><td>قطع نشست‌های قبلاً احراز شده یا پاک شدن راز Reveal شده.</td></tr>
+      <tr><td>Disconnect RDP</td><td>قطع ارتباط نمایش/کنترل RDP.</td><td>خروج از حساب Windows یا توقف برنامه‌های جاری.</td></tr>
+      <tr><td>Logoff RDP</td><td>خروج واقعی از نشست کاربر در Windows در صورت پشتیبانی/مجوز.</td><td>توقف تمام سرویس‌ها و فرایندهای مستقل.</td></tr>
+      <tr><td>Stop Process</td><td>توقف فرایند مشخص در مقصد با کنترل مستقل.</td><td>لغو Grant، Credential یا Disable حساب.</td></tr>
+      <tr><td>Disable Account</td><td>غیرفعال‌کردن حساب واقعی در مقصد با فرایند مستقل مشتری.</td><td>پایان قطعی همه نشست‌ها؛ خارج چرخه عادی M06.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>این تفکیک برای طراحی UI، قرارداد Adapter و گزارش Incident ضروری است. MVP تعهد توقف همه فرایندها، Logoff اجباری در همه مقصدها یا Disable خودکار حساب ندارد.</p>
+
+
+  <h2 id="workflows">۱۲ — جریان‌های کاری و چرخه نشست</h2>
+  <h3>شروع نشست ممتاز</h3>
+<blockquote>ورود M01 ← درخواست/Grant M03 ← Account/Resource M04/M02 ← بازاعتبارسنجی سیاست و MFA ← بررسی Recorder و قابلیت محدودیت‌ها ← مجوز آغاز یک‌بارمصرف ← اعتبارسنجی مقصد قبل از ارائه Secret ← Injection M05 ← شروع واقعی Broker ← Active و ارجاع Evidence.</blockquote>
+<h3>پایان عادی</h3>
+<blockquote>پایان کاربر/مقصد ← مشاهده وضعیت Broker ← ثبت زمان و علت ← نهایی‌سازی ضبط یا ثبت Gap ← رسیدگی Checkout طبق M05 ← پایان ثبت‌شده؛ Grant و Credential مستقل.</blockquote>
+<h3>قطع امنیتی</h3>
+<blockquote>رخداد معتبر امنیتی یا فرمان مجاز ← منع اتصال جدید مشمول ← دستور قطع نشست ← بررسی واقعی مسیر ← Terminated یا Termination Pending/Failed ← Audit و پیگیری.</blockquote>
+<h3>انقضای زمان</h3>
+<blockquote>پایان اعتبار M03 ← منع اتصال جدید ← اجرای سیاست Hard/Grace/Finish با سقف ← تأیید قطع یا پایان طبیعی ← وضعیت واقعی و شواهد.</blockquote>
+<h3>Reconnect</h3>
+<blockquote>درخواست ارتباط مجدد ← بررسی هویت، Grant، MFA، Account، Device/Mode و وضعیت نشست ← رد یا مجوز جدید محدود ← اتصال مجدد فقط اگر سیاست و قابلیت اجازه دهند؛ عدم Reset سقف مدت.</blockquote>
+<h3>خرابی Recording</h3>
+<blockquote>تشخیص خرابی یا عدم اطمینان از Recorder ← ثبت بازه Gap/Unknown و Alert ← توقف/قطع تعامل طبق سیاست محدود ← تأیید وضعیت نشست ← ثبت مدرک ناقص؛ عدم جایگزینی بی‌ضبط.</blockquote>
+<h3>Playback</h3>
+<blockquote>انتخاب Evidence از M07 ← کنترل Permission/Scope و ثبت مشاهده ← دریافت امن شواهد ← نمایش وضعیت کامل/ناقص و محدودیت ← کنترل Export جداگانه.</blockquote>
+<h3>Recovery بعد از Broker Restart</h3>
+<blockquote>بازیابی رکورد و آخرین وضعیت ← تطبیق Provider session ref و Recording ← رد اتصال جدید فاقد Grant معتبر ← پیگیری نشست نامعلوم/ضبط ناقص ← عدم احیای خودکار نشست.</blockquote><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">وضعیت پیشنهادی نشست</th><th scope="col">معنی و رفتار</th></tr></thead>
+    <tbody>
+      <tr><td>Requested / Authorizing</td><td>درخواست شروع ثبت شده و شروط در حال بررسی؛ اتصال مجاز هنوز تأیید نشده.</td></tr>
+      <tr><td>Starting</td><td>مجوز آغاز مصرف و Broker در حال اتصال؛ Active فقط پس از مشاهده اتصال واقعی.</td></tr>
+      <tr><td>Active</td><td>نشست واقعی مشاهده شده؛ اعتبار جاری و سیاست باید همچنان اعمال شوند.</td></tr>
+      <tr><td>Ending / Termination Pending</td><td>درخواست پایان/قطع ثبت شده ولی نتیجه واقعی هنوز معلوم نیست.</td></tr>
+      <tr><td>Ended / Terminated</td><td>پایان عادی / قطع مورد درخواست در محدوده مسیر با شاهد معتبر؛ آثار مقصد جداگانه ثبت شوند.</td></tr>
+      <tr><td>Start Failed / Termination Failed</td><td>شکست مشخص در شروع یا قطع؛ وضعیت مقصد بدون شاهد موفق اعلام نشود.</td></tr>
+      <tr><td>Unknown</td><td>وضعیت واقعی از Provider قابل احراز نیست؛ تطبیق و پیگیری لازم.</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">وضعیت پیشنهادی ضبط</th><th scope="col">معنی و رفتار</th></tr></thead>
+    <tbody>
+      <tr><td>Not Required</td><td>ضبط طبق سیاست الزامی نیست؛ به معنی وجود یا نبود سایر شواهد نیست.</td></tr>
+      <tr><td>Pending / Recording</td><td>آماده‌سازی یا جریان ضبط؛ آخرین سلامت واقعی ثبت شود.</td></tr>
+      <tr><td>Complete</td><td>نهایی‌سازی موفق با شواهد مورد انتظار در محدوده مشاهده‌شده؛ نه تضمین همه اعمال OS.</td></tr>
+      <tr><td>Partial / Gap Detected</td><td>بخشی ناقص/از دست‌رفته یا عدم تأیید سلامت؛ بازه و دلیل در حد شواهد ثبت شوند.</td></tr>
+      <tr><td>Failed / Unknown</td><td>شکست یا نتیجه نامعلوم؛ عدم ادعای Complete.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>نام و Transition دقیق وضعیت‌ها پیشنهادی است. وضعیت Grant در M03، Checkout/Credential در M05 و Evidence در M07 مستقل از Session و Recording نگهداری شوند.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">Expiry Policy مصوب M03</th><th scope="col">اتصال جدید پس از انقضا</th><th scope="col">نشست موجود</th></tr></thead>
+    <tbody>
+      <tr><td>HARD_TERMINATION</td><td>رد</td><td>پیگیری قطع در موعد و تأیید نتیجه واقعی؛ بدون Grace عادی.</td></tr>
+      <tr><td>GRACE_PERIOD</td><td>رد</td><td>ادامه محدود نشست موجود تا سقف مصوب؛ سپس قطع و تأیید.</td></tr>
+      <tr><td>FINISH_EXISTING_SESSION</td><td>رد</td><td>پایان طبیعی فقط تا سقف و با قابلیت Provider؛ بعد از سقف قطع.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>در هر سه حالت لغو امنیتی مقدم است. اگر سیاست انتخاب‌شده قابل اجرا یا قابل احراز نیست، نباید به‌عنوان قابلیت پشتیبانی‌شده فعال شود.</p>
+
+
+  <h2 id="use-cases">۱۳ — سناریوهای واقعی نمونه</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">سناریو</th><th scope="col">رفتار مطلوب</th><th scope="col">کنترل منفی</th></tr></thead>
+    <tbody>
+      <tr><td>پیمانکار Linux</td><td>SSH تحت مرورگر، Grant زمان‌دار، Use سمت سرور و Transcript؛ پایان و شواهد ثبت شوند.</td><td>اتصال مستقیم PAM_ONLY، حساب دیگر یا Grant منقضی رد شود.</td></tr>
+      <tr><td>مدیر Windows</td><td>RDP به سرور مشخص، گواهی/هویت معتبر، ضبط گرافیکی و Playback مجاز.</td><td>گواهی نامعتبر یا انتقال فایل ممنوع رد شود.</td></tr>
+      <tr><td>نشست مشترک حساب root</td><td>هویت شخصی و Grant مستقل؛ Checkout طبق M05 و Session ID یکتا.</td><td>نام حساب مشترک جای هویت انسان را نگیرد.</td></tr>
+      <tr><td>خرابی Recorder قبل شروع</td><td>اگر ضبط اجباری است، نشست رد و علت ثبت شود.</td><td>عدم fallback به Direct یا نشست بی‌ضبط.</td></tr>
+      <tr><td>خرابی ضبط حین کار</td><td>ثبت Gap/هشدار و توقف یا قطع محدود طبق سیاست؛ مدرک ناقص برچسب‌گذاری شود.</td><td>عدم ادامه نامحدود یا گزارش Complete کاذب.</td></tr>
+      <tr><td>پایان مجوز حین RDP</td><td>اجرای سیاست Expiry؛ در صورت Disconnect، اثر Logoff جدا گزارش شود.</td><td>ادعای توقف Process مقصد بدون شاهد ممنوع.</td></tr>
+      <tr><td>قطع ارتباط مرورگر و Reconnect</td><td>بازارزیابی Grant و MFA و مدت؛ اتصال مجدد فقط در Scope معتبر.</td><td>Reconnect بعد revoke یا مصرف مجدد مجوز آغاز نامعتبر رد.</td></tr>
+      <tr><td>بازپخش رخداد</td><td>Auditor مجاز ضبط مرتبط را با برچسب کیفیت/Gap بررسی کند.</td><td>دسترسی غیرمجاز و Export بدون اختیار رد شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>همه مثال‌ها فرضی و برای طراحی/آزمون در Lab هستند. هیچ گزارش عملی از مشتری یا فناوری منتخب محسوب نمی‌شوند.</p>
+
+
+  <h2 id="security">۱۴ — الزامات امنیتی</h2>
+  <ul>
+  <li>کنترل سمت سرور Identity/Grant/MFA/Account/Target/Mode و قابلیت الزامی؛ Default Deny در شرایط نامطمئن.</li>
+  <li>مجوز شروع کوتاه‌عمر و یک‌بارمصرف، محدود به زمینه و Session؛ حفاظت در برابر Replay و مصرف رقابتی، بدون ثبت Token خام.</li>
+  <li>اعتبارسنجی هویت مقصد قبل از ارائه Credential: مرجع معتبر Host Key یا گواهی/هویت RDP طبق سیاست؛ فرایند تغییر معتبر و Audit؛ عدم خاموش کردن کنترل گواهی.</li>
+  <li>استفاده از ارتباط امن، Scope و Token محدود Broker/Worker طبق M05؛ Secret فقط سمت سرور در مسیر Use، بدون ثبت در پیکربندی قابل دسترس کاربر و لاگ/Trace غیرمجاز.</li>
+  <li>Broker و شبکه مقصد با حداقل دسترسی؛ PAM_ONLY باید مسیر مستقیم جایگزین را در محدوده تعریف‌شده مسدود کند؛ کنترل حساب مقصد در صورت نیاز.</li>
+  <li>Recorder و Evidence مسیر حفاظت‌شده با Permission و Scope مستقل؛ ثبت Gap، وضعیت و منبع شواهد؛ عدم گزارش Complete بدون شاهد.</li>
+  <li>Clipboard/File transfer و قابلیت‌های جانبی مطابق سیاست؛ محدودیت کنترل‌ها به مسیرها و پروتکل‌های آزموده‌شده؛ بازرسی فایل و DLP کامل ادعا نشود.</li>
+  <li>ثبت عملیات Start/End/Terminate/Reconnect/Playback و تغییر سیاست با شناسه‌های مرتبط؛ M07 کنترل نگهداری، مشاهده، Export و Legal Hold را اعمال کند.</li>
+  <li>پایان و قطع واقعی به‌صورت مستقل بررسی شود؛ لغو Grant/Token یا قطع مرورگر به تنهایی اثبات قطع Broker/Logoff مقصد نیست.</li>
+  <li>ضبط ممکن است داده محرمانه موجود در صفحه/ترمینال را شامل شود؛ دسترسی محدود و سیاست نگهداری M07 الزامی است. حذف یا Redaction پیشرفته در MVP تضمین نمی‌شود.</li>
+</ul>
+
+
+  <h2 id="failures">۱۵ — رفتار هنگام خرابی</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">خرابی</th><th scope="col">رفتار مورد انتظار</th><th scope="col">بازیابی پیشنهادی</th></tr></thead>
+    <tbody>
+      <tr><td>Grant/MFA/Policy در دسترس نیست یا نامعتبر</td><td>نشست جدید بدون احراز شروط رد؛ عدم fallback به مسیر ضعیف.</td><td>بازگشت سرویس و ارزیابی مجدد سیاست جاری.</td></tr>
+      <tr><td>Vault قطع/Sealed یا Credential نامعتبر</td><td>عدم شروع نشست فاقد Credential معتبر؛ عدم استفاده از رمز محلی/قدیمی نامطمئن.</td><td>بازیابی و Verify/Reconcile M05، سپس مجوز جاری.</td></tr>
+      <tr><td>هویت مقصد نامعتبر/تغییر یافته</td><td>عدم ارائه Secret و اتصال؛ ثبت دلیل بدون راز.</td><td>تأیید مجاز هویت جدید و تغییر سیاست ثبت‌شده.</td></tr>
+      <tr><td>Broker API timeout در Start</td><td>Start Failed/Unknown طبق شواهد؛ Active کاذب نباشد و نشست دوم بی‌دلیل ایجاد نشود.</td><td>تطبیق شناسه واقعی نشست و نتیجه؛ Retry فقط پس از احراز ایمنی.</td></tr>
+      <tr><td>Recording اجباری قبل از Start ناممکن</td><td>Deny؛ شواهد علت و هشدار؛ مسیر بی‌ضبط ارائه نشود.</td><td>رفع مشکل و بررسی آمادگی دوباره.</td></tr>
+      <tr><td>Recording اجباری در حین نشست خراب</td><td>Gap/Unknown و Alert؛ توقف تعامل یا قطع طبق سیاست محدود، وضعیت نتیجه واقعی.</td><td>تطبیق بازه مدرک، ثبت Partial/Failed و بازیابی کنترل‌شده؛ مدرک مفقود Complete نشود.</td></tr>
+      <tr><td>Storage پر یا قطع</td><td>بررسی اثر بر Recorder؛ اجرای همان سیاست ضبط اجباری، عدم ادامه نامحدود.</td><td>رفع ظرفیت/ارتباط، نهایی‌سازی مدرک موجود و ثبت Gap.</td></tr>
+      <tr><td>مرورگر یا ارتباط Client قطع</td><td>عدم فرض Logoff/Termination؛ بررسی Broker و مقصد در دامنه قابل مشاهده.</td><td>Reconnect فقط پس از ارزیابی مجدد؛ پایان طبق سیاست.</td></tr>
+      <tr><td>قطع Broker/Provider هنگام Revoke</td><td>منع اتصال جدید در اجزای قابل کنترل؛ Termination Pending/Failed، هشدار و پیگیری.</td><td>تطبیق نتیجه واقعی پس از بازیابی؛ عدم اعلام قطع کاذب.</td></tr>
+      <tr><td>Restart/Restore قدیمی</td><td>وضعیت Session/Grant/Recording تطبیق داده شود؛ عدم احیای خودکار نشست یا مجوز قدیمی.</td><td>بازاعتبارسنجی و پیگیری نشست‌های نامعلوم؛ حفظ شواهد و ثبت Gap.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="nfr">۱۶ — الزامات غیرعملکردی</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">محور</th><th scope="col">روش سنجش پیشنهادی</th></tr></thead>
+    <tbody>
+      <tr><td>تجربه کاربر</td><td>اندازه‌گیری تأخیر شروع، تعامل SSH/RDP و Playback در بار/شبکه هدف؛ اعداد باز.</td></tr>
+      <tr><td>ظرفیت</td><td>تعداد نشست هم‌زمان، CPU/RAM و شبکه Broker، مصرف Storage و نرخ ضبط واقعی به تفکیک نوع نشست.</td></tr>
+      <tr><td>مدت/لغو</td><td>حداکثر تأخیر اعمال idle/max duration/expiry/revoke، زمان کشف خرابی ضبط و واکنش؛ آستانه‌ها قبل آزمون مصوب شوند.</td></tr>
+      <tr><td>صحت شواهد</td><td>آزمون شروع/پایان، Replay، برچسب Gap/Partial و پیوند با M07؛ عدم ادعای پوشش خارج Broker.</td></tr>
+      <tr><td>سازگاری</td><td>ماتریس نسخه Broker، مرورگر، Client و OS مقصد، SSH/RDP، Clipboard/File transfer و رفتار Disconnect/Logoff.</td></tr>
+      <tr><td>دسترس‌پذیری</td><td>رفتار خرابی مستقل Broker/Recorder/Vault/Storage و بازیابی؛ HA کامل در دامنه پایه تضمین نیست.</td></tr>
+      <tr><td>حریم خصوصی</td><td>حداقل ضبط طبق سیاست، Scope مشاهده، نگهداری و Export در M07؛ آزمون عدم افشای Secret در مسیر Use.</td></tr>
+      <tr><td>آفلاین</td><td>نصب و عملیات با وابستگی داخلی و بدون اینترنت اجباری طبق M10؛ نسخه و لایسنس در PoC.</td></tr>
+      <tr><td>بازیابی</td><td>Backup/Restore متادیتا و شواهد، تطبیق وضعیت و جلوگیری از احیای Grant قدیمی؛ RTO/RPO در M10.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>نمونه ظرفیت صرفاً برای توضیح: اگر ۵۰ کاربر روزانه هرکدام ۲ ساعت ضبط با نرخ فرضی ۱۰۰ MB/h داشته باشند، حجم خام روزانه حدود ۱۰ GB و در ۳۰ روز ۳۰۰ GB است؛ با دو کپی و ۲۰٪ سربار حدود ۷۲۰ GB، پیش از هزینه جداگانه index/log/snapshot. این همان مثال M07 است، نه اندازه‌گیری نرخ واقعی SSH یا RDP یا تعهد ظرفیت. نرخ‌ها باید در Lab با نوع نشست و فعالیت واقعی اندازه‌گیری شوند.</p>
+
+
+  <h2 id="dependencies">۱۷ — ارتباط با سایر ماژول‌ها</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">ماژول</th><th scope="col">ورودی / خروجی و مرز</th></tr></thead>
+    <tbody>
+      <tr><td><a href='M01-identity.html'>M01</a></td><td>Identity، Role، MFA و وضعیت کاربر؛ revoke امنیتی و اختیار قطع/بازپخش.</td></tr>
+      <tr><td><a href='M02-ztna.html'>M02</a></td><td>Resource/Site/Mode و مسیر شبکه مجاز؛ منع Bypass؛ Native Direct مستقل از PAM.</td></tr>
+      <tr><td><a href='M03-workflow.html'>M03</a></td><td>Request/Ticket، Grant، انقضا و سیاست سه‌گانه؛ M06 نتیجه واقعی نشست را گزارش می‌کند.</td></tr>
+      <tr><td><a href='M04-accounts.html'>M04</a></td><td>Account ID، نوع و وضعیت مدیریت، Scope حساب و مقصد.</td></tr>
+      <tr><td><a href='M05-vault.html'>M05</a></td><td>Use/Injection، Checkout و Credential Reference؛ پایان نشست معادل Reveal/Rotate/Revoke Credential نیست.</td></tr>
+      <tr><td><a href='M07-audit.html'>M07</a></td><td>Session Metadata، Recording/Transcript، Evidence ID، Gap، بازپخش و Audit مشاهده؛ Retention/Legal Hold.</td></tr>
+      <tr><td><a href='M08-portal.html'>M08</a></td><td>Launcher، Viewer، وضعیت اتصال و ضبط و اقدام مجاز قطع؛ سیاست سمت سرور.</td></tr>
+      <tr><td><a href='M09-integration.html'>M09</a></td><td>Adapter Broker، قابلیت پروتکل، Start/Terminate، Retry و تطبیق وضعیت واقعی.</td></tr>
+      <tr><td><a href='M10-operations.html'>M10</a></td><td>استقرار شبکه، Storage، پایش، ظرفیت، Backup/Restore و مدیریت خرابی.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="priorities">۱۸ — اولویت‌بندی MoSCoW (حفظ خط مبنا)</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">گروه</th><th scope="col">Must — عبارت‌های خط مبنا</th><th scope="col">Should — عبارت خط مبنا</th><th scope="col">شمارش تفصیلی</th></tr></thead>
+    <tbody>
+      <tr><td>Protocol</td><td>SSH؛ RDP</td><td>VNC</td><td>2 M / 1 S</td></tr>
+      <tr><td>Session</td><td>start؛ end؛ timeout؛ termination</td><td>live observation</td><td>4 M / 1 S</td></tr>
+      <tr><td>Authorization</td><td>grant؛ MFA؛ account</td><td>native PAM client</td><td>3 M / 1 S</td></tr>
+      <tr><td>Credential</td><td>injection؛ session-bound</td><td>SSH certificate</td><td>2 M / 1 S</td></tr>
+      <tr><td>Recording</td><td>RDP graphical؛ SSH transcript؛ playback</td><td>host audit</td><td>3 M / 1 S</td></tr>
+      <tr><td>Restrictions</td><td>clipboard؛ file transfer؛ target validation</td><td>file inspection</td><td>3 M / 1 S</td></tr>
+      <tr><td>Security</td><td>one-time authorization؛ bypass prevention</td><td>JEA پیشرفته</td><td>2 M / 1 S</td></tr>
+      <tr><td>Lifecycle</td><td>سه سیاست expiry M03</td><td>collaboration</td><td>1 M / 1 S</td></tr>
+      <tr><td>Evidence</td><td>ID؛ recording status؛ failure</td><td>advanced timeline</td><td>3 M / 1 S</td></tr>
+      <tr><td>جمع</td><td>۲۳ ردیف بسط‌یافته</td><td>۹ ردیف بسط‌یافته</td><td>۳۲ ردیف</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>سند پایه شمارش مستقل Could/Won't ندارد؛ در این بازنویسی تعداد تاریخی برای آن‌ها ساخته نشده است. VNC، مشاهده زنده، Native PAM، SSH Certificate، Host Audit، File Inspection، JEA پیشرفته، Collaboration و Advanced Timeline در Should باقی می‌مانند. هرکدام پس از اثبات قابلیت و ورود به دامنه آزمون مستقل می‌خواهد.</p>
+
+
+  <h2 id="out-of-scope">۱۹ — خارج از محدوده MVP</h2>
+  <ul>
+  <li>توقف تضمین‌شده تمام Processها یا سرویس‌های پس‌زمینه مقصد پس از قطع نشست.</li>
+  <li>DB query proxy و کنترل Native دستورات پایگاه داده.</li>
+  <li>OCR و جست‌وجوی محتوای تصویر/ویدئو، تحلیل دستورات و AI رفتاری.</li>
+  <li>DLP جامع، بازرسی کامل محتوا و کنترل همه راه‌های انتقال خارج Broker.</li>
+  <li>ادعای Recording برای اتصال Direct یا فعالیت خارج مسیر کنترل‌شده.</li>
+  <li>ساخت موتور جامع SSH/RDP از صفر، یا تضمین پوشش همه OS/Client و رفتار Logoff/termination بدون PoC.</li>
+</ul>
+<p>قابلیت‌های Should خارج از تعهد Must نسخه پایه‌اند، نه حذف‌شده از نقشه راه. به‌ویژه Native PAM Client و Host Audit نیازمند طراحی و ارزیابی مستقل هستند.</p>
+
+
+  <h2 id="sec-02">۲۰ — معیارهای پذیرش تفصیلی (Acceptance Criteria)</h2>
+  <p>۲۰ موضوع SES-001 تا SES-020 با همان ترتیب فهرست موجود حفظ شده‌اند. تطبیق شماره و عنوان از ترتیب سند پایه استخراج شده است. برای هر آزمون مستقل Given/When/Then، کنترل منفی، شواهد و شرط قبولی تعریف شده است.</p>
+<div class="warning-note">همه آزمون‌ها Not Run هستند. اجرا در Lab ایزوله با حساب، Credential و داده ساختگی و مجوز مشخص انجام شود. روش هویت مقصد، قابلیت Broker، سیاست Idle/Max/Expiry و آستانه زمان کشف/قطع باید قبل از آزمون تصویب شوند؛ در غیر این صورت Blocked. نتیجه نامعلوم Pass نیست. هیچ آزمون تغییردهنده Production از این سند مجاز نمی‌شود.</div><section id="ses-001" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-001</code> — نشست SSH</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-01، M06-FR-04، M06-FR-09، M06-FR-14 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>هویت/MFA و Grant معتبر، حساب Linux انسانی منتخب، Host Key معتبر و Broker آزمایشی، Recorder طبق سیاست آماده.</td></tr>
+      <tr><td>اقدام (When)</td><td>نشست SSH را از پورتال باز و یک فعالیت بی‌خطر در Lab اجرا کند؛ زمان/وضعیت و پایان را بررسی کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط به حساب و مقصد مصوب متصل شود؛ Active پس از مشاهده اتصال واقعی؛ تعامل و پایان قابل ردیابی باشند.</td></tr>
+      <tr><td>آزمون منفی</td><td>مقصد/حساب تغییر داده‌شده یا Grant نامعتبر اتصال ندهد؛ Secret به مرورگر بازنگردد.</td></tr>
+      <tr><td>شواهد</td><td>Session ID، نتیجه واقعی اتصال، تصمیم و Evidence reference.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-002" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-002</code> — نشست RDP</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-02، M06-FR-04، M06-FR-22، M06-FR-14 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>هویت/MFA و Grant معتبر، حساب Windows منتخب، هویت/گواهی معتبر مقصد و سیاست ضبط.</td></tr>
+      <tr><td>اقدام (When)</td><td>RDP را از مرورگر آغاز و تعامل گرافیکی آزمایشی انجام دهد؛ سپس پایان دهد.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>مقصد/حساب درست و وضعیت Active واقعی، اعمال سیاست و پایان قابل ردیابی؛ ضبط در صورت الزام.</td></tr>
+      <tr><td>آزمون منفی</td><td>گواهی/هویت نامعتبر یا حساب خارج Scope رد شود؛ عدم fallback مستقیم.</td></tr>
+      <tr><td>شواهد</td><td>شناسه نشست، شاهد اتصال و وضعیت Recording/End.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-003" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-003</code> — رد Grant نامعتبر</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-09، M06-FR-04، M06-FR-24 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Grant منقضی، لغوشده، هنوز فعال‌نشده یا متعلق به هویت دیگر و یک Grant معتبر کنترلی.</td></tr>
+      <tr><td>اقدام (When)</td><td>شروع نشست را از UI/API برای هر Grant آزمون کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط Grant جاری و معتبر با سایر شروط قابل استفاده؛ موارد نامعتبر رد و بدون اتصال/Use جدید.</td></tr>
+      <tr><td>آزمون منفی</td><td>Token یا Approval قدیمی نباید Grant نامعتبر را جبران کند.</td></tr>
+      <tr><td>شواهد</td><td>تصمیم M03، وضعیت نشست و نتیجه رد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-004" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-004</code> — رد حساب غیرمجاز</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-11، M06-FR-09، M06-FR-14 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Grant برای Account A روی R؛ Account B روی همان مقصد فاقد مجوز.</td></tr>
+      <tr><td>اقدام (When)</td><td>پارامتر Account/Reference را به B تغییر داده و شروع مستقیم API را آزمون کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط Account A طبق سیاست؛ B پیش از ارائه Credential یا شروع رد شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>Resource access یا دانستن Account ID مجوز B نیست.</td></tr>
+      <tr><td>شواهد</td><td>تصمیم Scope و شاهد عدم Use/اتصال به B.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-005" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-005</code> — Injection بدون افشا</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-13، M06-FR-14 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Grant و MFA معتبر، Credential آزمایشی M05، Broker و مقصد معتبر.</td></tr>
+      <tr><td>اقدام (When)</td><td>Use و اتصال را اجرا و داده مرورگر، API، تنظیمات قابل دسترس کاربر و لاگ را بررسی کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Broker فقط برای همان نشست راز را استفاده کند؛ مقدار Credential در مسیر Use به کاربر یا ذخیره غیرمجاز بازنگردد.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم امکان دریافت Reveal با مجوز Use، reuse برای نشست دیگر یا fallback به plaintext.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه اتصال، گزارش پاک‌سازی‌شده و Scope، بدون مقدار راز.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-006" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-006</code> — Target verification</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-22، M06-FR-13 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>SSH Host Key و RDP certificate/identity معتبر و نمونه تغییر یافته/نامعتبر در Lab.</td></tr>
+      <tr><td>اقدام (When)</td><td>اتصال به هر مقصد معتبر و نامعتبر را جداگانه بررسی کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>هویت معتبر قبل از ارائه Credential احراز؛ نمونه نامعتبر رد و Audit شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم پذیرفتن خودکار Host Key/certificate جدید یا ارسال راز به مقصد نامعتبر.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه بررسی هویت مقصد و شاهد عدم ارائه Secret.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-007" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-007</code> — ضبط گرافیکی RDP</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-16، M06-FR-30، M06-FR-29 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>نشست RDP با ضبط اجباری و Recorder/Storage سالم، الگوی تعامل بی‌خطر.</td></tr>
+      <tr><td>اقدام (When)</td><td>شروع و پایان نشست و چند تغییر گرافیکی قابل مشاهده را ثبت کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>مدرک مرتبط با Session ID، محدوده زمانی و وضعیت نهایی واقعی؛ بازپخش تعامل نمونه ممکن باشد.</td></tr>
+      <tr><td>آزمون منفی</td><td>نبود مدرک یا Gap به‌عنوان ضبط کامل گزارش نشود؛ ادعای ضبط همه Processها مطرح نشود.</td></tr>
+      <tr><td>شواهد</td><td>Evidence ID، محدوده و نمونه Playback مجاز.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-008" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-008</code> — SSH Transcript</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-17، M06-FR-30، M06-FR-29 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>نشست SSH با سیاست ثبت Transcript، تعامل نمونه در Lab.</td></tr>
+      <tr><td>اقدام (When)</td><td>ورودی/خروجی ترمینال را در بازه نمونه تولید و مدرک را بررسی کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>جریان ترمینال مورد انتظار در محدوده ضبط‌شده و با شناسه نشست قابل بررسی؛ وضعیت واقعی مشخص.</td></tr>
+      <tr><td>آزمون منفی</td><td>Transcript به‌عنوان گزارش قطعی تمام فرمان‌های OS یا فعالیت خارج Broker نمایش داده نشود.</td></tr>
+      <tr><td>شواهد</td><td>مدرک نمونه، Session ID و وضعیت Gap/Complete.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-009" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-009</code> — Playback مجاز</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-18، M06-FR-29، M06-FR-30 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>مدرک معتبر و نمونه Partial، کاربر دارای Permission و کاربر فاقد آن.</td></tr>
+      <tr><td>اقدام (When)</td><td>Playback هر دو مدرک با نقش مجاز و سپس نقش غیرمجاز آزموده شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>بازپخش برای فرد مجاز، برچسب کیفیت/Gap و ثبت مشاهده؛ نقش نامجاز رد.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم دسترسی از URL/ID مستقیم و عدم Export ضمنی با مجوز مشاهده.</td></tr>
+      <tr><td>شواهد</td><td>گزارش مشاهده M07، نتیجه دسترسی و وضعیت شواهد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-010" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-010</code> — Deny پیش از شروع در خرابی ضبط</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-31، M06-FR-16، M06-FR-17، M06-FR-04 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>سیاست Recording Required و Recorder/Storage غیرقابل استفاده؛ نمونه سالم کنترلی.</td></tr>
+      <tr><td>اقدام (When)</td><td>شروع SSH/RDP را با خرابی ضبط و سپس حالت سالم درخواست کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>حالت فاقد آمادگی ضبط رد و علت ثبت؛ حالت سالم فقط با همه شروط قابل شروع.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم fallback به نشست بی‌ضبط یا Native Direct ناسازگار.</td></tr>
+      <tr><td>شواهد</td><td>پاسخ رد، وضعیت Recorder و شاهد عدم شروع واقعی.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-011" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-011</code> — تشخیص خرابی ضبط حین نشست</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-31، M06-FR-30، M06-FR-07 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>نشست با ضبط اجباری فعال در Lab و امکان ایجاد خطای Recorder/Storage؛ آستانه و واکنش مصوب.</td></tr>
+      <tr><td>اقدام (When)</td><td>در میانه نشست ضبط را با خرابی کنترل‌شده مواجه و وضعیت تعامل، Alert و قطع/توقف را پیگیری کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Gap/Unknown و هشدار با زمان در حد شواهد؛ توقف تعامل یا قطع در مهلت مصوب؛ مدرک Partial/Failed و نتیجه واقعی نشست.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم ادامه نامحدود، عدم اعلام Complete یا Terminated بدون تأیید؛ عدم سقوط به مسیر بی‌ضبط.</td></tr>
+      <tr><td>شواهد</td><td>زمان خرابی/کشف/واکنش، وضعیت Recording و شاهد قطع یا Pending.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-012" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-012</code> — Clipboard</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-20 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>SSH/RDP آزمایشی با قابلیت Clipboard و سیاست جهت‌دار مصوب برای هر مسیر.</td></tr>
+      <tr><td>اقدام (When)</td><td>کپی داده نمونه در جهت مجاز/ممنوع و تغییر سیاست/مسیر ناسازگار آزموده شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط جهت/قابلیت مصوب عمل کند؛ در مسیر فاقد قابلیت لازم اتصال ناسازگار رد شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>مسیر مستقیم API/Viewer نباید محدودیت را دور بزند؛ ادعای منع عکس از صفحه یا DLP کامل نشود.</td></tr>
+      <tr><td>شواهد</td><td>سیاست، نتیجه هر جهت و رخداد رد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-013" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-013</code> — File transfer</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-21، M06-FR-22 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>نشست آزمایشی و مسیرهای انتقال فایل پشتیبانی‌شده؛ فایل ساختگی و سیاست جهت/مقصد.</td></tr>
+      <tr><td>اقدام (When)</td><td>انتقال مجاز و ممنوع در هر جهت و قابلیت جانبی در Scope آزمون بررسی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط مسیر و جهت مصوب عمل کند؛ قابلیت ممنوع یا ناسازگار مسدود؛ ثبت رخداد طبق سیاست.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم تغییر مقصد یا فعال‌سازی انتقال ممنوع از تنظیم Client؛ بازرسی کامل فایل ادعا نشود.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه انتقال، اندازه/شناسه نمونه غیرحساس و Audit.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-014" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-014</code> — Idle timeout</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-06، M06-FR-07، M06-FR-05 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>نشست آزمایشی، تعریف فعالیت و سقف بی‌فعالیتی مصوب، زمان مرجع معتبر.</td></tr>
+      <tr><td>اقدام (When)</td><td>نشست فعال نمونه و سپس نشست بدون فعالیت تا آستانه آزموده شوند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>نشست فعال طبق سیاست ادامه یابد؛ idle در مهلت مصوب به پایان/قطع مشمول برسد و نتیجه ثبت شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>Heartbeat فنی نباید بدون تعریف مصوب به عنوان فعالیت واقعی تمدیدکننده تلقی شود؛ قطع کاذب گزارش نشود.</td></tr>
+      <tr><td>شواهد</td><td>زمان آخرین فعالیت، موعد، فرمان و شاهد واقعی.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-015" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-015</code> — Max duration</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-06، M06-FR-07، M06-FR-09 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>نشست با سقف مدت معتبر، کاربر فعال و Grant به‌قدر کافی معتبر برای تفکیک آزمون.</td></tr>
+      <tr><td>اقدام (When)</td><td>با وجود تعامل مستمر تا سقف ادامه دهد؛ Reconnect قبل سقف و تلاش پس از آن بررسی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>سقف کل مدت اعمال و قطع/پایان واقعی پیگیری؛ Reconnect یا فعالیت ساعت مدت را ناخواسته Reset نکند.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم تمدید خودکار بر اساس ترافیک یا اتصال دوباره؛ سیاست Grant مستقل رعایت شود.</td></tr>
+      <tr><td>شواهد</td><td>زمان شروع/سقف، وضعیت نشست و نتیجه مسیر.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-016" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-016</code> — لغو امنیتی فعال</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-07، M06-FR-09، M06-FR-27 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>نشست فعال (از جمله نمونه در Grace)، رخداد معتبر revoke user/device/grant یا فرمان امنیتی مجاز.</td></tr>
+      <tr><td>اقدام (When)</td><td>لغو امنیتی صادر و نشست و اتصال جدید را در مسیر واقعی بررسی کند؛ قطعی Provider نیز آزموده شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>منع اتصال جدید؛ تقدم لغو امنیتی بر Grace؛ قطع مشمول و تأیید یا Pending/Failed واقعی در مهلت مصوب.</td></tr>
+      <tr><td>آزمون منفی</td><td>حذف لینک، logout پورتال یا پایان Token به‌تنهایی موفقیت قطع محسوب نشود.</td></tr>
+      <tr><td>شواهد</td><td>رخداد M01/M02/M03، فرمان، زمان و شاهد Broker.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-017" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-017</code> — Expiry سه‌گانه</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-27، M06-FR-07، M06-FR-06 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>سه نشست مستقل برای Hard، Grace و Finish با سقف مصوب و قابلیت آزموده؛ Grant دارای پایان مشخص.</td></tr>
+      <tr><td>اقدام (When)</td><td>از موعد انقضا عبور کند؛ اتصال جدید، ادامه نشست و پایان در هر سیاست بررسی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>اتصال جدید هر سه رد؛ Hard قطع پیگیری؛ Grace محدود؛ Finish فقط تا پایان یا سقف؛ نتیجه واقعی ثبت.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم ادامه نامحدود یا اعمال سیاست فاقد قابلیت؛ لغو امنیتی مقدم بر هر سه.</td></tr>
+      <tr><td>شواهد</td><td>Grant/Policy، زمان، شاهد واقعی نشست و وضعیت قطع.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-018" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-018</code> — PAM Bypass Prevention</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-25، M06-FR-09، M06-FR-11 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Resource PAM_ONLY، مسیرهای آزمایشی شبکه و حساب مقصد تحت کنترل، مسیر Broker معتبر.</td></tr>
+      <tr><td>اقدام (When)</td><td>اتصال مستقیم جایگزین از Client/API/شبکه مجاز آزمون و سپس مسیر PAM معتبر بررسی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Direct غیرمجاز در مسیر واقعی رد؛ PAM معتبر تحت سیاست و ضبط در صورت الزام برقرار شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>پنهان شدن Launcher کافی نیست؛ مسیر حساب یا شبکه جایگزین نباید الزام PAM را دور بزند.</td></tr>
+      <tr><td>شواهد</td><td>سیاست Mode، شاهد کنترل شبکه/حساب و نتیجه اتصال.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-019" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-019</code> — پیوند User/Grant/Account/Ticket</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-29، M06-FR-30، M06-FR-05 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>درخواست دارای Ticket، Grant معتبر و حساب مشترک آزمایشی؛ نمونه Standing بدون Ticket اختیاری.</td></tr>
+      <tr><td>اقدام (When)</td><td>نشست را از شروع تا پایان و تولید Evidence اجرا؛ گزارش و ارتباط شناسه‌ها را بررسی کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Identity، Request/Ticket در صورت وجود، Grant، Account، Resource، Session و Evidence قابل ردیابی و متناسب با منشأ مجوز باشند.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم جعل Ticket یا انتساب به هویت دیگر؛ نبود Ticket اختیاری با داده ساختگی پر نشود؛ راز در Audit ثبت نشود.</td></tr>
+      <tr><td>شواهد</td><td>زنجیره M07، نمونه متادیتا و شواهد پاک‌سازی‌شده.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="ses-020" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>SES-020</code> — ارزیابی مجدد Reconnect</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M06-FR-09، M06-FR-10، M06-FR-24، M06-FR-14 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>نشست/ارتباط قبلی در Lab، Grant معتبر سپس لغوشده/منقضی یا تغییر Policy/MFA؛ قواعد Reconnect مصوب.</td></tr>
+      <tr><td>اقدام (When)</td><td>ارتباط مرورگر را قطع و Reconnect معتبر و سپس نامعتبر درخواست کند؛ مجوز آغاز قبلی را دوباره استفاده کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط پس از ارزیابی جاری و مجوز محدود معتبر Reconnect؛ موارد revoke/expiry/MFA ناکافی یا Replay رد؛ سقف مدت حفظ شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>نباید نشست جدید با Token قدیمی ایجاد یا نشست قبلی بدون بررسی به Grant دیگر منتقل شود.</td></tr>
+      <tr><td>شواهد</td><td>تصمیم جدید، وضعیت واقعی Provider، نتیجه replay و مدت نشست.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی مطابق انتظار تأیید و شواهد مرتبط ثبت شوند؛ نتیجه نامعلوم یا آستانه نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section><p><strong>سناریوهای تکمیلی پیشنهادی QA:</strong> شش آزمون برای عمق بیشتر کنترل یک‌بارمصرف، MFA، تفاوت آثار قطع، بازیابی، خرابی وابستگی‌ها و حریم خصوصی افزوده شده‌اند. شماره‌های اصلی تغییر نکرده‌اند.</p>
+<section id="m06-qa-01" style="border-radius:10px"><h3 style="margin-top:0"><code>M06-QA-01</code> — مصرف رقابتی مجوز آغاز</h3><p>ردیابی: M06-FR-24، M06-FR-04، M06-FR-14 · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط / اقدام</td><td>یک مجوز آغاز معتبر محدود به نشست صادر؛ دو مصرف هم‌زمان، مصرف پس از انقضا و تغییر هویت/Account آزموده شوند.</td></tr>
+      <tr><td>نتیجه و کنترل منفی</td><td>حداکثر یک مصرف معتبر و یک اثر منطقی؛ Replay/تعارض/Scope نامعتبر رد؛ نتیجه مبهم با تطبیق رسیدگی شود نه ایجاد نشست دوم.</td></tr>
+      <tr><td>شواهد</td><td>شناسه مجوز بدون Token خام، شمار نشست واقعی و Audit.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی مطابق انتظار و با شواهد پاک‌سازی‌شده تأیید شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="m06-qa-02" style="border-radius:10px"><h3 style="margin-top:0"><code>M06-QA-02</code> — MFA و Step-up مستقل</h3><p>ردیابی: M06-FR-10، M06-FR-09، M06-FR-11 · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط / اقدام</td><td>هویت دارای Grant ولی سطح/تازگی MFA ناکافی؛ شروع و Reconnect آزموده شوند، سپس احراز معتبر انجام شود.</td></tr>
+      <tr><td>نتیجه و کنترل منفی</td><td>قبل از احراز لازم رد؛ پس از آن فقط مسیر/حساب معتبر مجاز؛ لغو یا شکست MFA به fallback تبدیل نشود.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه M01 و تصمیم شروع/رد.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی مطابق انتظار و با شواهد پاک‌سازی‌شده تأیید شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="m06-qa-03" style="border-radius:10px"><h3 style="margin-top:0"><code>M06-QA-03</code> — تفکیک End/Disconnect/Logoff/Process/Grant</h3><p>ردیابی: M06-FR-05، M06-FR-07، M06-FR-27 · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط / اقدام</td><td>در Lab نشست RDP و SSH با فرایند بی‌خطر قابل مشاهده؛ پایان، قطع و لغو Grant مستقل آزموده شوند؛ اثر مقصد در حد قابلیت مشاهده ثبت شود.</td></tr>
+      <tr><td>نتیجه و کنترل منفی</td><td>هر عملیات فقط اثر احرازشده خود را گزارش کند؛ Disconnect معادل Logoff یا توقف همه Processها نیست؛ هیچ Disable/Rotation خودکار بی‌مجوز رخ ندهد.</td></tr>
+      <tr><td>شواهد</td><td>شناسه‌ها، وضعیت Broker/مقصد و رخدادهای جداگانه.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی مطابق انتظار و با شواهد پاک‌سازی‌شده تأیید شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="m06-qa-04" style="border-radius:10px"><h3 style="margin-top:0"><code>M06-QA-04</code> — Restart و نتیجه نامعلوم Broker</h3><p>ردیابی: M06-FR-04، M06-FR-07، M06-FR-31، M06-FR-30 · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط / اقدام</td><td>Start/Termination با timeout و Restart Broker یا قطع Storage شبیه‌سازی؛ تطبیق وضعیت و ضبط اجرا شود.</td></tr>
+      <tr><td>نتیجه و کنترل منفی</td><td>عدم Active/Terminated کاذب یا نشست تکراری؛ Gap/Unknown ثبت؛ عدم احیای Grant لغوشده؛ نتیجه واقعی یا Pending/Failed.</td></tr>
+      <tr><td>شواهد</td><td>زمان، شناسه عملیات، وضعیت Provider و Evidence.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی مطابق انتظار و با شواهد پاک‌سازی‌شده تأیید شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="m06-qa-05" style="border-radius:10px"><h3 style="margin-top:0"><code>M06-QA-05</code> — خرابی Vault و الزام‌های ناسازگار مسیر</h3><p>ردیابی: M06-FR-13، M06-FR-22، M06-FR-31 · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط / اقدام</td><td>Grant معتبر اما Vault قطع/Sealed، Recorder خراب یا قابلیت Clipboard/File policy لازم ناموجود؛ مسیر جایگزین آزموده شود.</td></tr>
+      <tr><td>نتیجه و کنترل منفی</td><td>شروع فاقد شروط لازم رد؛ Secret قدیمی/Reveal ناخواسته یا Direct بی‌ضبط fallback نباشد.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه Policy، خطا و شاهد عدم اتصال/ارائه Secret.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی مطابق انتظار و با شواهد پاک‌سازی‌شده تأیید شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="m06-qa-06" style="border-radius:10px"><h3 style="margin-top:0"><code>M06-QA-06</code> — حریم خصوصی و محدوده شواهد</h3><p>ردیابی: M06-FR-18، M06-FR-29، M06-FR-30 · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط / اقدام</td><td>مدرک ساختگی دارای اطلاعات حساس و نمونه Gap؛ مشاهده، دسترسی مستقیم، Export و ثبت دسترسی توسط نقش‌های مختلف آزموده شود.</td></tr>
+      <tr><td>نتیجه و کنترل منفی</td><td>مجوز مستقل، ثبت مشاهده/خروجی و برچسب کیفیت؛ عدم افشای خارج Scope؛ شواهد ناقص یا Direct به‌عنوان پوشش کامل معرفی نشوند.</td></tr>
+      <tr><td>شواهد</td><td>Audit M07، نتیجه دسترسی و وضعیت مدرک؛ بدون داده حساس واقعی.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی مطابق انتظار و با شواهد پاک‌سازی‌شده تأیید شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section><p>همه ۲۳ ردیف Must به آزمون اصلی یا تکمیلی نگاشت شده‌اند؛ این نگاشت اثبات پوشش رفتاری کامل یا قبولی آزمون نیست. Shouldها پس از ورود به دامنه آزمون مستقل دارند. گزارش اجرا شامل شناسه، نسخه محصول/Broker/OS/مرورگر، محیط، زمان، مجری، نتیجه واقعی، Pass/Fail/Blocked و شناسه شواهد باشد.</p>
+
+
+  <h2 id="sec-03">۲۱ — تصمیمات باز</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">موضوع خط مبنا</th><th scope="col">خروجی لازم برای بسته شدن</th></tr></thead>
+    <tbody>
+      <tr><td>OD-M06-01</td><td>Guacamole API / Integration</td><td>نسخه و قرارداد Broker، شروع/پایان/وضعیت واقعی، one-time authorization و کنترل Provider؛ امکان جایگزینی.</td></tr>
+      <tr><td>OD-M06-02</td><td>Injection واقعی</td><td>اثبات عدم بازگشت Secret به مرورگر در Use، Scope سرویس، هویت مقصد قبل از ارائه راز و عدم ذخیره ناامن پیکربندی.</td></tr>
+      <tr><td>OD-M06-03</td><td>Native Client</td><td>ماتریس Direct در M02 در برابر Native PAM در Should؛ قابلیت Grant/MFA/Injection/Recording و محدودیت‌ها.</td></tr>
+      <tr><td>OD-M06-04</td><td>ظرفیت</td><td>تعداد نشست هم‌زمان، تأخیر شروع و تعامل، مصرف CPU/RAM/Network و مقیاس Broker/Recorder.</td></tr>
+      <tr><td>OD-M06-05</td><td>اندازه Recording</td><td>اندازه واقعی SSH/RDP، format، نرخ رشد، Playback، Storage و هماهنگی Retention M07.</td></tr>
+      <tr><td>OD-M06-06</td><td>Failure Detection</td><td>آمادگی قبل Start، Heartbeat/شاهد سلامت Recorder، Gap/Unknown، مهلت کشف/هشدار و توقف/قطع.</td></tr>
+      <tr><td>OD-M06-07</td><td>Termination</td><td>معنای قطع در هر پروتکل/Provider، نتیجه واقعی، Idle/Max/Expiry، Reconnect، رفتار قطع Provider و تفاوت Disconnect/Logoff/Process.</td></tr>
+      <tr><td>OD-M06-08</td><td>Compatibility</td><td>نسخه OS/مرورگر/Broker/پروتکل، Host Key/certificate، Clipboard/File transfer، محدودیت‌های قابلیت و ماتریس آزمون.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>سند پایه هشت محور باز دارد، بدون شناسه مستقل برای هر مورد؛ شماره‌گذاری بالا پیشنهادی است. انتخاب نسخه و فناوری، آستانه زمان/ظرفیت، مدل حالت، قالب مدرک و کنترل حریم خصوصی ذیل همین محورها با M07/M09/M10 تثبیت خواهند شد. هیچ تصمیم باز بسته نشده است.</p>
+
+
+  <h2 id="glossary">۲۲ — واژه‌نامه (Glossary)</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">اصطلاح</th><th scope="col">عبارت کامل انگلیسی</th><th scope="col">تعریف ساده فارسی</th></tr></thead>
+    <tbody>
+      <tr><td>PAM</td><td>Privileged Access Management</td><td>مدیریت دسترسی ممتاز به حساب‌ها و منابع حساس.</td></tr>
+      <tr><td>PSM</td><td>Privileged Session Management</td><td>کنترل چرخه و شواهد نشست ممتاز.</td></tr>
+      <tr><td>Session</td><td>Session</td><td>ارتباط واقعی فعال با مقصد؛ مستقل از Grant.</td></tr>
+      <tr><td>Session Broker</td><td>Session Broker</td><td>واسط اجرای ارتباط کنترل‌شده بین کاربر و مقصد.</td></tr>
+      <tr><td>Guacamole</td><td>Apache Guacamole</td><td>نامزد اولیه Broker تحت وب؛ قابلیت و نسخه در PoC بررسی می‌شود.</td></tr>
+      <tr><td>SSH</td><td>Secure Shell</td><td>پروتکل امن ترمینال و عملیات راه دور.</td></tr>
+      <tr><td>RDP</td><td>Remote Desktop Protocol</td><td>پروتکل میزکار راه دور.</td></tr>
+      <tr><td>VNC</td><td>Virtual Network Computing</td><td>روش نمایش و کنترل میزکار راه دور؛ Should.</td></tr>
+      <tr><td>Clientless</td><td>Clientless Access</td><td>دسترسی از مرورگر بدون نصب Client اختصاصی اتصال.</td></tr>
+      <tr><td>Native Client</td><td>Native Client</td><td>ابزار بومی پروتکل در دستگاه کاربر.</td></tr>
+      <tr><td>Native Direct</td><td>Native Direct Access</td><td>اتصال مستقیم از مسیر مجاز M02؛ معادل PAM نیست.</td></tr>
+      <tr><td>Native PAM Proxy</td><td>Native PAM Proxy</td><td>واسط کنترل ممتاز برای Client بومی؛ نیازمند PoC.</td></tr>
+      <tr><td>ZTNA</td><td>Zero Trust Network Access</td><td>دسترسی محدود به منبع بر اساس هویت و سیاست.</td></tr>
+      <tr><td>PAM_ONLY</td><td>PAM Only</td><td>فقط مسیر کنترل‌شده PAM مجاز است.</td></tr>
+      <tr><td>Orchestrator</td><td>Session Orchestrator</td><td>هماهنگ‌کننده شروط، شروع، وضعیت و پایان نشست.</td></tr>
+      <tr><td>Control Plane / Data Plane</td><td>Control Plane / Data Plane</td><td>لایه مدیریت و سیاست / مسیر واقعی ترافیک.</td></tr>
+      <tr><td>Identity</td><td>Identity</td><td>هویت مستقل شخص یا سرویس.</td></tr>
+      <tr><td>Request / Ticket</td><td>Access Request / Service Ticket</td><td>درخواست دسترسی / مرجع کار سازمانی.</td></tr>
+      <tr><td>Grant</td><td>Access Grant</td><td>مجوز مستقل و محدود دسترسی.</td></tr>
+      <tr><td>Account / Resource</td><td>Target Account / Resource</td><td>حساب واقعی مقصد / منبع تحت سیاست.</td></tr>
+      <tr><td>MFA</td><td>Multi-Factor Authentication</td><td>احراز هویت با بیش از یک نوع عامل مستقل.</td></tr>
+      <tr><td>Step-up</td><td>Step-up Authentication</td><td>احراز قوی‌تر یا تازه‌تر برای عملیات حساس.</td></tr>
+      <tr><td>Revalidation</td><td>Policy Revalidation</td><td>بررسی مجدد شرایط و سیاست جاری.</td></tr>
+      <tr><td>Authorization</td><td>Authorization</td><td>تعیین مجاز بودن عملیات و منبع مشخص.</td></tr>
+      <tr><td>Scope</td><td>Authorization Scope</td><td>دامنه مجاز عملیات، مقصد و حساب.</td></tr>
+      <tr><td>One-time Authorization</td><td>One-time Session Authorization</td><td>اعتبار آغاز نشست محدود به زمینه و یک مصرف.</td></tr>
+      <tr><td>Token / TTL</td><td>Access Token / Time To Live</td><td>اعتبار دسترسی / مدت اعتبار آن.</td></tr>
+      <tr><td>Replay</td><td>Replay Attack</td><td>استفاده دوباره از اعتبار/پیام برای اثر نامجاز.</td></tr>
+      <tr><td>Session-bound</td><td>Session-bound Authorization</td><td>اعتبار محدود به نشست، حساب و مقصد مشخص.</td></tr>
+      <tr><td>Vault</td><td>Credential Vault</td><td>خزانه حفاظت‌شده اعتبارنامه M05.</td></tr>
+      <tr><td>Credential / Secret</td><td>Credential / Secret</td><td>اطلاعات اثبات اجازه اتصال / مقدار محرمانه.</td></tr>
+      <tr><td>Injection</td><td>Server-side Credential Injection</td><td>ارائه راز به جزء سمت سرور مجاز بدون تحویل در Use.</td></tr>
+      <tr><td>Use / Reveal</td><td>Credential Use / Reveal</td><td>استفاده کنترل‌شده / مشاهده صریح مقدار راز.</td></tr>
+      <tr><td>Checkout / Check-in</td><td>Credential Checkout / Check-in</td><td>اختصاص و آزادسازی حق استفاده طبق M05.</td></tr>
+      <tr><td>Rotation</td><td>Credential Rotation</td><td>تغییر کنترل‌شده اعتبارنامه؛ مستقل از قطع نشست.</td></tr>
+      <tr><td>Host Key</td><td>SSH Host Key</td><td>کلید شناسایی سرور SSH که باید با مرجع معتبر تطبیق داده شود.</td></tr>
+      <tr><td>Certificate</td><td>Digital Certificate</td><td>گواهی دیجیتال برای احراز هویت طبق زنجیره اعتماد و سیاست.</td></tr>
+      <tr><td>Target Validation</td><td>Target Identity Validation</td><td>بررسی مقصد و هویت معتبر آن پیش از اتصال/ارائه راز.</td></tr>
+      <tr><td>TLS</td><td>Transport Layer Security</td><td>حفاظت ارتباط و اعتبارسنجی طرف مقابل.</td></tr>
+      <tr><td>SSH Certificate</td><td>SSH Certificate</td><td>گواهی SSH با اعتبار/اختیار مشخص؛ Should.</td></tr>
+      <tr><td>Recording</td><td>Session Recording</td><td>ثبت محتوای مشاهده‌شده در مسیر نشست.</td></tr>
+      <tr><td>Recorder</td><td>Session Recorder</td><td>جزء مسئول ثبت داده نشست و گزارش سلامت.</td></tr>
+      <tr><td>Graphical Recording</td><td>RDP Graphical Recording</td><td>ثبت داده گرافیکی مشاهده‌شده RDP.</td></tr>
+      <tr><td>Transcript</td><td>SSH Transcript</td><td>متن/جریان ترمینال مشاهده‌شده؛ نه گزارش قطعی همه فرمان‌های OS.</td></tr>
+      <tr><td>Playback</td><td>Session Playback</td><td>بازپخش شواهد ضبط‌شده توسط فرد مجاز.</td></tr>
+      <tr><td>Evidence / Evidence ID</td><td>Evidence / Evidence Identifier</td><td>مدرک و شناسه قابل ردیابی آن.</td></tr>
+      <tr><td>Metadata</td><td>Session Metadata</td><td>اطلاعات توصیفی نشست بدون الزام محتوای کامل.</td></tr>
+      <tr><td>Recording Gap</td><td>Recording Gap</td><td>بازه ناقص یا نامعلوم در شواهد.</td></tr>
+      <tr><td>Partial / Complete</td><td>Partial / Complete Recording</td><td>مدرک ناقص / نهایی‌شده در محدوده مورد مشاهده.</td></tr>
+      <tr><td>Host Audit</td><td>Host-level Audit</td><td>ثبت رخداد در سیستم مقصد مستقل از Broker.</td></tr>
+      <tr><td>Live Observation</td><td>Live Session Observation</td><td>مشاهده زنده نشست با مجوز؛ Should.</td></tr>
+      <tr><td>Collaboration</td><td>Session Collaboration</td><td>همکاری چند هویت مجاز در نشست؛ Should.</td></tr>
+      <tr><td>Clipboard</td><td>Clipboard</td><td>حافظه موقت کپی/چسباندن داده.</td></tr>
+      <tr><td>File Transfer</td><td>File Transfer</td><td>انتقال فایل در مسیر اتصال.</td></tr>
+      <tr><td>File Inspection</td><td>File Inspection</td><td>بررسی محتوای فایل در مسیر کنترل‌شده؛ Should.</td></tr>
+      <tr><td>DLP</td><td>Data Loss Prevention</td><td>کنترل نشت داده؛ پوشش جامع خارج MVP.</td></tr>
+      <tr><td>JEA</td><td>Just Enough Administration</td><td>اعطای اختیار محدود به عملیات مدیریتی لازم؛ قابلیت پیشرفته در Should.</td></tr>
+      <tr><td>Bypass</td><td>Policy Bypass</td><td>عبور از کنترل یا مسیر الزامی امنیتی.</td></tr>
+      <tr><td>Default Deny</td><td>Default Deny</td><td>رد اتصال بدون شروط و مجوز معتبر.</td></tr>
+      <tr><td>Idle Timeout</td><td>Idle Timeout</td><td>سقف بی‌فعالیتی طبق تعریف مصوب.</td></tr>
+      <tr><td>Max Duration</td><td>Maximum Session Duration</td><td>حداکثر مدت کل نشست مستقل از فعالیت.</td></tr>
+      <tr><td>Reconnect</td><td>Reconnect</td><td>اتصال مجدد با ارزیابی سیاست جاری.</td></tr>
+      <tr><td>End Session</td><td>End Session</td><td>پایان نشست در مسیر کنترل‌شده.</td></tr>
+      <tr><td>Termination</td><td>Session Termination</td><td>قطع مورد درخواست نشست و پیگیری نتیجه واقعی.</td></tr>
+      <tr><td>Revoke Grant</td><td>Access Grant Revocation</td><td>لغو مجوز در M03 و پیگیری اجرا.</td></tr>
+      <tr><td>Revoke Credential</td><td>Credential Revocation</td><td>لغو اعتبار/امکان استفاده از راز در M05.</td></tr>
+      <tr><td>Disconnect RDP</td><td>RDP Disconnect</td><td>قطع ارتباط RDP؛ ممکن است نشست Windows باقی بماند.</td></tr>
+      <tr><td>Logoff RDP</td><td>RDP Logoff</td><td>خروج واقعی از حساب Windows در نشست مقصد.</td></tr>
+      <tr><td>Stop Process</td><td>Stop Process</td><td>توقف فرایند مشخص در مقصد؛ عملیات مستقل.</td></tr>
+      <tr><td>Disable Account</td><td>Disable Account</td><td>غیرفعال‌سازی واقعی حساب؛ مستقل از پایان نشست.</td></tr>
+      <tr><td>Expiry</td><td>Access Expiry</td><td>پایان اعتبار زمانی Grant.</td></tr>
+      <tr><td>HARD_TERMINATION</td><td>Hard Termination</td><td>پیگیری قطع در موعد انقضا بدون Grace عادی.</td></tr>
+      <tr><td>GRACE_PERIOD</td><td>Grace Period</td><td>مهلت محدود نشست موجود پس از انقضا.</td></tr>
+      <tr><td>FINISH_EXISTING_SESSION</td><td>Finish Existing Session</td><td>اتمام طبیعی نشست موجود تا سقف تعیین‌شده.</td></tr>
+      <tr><td>Security Revoke</td><td>Security Revocation</td><td>لغو به علت امنیتی؛ مقدم بر مهلت عادی.</td></tr>
+      <tr><td>Pending / Failed / Unknown</td><td>Operation State</td><td>در انتظار نتیجه / شکست / نتیجه نامعلوم.</td></tr>
+      <tr><td>Audit Trail</td><td>Audit Trail</td><td>تاریخچه قابل پیگیری رخدادها، عامل و تصمیم.</td></tr>
+      <tr><td>Retention / Legal Hold</td><td>Retention / Legal Hold</td><td>مدت نگهداری / جلوگیری کنترل‌شده از حذف مدرک.</td></tr>
+      <tr><td>Redaction</td><td>Evidence Redaction</td><td>حذف یا پوشاندن داده حساس از نسخه مجاز مدرک؛ پیشرفته در Should M07.</td></tr>
+      <tr><td>OCR</td><td>Optical Character Recognition</td><td>استخراج متن از تصویر؛ خارج MVP.</td></tr>
+      <tr><td>API / UI</td><td>Application Programming Interface / User Interface</td><td>رابط برنامه‌نویسی / رابط کاربری.</td></tr>
+      <tr><td>Adapter / Provider</td><td>Integration Adapter / Service Provider</td><td>واسط یکپارچه‌سازی / موتور واقعی قابلیت.</td></tr>
+      <tr><td>OS</td><td>Operating System</td><td>سیستم‌عامل مقصد.</td></tr>
+      <tr><td>Retry / Reconciliation</td><td>Retry / Reconciliation</td><td>تلاش مجدد کنترل‌شده / تطبیق وضعیت واقعی و مورد انتظار.</td></tr>
+      <tr><td>Heartbeat</td><td>Health Heartbeat</td><td>علامت دوره‌ای سلامت؛ به تنهایی اثبات ضبط کامل یا فعالیت کاربر نیست.</td></tr>
+      <tr><td>HA</td><td>High Availability</td><td>دسترس‌پذیری بالا.</td></tr>
+      <tr><td>RTO / RPO</td><td>Recovery Time Objective / Recovery Point Objective</td><td>هدف زمان بازیابی / میزان قابل قبول از دست رفتن داده.</td></tr>
+      <tr><td>MVP / PoC</td><td>Minimum Viable Product / Proof of Concept</td><td>کمینه محصول / آزمون امکان‌پذیری فنی.</td></tr>
+      <tr><td>FR / AC / QA</td><td>Functional Requirement / Acceptance Criteria / Quality Assurance</td><td>نیازمندی عملکردی / معیار پذیرش / تضمین کیفیت.</td></tr>
+      <tr><td>MoSCoW</td><td>Must / Should / Could / Won't</td><td>روش اولویت‌بندی قابلیت‌ها.</td></tr>
+      <tr><td>Lab / Production</td><td>Laboratory / Production Environment</td><td>محیط آزمون / محیط عملیاتی.</td></tr>
+      <tr><td>Not Run / Blocked</td><td>Test Execution Status</td><td>آزمون اجرا نشده / پیش‌شرط لازم برای اجرا فراهم نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
 </article><section class="related"><h2>اسناد مرتبط</h2><div class="related-links"><a href="00-overview.html">نمای کلی MVP</a><a href="../04-decisions/02-open-decisions.html">تصمیمات باز</a><a href="../03-architecture/reference-architecture.html">معماری مرجع</a><a href="../04-decisions/01-decision-register.html">ثبت تصمیمات</a><a href="../07-execution/poc-and-roadmap.html">نقشه راه و PoC</a></div></section><nav aria-label="پیمایش ترتیبی" class="pager"><a href="M07-audit.html" title="M07 — ممیزی و شواهد"><small>سند بعدی ←</small><strong>M07 — ممیزی و شواهد</strong></a><a href="M05-vault.html" title="M05 — خزانه و اعتبارنامه"><small>→ سند قبلی</small><strong>M05 — خزانه و اعتبارنامه</strong></a></nav><div class="footer"><a href="#top">بازگشت به بالای صفحه ↑</a> · مجموعه مستندات پروژه · v0.4</div></main></div></div><script>(()=>{const body=document.body, q=document.getElementById('file-filter'),items=[...document.querySelectorAll('.nav-item')],groups=[...document.querySelectorAll('.global-nav details')];q.addEventListener('input',()=>{let v=q.value.trim().toLowerCase();items.forEach(a=>a.hidden=!!v&&!a.textContent.toLowerCase().includes(v));groups.forEach(g=>{g.hidden=!!v&&![...g.querySelectorAll('.nav-item')].some(a=>!a.hidden);if(v&&!g.hidden)g.open=true})});const current=document.querySelector('.nav-item.current');if(current){const nav=document.querySelector('.global-nav');nav.scrollTop=Math.max(0,current.offsetTop-nav.clientHeight*.45)}document.getElementById('toggle-nav').onclick=()=>{const open=body.classList.toggle('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded',String(open))};document.getElementById('large').onclick=()=>{const on=body.classList.toggle('large');document.getElementById('large').setAttribute('aria-pressed',String(on))};document.getElementById('print').onclick=()=>window.print();document.addEventListener('keydown',e=>{if(e.key==='Escape'){body.classList.remove('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded','false')}});})();</script></body></html>
