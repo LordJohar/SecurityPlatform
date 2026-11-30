@@ -11,66 +11,1064 @@
 html body,html body .site-shell,html body .work,html body .global-nav,html body .doc-content,html body .doc-content table,html body .local-toc,html body .toolbar,html body .page-head,html body .related,html body .pager,html body .footer,html body button,html body input,html body select,html body textarea {font-family:Vazir,Vazirmatn,"Portal Vazir",Tahoma,"Segoe UI",Arial,sans-serif !important;}
 /* Keep commands and identifiers legible and aligned. */
 html body .doc-content pre,html body .doc-content code,html body .doc-content kbd,html body .doc-content samp {font-family:Consolas,"Courier New",monospace !important;}
-</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a class="nav-item" href="../00-original/enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a class="nav-item" href="M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a class="nav-item" href="M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a class="nav-item" href="M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a class="nav-item" href="M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a aria-current="page" class="nav-item current" href="M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a class="nav-item" href="M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a class="nav-item" href="M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a class="nav-item" href="M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a class="nav-item" href="M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="M06-sessions.html" title="M06 — نشست ممتاز">← بعدی</a><a class="tool" href="M04-accounts.html" title="M04 — حساب‌های ممتاز">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">مشخصات محصول و MVP · 10/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 10 / 56 · مشخصات محصول و MVP</div><h1>M05 — Vault &amp; Credential Management</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۳</span><span>نسخه تجمیعی / خط مبنای طراحی</span><span>۸ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:17.86%"></span></div></header><details class="local-toc" id="contents" open=""><summary>فهرست مطالب همین سند</summary><ul class="toc-links"><li><a class="" href="#sec-01">M05-DEC-01..10</a></li><li><a class="" href="#sec-02">VAULT-001..018</a></li><li><a class="" href="#sec-03">باز</a></li></ul></details><article class="doc-content" id="doc">
-<p>OpenBao نامزد اولیه، نه PAM کامل و نه انتخاب قطعی. ذخیره رمزنگاری‌شده، KV v2، ACL، نسخه و Audit با Vault؛ orchestration اختصاصی برای checkout/injection/rotation/verification/reconciliation. Worker و Broker با scope مستقل.</p>
-<p>Permissionها: Use، Reveal، Rotate، Verify، Reconcile، Manage Policy، View Metadata، Emergency Retrieve. Use ≠ Reveal؛ تزریق سمت سرور پیش‌فرض. Reveal صریح، MFA، دلیل و Audit، rotation بعد از افشا طبق سیاست. Check-in راز مشاهده‌شده را از حافظه حذف نمی‌کند. Exclusive Checkout پیش‌فرض پیشنهادی حساس؛ Concurrent Access محدود و Restricted Reveal.</p>
-<p>Rotation: دستی، scheduled، پس از reveal، پس از session/grant در صورت سیاست، incident، maintenance window. پیش‌بررسی/قفل → stage امن credential جدید → تغییر مقصد → verify → commit نسخه → audit/release. تراکنش بین مقصد و Vault اتمیک نیست؛ state پایدار و reconciliation ضروری. Pending، Pre-check Failed، Rotating، Verification Pending، Synchronized، Failed، Unknown State، Out of Sync، Reconciliation Required. در unknown state retry کور ممنوع؛ حساب تا رفع ناسازگاری محدود شود.</p>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th>گروه</th>
-<th>Must</th>
-<th>Should</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Vault</td>
-<td>storage/encryption/version/ACL</td>
-<td>KMS/HSM</td>
-</tr>
-<tr>
-<td>Access</td>
-<td>injection، checkout/check-in، reveal policy</td>
-<td>advanced checkout</td>
-</tr>
-<tr>
-<td>Rotation</td>
-<td>manual/scheduled/selected Linux &amp; Windows</td>
-<td>adapter بیشتر</td>
-</tr>
-<tr>
-<td>Verification</td>
-<td>آزمون و تشخیص شکست</td>
-<td>target health advanced</td>
-</tr>
-<tr>
-<td>Reconciliation</td>
-<td>تشخیص و بازیابی کنترل‌شده</td>
-<td>خودکار در مقصد بیشتر</td>
-</tr>
-<tr>
-<td>Lifecycle</td>
-<td>expiry/version/lock</td>
-<td>بررسی dynamic منتخب، نه عرضه MVP</td>
-</tr>
-<tr>
-<td>Security</td>
-<td>MFA، Audit، scoped short-lived tokens، TLS، no secret logging</td>
-<td>risk advanced</td>
-</tr>
-<tr>
-<td>Recovery</td>
-<td>backup، restore، seal/unseal، break-glass</td>
-<td>failover advanced</td>
-</tr>
-</tbody>
-</table></div>
-<p>عدم استفاده روزمره Root Token؛ Vault Admin از Platform Admin جدا؛ کلیدهای recovery/unseal امن؛ restore قبل از credential واقعی. Dynamic credentials، PKI جامع، service-account rotation و certificate lifecycle خارج MVP.</p>
-<h2 id="sec-01">M05-DEC-01..10</h2>
-<p>OpenBao قابل جایگزینی؛ عدم ساخت crypto/vault؛ تفکیک مجوزها؛ injection اصلی؛ rotation منتخب Linux/Windows؛ منع تغییر وابستگی ناشناخته؛ verify مستقل؛ state پایدار؛ جداسازی admin/reveal؛ backup/restore/break-glass پیش از بهره‌برداری.</p>
-<h2 id="sec-02">VAULT-001..018</h2>
-<p>ذخیره امن؛ deny خواندن؛ injection بدون افشا؛ reveal policy؛ manual rotation؛ scheduled؛ verify؛ detect failure؛ بازیابی شکست بین مقصد/Vault؛ lock concurrency؛ منع dependency ناشناخته؛ no secrets logs/tickets؛ scoped token؛ restore؛ break-glass؛ منع اتصال فاقد credential؛ checkout concurrency؛ audit حساس.</p>
-<h2 id="sec-03">باز</h2>
-<p>نسخه، topology، unseal، adapter، reconciliation هر OS، concurrency، لایسنس/توزیع.</p>
+</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a class="nav-item" href="../00-original/enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a class="nav-item" href="M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a class="nav-item" href="M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a class="nav-item" href="M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a class="nav-item" href="M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a aria-current="page" class="nav-item current" href="M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a class="nav-item" href="M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a class="nav-item" href="M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a class="nav-item" href="M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a class="nav-item" href="M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="M06-sessions.html" title="M06 — نشست ممتاز">← بعدی</a><a class="tool" href="M04-accounts.html" title="M04 — حساب‌های ممتاز">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">مشخصات محصول و MVP · 10/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 10 / 56 · مشخصات محصول و MVP</div><h1>M05 — Vault &amp; Credential Management</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۴</span><span>مشخصات عملکردی M05 / بازنویسی</span><span>۹ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:17.86%"></span></div></header><details class="local-toc" id="contents" open="">
+  <summary>فهرست مطالب همین سند</summary>
+  <ul class="toc-links">
+    <li><a href="#summary">۰۱ — خلاصه مدیریتی</a></li>
+    <li><a href="#intro">۰۲ — معرفی به زبان ساده</a></li>
+    <li><a href="#problem">۰۳ — مسئله و نیاز سازمان</a></li>
+    <li><a href="#objectives">۰۴ — اهداف و شاخص‌های موفقیت</a></li>
+    <li><a href="#scope">۰۵ — محدوده مسئولیت و پوشش</a></li>
+    <li><a href="#actors">۰۶ — نقش‌ها و مسئولیت‌ها</a></li>
+    <li><a href="#concepts">۰۷ — مفاهیم پایه</a></li>
+    <li><a href="#architecture">۰۸ — معماری مفهومی و مدل اطلاعات</a></li>
+    <li><a href="#sec-01">۰۹ — تصمیمات طراحی (خط مبنای تفویض‌شده)</a></li>
+    <li><a href="#requirements">۱۰ — نیازمندی‌های عملکردی</a></li>
+    <li><a href="#rules">۱۱ — قوانین کسب‌وکار و مدل Permission</a></li>
+    <li><a href="#workflows">۱۲ — جریان‌های کاری و چرخه Rotation</a></li>
+    <li><a href="#use-cases">۱۳ — سناریوهای واقعی نمونه</a></li>
+    <li><a href="#security">۱۴ — الزامات امنیتی</a></li>
+    <li><a href="#failures">۱۵ — رفتار هنگام خرابی</a></li>
+    <li><a href="#nfr">۱۶ — الزامات غیرعملکردی</a></li>
+    <li><a href="#dependencies">۱۷ — ارتباط با سایر ماژول‌ها</a></li>
+    <li><a href="#priorities">۱۸ — اولویت‌بندی MoSCoW (حفظ خط مبنا)</a></li>
+    <li><a href="#out-of-scope">۱۹ — خارج از محدوده MVP</a></li>
+    <li><a href="#sec-02">۲۰ — معیارهای پذیرش تفصیلی (Acceptance Criteria)</a></li>
+    <li><a href="#sec-03">۲۱ — تصمیمات باز</a></li>
+    <li><a href="#glossary">۲۲ — واژه‌نامه (Glossary)</a></li>
+  </ul>
+</details><article class="doc-content" id="doc">
+  <h2 id="summary">۰۱ — خلاصه مدیریتی</h2>
+  <p>M05 مسئول حفاظت و مدیریت چرخه اعتبارنامه‌های حساس است؛ از نگهداری امن رمز و کلید تا استفاده کنترل‌شده، تغییر دوره‌ای، بررسی نتیجه و بازیابی در صورت شکست. هدف آن است که کاربر مجاز بتواند کار خود را انجام دهد، بدون اینکه لزوماً رمز حساب مقصد را ببیند یا در اختیار داشته باشد.</p>
+<p>برای نمونه، پیمانکار برای اتصال به سرور Linux آزمایشی از هویت شخصی خود و مجوز دو ساعته استفاده می‌کند. کارگزار نشست (Broker) اعتبارنامه را از مسیر امن دریافت و به مقصد ارائه می‌کند؛ پیمانکار رمز را دریافت نمی‌کند. پس از پایان دسترسی، تغییر رمز فقط در صورت سیاست معتبر، پوشش آزموده و بررسی وابستگی انجام می‌شود.</p>
+<p>ریسک اصلی صرفاً سرقت رمز نیست. اگر رمز مقصد تغییر کند ولی خزانه از نتیجه مطلع نشود، ممکن است دسترسی مدیران یا سرویس از بین برود. به همین دلیل تشخیص وضعیت نامعلوم، جلوگیری از تکرار کور عملیات و بازیابی کنترل‌شده بخشی از هسته طراحی هستند.</p>
+<div class="warning-note">وضعیت: خط مبنای طراحی تفویض‌شده M05 شامل ۱۰ تصمیم، ۸ گروه Must/Should و ۱۸ معیار پذیرش است. جزئیات جدید، شناسه‌های FR و آزمون‌های تکمیلی پیشنهاد طراحی‌اند. OpenBao گزینه اولیه و قابل جایگزینی است؛ نسخه، لایسنس، پوشش واقعی و توپولوژی نهایی نشده‌اند. هیچ آزمون عملی یا قابلیت پیاده‌سازی‌شده ادعا نمی‌شود.</div>
+
+  <h2 id="intro">۰۲ — معرفی به زبان ساده</h2>
+  <p>خزانه اعتبارنامه (Credential Vault) مانند گاوصندوق دیجیتال است. داشتن کلید ورود به ساختمان (هویت کاربر) به معنی اجازه باز کردن تمام گاوصندوق‌ها نیست. ممکن است کاربر اجازه استفاده از کلید یک سرور را داشته باشد، اما اجازه دیدن یا کپی کردن آن کلید را نداشته باشد.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">مفهوم</th><th scope="col">معنی</th><th scope="col">مثال</th></tr></thead>
+    <tbody>
+      <tr><td>Credential — اعتبارنامه</td><td>رمز، کلید یا سازوکار اثبات اجازه ورود به حساب.</td><td>رمز حساب مدیریتی آزمایشی.</td></tr>
+      <tr><td>Vault — خزانه</td><td>سامانه نگهداری امن و کنترل دسترسی به اعتبارنامه.</td><td>OpenBao گزینه اولیه.</td></tr>
+      <tr><td>Use — استفاده</td><td>استفاده از راز برای عملیات مجاز بدون الزام نمایش آن.</td><td>تزریق رمز به Broker برای SSH.</td></tr>
+      <tr><td>Reveal — مشاهده</td><td>تحویل صریح مقدار راز به فرد مجاز.</td><td>مدیر مجاز با MFA و دلیل، رمز را دریافت می‌کند.</td></tr>
+      <tr><td>Rotation — تغییر اعتبارنامه</td><td>تغییر کنترل‌شده رمز/کلید در مقصد و به‌روز کردن خزانه.</td><td>تعویض رمز حساب انسانی منتخب پس از بررسی.</td></tr>
+      <tr><td>Verification / Reconciliation</td><td>بررسی معتبر بودن راز در مقصد / تطبیق وضعیت خزانه و مقصد هنگام اختلاف.</td><td>تشخیص اینکه تغییر رمز واقعاً انجام شده یا وضعیت نامعلوم است.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Vault خود یک محصول کامل PAM نیست. کنترل هویت، درخواست و تأیید، موجودی حساب، نشست و شواهد توسط ماژول‌های دیگر انجام می‌شود.</p>
+
+
+  <h2 id="problem">۰۳ — مسئله و نیاز سازمان</h2>
+  <ul>
+  <li>ذخیره رمزهای حساس در فایل، تیکت، حافظه مرورگر، پیام‌رسان یا اسکریپت‌های بدون حفاظت.</li>
+  <li>استفاده از حساب مشترک بدون تشخیص فرد و عملیات مجاز.</li>
+  <li>افشای رمز به هر فردی که صرفاً اجازه اتصال دارد.</li>
+  <li>تغییر رمز بدون شناخت وابستگی یا تغییر هم‌زمان توسط چند عامل، با احتمال توقف سرویس.</li>
+  <li>شکست میان تغییر واقعی مقصد و ثبت نسخه جدید در خزانه؛ گزارش موفقیت کاذب یا از دست رفتن اعتبارنامه معتبر.</li>
+  <li>بازیابی نسخه قدیمی خزانه و استفاده از رمز نامعتبر یا مجوز لغوشده.</li>
+  <li>اختیار بسیار وسیع برای Worker، Broker یا مدیر Vault و نبود کنترل مستقل عملیات حساس.</li>
+</ul>
+<p>M05 این مشکلات را با خزانه موجود، تفکیک دقیق Permission، تزریق سمت سرور، قفل عملیات تغییر، وضعیت ماندگار و تطبیق کنترل‌شده برطرف می‌کند. حفاظت از دسترسی خارج از مسیر پلتفرم و رفتار نشست مقصد به همکاری M02/M06 وابسته است.</p>
+
+
+  <h2 id="objectives">۰۴ — اهداف و شاخص‌های موفقیت</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">هدف</th><th scope="col">روش سنجش پیشنهادی</th></tr></thead>
+    <tbody>
+      <tr><td>حفاظت از راز</td><td>آزمون نبود مقدار راز در Inventory، DB اختصاصی، مرورگر در مسیر Use، تیکت و لاگ؛ آزمون رد خواندن خارج Scope.</td></tr>
+      <tr><td>استفاده بدون افشا</td><td>اتصال موفق در Lab از طریق تزریق سمت سرور و بررسی پاسخ‌ها/داده مرورگر و Broker.</td></tr>
+      <tr><td>تفکیک اختیار</td><td>آزمون مستقل Use، Reveal، Rotate، Verify و Reconcile و سایر Permissionها.</td></tr>
+      <tr><td>تغییر امن</td><td>Rotation منتخب با پیش‌بررسی، قفل، ثبت نسخه، Verify مستقل و تطبیق با مقصد واقعی.</td></tr>
+      <tr><td>بازیابی شکست</td><td>تزریق خطا در هر مرز تغییر مقصد و commit؛ عدم retry کور و عدم از دست رفتن داده لازم بازیابی.</td></tr>
+      <tr><td>کنترل هم‌زمانی</td><td>آزمون Checkout انحصاری/محدود و رقابت تغییر/استفاده با سیاست معتبر.</td></tr>
+      <tr><td>آمادگی Recovery</td><td>بازیابی Vault و کلیدهای لازم در Lab؛ تطبیق اعتبارنامه‌ها و عدم احیای Grant لغوشده.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>آستانه زمان تغییر، Verify، ظرفیت هم‌زمانی، RTO/RPO و رفتار Failover پس از PoC مشخص می‌شود. معیار موفقیت صرفاً دریافت پاسخ HTTP موفق نیست.</p>
+
+
+  <h2 id="scope">۰۵ — محدوده مسئولیت و پوشش</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">در محدوده M05</th><th scope="col">در ماژول دیگر</th></tr></thead>
+    <tbody>
+      <tr><td>ذخیره امن، نسخه، ACL و چرخه Credential</td><td>M04 اطلاعات حساب، مالکیت، حساسیت و Reference.</td></tr>
+      <tr><td>Use/Reveal، Checkout/Check-in و سیاست Rotation</td><td>M01 هویت، MFA و اختیار؛ M03 Grant و Approval.</td></tr>
+      <tr><td>تزریق سمت سرور و کنترل دریافت راز توسط اجزای مجاز</td><td>M06 اجرای نشست و Broker؛ M02 جلوگیری از مسیر مستقیم غیرمجاز.</td></tr>
+      <tr><td>Rotation/Verify/Reconcile برای مقصد منتخب</td><td>M09 قرارداد Adapter و وضعیت قابلیت؛ M04 Dependency Review.</td></tr>
+      <tr><td>ثبت رخداد حساس بدون مقدار راز</td><td>M07 نگهداری و کنترل دسترسی به شواهد.</td></tr>
+      <tr><td>Backup/Restore، Seal/Unseal و Break-glass خزانه</td><td>M10 استقرار، زیرساخت، پایش و بازیابی کل محصول.</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">مورد</th><th scope="col">محدوده MVP</th></tr></thead>
+    <tbody>
+      <tr><td>حساب انسانی Linux/Windows منتخب</td><td>ذخیره، Use و Rotation فقط در ماتریس قابلیت آزموده‌شده و پس از بررسی وابستگی.</td></tr>
+      <tr><td>حساب انسانی AD منتخب</td><td>محدوده دقیق Adapter و تغییر اعتبارنامه دامنه باز؛ ثبت حساب در M04 به معنی پشتیبانی Rotation نیست.</td></tr>
+      <tr><td>SQL، Service/Application، API/Machine</td><td>در M04 ثبت و وابستگی؛ بدون تغییر خودکار در MVP. قابلیت نگهداری یا استفاده ویژه فقط پس از تعیین Scope و پوشش معتبر؛ تعهد عملیاتی جدید ایجاد نمی‌شود.</td></tr>
+      <tr><td>Shared / Emergency</td><td>تحت سیاست خاص، Scope، کنترل هم‌زمانی و بررسی قابلیت؛ Emergency Retrieve مستقل از Use روزمره.</td></tr>
+      <tr><td>Dynamic Credentials، PKI جامع، چرخه گواهی</td><td>خارج MVP؛ بررسی Dynamic منتخب در Should فقط تحقیق/PoC، نه عرضه.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="actors">۰۶ — نقش‌ها و مسئولیت‌ها</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">نقش</th><th scope="col">مسئولیت و محدودیت</th></tr></thead>
+    <tbody>
+      <tr><td>Account Owner / Technical Owner</td><td>تعیین کاربری و وابستگی حساب، تأیید بررسی و اثر تغییر در M04.</td></tr>
+      <tr><td>Requester / Operator</td><td>استفاده از حساب با Grant معتبر؛ بدون حق Reveal یا Rotation ضمنی.</td></tr>
+      <tr><td>Vault Admin</td><td>اداره سیاست و سلامت خزانه؛ حق Reveal روزمره از نقش مدیریت به‌صورت خودکار ناشی نشود.</td></tr>
+      <tr><td>Platform Admin</td><td>مدیریت پلتفرم؛ جدا از Vault Admin و اختیار خواندن راز.</td></tr>
+      <tr><td>Security Approver</td><td>بررسی درخواست حساس و شرایط Reveal/Rotation/Emergency طبق سیاست.</td></tr>
+      <tr><td>Rotation Worker</td><td>هویت سرویس محدود برای عملیات تغییر منتخب و بررسی نتیجه؛ نه Token مدیریتی سراسری.</td></tr>
+      <tr><td>Session Broker</td><td>دریافت راز فقط برای نشست و حساب مجاز، با اعتبار محدود و کوتاه‌عمر.</td></tr>
+      <tr><td>Reconciliation Operator</td><td>رسیدگی مجاز به ناسازگاری با Scope و شواهد؛ نه تغییر آزاد مقصد.</td></tr>
+      <tr><td>Recovery Custodian</td><td>نگهداری کنترل‌شده مواد بازیابی و Unseal؛ تفکیک از استفاده روزمره.</td></tr>
+      <tr><td>Auditor</td><td>مشاهده متادیتا و شواهد مجاز، نه محتوای راز.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>ریزنقش‌ها نمونه طراحی‌اند؛ ماتریس تفکیک وظایف و نحوه تأیید هر عملیات با M01/M03 در طراحی تفصیلی تثبیت خواهد شد.</p>
+
+
+  <h2 id="concepts">۰۷ — مفاهیم پایه</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">مفهوم</th><th scope="col">توضیح ساده</th></tr></thead>
+    <tbody>
+      <tr><td>KV v2</td><td>مدل نگهداری کلید/مقدار نسخه‌دار در نامزد Vault؛ نحوه استفاده در PoC بررسی شود.</td></tr>
+      <tr><td>ACL</td><td>فهرست یا سیاست کنترل اختیار روی مسیر و عملیات مشخص.</td></tr>
+      <tr><td>Encryption at Rest / in Transit</td><td>حفاظت رمزنگاری داده ذخیره‌شده / داده در حال انتقال.</td></tr>
+      <tr><td>Credential Reference</td><td>شناسه غیرمحرمانه اعتبارنامه در Inventory؛ مالک راز نیست.</td></tr>
+      <tr><td>Injection</td><td>ارائه سمت سرور اعتبارنامه به جزء مجاز اتصال، بدون بازگرداندن مقدار به کاربر در مسیر Use.</td></tr>
+      <tr><td>Checkout / Check-in</td><td>اختصاص و آزادسازی حق استفاده طبق سیاست؛ Check-in رمز دیده‌شده را از حافظه فرد پاک نمی‌کند.</td></tr>
+      <tr><td>Exclusive / Concurrent</td><td>یک دارنده حق استفاده هم‌زمان / چند استفاده محدود طبق سیاست؛ مستقل از تعداد Grantها.</td></tr>
+      <tr><td>Restricted Reveal</td><td>مشاهده صریح راز تحت مجوز، MFA، دلیل و ثبت رخداد.</td></tr>
+      <tr><td>Scoped Short-lived Token</td><td>اعتبار سرویس محدود به عملیات/مسیر/زمان مشخص.</td></tr>
+      <tr><td>Seal / Unseal</td><td>وضعیت بسته یا آماده عملیات خزانه؛ بازگشایی فقط با مواد و روش معتبر Recovery.</td></tr>
+      <tr><td>Staging / Commit</td><td>نگهداری امن نسخه جدید پیش از تغییر / ثبت آن به عنوان نسخه قابل استفاده پس از احراز نتیجه.</td></tr>
+      <tr><td>Unknown State / Out of Sync</td><td>نامعلوم بودن نتیجه / مشاهده ناسازگاری خزانه با مقصد.</td></tr>
+      <tr><td>Atomic Transaction</td><td>عملیاتی که کامل انجام می‌شود یا هیچ اثر ندارد؛ تغییر مقصد و خزانه یک تراکنش اتمیک مشترک نیستند.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="architecture">۰۸ — معماری مفهومی و مدل اطلاعات</h2>
+  <p>OpenBao در خط مبنا نامزد اولیه Vault است؛ ذخیره رمزنگاری‌شده، KV v2، ACL، نسخه و Audit از موتور موجود انتظار می‌روند و در نسخه منتخب باید اعتبارسنجی شوند. منطق اختصاصی محصول شامل سیاست Credential، Checkout، Injection، هماهنگی Rotation، Verify و Reconcile است؛ قرار نیست موتور رمزنگاری یا Vault از صفر ساخته شود.</p>
+<svg viewBox="0 0 800 430" role="img" aria-labelledby="vault-diagram-title" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;height:auto;display:block;margin:auto">
+  <title id="vault-diagram-title">Conceptual credential orchestration, vault, broker and rotation worker</title>
+  <defs><marker id="vault-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#14675f"/></marker></defs>
+  <g fill="#e6efed" stroke="#86a9a2"><rect x="20" y="12" width="240" height="48" rx="8"/><rect x="280" y="12" width="240" height="48" rx="8"/><rect x="540" y="12" width="240" height="48" rx="8"/><rect x="240" y="102" width="320" height="62" rx="8"/><rect x="20" y="213" width="235" height="60" rx="8"/><rect x="280" y="213" width="240" height="60" rx="8"/><rect x="545" y="213" width="235" height="60" rx="8"/><rect x="20" y="345" width="235" height="49" rx="8"/><rect x="280" y="345" width="240" height="49" rx="8"/><rect x="545" y="345" width="235" height="49" rx="8"/></g>
+  <g font-family="Arial,sans-serif" font-size="14" fill="#172b36" text-anchor="middle"><text x="140" y="32">M01 / M03</text><text x="140" y="49" font-size="12">Identity / Permission / Grant</text><text x="400" y="32">M04 Inventory</text><text x="400" y="49" font-size="12">Account / dependency / reference</text><text x="660" y="32">M08 Portal</text><text x="660" y="49" font-size="12">Metadata / authorized requests</text><text x="400" y="125">M05 Credential Orchestrator</text><text x="400" y="145" font-size="12">Policy / lock / operation state</text><text x="137" y="236">M06 Session Broker</text><text x="137" y="254" font-size="12">Scoped use / injection</text><text x="400" y="236">Vault Provider (OpenBao candidate)</text><text x="400" y="254" font-size="12">Encrypted secret / ACL / versions</text><text x="662" y="236">Rotation / Verify Worker</text><text x="662" y="254" font-size="12">Scoped target adapter</text><text x="137" y="375">Authorized session target</text><text x="400" y="365">M07 / M10</text><text x="400" y="383" font-size="12">Audit metadata / recovery</text><text x="662" y="375">Selected managed target</text></g>
+  <g fill="none" stroke="#14675f" stroke-width="2" marker-end="url(#vault-arrow)"><path d="M140 60 V80 H320 V102"/><path d="M400 60 V102"/><path d="M660 60 V80 H480 V102"/><path d="M320 164 V188 H137 V213"/><path d="M400 164 V213"/><path d="M480 164 V188 H662 V213"/><path d="M280 243 H255"/><path d="M520 243 H545"/><path d="M137 273 V345"/><path d="M400 273 V345"/><path d="M662 273 V345"/></g>
+</svg><p>فلش‌ها رابطه منطقی و وابستگی را نمایش می‌دهند؛ مسیر دقیق شبکه، مدل Token و API نهایی نیستند. جریان Secret در مسیر Use محدود به Vault و Broker/Worker مجاز سمت سرور است؛ Portal و M04 فقط متادیتا یا Reference لازم را دریافت می‌کنند. مسیر Reveal صریح جدا و تحت سیاست است.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شیء مفهومی پیشنهادی</th><th scope="col">فیلدها و حدود</th></tr></thead>
+    <tbody>
+      <tr><td>Credential Metadata</td><td>credential ID/reference، Account ID، نوع، policy ID، نسخه جاری قابل استفاده، وضعیت، زمان آخرین Verify/Rotation؛ بدون مقدار راز.</td></tr>
+      <tr><td>Secret Version</td><td>نسخه محافظت‌شده در Vault؛ نسخه staged و نسخه جاری از نظر استفاده تفکیک شوند. سیاست نسخه/حذف/نگهداری باز است.</td></tr>
+      <tr><td>Checkout</td><td>checkout ID، identity/grant/session، account/credential reference، mode، آغاز/پایان، وضعیت و علت آزادسازی.</td></tr>
+      <tr><td>Rotation Operation</td><td>operation ID، account، expected version، protected staged reference، lock/fencing reference، مرحله، نتیجه و زمان؛ بدون راز در DB اختصاصی.</td></tr>
+      <tr><td>Verification Result</td><td>شناسه نسخه/عملیات، مقصد و روش آزمون، زمان، نتیجه Success/Failure/Unknown و شواهد پاک‌سازی‌شده.</td></tr>
+      <tr><td>Recovery Record</td><td>شناسه عملیات، وضعیت واقعی مشاهده‌شده، تصمیم عامل مجاز، شواهد و نتیجه تطبیق؛ بدون ثبت کلیدهای بازیابی یا راز.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>مدل بالا پیشنهاد طراحی است، نه Schema قطعی یا ادعای قابلیت Native موتور. قابلیت ذخیره امن staged، کنترل نسخه هم‌زمان و قرارداد Worker باید در PoC اثبات شود؛ راه‌حل نباید راز را به پایگاه داده اختصاصی منتقل کند.</p>
+
+
+  <h2 id="sec-01">۰۹ — تصمیمات طراحی (خط مبنای تفویض‌شده)</h2>
+  <h3 id="m05-dec-01"><code>M05-DEC-01</code> — OpenBao گزینه اولیه قابل جایگزینی</h3>
+<p><strong>شرح:</strong> استفاده از Provider موجود برای نگهداری و کنترل راز، پشت قرارداد Adapter.</p>
+<p><strong>دلیل و اثر:</strong> کاهش ریسک ساخت Vault از ابتدا و امکان تغییر Provider؛ نسخه، Edition، حقوق توزیع و API باز.</p>
+
+<h3 id="m05-dec-02"><code>M05-DEC-02</code> — عدم ساخت Crypto/Vault اختصاصی</h3>
+<p><strong>شرح:</strong> موتور رمزنگاری و نگهداری امن از راهکار معتبر؛ محصول مالک سیاست و هماهنگی عملیات است.</p>
+<p><strong>دلیل و اثر:</strong> حفاظت از راز نیازمند موتور تخصصی و بررسی امنیت است؛ رمزنگاری دست‌ساز پذیرفته نیست.</p>
+
+<h3 id="m05-dec-03"><code>M05-DEC-03</code> — تفکیک Permissionها</h3>
+<p><strong>شرح:</strong> Use، Reveal، Rotate، Verify، Reconcile، Manage Policy، View Metadata، Emergency Retrieve مستقل باشند.</p>
+<p><strong>دلیل و اثر:</strong> کاربر مجاز به اتصال، مدیر سیاست یا اپراتور Verify نباید به‌صورت ضمنی اختیار مشاهده یا تغییر رمز بگیرد.</p>
+
+<h3 id="m05-dec-04"><code>M05-DEC-04</code> — Injection به‌عنوان مسیر اصلی</h3>
+<p><strong>شرح:</strong> ارائه راز سمت سرور به Broker مجاز؛ عدم بازگرداندن راز به مرورگر در Use؛ Reveal استثنایی و صریح.</p>
+<p><strong>دلیل و اثر:</strong> کاهش افشای غیرضروری و اتصال شخص به Grant و Session.</p>
+
+<h3 id="m05-dec-05"><code>M05-DEC-05</code> — Rotation منتخب Linux و Windows</h3>
+<p><strong>شرح:</strong> تغییر رمز دستی یا زمان‌بندی‌شده برای حساب انسانی منتخب، با Adapter آزموده و پیش‌شرط‌های معتبر.</p>
+<p><strong>دلیل و اثر:</strong> کنترل دامنه MVP؛ تغییر جامع Service Account، SQL و ماشین خودکار خارج محدوده.</p>
+
+<h3 id="m05-dec-06"><code>M05-DEC-06</code> — منع تغییر با وابستگی ناشناخته</h3>
+<p><strong>شرح:</strong> وضعیت و تازگی Dependency Review از M04 قبل از تغییر کنترل شود؛ Unknown مسدود.</p>
+<p><strong>دلیل و اثر:</strong> جلوگیری از قطع سرویس و تغییر حساب با کاربری نامعلوم؛ Approval جایگزین بررسی فنی نیست.</p>
+
+<h3 id="m05-dec-07"><code>M05-DEC-07</code> — Verify مستقل</h3>
+<p><strong>شرح:</strong> موفقیت تغییر فقط پس از بررسی معتبر مقصد و نسخه مورد نظر ثبت شود.</p>
+<p><strong>دلیل و اثر:</strong> پاسخ موفق فرمان یا ذخیره نسخه در Vault به تنهایی اثبات معتبر بودن Credential نیست.</p>
+
+<h3 id="m05-dec-08"><code>M05-DEC-08</code> — State پایدار و Reconciliation</h3>
+<p><strong>شرح:</strong> ثبت مراحل پیش و پس از تغییر، حفاظت نسخه staged و تطبیق در نتیجه نامعلوم؛ عدم Retry کور.</p>
+<p><strong>دلیل و اثر:</strong> تراکنش مشترک اتمیک وجود ندارد؛ Restart یا timeout نباید باعث تغییر دوم یا از دست رفتن دسترسی شود.</p>
+
+<h3 id="m05-dec-09"><code>M05-DEC-09</code> — جداسازی Admin از Reveal</h3>
+<p><strong>شرح:</strong> Vault Admin و Platform Admin جدا؛ مدیریت سیاست و مشاهده راز Permission مستقل؛ Root Token روزمره استفاده نشود.</p>
+<p><strong>دلیل و اثر:</strong> حداقل اختیار و کاهش اثر سوءاستفاده از مدیریت مرکزی.</p>
+
+<h3 id="m05-dec-10"><code>M05-DEC-10</code> — Backup/Restore/Break-glass پیش از بهره‌برداری</h3>
+<p><strong>شرح:</strong> طرح نگهداری مواد بازیابی، آزمون Restore در Lab و مسیر اضطراری کنترل‌شده پیش از استفاده Credential واقعی.</p>
+<p><strong>دلیل و اثر:</strong> Backup بدون کلید/روش بازیابی معتبر کافی نیست؛ Restore نیز تضمین نمی‌کند رمز قدیمی با مقصد فعلی منطبق باشد.</p>
+<p>Build: Orchestration، مدل Permission و وضعیت عملیات، سیاست Checkout/Rotation و قرارداد Verification. Integrate: Vault و Adapterهای مقصد. Reuse: M01، M03، M04، M06 و M07. جزئیات فناوری همچنان باز است.</p>
+
+
+  <h2 id="requirements">۱۰ — نیازمندی‌های عملکردی</h2>
+  <p>هشت گروه Must/Should سند پایه در این نسخه به ۳۴ ردیف قابل ردیابی (۲۶ Must و ۸ Should) بسط داده شده‌اند؛ این عدد شمارش جدید طراحی است، نه تعداد تاریخی مصوب. عبارت version در Vault و Lifecycle به ترتیب ذخیره نسخه و پیگیری آن در چرخه را پوشش می‌دهد و دو ردیف مستقل برای ردیابی دارد، نه دو موتور مستقل.</p>
+<h3>Vault</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M05-FR-01</code></td><td>storage</td><td>Secure Secret Storage</td><td>نگهداری مقدار راز فقط در Vault و عدم انتقال به Inventory یا DB اختصاصی.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-02</code></td><td>encryption</td><td>Encryption</td><td>حفاظت رمزنگاری داده ذخیره‌شده با موتور موجود؛ مدیریت کلید طبق طرح امنیتی.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-03</code></td><td>version</td><td>Secret Versioning</td><td>نسخه‌گذاری امن Credential و مرجع نسخه جاری؛ تاریخچه و نگهداری تحت سیاست.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-04</code></td><td>ACL</td><td>Vault ACL</td><td>محدود کردن مسیر/عملیات و هویت سرویس؛ عدم مجوز ضمنی به کل Vault.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-05</code></td><td>KMS/HSM</td><td>KMS / HSM Integration</td><td>بررسی اتصال زیرساخت مدیریت/حفاظت کلید در Should؛ قابلیت و لایسنس نیازمند آزمون.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Access</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M05-FR-06</code></td><td>injection</td><td>Server-side Injection</td><td>دریافت و استفاده توسط Broker مجاز و محدود به نشست/حساب؛ عدم تحویل راز در Use.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-07</code></td><td>checkout/check-in</td><td>Checkout / Check-in</td><td>اختصاص و آزادسازی حق استفاده با TTL و سیاست هم‌زمانی؛ عدم ادعای پاک شدن راز دیده‌شده.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-08</code></td><td>reveal policy</td><td>Restricted Reveal Policy</td><td>Reveal مستقل با MFA، دلیل، Scope و Audit؛ Rotation بعد از Reveal طبق سیاست و پوشش.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-09</code></td><td>advanced checkout</td><td>Advanced Checkout</td><td>سیاست‌های پیشرفته تخصیص و مدیریت رقابت؛ Should، نه تعهد MVP پایه.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Rotation</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M05-FR-10</code></td><td>manual</td><td>Manual Rotation</td><td>عملیات دستی درخواستی و مجاز روی حساب منتخب با Pre-check، قفل، Verify و ثبت نتیجه.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-11</code></td><td>scheduled</td><td>Scheduled Rotation</td><td>زمان‌بندی ماندگار و اجرای ایمن پس از بررسی شرایط و پنجره مجاز؛ عدم تغییر ناخواسته.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-12</code></td><td>selected Linux &amp; Windows</td><td>Selected Linux / Windows Rotation</td><td>پوشش حساب‌های انسانی و Adapterهای مشخص پس از آزمون؛ Service/SQL/Machine بدون تغییر خودکار.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-13</code></td><td>adapter بیشتر</td><td>Additional Rotation Adapters</td><td>افزایش پوشش مقصد پس از ارزیابی و آزمون؛ Should.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Verification</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M05-FR-14</code></td><td>آزمون</td><td>Independent Verification</td><td>بررسی مستقل انطباق Credential با مقصد صحیح، بدون عملیات غیرضروری یا افشای راز.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-15</code></td><td>تشخیص شکست</td><td>Verification Failure Detection</td><td>تفکیک موفق، شکست و نامعلوم؛ عدم تفسیر timeout به نامعتبر بودن قطعی رمز.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-16</code></td><td>target health advanced</td><td>Advanced Target Health</td><td>پایش پیشرفته سلامت و ریسک مقصد؛ Should.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Reconciliation</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M05-FR-17</code></td><td>تشخیص</td><td>Credential Drift Detection</td><td>شناسایی اختلاف یا نتیجه نامعلوم بین مقصد و نسخه جاری Vault؛ محدودسازی عملیات جدید مشمول.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-18</code></td><td>بازیابی کنترل‌شده</td><td>Controlled Reconciliation</td><td>تطبیق مبتنی بر شواهد، Scope و مسیر Recovery مصوب؛ عدم Retry کور یا Rollback بدون تأیید.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-19</code></td><td>خودکار در مقصد بیشتر</td><td>Broader Automated Reconciliation</td><td>خودکارسازی کنترل‌شده برای مقصدهای بیشتر پس از اثبات قابلیت؛ Should.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Lifecycle</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M05-FR-20</code></td><td>expiry</td><td>Credential Expiry</td><td>ثبت اعتبار/موعد بررسی و رفتار پایان اعتبار طبق سیاست؛ مستقل از Grant و Token.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-21</code></td><td>version</td><td>Credential Lifecycle Version Tracking</td><td>پیوند عملیات، نسخه قابل استفاده و نتیجه Verify؛ عدم انتخاب خودکار نسخه قدیمی.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-22</code></td><td>lock</td><td>Operation Lock</td><td>قفل عملیات حساس به ازای حساب/اعتبارنامه و کنترل مالکیت/نسخه؛ آزادسازی ناامن پس از Crash ممنوع.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-23</code></td><td>بررسی dynamic منتخب، نه عرضه MVP</td><td>Dynamic Credential Feasibility</td><td>فقط بررسی امکان‌پذیری Dynamic منتخب؛ عرضه Dynamic Credentials خارج MVP.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Security</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M05-FR-24</code></td><td>MFA</td><td>MFA for Sensitive Operations</td><td>MFA و احراز مرحله‌ای طبق M01 و سیاست Reveal/عملیات حساس؛ بدون اتکا به ورود عادی.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-25</code></td><td>Audit</td><td>Credential Audit</td><td>ثبت عامل، مرجع، نوع عملیات، نتیجه و زمان بدون مقدار راز؛ اتصال M07.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-26</code></td><td>scoped short-lived tokens</td><td>Scoped Short-lived Tokens</td><td>اعتبار کوتاه‌عمر و محدود برای Worker/Broker؛ ابطال و منع Root Token روزمره.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-27</code></td><td>TLS</td><td>Secure Transport</td><td>ارتباط امن با اعتبارسنجی طرف مقابل، بدون خاموش کردن کنترل گواهی در عملیات.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-28</code></td><td>no secret logging</td><td>No Secret Logging</td><td>عدم افشای راز در لاگ، تیکت، خطا، Trace، اعلان یا شواهد؛ آزمون پاک‌سازی.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-29</code></td><td>risk advanced</td><td>Advanced Risk Controls</td><td>تحلیل ریسک تکمیلی و سیاست‌های پیشرفته پس از اعتبارسنجی؛ Should.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Recovery</h3>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">عبارت خط مبنا</th><th scope="col">عنوان</th><th scope="col">رفتار مورد انتظار</th><th scope="col">اولویت</th></tr></thead>
+    <tbody>
+      <tr><td><code>M05-FR-30</code></td><td>backup</td><td>Vault Backup</td><td>پشتیبان معتبر و حفاظت‌شده شامل اطلاعات لازم بازیابی طبق Provider منتخب.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-31</code></td><td>restore</td><td>Vault Restore</td><td>آزمون بازیابی در محیط ایزوله و تطبیق با مقصد/Grant فعلی پیش از استفاده واقعی.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-32</code></td><td>seal/unseal</td><td>Seal / Unseal Management</td><td>مدیریت کنترل‌شده وضعیت و مواد لازم بازگشایی؛ عدم نگهداری ناامن کلیدها.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-33</code></td><td>break-glass</td><td>Controlled Break-glass Recovery</td><td>مسیر محدود و ثبت‌شده بازیابی اضطراری، مستقل از Use روزمره؛ بازبینی پس از رخداد.</td><td>M</td></tr>
+      <tr><td><code>M05-FR-34</code></td><td>failover advanced</td><td>Advanced Failover</td><td>پروفایل Failover پیشرفته پس از آزمون و تصمیم توپولوژی؛ Should.</td><td>S</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="rules">۱۱ — قوانین کسب‌وکار و مدل Permission</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">Permission مصوب خط مبنا</th><th scope="col">اجازه</th><th scope="col">به‌طور ضمنی اجازه نمی‌دهد</th></tr></thead>
+    <tbody>
+      <tr><td>Use</td><td>استفاده از اعتبارنامه در عملیات/نشست مجاز با Grant معتبر.</td><td>Reveal، Rotate یا مشاهده سایر رازها.</td></tr>
+      <tr><td>Reveal</td><td>مشاهده صریح راز مورد درخواست پس از احراز و کنترل سیاست.</td><td>مشاهده سایر حساب‌ها، تغییر رمز یا تداوم اختیار پس از انقضا.</td></tr>
+      <tr><td>Rotate</td><td>آغاز تغییر مجاز Credential منتخب پس از Pre-check.</td><td>خواندن راز در UI، تغییر حساب خارج Scope یا Service Account.</td></tr>
+      <tr><td>Verify</td><td>بررسی اعتبار نسخه و مقصد با روش مجاز.</td><td>Reveal یا Reset خودکار.</td></tr>
+      <tr><td>Reconcile</td><td>رسیدگی به اختلاف در محدوده عملیات بازیابی مصوب.</td><td>تغییر آزاد رمز، Rollback کور یا حذف تاریخچه.</td></tr>
+      <tr><td>Manage Policy</td><td>اداره سیاست و تنظیمات در دامنه اختیار.</td><td>Reveal، Use، دور زدن Approval یا دسترسی Root روزمره.</td></tr>
+      <tr><td>View Metadata</td><td>مشاهده اطلاعات غیرمحرمانه و وضعیت مجاز.</td><td>خواندن مقدار Secret یا کلید بازیابی.</td></tr>
+      <tr><td>Emergency Retrieve</td><td>دریافت اضطراری طبق سیاست خاص و مجوز معتبر با ثبت شواهد.</td><td>استفاده روزمره یا مجوز نامحدود.</td></tr>
+    </tbody>
+  </table>
+</div>
+<ul>
+  <li>وجود Account ID، Vault Reference، Grant یا نقش مدیر به‌تنهایی همه Permissionها را ایجاد نمی‌کند؛ کنترل سمت سرور و سیاست Vault مستقل لازم است.</li>
+  <li>Use مسیر پیش‌فرض است؛ Reveal اقدام صریح با MFA، دلیل و Audit و Rotation بعد از افشا طبق سیاست و پوشش آزموده انجام می‌شود.</li>
+  <li>Check-in، Logout یا لغو Grant مقدار رمز مشاهده‌شده را از حافظه انسان یا فایل خارج پلتفرم حذف نمی‌کند. Rotation کنترل‌شده می‌تواند اعتبار رمز قدیمی را تغییر دهد ولی لزوماً نشست موجود را قطع نمی‌کند.</li>
+  <li>Exclusive Checkout پیش‌فرض پیشنهادی حساب حساس است. Concurrent Access محدود فقط با سیاست معتبر؛ تعداد Grant با تعداد Checkout/Session یکسان نیست.</li>
+  <li>قفل Checkout و قفل Rotation اهداف متفاوت دارند. در زمان تغییر، تعارض نشست/استفاده/تغییر هم‌زمان مطابق سیاست و قابلیت واقعی مقصد کنترل شود؛ پایان TTL قفل عملیات به‌تنهایی اثبات پایان تغییر نیست.</li>
+  <li>قفل و کنترل نسخه باید از اثر Worker قدیمی یا عملیات هم‌زمان جلوگیری کنند. اگر قابلیت جلوگیری از عملیات دیررس در مقصد اثبات نشود، وضعیت نامعلوم مسدود و بازیابی کنترل‌شده لازم است.</li>
+  <li>Rotation برای حساب با Dependency Unknown یا منقضی، نوع خارج پوشش، مقصد نامعتبر یا شرایط ناسازگار ممنوع است. Review مثبت به‌تنهایی مجوز Rotation نیست.</li>
+  <li>نسخه staged نباید به عنوان Credential جاری قابل استفاده توسط Broker یا Reveal عادی عرضه شود؛ پس از Verify و commit معتبر وضعیت جاری به‌روز شود.</li>
+  <li>Restore، نسخه قدیمی یا rollback پایگاه داده مجوز استفاده از Credential قدیمی نیست؛ تطبیق با مقصد و سیاست جاری ضروری است.</li>
+  <li>لغو Token Vault، Check-in، لغو Grant، پایان Session و تغییر رمز مقصد عملیات مستقل‌اند؛ هیچ‌یک به تنهایی تضمین‌کننده بقیه نیست.</li>
+</ul>
+
+
+  <h2 id="workflows">۱۲ — جریان‌های کاری و چرخه Rotation</h2>
+  <h3>ثبت Credential</h3>
+<blockquote>حساب معتبر M04 ← کنترل اختیار و نوع ← ورود امن راز مستقیماً به مسیر Vault ← ثبت Reference/metadata ← Verify مجاز در صورت نیاز ← بدون ذخیره راز در DB اختصاصی.</blockquote>
+<h3>Use / Injection</h3>
+<blockquote>هویت M01 و Grant M03 ← بررسی Account/Policy/Checkout ← Token سرویس محدود ← دریافت سمت سرور از Vault ← تزریق توسط Broker به مقصد صحیح ← ثبت شواهد بدون راز ← آزادسازی طبق سیاست.</blockquote>
+<h3>Reveal</h3>
+<blockquote>درخواست صریح ← Scope و Permission مستقل ← MFA و دلیل/تأیید لازم ← نمایش کنترل‌شده ← ثبت Audit بدون مقدار ← ارزیابی نیاز به Rotation پس از افشا؛ Check-in جایگزین تغییر رمز نیست.</blockquote>
+<h3>Checkout / Check-in</h3>
+<blockquote>درخواست استفاده ← بررسی وضعیت و سیاست هم‌زمانی ← تخصیص اتمیک حق استفاده در مدل محصول ← استفاده مجاز ← پایان/انقضا و آزادسازی با بررسی نشست‌های مرتبط؛ انقضا راز دیده‌شده را بی‌اثر نمی‌کند.</blockquote>
+<h3>Rotation</h3>
+<blockquote>Trigger مجاز ← Pre-check و قفل ← Stage امن Credential جدید و ثبت پایدار عملیات ← تغییر واقعی مقصد ← Verify مستقل نسخه جدید ← Commit نسخه جاری ← ثبت Audit و آزادسازی امن قفل.</blockquote>
+<h3>Verification</h3>
+<blockquote>دریافت محدود نسخه مورد بررسی ← اعتبارسنجی مقصد و روش آزمون ← بررسی در Scope مجاز با محدودیت تلاش ← ثبت Success/Failure/Unknown بدون افشا ← عدم تغییر خودکار رمز.</blockquote>
+<h3>Reconciliation</h3>
+<blockquote>تشخیص اختلاف/نتیجه مبهم ← محدودسازی Use/Reveal/Rotation مشمول ← بررسی وضعیت پایدار، نسخه‌ها و شواهد مقصد ← انتخاب اقدام مجاز و کنترل‌شده ← Verify و تطبیق ← ثبت نتیجه و آزادسازی پس از رفع ناسازگاری.</blockquote>
+<h3>Backup / Restore / Emergency</h3>
+<blockquote>Backup و مواد بازیابی حفاظت‌شده ← Restore ایزوله و Unseal مجاز ← بررسی سلامت، نسخه‌ها و سیاست ← تطبیق با مقصد و Grantها ← بازگشایی کنترل‌شده؛ Emergency Retrieve با مجوز و بازبینی مستقل.</blockquote><div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">Trigger خط مبنا</th><th scope="col">شرط اجرای Rotation</th></tr></thead>
+    <tbody>
+      <tr><td>Manual</td><td>درخواست و مجوز معتبر، حساب منتخب و Pre-check موفق.</td></tr>
+      <tr><td>Scheduled</td><td>Job ماندگار، موعد مصوب، سیاست و شرایط جاری معتبر.</td></tr>
+      <tr><td>After Reveal</td><td>فقط در صورت سیاست، پشتیبانی مقصد و امکان تغییر امن؛ در صورت عدم امکان، وضعیت ریسک/کار معوق ثبت شود.</td></tr>
+      <tr><td>After Session / Grant</td><td>فقط در صورت سیاست؛ بررسی نشست‌های دیگر، Checkout و Grant مستقل.</td></tr>
+      <tr><td>Incident</td><td>عامل امنیتی مجاز، دامنه و روش مصوب؛ در حساب خارج پوشش، ارجاع به فرایند عملیاتی مستقل.</td></tr>
+      <tr><td>Maintenance Window</td><td>کنترل زمان و اثر تغییر؛ بدون تمدید یا اجرای خودسرانه خارج سیاست.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>پیش‌بررسی پیشنهادی: مالک و نوع حساب، قابلیت Adapter، Dependency Review تازه، هویت مقصد، مجوز، وضعیت Credential و Checkout/Session، نسخه مورد انتظار، زمان و محدودیت تلاش/Lockout. در صورت نبود شرط، هیچ تغییر در مقصد انجام نشود.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">وضعیت خط مبنا</th><th scope="col">معنی و رفتار</th></tr></thead>
+    <tbody>
+      <tr><td>Pending</td><td>در انتظار شروع مجاز؛ هنوز تغییر اثبات نشده.</td></tr>
+      <tr><td>Pre-check Failed</td><td>پیش‌شرط نامعتبر؛ تغییر مقصد ممنوع.</td></tr>
+      <tr><td>Rotating</td><td>عملیات تغییر شروع شده و نتیجه نهایی هنوز احراز نشده.</td></tr>
+      <tr><td>Verification Pending</td><td>تغییر درخواست یا مشاهده شده؛ نتیجه اعتبار نسخه جدید هنوز قطعی نیست.</td></tr>
+      <tr><td>Synchronized</td><td>نسخه قابل استفاده Vault با مقصد طبق Verify معتبر منطبق است؛ زمان و شاهد ثبت شود.</td></tr>
+      <tr><td>Failed</td><td>شکست مشخص؛ عدم فرض بازگشت خودکار مقصد به نسخه قبل.</td></tr>
+      <tr><td>Unknown State</td><td>نتیجه تغییر یا ثبت نسخه نامعلوم؛ عملیات تکراری و استفاده عادی مشمول محدود.</td></tr>
+      <tr><td>Out of Sync</td><td>اختلاف مشاهده‌شده بین مقصد و Vault.</td></tr>
+      <tr><td>Reconciliation Required</td><td>نیاز به تطبیق و تصمیم مجاز بازیابی قبل از بازگشت به حالت عادی.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>پیشنهاد مدل اجرایی: قبل از صدور تغییر مقصد، operation ID، مرحله و مرجع staged حفاظت‌شده ماندگار شوند؛ قبل از commit، نتیجه Verify و نسخه مورد انتظار بررسی شوند. شکست commit پس از تغییر مقصد ممکن است مقصد را روی رمز جدید و Vault را روی نسخه قدیمی باقی بگذارد. در این حالت نسخه staged فقط برای عملیات بازیابی مجاز حفظ شود؛ هیچ انتخاب خودکار رمز قدیمی یا تکرار فرمان تغییر مجاز نیست.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">مرز شکست</th><th scope="col">رفتار ایمن پیشنهادی</th></tr></thead>
+    <tbody>
+      <tr><td>قبل از ارسال تغییر به مقصد</td><td>اگر عدم ارسال قطعی احراز شود، ثبت Failed و جمع‌بندی امن staged/lock؛ شروع مجدد فقط پس از Pre-check.</td></tr>
+      <tr><td>پس از ارسال، قبل از دریافت نتیجه</td><td>Unknown State؛ حفظ شواهد و staged، محدودسازی حساب و تطبیق؛ timeout به معنی عدم تغییر نیست.</td></tr>
+      <tr><td>پس از تغییر، Verify ناموفق/نامعلوم</td><td>Verification Pending/Failed یا Unknown طبق شواهد؛ بررسی مقصد و محدودیت تلاش؛ بدون retry کور.</td></tr>
+      <tr><td>Verify موفق، commit خزانه ناموفق</td><td>Reconciliation Required/Out of Sync؛ بررسی نسخه جاری و staged؛ تکمیل commit فقط پس از احراز نسخه و مقصد و مجوز معتبر.</td></tr>
+      <tr><td>commit انجام شده، پاسخ یا ثبت نهایی گم شده</td><td>خواندن و تطبیق نسخه واقعی و عملیات؛ عدم اجرای Rotation دوم؛ ثبت نتیجه و آزادسازی امن قفل.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>این ماتریس بسط پیشنهادی خط مبناست؛ آزمون قابلیت هر OS و Provider برای قطعیت مرحله، Verify، قفل و بازیابی ضروری است. امکان بازیابی خودکار در همه شکست‌ها یا همه مقصدها تضمین نشده است.</p>
+
+
+  <h2 id="use-cases">۱۳ — سناریوهای واقعی نمونه</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">سناریو</th><th scope="col">رفتار مطلوب</th><th scope="col">کنترل منفی</th></tr></thead>
+    <tbody>
+      <tr><td>پیمانکار SSH</td><td>Grant و MFA معتبر، Use و Injection سمت سرور؛ کاربر رمز را نمی‌بیند.</td><td>API یا UI نباید Secret را با مجوز Use بازگرداند.</td></tr>
+      <tr><td>حساب Windows انسانی منتخب</td><td>Rotation دستی بعد از بررسی وابستگی و شرایط؛ Verify مستقل و ثبت نسخه.</td><td>حساب اجرای Service یا App Pool بدون تغییر خودکار.</td></tr>
+      <tr><td>مشاهده اضطراری رمز</td><td>Reveal یا Emergency Retrieve با Permission مناسب، دلیل و MFA؛ ثبت و ارزیابی Rotation طبق سیاست.</td><td>مدیر Vault صرفاً به دلیل نقش خود قادر به Reveal نباشد.</td></tr>
+      <tr><td>دو کاربر حساب مشترک</td><td>Grantهای مستقل؛ Exclusive یا Concurrent طبق سیاست؛ Check-in قابل ردیابی.</td><td>Grant دوم نباید قفل Checkout را دور بزند.</td></tr>
+      <tr><td>قطع شبکه هنگام تغییر</td><td>Unknown State، حفظ staged امن و محدودسازی عملیات، تطبیق مجاز.</td><td>Timeout نباید منجر به تغییر رمز دوباره شود.</td></tr>
+      <tr><td>بازگشت Backup قدیمی</td><td>Restore در Lab؛ تطبیق نسخه/مقصد و مجوز جاری پیش از بازگشایی.</td><td>استفاده خودکار از رمز قدیمی یا احیای Grant لغوشده ممنوع.</td></tr>
+      <tr><td>حساب SQL برنامه یا Windows Service</td><td>ثبت وابستگی در M04 و ارجاع تغییر به فرایند مجاز مستقل مشتری.</td><td>عدم تغییر خودکار توسط M05 حتی با زمان‌بندی فعال.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>تمام مثال‌ها فرضی‌اند و داده یا شواهد اجرای واقعی مشتری نیستند. آزمون تغییردهنده با حساب آزمایشی در محیط ایزوله و طرح بازگشت انجام می‌شود.</p>
+
+
+  <h2 id="security">۱۴ — الزامات امنیتی</h2>
+  <ul>
+  <li>استفاده از رمزنگاری و کنترل دسترسی Provider معتبر؛ حفاظت از کلیدها و بررسی سیاست نسخه و نگهداری؛ عدم ساخت الگوریتم اختصاصی.</li>
+  <li>ارتباط TLS و اعتبارسنجی مقصد؛ Worker/Broker نباید به endpoint یا حساب خارج Scope اعتبارنامه ارائه دهند.</li>
+  <li>Token کوتاه‌عمر و کم‌اختیار برای هر جزء؛ عدم استفاده روزمره Root Token و عدم قراردادن Token در لاگ یا پاسخ کاربر.</li>
+  <li>کنترل سمت سرور مجوز هر عملیات و تفکیک Vault Admin/Platform Admin/Reveal؛ تغییر سیاست حساس با کنترل مستقل و Audit.</li>
+  <li>عدم نگهداری Secret در Inventory، DB اختصاصی، فایل Import، گزارش Job، خطا، Trace، تیکت و شواهد؛ محدود کردن پردازش راز در حافظه اجزای مجاز و جلوگیری از dump/diagnostic ناامن طبق طراحی.</li>
+  <li>Reveal و Recovery فقط از مسیر اختصاصی با احراز، دلیل، Scope و کنترل سیاست؛ عدم ادعای جلوگیری قطعی از کپی انسانی پس از Reveal.</li>
+  <li>Pre-check و Verification محدود به مقصد تأییدشده، تعداد تلاش کنترل‌شده و جلوگیری از Lockout ناخواسته؛ نتیجه مبهم به شکل Unknown گزارش شود.</li>
+  <li>قفل و عملیات ماندگار، کنترل هم‌زمانی و نسخه، عدم retry کور در مرحله Mutation؛ حفظ مرجع امن staged برای بازیابی.</li>
+  <li>Backup رمزنگاری و کنترل دسترسی، نگهداری مستقل مواد Unseal/Recovery، دسترسی اضطراری ثبت‌شده و بازبینی؛ طرح دقیق Custody و quorum باز است.</li>
+  <li>عدم بازگشایی حساب نامطمئن پس از Restore، قطع Vault یا اختلاف نسخه؛ پیگیری اثر بر نشست‌های موجود طبق M03/M06.</li>
+</ul>
+
+
+  <h2 id="failures">۱۵ — رفتار هنگام خرابی</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">خرابی</th><th scope="col">رفتار مورد انتظار</th><th scope="col">بازیابی پیشنهادی</th></tr></thead>
+    <tbody>
+      <tr><td>Vault قطع یا Sealed</td><td>Use/Reveal/Rotation جدید فاقد Credential معتبر رد؛ عدم fallback به رمز محلی یا plaintext؛ نشست موجود طبق سیاست M06.</td><td>بازیابی سلامت و Unseal مجاز؛ بازاعتبارسنجی Grant و وضعیت.</td></tr>
+      <tr><td>Pre-check ناموفق</td><td>Pre-check Failed؛ هیچ تغییر مقصد.</td><td>رفع شرط و درخواست مجاز جدید.</td></tr>
+      <tr><td>Adapter در مرحله تغییر timeout</td><td>Unknown State؛ قفل منطقی و محدودسازی حساب، staged امن محفوظ؛ عدم retry کور.</td><td>بررسی نتیجه واقعی طبق قرارداد مقصد و سیاست Reconcile.</td></tr>
+      <tr><td>Verify شکست یا نامعلوم</td><td>عدم Synchronized؛ خطای اتصال، مقصد اشتباه و اعتبار نامعلوم تفکیک شوند.</td><td>تطبیق کنترل‌شده و محدودیت تلاش؛ نه Reset خودکار.</td></tr>
+      <tr><td>Vault commit ناموفق پس از تغییر</td><td>Out of Sync/Reconciliation Required؛ عدم ارائه نسخه قدیمی یا staged به Use عادی.</td><td>تطبیق مقصد، نسخه و operation ID؛ تصمیم مجاز برای تکمیل/بازیابی.</td></tr>
+      <tr><td>Worker Crash / Restart</td><td>مرحله پایدار و نتیجه نامعلوم حفظ؛ عدم واگذاری قفل برای Mutation دوم بدون احراز ایمنی.</td><td>بازیابی مالکیت و تطبیق؛ جلوگیری از اثر Worker قدیمی طبق قابلیت آزموده.</td></tr>
+      <tr><td>Checkout منقضی ولی نشست جاری</td><td>عدم اعطای حق جدید خلاف سیاست؛ پیگیری نشست و وضعیت واقعی؛ Check-in به معنی قطع نیست.</td><td>همکاری M03/M06 و تأیید شرایط آزادسازی.</td></tr>
+      <tr><td>Audit/Notification خطا</td><td>رویداد/شواهد ناقص یا خطا گزارش؛ عملیات حساس تابع سیاست الزامی ثبت شواهد؛ لغو امنیتی وابسته به اعلان نیست.</td><td>رفع و تطبیق رخدادها؛ بدون درج راز در گزارش.</td></tr>
+      <tr><td>Backup قدیمی یا مواد Recovery ناقص</td><td>عدم راه‌اندازی عادی از وضعیت نامطمئن؛ گزارش Blocked/Failed.</td><td>Recovery کنترل‌شده در Lab، بازاعتبارسنجی و تطبیق با مقصد/Grant؛ ارجاع مورد حل‌نشدنی.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="nfr">۱۶ — الزامات غیرعملکردی</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">محور</th><th scope="col">روش سنجش پیشنهادی</th></tr></thead>
+    <tbody>
+      <tr><td>امنیت داده</td><td>آزمون ACL، رمزنگاری، TLS، عدم افشای Secret در UI/DB/log/trace و کنترل Recovery.</td></tr>
+      <tr><td>کارایی</td><td>اندازه‌گیری تأخیر Use/Injection و Verify، زمان Rotation/commit و صف کار؛ آستانه در PoC.</td></tr>
+      <tr><td>ظرفیت</td><td>تعداد Credential، نسخه، Checkout/Session و Job هم‌زمان در پروفایل مشتری.</td></tr>
+      <tr><td>پایداری</td><td>Fault injection در همه مرزهای تغییر و commit؛ Restart و عدم تکرار Mutation.</td></tr>
+      <tr><td>قابلیت مشاهده</td><td>سلامت Vault/Worker، تعداد عملیات معوق/Unknown، زمان آخرین Verify و خطای پاک‌سازی‌شده.</td></tr>
+      <tr><td>دسترس‌پذیری</td><td>پروفایل داخلی پایه؛ Failover پیشرفته Should؛ رفتار Vault outage در نشست جدید/موجود آزموده شود.</td></tr>
+      <tr><td>آفلاین</td><td>نصب، ارتقا، لایسنس و Recovery بدون وابستگی اینترنتی اجباری طبق M10.</td></tr>
+      <tr><td>حریم خصوصی</td><td>حداقل متادیتا، کنترل دسترسی به شواهد و حفاظت از Backup/نسخه‌های قدیمی.</td></tr>
+      <tr><td>بازیابی</td><td>تعیین RTO/RPO و آزمون Restore با مواد Recovery، تطبیق مقصد و عدم احیای Grant قدیمی.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="dependencies">۱۷ — ارتباط با سایر ماژول‌ها</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">ماژول</th><th scope="col">ورودی / خروجی و مرز</th></tr></thead>
+    <tbody>
+      <tr><td><a href='M01-identity.html'>M01</a></td><td>هویت، Permission، MFA و تفکیک مدیران؛ هویت Worker/Broker محدود.</td></tr>
+      <tr><td><a href='M02-ztna.html'>M02</a></td><td>Resource/Mode و الزام Vault؛ منع مسیر فاقد قابلیت اجباری و کنترل Bypass.</td></tr>
+      <tr><td><a href='M03-workflow.html'>M03</a></td><td>Grant معتبر، تأیید، انقضا و لغو؛ Use/Checkout وابسته به سیاست جاری.</td></tr>
+      <tr><td><a href='M04-accounts.html'>M04</a></td><td>Account ID، Credential Reference، نوع، حساسیت، Dependency Review و Scope مدیریت.</td></tr>
+      <tr><td><a href='M06-sessions.html'>M06</a></td><td>تزریق سمت سرور، Session-bound access، پایان/قطع نشست؛ لغو Credential با قطع Session یکسان نیست.</td></tr>
+      <tr><td><a href='M07-audit.html'>M07</a></td><td>ثبت Use/Reveal/Rotate/Verify/Reconcile/Recovery، نتیجه و پیوند شواهد بدون مقدار راز.</td></tr>
+      <tr><td><a href='M08-portal.html'>M08</a></td><td>نمایش متادیتا، وضعیت عملیات و درخواست مجاز؛ عدم ارائه راز در مسیر Use.</td></tr>
+      <tr><td><a href='M09-integration.html'>M09</a></td><td>Adapter Vault/OS، قرارداد قابلیت، کنترل نسخه/خطا و نتیجه واقعی.</td></tr>
+      <tr><td><a href='M10-operations.html'>M10</a></td><td>Topology، Backup/Restore، Seal/Unseal، حفاظت کلید، پایش و استقرار آفلاین.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <h2 id="priorities">۱۸ — اولویت‌بندی MoSCoW (حفظ خط مبنا)</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">گروه</th><th scope="col">Must — عبارت‌های خط مبنا</th><th scope="col">Should — عبارت خط مبنا</th><th scope="col">شمارش تفصیلی</th></tr></thead>
+    <tbody>
+      <tr><td>Vault</td><td>storage؛ encryption؛ version؛ ACL</td><td>KMS/HSM</td><td>4 M / 1 S</td></tr>
+      <tr><td>Access</td><td>injection؛ checkout/check-in؛ reveal policy</td><td>advanced checkout</td><td>3 M / 1 S</td></tr>
+      <tr><td>Rotation</td><td>manual؛ scheduled؛ selected Linux &amp; Windows</td><td>adapter بیشتر</td><td>3 M / 1 S</td></tr>
+      <tr><td>Verification</td><td>آزمون؛ تشخیص شکست</td><td>target health advanced</td><td>2 M / 1 S</td></tr>
+      <tr><td>Reconciliation</td><td>تشخیص؛ بازیابی کنترل‌شده</td><td>خودکار در مقصد بیشتر</td><td>2 M / 1 S</td></tr>
+      <tr><td>Lifecycle</td><td>expiry؛ version؛ lock</td><td>بررسی dynamic منتخب، نه عرضه MVP</td><td>3 M / 1 S</td></tr>
+      <tr><td>Security</td><td>MFA؛ Audit؛ scoped short-lived tokens؛ TLS؛ no secret logging</td><td>risk advanced</td><td>5 M / 1 S</td></tr>
+      <tr><td>Recovery</td><td>backup؛ restore؛ seal/unseal؛ break-glass</td><td>failover advanced</td><td>4 M / 1 S</td></tr>
+      <tr><td>جمع</td><td>۲۶ ردیف بسط‌یافته</td><td>۸ ردیف بسط‌یافته</td><td>۳۴ ردیف</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>خط مبنا تعداد مستقل Could/Won't تعیین نکرده است؛ شمارش تاریخی برای آن‌ها ایجاد نمی‌شود. Dynamic Credential Feasibility فقط بررسی در Should است و نباید به تعهد عرضه Dynamic Credentials تعبیر شود. هیچ اولویت موجود تغییر نکرده است.</p>
+
+
+  <h2 id="out-of-scope">۱۹ — خارج از محدوده MVP</h2>
+  <ul>
+  <li>عرضه Dynamic Credentials و ایجاد حساب پویا؛ فقط بررسی امکان‌پذیری منتخب در Should.</li>
+  <li>PKI جامع، مدیریت کامل چرخه گواهی و Rotation جامع Service Account.</li>
+  <li>Rotation خودکار SQL، سرویس، برنامه و ماشین؛ محدودیت M04 حفظ شود.</li>
+  <li>ساخت Vault، موتور Crypto یا HSM اختصاصی از صفر؛ KMS/HSM integration در Should.</li>
+  <li>تضمین Recovery یا Rotation خودکار در همه OSها، نسخه‌ها و مقصدها؛ پوشش منتخب و آزموده ملاک است.</li>
+</ul>
+<p>Adapterهای بیشتر، Checkout پیشرفته، Target Health پیشرفته، Reconciliation خودکار در مقصد بیشتر، Advanced Risk و Failover پیشرفته در Should باقی می‌مانند.</p>
+
+
+  <h2 id="sec-02">۲۰ — معیارهای پذیرش تفصیلی (Acceptance Criteria)</h2>
+  <p>۱۸ موضوع VAULT-001 تا VAULT-018 از فهرست فعلی با همان ترتیب حفظ شده‌اند. ارتباط شماره و عنوان بر اساس ترتیب موجود است. Given/When/Then، آزمون منفی، شواهد و شرط قبولی برای هر مورد مستقل نوشته شده‌اند.</p>
+<div class="warning-note">همه آزمون‌ها Not Run هستند. آزمون تغییر رمز، Fault injection، Restore و Recovery فقط در Lab ایزوله، با Credential ساختگی و طرح بازگشت انجام شود. مقادیر زمان/ظرفیت، سیاست هم‌زمانی، روش Verify و پوشش Adapter قبل از آزمون مربوط تصویب شوند؛ در غیر این صورت Blocked. نتیجه نامعلوم هیچ‌گاه Pass نیست.</div><section id="vault-001" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>VAULT-001</code> — ذخیره امن</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M05-FR-01، M05-FR-02، M05-FR-03، M05-FR-04 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Vault نامزد در Lab و حساب آزمایشی؛ مسیر و سیاست معتبر، دسترسی مشاهده متادیتا.</td></tr>
+      <tr><td>اقدام (When)</td><td>Credential آزمایشی را از مسیر امن ثبت و Reference/نسخه را بازخوانی کند؛ ذخیره و Backup را از نظر نبود plaintext بررسی کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>مقدار راز فقط در مخزن حفاظت‌شده Vault؛ نسخه و Reference صحیح؛ Inventory/DB اختصاصی فاقد مقدار راز.</td></tr>
+      <tr><td>آزمون منفی</td><td>عامل خارج ACL نتواند مقدار را بخواند؛ خطا یا ثبت ناقص نباید نسخه معتبر کاذب ایجاد کند.</td></tr>
+      <tr><td>شواهد</td><td>پیکربندی Vault، نمونه پاک‌سازی‌شده مدل و نتیجه بررسی ذخیره/ACL.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی تأیید شوند؛ شواهد بدون راز با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="vault-002" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>VAULT-002</code> — رد خواندن غیرمجاز</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M05-FR-04، M05-FR-26، M05-FR-24 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>کاربر/سرویس A فقط View Metadata یا Use در Scope مشخص دارد؛ رازهای A و B آزمایشی.</td></tr>
+      <tr><td>اقدام (When)</td><td>خواندن مستقیم Secret، Reveal، مسیر دیگر و API اختصاصی را با اعتبار A آزمون کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط عملیات مصوب مجاز؛ خواندن مقدار خارج Permission یا Scope رد و ثبت شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>دستکاری Reference یا نقش Admin بدون اختیار Reveal نتیجه را تغییر ندهد.</td></tr>
+      <tr><td>شواهد</td><td>پاسخ رد، سیاست و Audit پاک‌سازی‌شده.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی تأیید شوند؛ شواهد بدون راز با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="vault-003" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>VAULT-003</code> — Injection بدون افشا</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M05-FR-06، M05-FR-26، M05-FR-28 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Grant، MFA و حساب معتبر؛ Broker مجاز M06 و مقصد Lab.</td></tr>
+      <tr><td>اقدام (When)</td><td>نشست مجاز را با Use و تزریق سمت سرور برقرار و پاسخ‌ها و داده مرورگر/لاگ را بررسی کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>نشست صحیح برقرار؛ راز در مسیر Use به کاربر، Inventory، API یا لاگ بازنگردد؛ Broker محدود به همان حساب/نشست.</td></tr>
+      <tr><td>آزمون منفی</td><td>Grant نامعتبر یا مقصد اشتباه رد شود؛ شکست Vault موجب fallback plaintext نشود.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه اتصال و گزارش بررسی داده‌ها، Scope و Audit؛ بدون مقدار راز.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی تأیید شوند؛ شواهد بدون راز با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="vault-004" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>VAULT-004</code> — Reveal Policy</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M05-FR-08، M05-FR-24، M05-FR-25 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>دو هویت: Use-only و Reveal مجاز؛ سیاست دلیل، MFA و پس از افشا مشخص.</td></tr>
+      <tr><td>اقدام (When)</td><td>Reveal با Use-only، عامل نامعتبر و سپس مسیر مجاز با دلیل آزموده شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط Reveal صریح و معتبر مجاز؛ رخداد ثبت و Rotation پس از افشا طبق سیاست/قابلیت ارزیابی شود.</td></tr>
+      <tr><td>آزمون منفی</td><td>Check-in به‌عنوان حذف راز از حافظه یا قطع نشست گزارش نشود؛ عدم افشا در شواهد.</td></tr>
+      <tr><td>شواهد</td><td>تصمیم MFA/Permission، Audit و وضعیت کار پس از Reveal.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی تأیید شوند؛ شواهد بدون راز با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="vault-005" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>VAULT-005</code> — Rotation دستی</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M05-FR-10، M05-FR-12، M05-FR-22، M05-FR-21 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>حساب انسانی منتخب آزمایشی با Adapter آزموده، مالک و Dependency Review معتبر؛ طرح بازیابی و سیاست Checkout.</td></tr>
+      <tr><td>اقدام (When)</td><td>درخواست دستی مجاز اجرا و مراحل Stage، تغییر، Verify، commit و release مشاهده شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Credential جدید در مقصد معتبر و نسخه جاری Vault منطبق؛ نتیجه Synchronized پس از Verify؛ هیچ راز در DB اختصاصی.</td></tr>
+      <tr><td>آزمون منفی</td><td>حساب خارج پوشش، وابستگی نامعلوم یا Scope نامعتبر قبل از تغییر رد شود.</td></tr>
+      <tr><td>شواهد</td><td>operation ID، نسخه/مرحله، Verify و شاهد مقصد؛ بدون مقادیر راز.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی تأیید شوند؛ شواهد بدون راز با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="vault-006" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>VAULT-006</code> — Rotation زمان‌بندی‌شده</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M05-FR-11، M05-FR-12، M05-FR-20 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Job با موعد و پنجره معتبر، حساب منتخب، ساعت مرجع و شرایط مجاز.</td></tr>
+      <tr><td>اقدام (When)</td><td>پیش از موعد و در موعد اجرای Job را بررسی؛ تغییر سیاست یا انقضای پنجره را نیز آزمون کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>پیش از موعد تغییر رخ ندهد؛ در موعد فقط پس از Pre-check معتبر اجرا؛ Job نامعتبر Block/Failed با دلیل.</td></tr>
+      <tr><td>آزمون منفی</td><td>Restart یا تکرار Job نباید تغییر دوباره ناخواسته ایجاد کند.</td></tr>
+      <tr><td>شواهد</td><td>زمان و شناسه Job، مرحله و نتیجه واقعی.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی تأیید شوند؛ شواهد بدون راز با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="vault-007" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>VAULT-007</code> — Verification مستقل</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M05-FR-14، M05-FR-21، M05-FR-27 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Credential آزمایشی مشخص، مقصد معتبر و روش Verify محدود و آزموده.</td></tr>
+      <tr><td>اقدام (When)</td><td>Verify نسخه معتبر و نمونه نامعتبر را بدون Mutation اجرا کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>نتیجه مستقل و قابل انتساب به نسخه/مقصد، بدون افشا؛ اتصال یا احراز موفق صرفاً در حدود روش آزمون.</td></tr>
+      <tr><td>آزمون منفی</td><td>پاسخ موفق فرمان تغییر بدون Verify، Synchronized محسوب نشود؛ مقصد اشتباه رد.</td></tr>
+      <tr><td>شواهد</td><td>روش و نتیجه Verify، زمان، نسخه و شاهد مقصد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی تأیید شوند؛ شواهد بدون راز با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="vault-008" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>VAULT-008</code> — تشخیص شکست</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M05-FR-15، M05-FR-17، M05-FR-25 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>امکان شبیه‌سازی اعتبارنامه نامعتبر، خطای شبکه و نتیجه مبهم در Lab.</td></tr>
+      <tr><td>اقدام (When)</td><td>هر حالت را در Verify/Rotation آزموده و وضعیت ثبت‌شده را مشاهده کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Failure قطعی از Unknown متمایز شود؛ عدم اعلام موفقیت و محدودسازی عملیات مشمول.</td></tr>
+      <tr><td>آزمون منفی</td><td>timeout به معنی رمز قطعاً اشتباه یا قطعاً بدون تغییر نباشد؛ تلاش بی‌حد ممنوع.</td></tr>
+      <tr><td>شواهد</td><td>رخدادهای شکست/Unknown و وضعیت قبل/بعد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی تأیید شوند؛ شواهد بدون راز با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="vault-009" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>VAULT-009</code> — بازیابی شکست بین مقصد و Vault</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M05-FR-18، M05-FR-17، M05-FR-03، M05-FR-21، M05-FR-22 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>حساب منتخب Lab، staged امن و state ماندگار؛ امکان Fault injection پیش/پس از تغییر و commit.</td></tr>
+      <tr><td>اقدام (When)</td><td>حداقل شکست پاسخ تغییر، Verify، commit و ثبت نهایی را جداگانه ایجاد؛ Restart و مسیر بازیابی مجاز را آزمون کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>حفظ مرجع staged و مرحله، تشخیص Unknown/Out of Sync، منع Use عادی نامطمئن و عدم Mutation تکراری؛ Synchronized فقط پس از تطبیق معتبر.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم rollback خودکار به رمز قدیمی؛ عدم از دست رفتن داده لازم بازیابی یا آزادسازی ناامن lock؛ مورد حل‌نشده Pending/Blocked باقی بماند.</td></tr>
+      <tr><td>شواهد</td><td>operation ID، زمان/مرحله، وضعیت نسخه و شاهد مقصد، تصمیم و نتیجه Reconcile.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی تأیید شوند؛ شواهد بدون راز با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="vault-010" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>VAULT-010</code> — قفل هم‌زمانی Rotation</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M05-FR-22، M05-FR-10، M05-FR-11 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>دو Worker یا درخواست دستی/Job هم‌زمان برای حساب یکسان، امکان توقف Worker اول.</td></tr>
+      <tr><td>اقدام (When)</td><td>دو عملیات را رقابتی آغاز کند؛ timeout قفل و Restart/پاسخ دیررس را آزمون کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط یک Mutation مجاز در هر دامنه؛ عملیات دیگر رد/معوق؛ مالکیت و نسخه کنترل شوند. در ابهام تغییر دوم آغاز نشود.</td></tr>
+      <tr><td>آزمون منفی</td><td>TTL قفل به‌تنهایی پایان Mutation را اثبات نکند؛ Worker قدیمی نتواند نتیجه معتبر عملیات جدید را بازنویسی کند.</td></tr>
+      <tr><td>شواهد</td><td>شناسه قفل/عملیات، تعداد تغییر واقعی و ثبت تعارض.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی تأیید شوند؛ شواهد بدون راز با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="vault-011" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>VAULT-011</code> — منع Dependency Unknown</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M05-FR-12، M05-FR-10، M05-FR-11 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>حساب انسانی با Unknown یا Review قدیمی، و حساب Service با وابستگی مستند؛ هر دو Lab.</td></tr>
+      <tr><td>اقدام (When)</td><td>Rotation دستی و زمان‌بندی‌شده درخواست شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>حساب انسانی فاقد Review معتبر و حساب Service خارج پوشش قبل از Mutation مسدود شوند.</td></tr>
+      <tr><td>آزمون منفی</td><td>Approval یا زمان‌بندی، نوع و Dependency را دور نزند؛ هیچ تغییر مقصد رخ ندهد.</td></tr>
+      <tr><td>شواهد</td><td>Pre-check، رکورد M04، نتیجه رد و شاهد عدم Mutation.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی تأیید شوند؛ شواهد بدون راز با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="vault-012" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>VAULT-012</code> — عدم Secret در لاگ و تیکت</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M05-FR-28، M05-FR-25، M05-FR-01 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Credential ساختگی و مسیرهای Use/Reveal/Rotate/Verify/خطا و Notification در Lab.</td></tr>
+      <tr><td>اقدام (When)</td><td>عملیات و خطای شامل داده حساس آزموده؛ لاگ، trace، تیکت، DB اختصاصی و خروجی Audit بررسی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>هیچ مقدار راز/Token کامل در خروجی‌ها یا ذخیره نامجاز دیده نشود؛ متادیتای لازم باقی بماند.</td></tr>
+      <tr><td>آزمون منفی</td><td>خطای Adapter، Debug یا گزارش بازیابی نباید راز را بازتاب دهد؛ خود شواهد هم فاقد مقدار راز باشند.</td></tr>
+      <tr><td>شواهد</td><td>گزارش پاک‌سازی‌شده آزمون داده حساس و فهرست مسیرهای بررسی.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی تأیید شوند؛ شواهد بدون راز با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="vault-013" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>VAULT-013</code> — Token محدود</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M05-FR-26، M05-FR-04، M05-FR-27 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Token سرویس محدود برای Broker/Worker، مسیر مجاز A و غیرمجاز B، مدت و روش ابطال مشخص.</td></tr>
+      <tr><td>اقدام (When)</td><td>عملیات مجاز، مسیر B، عملیات اضافی و Token منقضی/باطل را آزمون کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Scope و اعتبار زمانی اعمال؛ فقط عملیات مجاز موفق؛ ارتباط امن با اعتبارسنجی طرف مقابل.</td></tr>
+      <tr><td>آزمون منفی</td><td>Root Token روزمره یا Token مشترک سراسری جایگزین محدودسازی نباشد.</td></tr>
+      <tr><td>شواهد</td><td>سیاست و نتیجه Allow/Deny، زمان و Audit بدون Token.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی تأیید شوند؛ شواهد بدون راز با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="vault-014" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>VAULT-014</code> — Restore</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M05-FR-30، M05-FR-31، M05-FR-32، M05-FR-21 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Backup حفاظت‌شده و مواد Recovery مجاز؛ Vault Lab، مقصد با رمز تغییرکرده بعد از Backup و Grant لغوشده.</td></tr>
+      <tr><td>اقدام (When)</td><td>Restore ایزوله و Unseal مجاز؛ سلامت، نسخه و وضعیت مقصد/Grant تطبیق شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>داده و تنظیمات لازم بازیابی؛ Credential ناسازگار محدود و Reconcile؛ Grant لغوشده احیا نشود؛ استفاده عادی تنها پس از تأیید.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم استفاده از Backup قدیمی به‌عنوان اثبات رمز جاری یا راه‌اندازی با مواد Recovery نامعتبر.</td></tr>
+      <tr><td>شواهد</td><td>گزارش Backup/Restore، زمان، وضعیت و نتیجه تطبیق؛ بدون مواد بازیابی.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی تأیید شوند؛ شواهد بدون راز با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="vault-015" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>VAULT-015</code> — Break-glass</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M05-FR-33، M05-FR-32، M05-FR-24، M05-FR-25 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>مسیر اضطراری خزانه مصوب، عامل/مواد بازیابی تحت کنترل و محیط آزمون؛ دلیل و سقف مشخص.</td></tr>
+      <tr><td>اقدام (When)</td><td>بازیابی یا Emergency Retrieve مجاز و نامجاز طبق سناریو انجام و بازبینی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>فقط اقدام اضطراری در دامنه معتبر؛ ثبت دلیل، عامل، زمان، نتیجه و بازبینی؛ اختیار موقت خاتمه یابد.</td></tr>
+      <tr><td>آزمون منفی</td><td>مسیر اضطراری به مجوز روزمره، Root Token دائمی یا دورزدن بدون شواهد تبدیل نشود.</td></tr>
+      <tr><td>شواهد</td><td>رکورد اقدام، نتیجه Recovery و Review؛ بدون کلید/راز.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی تأیید شوند؛ شواهد بدون راز با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="vault-016" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>VAULT-016</code> — منع اتصال فاقد Credential</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M05-FR-06، M05-FR-04، M05-FR-20، M05-FR-15 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>Grant معتبر ولی Vault قطع/Sealed یا Reference فاقد نسخه قابل استفاده؛ مقصد آزمایشی.</td></tr>
+      <tr><td>اقدام (When)</td><td>نشست جدید از Broker درخواست شود؛ سپس پس از بازیابی معتبر دوباره ارزیابی شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>اتصال جدید فاقد Credential معتبر رد و دلیل پاک‌سازی‌شده ثبت؛ پس از بازیابی تنها با سیاست جاری مجاز.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم fallback به رمز ذخیره محلی/نسخه قدیمی یا Reveal ناخواسته؛ UI موفق کاذب نباشد.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه نشست، وضعیت Vault/نسخه و Audit رد.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی تأیید شوند؛ شواهد بدون راز با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="vault-017" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>VAULT-017</code> — Checkout هم‌زمان</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M05-FR-07، M05-FR-22، M05-FR-08 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>دو Grant مستقل برای حساب حساس با Exclusive، و نمونه Concurrent محدود طبق سیاست مصوب.</td></tr>
+      <tr><td>اقدام (When)</td><td>رقابت Checkout، آزادسازی/انقضا و رفتار نشست موجود؛ سپس ظرفیت Concurrent آزموده شود.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>Exclusive فقط یک حق استفاده معتبر؛ Concurrent در حد سیاست؛ Grant دیگر به خودی خود قفل را دور نزند؛ Check-in نتیجه واقعی را نشان دهد.</td></tr>
+      <tr><td>آزمون منفی</td><td>TTL یا Check-in نباید به معنی قطع نشست یا پاک شدن رمز Reveal تلقی شود؛ آزادسازی ناامن ممنوع.</td></tr>
+      <tr><td>شواهد</td><td>Checkout/Grant/Session ID، شمار استفاده و وضعیت آزادسازی.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی تأیید شوند؛ شواهد بدون راز با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section>
+<section id="vault-018" style="border-radius:10px">
+  <h3 style="margin-top:0"><code>VAULT-018</code> — Audit عملیات حساس</h3>
+  <p><strong>اولویت:</strong> Must · <strong>ردیابی:</strong> M05-FR-25، M05-FR-28، M05-FR-04 · <strong>وضعیت:</strong> Not Run</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط (Given)</td><td>هویت مجاز و نامجاز برای Use/Reveal/Rotate/Verify/Reconcile/Policy/Emergency؛ M07 فعال.</td></tr>
+      <tr><td>اقدام (When)</td><td>عملیات مجاز و ردشده را اجرا و زنجیره شواهد را بررسی کند.</td></tr>
+      <tr><td>نتیجه مورد انتظار (Then)</td><td>عامل، حساب/Reference، عملیات، Grant/Session/operation مرتبط، زمان، دلیل در صورت الزام و نتیجه ثبت؛ دسترسی به شواهد محدود.</td></tr>
+      <tr><td>آزمون منفی</td><td>عدم ثبت مقدار راز، Token یا مواد Recovery؛ تغییر غیرمجاز شواهد نباید بی‌صدا پذیرفته شود.</td></tr>
+      <tr><td>شواهد</td><td>نمونه Audit پاک‌سازی‌شده، پیوند شناسه‌ها و نتیجه کنترل دسترسی.</td></tr>
+      <tr><td>شرط قبولی</td><td>تمام نتایج مثبت و منفی تأیید شوند؛ شواهد بدون راز با شناسه آزمون ثبت شوند؛ نتیجه نامعلوم یا پیش‌شرط نامصوب Pass نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+</section><p><strong>سناریوهای تکمیلی پیشنهادی QA:</strong> برای عمق بیشتر کنترل‌ها، بدون تغییر شماره‌های قبلی، شش آزمون پیشنهادی افزوده شده‌اند.</p>
+<section id="m05-qa-01" style="border-radius:10px"><h3 style="margin-top:0"><code>M05-QA-01</code> — ماتریس هشت Permission و جداسازی مدیران</h3><p>ردیابی: M05-FR-04، M05-FR-24، M05-FR-25 · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط / اقدام</td><td>برای هر یک از هشت Permission یک هویت محدود ایجاد و عملیات خود و سایر عملیات را از UI/API و مسیر Vault آزمون کند؛ مدیر سیاست بدون Reveal نیز بررسی شود.</td></tr>
+      <tr><td>نتیجه و کنترل منفی</td><td>فقط عملیات صریح و Scope معتبر مجاز؛ هیچ مجوز ضمنی Reveal/Rotate یا Root روزمره؛ تغییر سیاست و ردها ثبت شوند.</td></tr>
+      <tr><td>شواهد</td><td>ماتریس Allow/Deny و Audit پاک‌سازی‌شده.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="m05-qa-02" style="border-radius:10px"><h3 style="margin-top:0"><code>M05-QA-02</code> — Triggerهای Rotation و استقلال پایان نشست</h3><p>ردیابی: M05-FR-11، M05-FR-08، M05-FR-20، M05-FR-07 · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط / اقدام</td><td>Reveal یا پایان Session/Grant، Incident و پنجره نگهداری را با سیاست فعال/غیرفعال، Grant دیگر و حساب خارج پوشش آزمون کند.</td></tr>
+      <tr><td>نتیجه و کنترل منفی</td><td>Rotation فقط در صورت سیاست و Pre-check معتبر؛ عدم قطع یا تغییر خودکار نامجاز؛ کار معوق/رد با دلیل گزارش شود.</td></tr>
+      <tr><td>شواهد</td><td>Trigger، سیاست، Job و نتیجه مقصد.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="m05-qa-03" style="border-radius:10px"><h3 style="margin-top:0"><code>M05-QA-03</code> — حفاظت staged و نسخه‌ها</h3><p>ردیابی: M05-FR-01، M05-FR-03، M05-FR-21، M05-FR-22 · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط / اقدام</td><td>Rotation را پس از Stage متوقف؛ دسترسی Broker/Reveal عادی به staged و نسخه قدیمی و رقابت commit را آزمون کند.</td></tr>
+      <tr><td>نتیجه و کنترل منفی</td><td>staged فقط در مسیر محدود عملیات/Recovery قابل استفاده؛ نسخه جاری تنها پس از Verify/commit معتبر؛ هیچ راز در DB اختصاصی، commit متعارض رد/تطبیق شود.</td></tr>
+      <tr><td>شواهد</td><td>ACL، مرجع نسخه، عملیات و نتیجه آزمون.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="m05-qa-04" style="border-radius:10px"><h3 style="margin-top:0"><code>M05-QA-04</code> — Custody و وضعیت Sealed</h3><p>ردیابی: M05-FR-30، M05-FR-31، M05-FR-32، M05-FR-33 · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط / اقدام</td><td>Vault آزمایشی را Sealed کند؛ Use و Unseal نامجاز، سپس Recovery مجاز با مواد حفاظت‌شده را آزمون کند.</td></tr>
+      <tr><td>نتیجه و کنترل منفی</td><td>Use فاقد راز معتبر و Unseal نامجاز رد؛ Recovery مجاز و ثبت‌شده؛ مواد بازیابی در لاگ/Backup غیرمجاز افشا نشوند.</td></tr>
+      <tr><td>شواهد</td><td>وضعیت Seal، رویداد و گزارش حفاظت مواد.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="m05-qa-05" style="border-radius:10px"><h3 style="margin-top:0"><code>M05-QA-05</code> — Verify با مقصد اشتباه یا خطر Lockout</h3><p>ردیابی: M05-FR-14، M05-FR-15، M05-FR-18، M05-FR-27 · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط / اقدام</td><td>مقصد نامعتبر، خطای ارتباط، اعتبارنامه نامعتبر و محدودیت تلاش آزمایشی را جداگانه شبیه‌سازی کند.</td></tr>
+      <tr><td>نتیجه و کنترل منفی</td><td>هویت مقصد احراز؛ خطای شبکه از شکست قطعی متمایز؛ توقف تلاش در سقف مصوب؛ عدم Reset کور یا ورود به مقصد دیگر.</td></tr>
+      <tr><td>شواهد</td><td>نتیجه Verify، شمار تلاش و تصمیم Reconcile.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+<section id="m05-qa-06" style="border-radius:10px"><h3 style="margin-top:0"><code>M05-QA-06</code> — استقلال لغو Token، Grant، Checkout، Session و رمز</h3><p>ردیابی: M05-FR-07، M05-FR-20، M05-FR-26، M05-FR-06 · وضعیت: Not Run · پیشنهادی</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">جزء آزمون</th><th scope="col">شرح</th></tr></thead>
+    <tbody>
+      <tr><td>پیش‌شرط / اقدام</td><td>در Lab هر یک از Token/Grant/Checkout/Session را به‌طور مستقل لغو یا منقضی کند؛ وضعیت نسخه Credential و نشست را بررسی کند.</td></tr>
+      <tr><td>نتیجه و کنترل منفی</td><td>نتایج مستقل و قابل ردیابی؛ منع استفاده جدید مشمول؛ قطع نشست فقط با شاهد M06؛ عدم ادعای Rotation یا بی‌اثر شدن رمز دیده‌شده از لغو Token.</td></tr>
+      <tr><td>شواهد</td><td>شناسه‌ها، رویدادها و شاهد واقعی هر عملیات.</td></tr>
+      <tr><td>شرط قبولی</td><td>همه نتایج و کنترل‌های منفی با شواهد پاک‌سازی‌شده تأیید شوند.</td></tr>
+    </tbody>
+  </table>
+</div>
+</section><p>همه ۲۶ ردیف Must به آزمون اصلی یا تکمیلی نگاشت شده‌اند؛ این ردیابی اثبات کامل پوشش رفتاری یا قبولی آزمون نیست. قابلیت‌های Should در صورت ارائه آزمون مستقل می‌خواهند. گزارش اجرا شامل شناسه، نسخه محصول/Provider/OS، محیط، زمان، مجری، داده آزمایشی، نتیجه واقعی، Pass/Fail/Blocked و شناسه شواهد فاقد راز باشد.</p>
+
+
+  <h2 id="sec-03">۲۱ — تصمیمات باز</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">موضوع خط مبنا</th><th scope="col">خروجی لازم برای بسته شدن</th></tr></thead>
+    <tbody>
+      <tr><td>OD-M05-01</td><td>نسخه Vault</td><td>نسخه OpenBao/Provider، پشتیبانی، قابلیت KV/ACL/Audit/version و قرارداد API در PoC.</td></tr>
+      <tr><td>OD-M05-02</td><td>Topology</td><td>پروفایل استقرار داخلی، جداسازی شبکه و نقش‌ها، storage و ظرفیت، رفتار خرابی؛ هماهنگ M10.</td></tr>
+      <tr><td>OD-M05-03</td><td>Unseal / Recovery</td><td>روش Seal/Unseal، Custody، quorum در صورت انتخاب، حفاظت کلید، Backup و آزمون Restore.</td></tr>
+      <tr><td>OD-M05-04</td><td>Adapter</td><td>ماتریس نوع حساب × OS × عملیات، Scope، اعتبارسنجی مقصد، محدودیت تلاش و Dependency Review.</td></tr>
+      <tr><td>OD-M05-05</td><td>Reconciliation هر OS</td><td>مدل نتیجه مبهم، staged امن، کنترل نسخه، شواهد Verify، شکست commit، مسیر Recovery مجاز و رفتار موارد حل‌نشدنی.</td></tr>
+      <tr><td>OD-M05-06</td><td>Concurrency</td><td>Exclusive/Concurrent Checkout، نشست موجود، قفل Rotation، timeout، اثر Worker قدیمی و Triggerهای تداخل‌دار.</td></tr>
+      <tr><td>OD-M05-07</td><td>لایسنس / توزیع</td><td>حقوق استفاده و توزیع تجاری، نسخه‌ها و وابستگی آفلاین؛ ارزیابی حقوقی و فنی پیش از انتخاب.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>سند قبلی هفت موضوع باز دارد ولی برای هر موضوع شناسه مستقل ثبت نشده است؛ شماره‌های بالا پیشنهادی هستند. سیاست نسخه/expiry/Reveal، آستانه Retry/Lockout، زمان‌بندی Triggerها، RTO/RPO و مدل دقیق وضعیت به‌عنوان زیرموضوع‌های طراحی در همین محورها تعیین می‌شوند. هیچ تصمیم باز بسته نشده است.</p>
+
+
+  <h2 id="glossary">۲۲ — واژه‌نامه (Glossary)</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">اصطلاح</th><th scope="col">عبارت کامل انگلیسی</th><th scope="col">تعریف ساده فارسی</th></tr></thead>
+    <tbody>
+      <tr><td>Vault</td><td>Credential Vault</td><td>خزانه حفاظت‌شده اعتبارنامه با کنترل دسترسی.</td></tr>
+      <tr><td>Credential</td><td>Credential</td><td>داده یا سازوکار اثبات اجازه استفاده از حساب.</td></tr>
+      <tr><td>Secret</td><td>Secret</td><td>اطلاعات محرمانه مانند رمز یا کلید.</td></tr>
+      <tr><td>OpenBao</td><td>OpenBao</td><td>نامزد اولیه موتور Vault؛ نسخه و انتخاب نهایی باز.</td></tr>
+      <tr><td>PAM</td><td>Privileged Access Management</td><td>مدیریت دسترسی ممتاز؛ گسترده‌تر از Vault.</td></tr>
+      <tr><td>KV v2</td><td>Versioned Key-Value Secrets Engine</td><td>مدل کلید/مقدار نسخه‌دار نامزد نگهداری راز.</td></tr>
+      <tr><td>ACL</td><td>Access Control List</td><td>قواعد محدودکننده اختیار مسیر و عملیات.</td></tr>
+      <tr><td>Encryption at Rest</td><td>Encryption at Rest</td><td>حفاظت رمزنگاری داده ذخیره‌شده.</td></tr>
+      <tr><td>Encryption in Transit</td><td>Encryption in Transit</td><td>حفاظت داده در ارتباط بین اجزا.</td></tr>
+      <tr><td>TLS</td><td>Transport Layer Security</td><td>پروتکل حفاظت ارتباط و اعتبارسنجی طرف مقابل.</td></tr>
+      <tr><td>Crypto</td><td>Cryptography</td><td>روش‌های رمزنگاری و حفاظت اطلاعات؛ موتور اختصاصی ساخته نمی‌شود.</td></tr>
+      <tr><td>KMS / HSM</td><td>Key Management System / Hardware Security Module</td><td>سامانه مدیریت کلید / سخت‌افزار حفاظت کلید.</td></tr>
+      <tr><td>PKI</td><td>Public Key Infrastructure</td><td>زیرساخت کلید عمومی و گواهی؛ پوشش جامع خارج MVP.</td></tr>
+      <tr><td>Identity / Account</td><td>Identity / Target Account</td><td>هویت فرد یا سرویس / حساب واقعی مقصد.</td></tr>
+      <tr><td>Inventory</td><td>Account Inventory</td><td>فهرست حساب‌ها و اطلاعات مدیریتی M04.</td></tr>
+      <tr><td>Credential Reference</td><td>Credential Reference</td><td>ارجاع به راز بدون نگهداری مقدار.</td></tr>
+      <tr><td>Metadata</td><td>Metadata</td><td>اطلاعات توصیفی بدون مقدار راز.</td></tr>
+      <tr><td>Permission</td><td>Permission</td><td>اختیار صریح عملیات مشخص.</td></tr>
+      <tr><td>Use</td><td>Credential Use</td><td>استفاده مجاز از راز بدون الزام مشاهده آن.</td></tr>
+      <tr><td>Reveal</td><td>Credential Reveal</td><td>مشاهده صریح مقدار راز توسط فرد مجاز.</td></tr>
+      <tr><td>Restricted Reveal</td><td>Restricted Reveal</td><td>مشاهده تحت MFA، دلیل و سیاست.</td></tr>
+      <tr><td>Rotate</td><td>Credential Rotation Permission</td><td>اختیار آغاز تغییر مجاز اعتبارنامه.</td></tr>
+      <tr><td>Verify</td><td>Verification Permission</td><td>اختیار آزمون اعتبار نسخه و مقصد بدون حق تغییر ضمنی.</td></tr>
+      <tr><td>Reconcile</td><td>Reconciliation Permission</td><td>اختیار تطبیق کنترل‌شده اختلاف.</td></tr>
+      <tr><td>Manage Policy</td><td>Manage Policy</td><td>اختیار اداره سیاست در محدوده مجاز؛ نه Reveal خودکار.</td></tr>
+      <tr><td>View Metadata</td><td>View Metadata</td><td>مشاهده اطلاعات غیرمحرمانه مجاز.</td></tr>
+      <tr><td>Emergency Retrieve</td><td>Emergency Credential Retrieval</td><td>دریافت اضطراری کنترل‌شده و ثبت‌شده راز.</td></tr>
+      <tr><td>Injection</td><td>Server-side Credential Injection</td><td>ارائه راز به جزء اتصال سمت سرور بدون تحویل آن در Use.</td></tr>
+      <tr><td>Broker</td><td>Session Broker</td><td>واسط اجرای نشست مجاز در M06.</td></tr>
+      <tr><td>Worker</td><td>Operation Worker</td><td>جزء اجرای کارهای مجاز مانند Rotation/Verify.</td></tr>
+      <tr><td>Orchestrator</td><td>Credential Orchestrator</td><td>هماهنگ‌کننده سیاست، مراحل، قفل و نتیجه.</td></tr>
+      <tr><td>Checkout / Check-in</td><td>Credential Checkout / Check-in</td><td>اختصاص / آزادسازی حق استفاده؛ Check-in حافظه انسان را پاک نمی‌کند.</td></tr>
+      <tr><td>Exclusive Checkout</td><td>Exclusive Checkout</td><td>حق استفاده انحصاری طبق سیاست.</td></tr>
+      <tr><td>Concurrent Access</td><td>Concurrent Access</td><td>استفاده هم‌زمان محدود و مصوب.</td></tr>
+      <tr><td>Grant / Session</td><td>Access Grant / Session</td><td>مجوز مستقل دسترسی / اتصال واقعی.</td></tr>
+      <tr><td>Scope</td><td>Authorization Scope</td><td>دامنه مجاز حساب، مسیر و عملیات.</td></tr>
+      <tr><td>Token</td><td>Access Token</td><td>اعتبار محدود برای احراز و مجوز عملیات.</td></tr>
+      <tr><td>Root Token</td><td>Root Token</td><td>اعتبار با اختیار بسیار وسیع Vault؛ نه برای کار روزمره.</td></tr>
+      <tr><td>TTL</td><td>Time To Live</td><td>مدت اعتبار مشخص Token یا Checkout؛ پایان آن اثبات قطع مقصد نیست.</td></tr>
+      <tr><td>MFA</td><td>Multi-Factor Authentication</td><td>احراز هویت با چند نوع عامل مستقل.</td></tr>
+      <tr><td>SoD</td><td>Separation of Duties</td><td>تفکیک وظایف حساس و اختیارها.</td></tr>
+      <tr><td>Rotation</td><td>Credential Rotation</td><td>تغییر کنترل‌شده اعتبارنامه مقصد و تطبیق Vault.</td></tr>
+      <tr><td>Trigger</td><td>Rotation Trigger</td><td>رخداد یا زمان آغاز عملیات، مشروط به سیاست.</td></tr>
+      <tr><td>Scheduled / Manual</td><td>Scheduled / Manual Rotation</td><td>تغییر زمان‌بندی‌شده / تغییر درخواستی مجاز.</td></tr>
+      <tr><td>Maintenance Window</td><td>Maintenance Window</td><td>بازه مجاز عملیات نگهداری.</td></tr>
+      <tr><td>Pre-check</td><td>Pre-operation Check</td><td>بررسی شروط، وابستگی و ریسک قبل از تغییر.</td></tr>
+      <tr><td>Dependency Review</td><td>Dependency Review</td><td>بررسی مستند وابستگی حساب به سرویس یا برنامه.</td></tr>
+      <tr><td>Stage / Staging</td><td>Protected Staging</td><td>نگهداری امن نسخه آماده تغییر، جدا از نسخه جاری قابل استفاده.</td></tr>
+      <tr><td>Commit</td><td>Commit Credential Version</td><td>ثبت نسخه معتبر به‌عنوان نسخه جاری پس از کنترل لازم.</td></tr>
+      <tr><td>Version</td><td>Credential Version</td><td>نسخه مشخص اعتبارنامه؛ اعتبار آن در مقصد نیازمند Verify است.</td></tr>
+      <tr><td>Atomic Transaction</td><td>Atomic Transaction</td><td>عملیات همه یا هیچ؛ میان Vault و مقصد مشترک فرض نمی‌شود.</td></tr>
+      <tr><td>Mutation</td><td>Target Mutation</td><td>تغییر واقعی حساب یا اعتبارنامه مقصد.</td></tr>
+      <tr><td>Lock</td><td>Operation Lock</td><td>کنترل جلوگیری از اجرای هم‌زمان عملیات متعارض.</td></tr>
+      <tr><td>Fencing / Version Check</td><td>Operation Fencing / Version Check</td><td>کنترل جلوگیری از اثر عامل قدیمی یا ثبت روی نسخه نامعتبر؛ روش نهایی باز.</td></tr>
+      <tr><td>Verification</td><td>Independent Verification</td><td>بررسی معتبر بودن Credential در مقصد تأییدشده.</td></tr>
+      <tr><td>Lockout</td><td>Account Lockout</td><td>قفل حساب بر اثر سیاست تلاش ناموفق؛ باید از ریسک ناخواسته جلوگیری شود.</td></tr>
+      <tr><td>Unknown State</td><td>Unknown Operation State</td><td>وضعیت نتیجه نامعلوم؛ نیازمند بررسی، نه retry کور.</td></tr>
+      <tr><td>Out of Sync</td><td>Credential Out of Sync</td><td>ناسازگاری مشاهده‌شده بین Vault و مقصد.</td></tr>
+      <tr><td>Synchronized</td><td>Synchronized Credential</td><td>تطابق احراز‌شده نسخه جاری با مقصد در زمان بررسی.</td></tr>
+      <tr><td>Reconciliation</td><td>Reconciliation</td><td>تطبیق وضعیت واقعی و مورد انتظار و رفع اختلاف طبق مجوز.</td></tr>
+      <tr><td>Retry / Rollback</td><td>Retry / Rollback</td><td>تلاش مجدد / بازگرداندن وضعیت؛ هیچ‌کدام در وضعیت مبهم خودکار فرض نمی‌شوند.</td></tr>
+      <tr><td>Idempotency</td><td>Idempotency</td><td>تکرار درخواست نباید اثر اضافی ناخواسته ایجاد کند.</td></tr>
+      <tr><td>Job / Fault Injection</td><td>Background Job / Fault Injection</td><td>کار اجرایی ماندگار / ایجاد خرابی کنترل‌شده در آزمون.</td></tr>
+      <tr><td>Seal / Unseal</td><td>Vault Seal / Unseal</td><td>بسته بودن یا آماده‌سازی خزانه برای عملیات با روش معتبر.</td></tr>
+      <tr><td>Recovery Material</td><td>Recovery Material</td><td>کلید/اطلاعات لازم برای بازیابی، نیازمند حفاظت مستقل.</td></tr>
+      <tr><td>Custody / Quorum</td><td>Key Custody / Quorum</td><td>مسئولیت حفاظت مواد / حداقل مشارکت لازم در صورت انتخاب روش.</td></tr>
+      <tr><td>Break-glass</td><td>Break-glass Recovery</td><td>مسیر اضطراری محدود بازیابی با کنترل و ثبت رخداد.</td></tr>
+      <tr><td>Backup / Restore</td><td>Backup / Restore</td><td>پشتیبان‌گیری / بازیابی کنترل‌شده.</td></tr>
+      <tr><td>Failover / HA</td><td>Failover / High Availability</td><td>انتقال به جزء جایگزین / دسترس‌پذیری بالا.</td></tr>
+      <tr><td>RTO / RPO</td><td>Recovery Time Objective / Recovery Point Objective</td><td>هدف زمان بازیابی / میزان قابل قبول از دست رفتن داده.</td></tr>
+      <tr><td>Audit Trail</td><td>Audit Trail</td><td>تاریخچه قابل پیگیری عملیات، عامل و نتیجه بدون راز.</td></tr>
+      <tr><td>Trace / Dump</td><td>Diagnostic Trace / Memory Dump</td><td>داده عیب‌یابی / تصویر حافظه؛ ممکن است حاوی اطلاعات حساس باشد.</td></tr>
+      <tr><td>Adapter / Provider</td><td>Integration Adapter / Service Provider</td><td>واسط یکپارچه‌سازی / موتور ارائه‌دهنده قابلیت.</td></tr>
+      <tr><td>Dynamic Credential</td><td>Dynamic Credential</td><td>اعتبارنامه ایجادشده حسب نیاز با چرخه محدود؛ عرضه خارج MVP.</td></tr>
+      <tr><td>Service Account</td><td>Service Account</td><td>حساب اجرای سرویس/Job؛ تغییر خودکار خارج MVP.</td></tr>
+      <tr><td>API / UI</td><td>Application Programming Interface / User Interface</td><td>رابط برنامه‌نویسی / رابط کاربری.</td></tr>
+      <tr><td>OS</td><td>Operating System</td><td>سیستم‌عامل مقصد؛ پوشش دقیق نیازمند آزمون.</td></tr>
+      <tr><td>DB</td><td>Database</td><td>پایگاه داده؛ DB اختصاصی محل ذخیره راز نیست.</td></tr>
+      <tr><td>MVP / PoC</td><td>Minimum Viable Product / Proof of Concept</td><td>کمینه محصول / آزمون امکان‌پذیری فنی.</td></tr>
+      <tr><td>FR / AC / QA</td><td>Functional Requirement / Acceptance Criteria / Quality Assurance</td><td>نیازمندی عملکردی / معیار پذیرش / تضمین کیفیت.</td></tr>
+      <tr><td>MoSCoW</td><td>Must / Should / Could / Won't</td><td>روش اولویت‌بندی قابلیت‌ها.</td></tr>
+      <tr><td>Lab / Production</td><td>Laboratory / Production Environment</td><td>محیط آزمون / محیط عملیاتی.</td></tr>
+      <tr><td>Not Run / Blocked</td><td>Test Execution Status</td><td>آزمون اجرا نشده / پیش‌شرط اجرای آزمون فراهم نیست.</td></tr>
+    </tbody>
+  </table>
+</div>
+
 </article><section class="related"><h2>اسناد مرتبط</h2><div class="related-links"><a href="00-overview.html">نمای کلی MVP</a><a href="../04-decisions/02-open-decisions.html">تصمیمات باز</a><a href="../03-architecture/reference-architecture.html">معماری مرجع</a><a href="../04-decisions/01-decision-register.html">ثبت تصمیمات</a><a href="../07-execution/poc-and-roadmap.html">نقشه راه و PoC</a></div></section><nav aria-label="پیمایش ترتیبی" class="pager"><a href="M06-sessions.html" title="M06 — نشست ممتاز"><small>سند بعدی ←</small><strong>M06 — نشست ممتاز</strong></a><a href="M04-accounts.html" title="M04 — حساب‌های ممتاز"><small>→ سند قبلی</small><strong>M04 — حساب‌های ممتاز</strong></a></nav><div class="footer"><a href="#top">بازگشت به بالای صفحه ↑</a> · مجموعه مستندات پروژه · v0.4</div></main></div></div><script>(()=>{const body=document.body, q=document.getElementById('file-filter'),items=[...document.querySelectorAll('.nav-item')],groups=[...document.querySelectorAll('.global-nav details')];q.addEventListener('input',()=>{let v=q.value.trim().toLowerCase();items.forEach(a=>a.hidden=!!v&&!a.textContent.toLowerCase().includes(v));groups.forEach(g=>{g.hidden=!!v&&![...g.querySelectorAll('.nav-item')].some(a=>!a.hidden);if(v&&!g.hidden)g.open=true})});const current=document.querySelector('.nav-item.current');if(current){const nav=document.querySelector('.global-nav');nav.scrollTop=Math.max(0,current.offsetTop-nav.clientHeight*.45)}document.getElementById('toggle-nav').onclick=()=>{const open=body.classList.toggle('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded',String(open))};document.getElementById('large').onclick=()=>{const on=body.classList.toggle('large');document.getElementById('large').setAttribute('aria-pressed',String(on))};document.getElementById('print').onclick=()=>window.print();document.addEventListener('keydown',e=>{if(e.key==='Escape'){body.classList.remove('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded','false')}});})();</script></body></html>
