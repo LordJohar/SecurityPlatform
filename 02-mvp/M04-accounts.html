@@ -39,6 +39,7 @@ html body .doc-content pre,html body .doc-content code,html body .doc-content kb
   </ul>
 </details><article class="doc-content" id="doc">
   <h2 id="summary">۰۱ — خلاصه مدیریتی</h2>
+<div class="warning-note"><strong>بازبینی یکپارچه — نسخه قرارداد مشترک:</strong> تصمیمات صریح <a href="../04-decisions/01-decision-register.html#xm-dec-01">XM-DEC-01</a>، <a href="../04-decisions/01-decision-register.html#xm-dec-11">XM-DEC-11</a>، <a href="../04-decisions/01-decision-register.html#xm-dec-12">XM-DEC-12</a> و اصلاحات تفویض‌شده در قواعد و آزمون‌های زیر اعمال شده‌اند. شناسه و اولویت‌های قبلی حفظ شده‌اند؛ در صورت اختلاف تعبیر، تصمیم مصوب جدید و قرارداد مشترک مقدم است. انتخاب Stack، Provider نسخه عرضه، آستانه و PoC همچنان باز است. <a href="../03-architecture/cross-module-architecture.html">معماری مشترک</a> · <a href="../03-architecture/shared-contracts.html">قراردادها</a> · <a href="../03-architecture/unified-data-model.html">مدل داده</a> · <a href="../03-architecture/central-glossary.html">واژه‌نامه مرکزی</a> · <a href="requirements-traceability.html">ماتریس ردیابی</a></div>
   <p>ماژول M04 مسئول شناخت، ثبت، طبقه‌بندی، تعیین مالک و مدیریت چرخه ورود و خروج حساب‌های ممتاز از پلتفرم است. پیش از آنکه محصول بتواند دسترسی به یک حساب حساس را کنترل کند یا رمز آن را به شکل ایمن تغییر دهد، باید بداند این حساب متعلق به کدام منبع است، چه اختیاری دارد، چه کسی مسئول آن است و چه سرویس‌هایی به آن وابسته‌اند.</p>
 <p>هدف، ایجاد فهرست قابل اعتماد از حساب‌ها و جلوگیری از تغییر ناخواسته در زیرساخت موجود مشتری است. برای مثال، یک حساب که با آن سرویس Windows یا IIS اجرا می‌شود نباید صرفاً به دلیل داشتن سطح دسترسی بالا وارد چرخه تغییر خودکار رمز شود.</p>
 <div class="warning-note">وضعیت: خط مبنای طراحی تفویض‌شده M04، شامل ۱۰ تصمیم و ۱۳ معیار پذیرش قبلی است؛ نه تأیید مستقل تمام جزئیات و نه آزمون عملی. ۸ گروه اولویت موجود بدون تغییر حفظ شده‌اند. شناسه‌های FR، جزئیات مدل و آزمون‌های تکمیلی پیشنهادی در این بازنویسی برای بازبینی تعریف شده‌اند. انتخاب فناوری نهایی باز است.</div>
@@ -98,7 +99,7 @@ html body .doc-content pre,html body .doc-content code,html body .doc-content kb
     <tbody>
       <tr><td>Linux local / root</td><td>بله</td><td>حساب‌های انسانی و مقصدهای منتخب آزموده‌شده؛ مشروط به مالک، وابستگی و قابلیت.</td></tr>
       <tr><td>Windows local administrator</td><td>بله</td><td>حساب‌های انسانی منتخب؛ بررسی سرویس و Scheduled Task حتی برای Local Admin.</td></tr>
-      <tr><td>AD / Domain admin</td><td>بله</td><td>فقط موارد انسانی منتخب پس از بررسی دقیق وابستگی، دامنه و آزمون Adapter؛ پوشش نسخه/دامنه باز.</td></tr>
+      <tr><td>AD / Domain admin</td><td>بله</td><td>Inventory؛ در صورت صلاحیت Vault/Use کنترل‌شده پس از آزمون. Rotation دامینی خارج MVP (XM-DEC-11).</td></tr>
       <tr><td>Personal / Shared</td><td>بله</td><td>در صورت قرار گرفتن در پوشش مقصد و سیاست مصوب؛ حساب مشترک نیازمند انتساب و کنترل هم‌زمانی.</td></tr>
       <tr><td>SQL login</td><td>بله</td><td>Inventory و وابستگی؛ بدون تغییر خودکار در MVP.</td></tr>
       <tr><td>Service / Application account</td><td>بله</td><td>ثبت مالک، وابستگی و وضعیت؛ بدون Rotation یا تغییر خودکار در MVP.</td></tr>
@@ -342,6 +343,7 @@ html body .doc-content pre,html body .doc-content code,html body .doc-content kb
 
 
   <h2 id="rules">۱۱ — قوانین کسب‌وکار و Dependency Review</h2>
+<h3 id="xm-rules">قواعد هماهنگ‌شده Cross-Module (مصوب / تفویض‌شده)</h3><ul><li>طبق XM-DEC-11، Rotation خودکار/اجرای تغییر رمز توسط محصول فقط حساب انسانی منتخب Linux Local و Windows Local در ماتریس آزموده است. AD/Domain admin: Inventory و در صورت مجاز و قابلیت آزموده، Vault/Use کنترل‌شده؛ Rotation دامینی فاز بعد. SQL/Service/Application/Machine همچنان Inventory-only؛ XM-DEC-12 مجوز گسترش پوشش Vault نیست.</li><li>Managed، Credential available، eligible for rotation و Session eligible مستقل‌اند. Dependency Review معتبر و تازه، target verification و قفل M05 قبل تغییر لازم؛ Unknown/Stale/نوع خارج پوشش Block.</li><li>Shared حساب حساس پیش‌فرض Exclusive Checkout؛ سیاست همزمانی معتبر و آزموده؛ Grant همپوشان مستقل. Suspend و Offboarding مانع استفاده جدید و پیگیری نشست مشمول است نه Disable/Delete خودکار حساب مقصد.</li></ul><p>مرجع: <a href="../04-decisions/01-decision-register.html#xm-dec-01">XM-DEC-01</a>، <a href="../04-decisions/01-decision-register.html#xm-dec-11">XM-DEC-11</a>، <a href="../04-decisions/01-decision-register.html#xm-dec-12">XM-DEC-12</a>؛ <a href="../03-architecture/shared-contracts.html#sc-authorization">قرارداد مشترک sc-authorization</a>؛ <a href="../03-architecture/shared-contracts.html#sc-lifecycle">قرارداد مشترک sc-lifecycle</a>؛ <a href="../03-architecture/shared-contracts.html#sc-operations">قرارداد مشترک sc-operations</a>. مقادیر زمانی و روش اثبات Provider در OD باز می‌مانند.</p>
   <ul>
   <li>ثبت/کشف حساب اجازه تغییر مقصد، اعطای Grant، خواندن راز یا Rotation نیست.</li>
   <li>شناسه حساب و Resource باید قابل تطبیق باشند؛ نام نمایشی به تنهایی معیار یکتایی یا انتساب نیست.</li>
@@ -360,7 +362,7 @@ html body .doc-content pre,html body .doc-content code,html body .doc-content kb
     <tbody>
       <tr><td>Unknown / Not Reviewed</td><td>اطلاعات کافی یا شواهد معتبر موجود نیست.</td><td>Block.</td></tr>
       <tr><td>Review in Progress</td><td>بررسی ناقص است.</td><td>Block.</td></tr>
-      <tr><td>Reviewed — No Known Dependency</td><td>بررسی مستند در دامنه و زمان مشخص انجام شده و وابستگی شناخته نشده؛ تضمین مطلق نیست.</td><td>فقط حساب انسانی پشتیبانی‌شده، پس از سایر کنترل‌ها و تأیید؛ بررسی مجدد در صورت تغییر شرایط.</td></tr>
+      <tr><td>Reviewed — No Known Dependency</td><td>بررسی مستند در دامنه و زمان مشخص انجام شده و وابستگی شناخته نشده؛ تضمین مطلق نیست.</td><td>فقط حساب انسانی Local منتخب Linux/Windows پشتیبانی‌شده، پس از سایر کنترل‌ها و تأیید؛ بررسی مجدد در صورت تغییر شرایط.</td></tr>
       <tr><td>Reviewed — Dependency Identified</td><td>وابستگی معلوم و مستند است.</td><td>بدون بررسی اثر و مسیر مجاز تغییر انجام نشود؛ Service/SQL/Machine همچنان بدون تغییر خودکار.</td></tr>
       <tr><td>Review Stale / Changed</td><td>داده بررسی قدیمی یا محیط تغییر کرده است.</td><td>تا بازاعتبارسنجی Block.</td></tr>
     </tbody>
@@ -773,7 +775,8 @@ html body .doc-content pre,html body .doc-content code,html body .doc-content kb
 <p>پوشش ردیابی تمام ۲۳ ردیف Must با آزمون‌های اصلی یا تکمیلی برقرار شده است؛ این پوشش به معنی اثبات همه رفتارها یا تست موفق نیست. قابلیت‌های Should در صورت ارائه آزمون اختصاصی می‌خواهند. گزارش اجرا شامل نسخه محصول، Adapter و OS، محیط، داده آزمایشی، زمان، مجری، نتیجه واقعی، Pass/Fail/Blocked و شناسه شواهد باشد.</p>
 
 
-  <h2 id="sec-03">۲۱ — تصمیمات باز</h2>
+  <h3 id="xm-qa">آزمون‌های تکمیلی بازبینی یکپارچه</h3><p>وضعیت همه Not Run؛ اجرای Lab، پیش‌شرط مصوب و شاهد واقعی الزامی است. شناسه‌های جدید مکمل هستند و شناسه‌های تاریخی تغییر نمی‌کنند.</p><section id="m04-xm-qa-01"><h4><code>M04-XM-QA-01</code> — پوشش حساب و نوع</h4><p>ردیابی: M04-FR-01؛ M04-FR-02؛ M04-FR-08؛ تصمیمات: <a href="../04-decisions/01-decision-register.html#xm-dec-01">XM-DEC-01</a>، <a href="../04-decisions/01-decision-register.html#xm-dec-11">XM-DEC-11</a>، <a href="../04-decisions/01-decision-register.html#xm-dec-12">XM-DEC-12</a></p><div class="table-wrap"><table><tbody><tr><th>Given / When</th><td>حساب Local انسانی منتخب، AD انسانی و Service/SQL/Machine؛ Import/Onboarding و درخواست Rotation.</td></tr><tr><th>Then / آزمون منفی</th><td>فقط Local واجد شرایط وارد تغییر خودکار؛ AD صرفاً Vault/Use مشروط و حساب Inventory-only فاقد Vault/Use؛ تغییر نوع مجوز ضمنی ندهد.</td></tr><tr><th>شواهد</th><td>Account ID/type، eligibility و شاهد عدم Mutation.</td></tr><tr><th>شرط قبولی</th><td>همه نتایج مثبت و منفی با شواهد معتبر؛ Unknown یا آستانه نامصوب Pass نیست. Not Run.</td></tr></tbody></table></div></section>
+<h2 id="sec-03">۲۱ — تصمیمات باز</h2><p>تصمیم سیاست محصول طبق XM-DEC مرتبط بسته شده است؛ جزئیات فنی/آستانه/PoC در ODهای زیر باز هستند. مرجع تجمیع: <a href="../04-decisions/02-open-decisions.html">ثبت مرکزی تصمیمات باز</a>.</p>
   <div class="table-wrap">
   <table>
     <thead><tr><th scope="col">شناسه پیشنهادی</th><th scope="col">موضوع خط مبنا</th><th scope="col">خروجی لازم برای بسته شدن</th></tr></thead>
