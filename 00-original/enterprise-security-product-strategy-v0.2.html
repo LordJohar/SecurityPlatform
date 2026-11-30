@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>پلتفرم امنیت و مهندسی سازمانی | Enterprise Security Platform</title><style>
+    400;500;600;700;800&display=swap');
+    :root {
+      --ink:#1d2b2a; --muted:#60706b; --paper:#f5f2eb; --panel:#fffefa;
+      --line:#dedbd1; --green:#24594e; --green2:#dce9e2; --amber:#b86e39;
+      --amber2:#f4e7d8; --red:#9d4c43; --red2:#f4e1dc; --blue:#476a78;
+      --blue2:#e1ebee; --shadow:0 12px 35px rgba(27,45,41,.08);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth; scroll-padding-top:24px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:'Vazirmatn','Vazir','IRANSans',Tahoma,sans-serif;line-height:1.9;font-size:15px}
+    a{color:var(--green);text-decoration:none;border-bottom:1px dotted rgba(36,89,78,.35)}
+    a:hover{color:var(--amber);border-bottom-color:currentColor}
+    .shell{max-width:1380px;margin:auto;padding:28px 22px 70px;display:grid;grid-template-columns:270px minmax(0,1fr);gap:26px;align-items:start}
+    .sidebar{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;background:#203d39;color:#edf2ed;border-radius:20px;padding:22px 18px;box-shadow:var(--shadow)}
+    .brand{font-weight:800;font-size:17px;line-height:1.6;margin-bottom:4px}
+    .brand-sub{font-size:11px;color:#c0d0c8;letter-spacing:.2px}
+    .nav-title{margin:24px 0 8px;color:#9eb9ad;font-size:11px;font-weight:700}
+    .sidebar nav a{display:block;color:#e3ece6;border:0;border-radius:9px;padding:6px 9px;font-size:12px;line-height:1.65}
+    .sidebar nav a:hover{background:#31574e;color:#fff}
+    .side-note{margin-top:22px;border-top:1px solid rgba(255,255,255,.15);padding-top:14px;color:#c2d1ca;font-size:11px}
+    main{min-width:0}
+    .hero{position:relative;overflow:hidden;padding:54px 48px 42px;border-radius:26px;background:linear-gradient(125deg,#183a35 0%,#285d50 65%,#a56b43 145%);color:#fff;box-shadow:var(--shadow);margin-bottom:24px}
+    .hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.13);border-radius:50%;pointer-events:none}
+    .hero:before{width:430px;height:430px;left:-125px;top:-210px}
+    .hero:after{width:270px;height:270px;left:-35px;top:-130px}
+    .eyebrow{font-size:12px;font-weight:700;letter-spacing:.4px;color:#d9e7dc;margin-bottom:13px}
+    h1{font-size:clamp(30px,4vw,48px);line-height:1.45;margin:0 0 12px;font-weight:800;max-width:850px}
+    .hero p{font-size:17px;line-height:2;color:#edf3ee;max-width:850px;margin:0}
+    .hero-meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:27px}
+    .hero-meta span{padding:5px 12px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);border-radius:999px;font-size:11px}
+    .hero-mark{position:absolute;left:45px;bottom:35px;font-size:92px;opacity:.13;font-weight:800;line-height:1}
+    .notice{background:#fffaf0;border:1px solid #e8d8ba;border-right:4px solid var(--amber);border-radius:13px;padding:14px 18px;margin:18px 0 24px;color:#5a4735}
+    .notice strong{color:#7d4d27}
+    section{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:30px 32px;margin:20px 0;box-shadow:0 4px 18px rgba(27,45,41,.035)}
+    section h2{font-size:25px;margin:0 0 16px;line-height:1.55;color:#1d463e}
+    section h3{font-size:18px;margin:25px 0 9px;color:#2b5b4f}
+    section h4{font-size:15px;margin:18px 0 7px;color:#344d47}
+    p{margin:8px 0 13px}
+    .lead{font-size:17px;color:#354b45}
+    .subtle{font-size:12px;color:var(--muted)}
+    .kicker{display:flex;align-items:center;gap:10px;margin-bottom:8px;color:var(--amber);font-size:11px;font-weight:800}
+    .kicker:before{content:"";height:2px;width:27px;background:var(--amber)}
+    .grid{display:grid;gap:14px}
+    .grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .tile{border:1px solid var(--line);background:#fff;border-radius:14px;padding:17px 18px;min-width:0}
+    .tile h3,.tile h4{margin:0 0 6px}
+    .tile p{font-size:13px;color:var(--muted);margin:0}
+    .tile .num{font-size:24px;font-weight:800;color:var(--green);line-height:1.3}
+    .tag{display:inline-block;font-size:10px;padding:3px 9px;border-radius:30px;background:var(--green2);color:#28594b;margin:2px 3px 2px 0;font-weight:700}
+    .tag.amber{background:var(--amber2);color:#865329}
+    .tag.blue{background:var(--blue2);color:#365968}
+    .tag.red{background:var(--red2);color:#8e4038}
+    .callout{border-radius:13px;padding:16px 18px;margin:16px 0;background:#edf4ef;border:1px solid #d5e4d9}
+    .callout.amber{background:#fcf4e9;border-color:#ecd8bd}
+    .callout.blue{background:#edf3f5;border-color:#d7e3e7}
+    .callout.red{background:#fbefed;border-color:#ebd1cc}
+    .callout strong{display:block;margin-bottom:4px}
+    .table-wrap{overflow-x:auto;margin:13px 0 18px;border:1px solid var(--line);border-radius:12px}
+    table{width:100%;border-collapse:collapse;min-width:620px;background:#fff;font-size:13px}
+    th,td{padding:11px 13px;text-align:right;vertical-align:top;border-bottom:1px solid #e9e6de}
+    th{background:#eaf0eb;color:#254d43;font-weight:800;white-space:nowrap}
+    tr:last-child td{border-bottom:0}
+    tbody tr:nth-child(even){background:#fcfbf7}
+    ul,ol{padding-right:22px;margin:8px 0 15px}
+    li{padding-right:3px;margin:4px 0}
+    .flow{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;margin:15px 0}
+    .flow .step{flex:1 1 125px;min-width:120px;padding:13px 12px;text-align:center;border:1px solid #cfded4;background:#f1f6f1;border-radius:12px;font-size:12px;font-weight:700}
+    .flow .arrow{align-self:center;color:#8b9b91;font-size:19px;font-weight:800}
+    .module{border:1px solid var(--line);border-radius:15px;padding:19px;margin:13px 0;background:#fff}
+    .module-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:8px}
+    .module h3{margin:0}
+    .module-id{font-size:10px;color:#8a928b;font-weight:800;white-space:nowrap}
+    .phase{border-right:3px solid var(--green);padding:3px 16px 6px 0;margin:20px 0}
+    .phase h3{margin:0 0 7px}
+    .phase .meta{font-size:11px;color:var(--muted);margin-bottom:8px}
+    .badge{display:inline-block;border-radius:7px;padding:3px 8px;font-size:10px;font-weight:800;background:#e5eee8;color:#2d5a4d}
+    .badge.warn{background:#f7ead8;color:#8c592a}
+    .badge.later{background:#e7edf0;color:#44616d}
+    .scorebar{height:8px;background:#e9e6dd;border-radius:99px;overflow:hidden;margin:6px 0 10px}
+    .scorebar span{display:block;height:100%;background:#578375;border-radius:99px}
+    .glossary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px}
+    .glossary-item{min-width:0;padding:11px 13px;border:1px solid #e3e1d8;border-radius:11px;background:#fff}
+    .glossary-term{display:block;direction:ltr;unicode-bidi:isolate;text-align:left;color:#28584d;font-weight:800;font-size:12px;line-height:1.6;overflow-wrap:anywhere}
+    .glossary-definition{direction:rtl;text-align:right;color:#53645d;font-size:12px;line-height:1.85;margin-top:5px}
+    .glossary-group{margin-top:23px}
+    .glossary-group h4{margin:0 0 10px;padding-bottom:7px;border-bottom:1px solid #e3e1d8;color:#28584d;font-size:16px}
+    .source{font-size:12px;color:#55645e}
+    .source li{margin:7px 0}
+    .foot{font-size:11px;color:#78837c;text-align:center;margin:26px 0 0}
+    .page-top{display:inline-block;margin-top:18px;font-size:11px;border:0;color:#7a8a82}
+    .check{list-style:none;padding-right:0}
+    .check li{position:relative;padding-right:25px;margin:8px 0}
+    .check li:before{content:"✓";position:absolute;right:0;top:0;color:#32725e;font-weight:800}
+    .xlist li:before{content:"—";color:var(--amber)}
+    .two-col-text{columns:2;column-gap:35px}
+    .two-col-text p{break-inside:avoid}
+    
+
+:root{--bg:#f3f5f7;--surface:#fff;--ink:#172b36;--muted:#546773;--accent:#14675f;--line:#dbe3e6;--nav:#152e38;--navtext:#e3edef;--sidebar:300px;--paper:#f3f5f7;--panel:#fff;--green:#14675f;--green2:#e4f0ed;--amber:#936020;--blue:#3b667b;--shadow:0 6px 22px #183c4610;--radius:14px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--bg);font-family:Tahoma,"Segoe UI",Arial,sans-serif;color:var(--ink);line-height:1.9;font-size:15px}a{color:var(--accent);text-decoration:none;border:0}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #e6b65d;outline-offset:3px}button,input{font:inherit}button{cursor:pointer} .site-shell{direction:ltr;display:grid;grid-template-columns:var(--sidebar) minmax(0,1fr);min-height:100vh;align-items:start} .global-nav{direction:rtl;position:sticky;top:0;height:100vh;overflow:auto;background:var(--nav);color:var(--navtext);padding:22px 15px 20px;scrollbar-color:#54727b #152e38;scrollbar-width:thin} .nav-brand{font-size:18px;font-weight:bold;line-height:1.5;color:white;display:block} .nav-brand small{display:block;font-size:11px;color:#a6c2c6;font-weight:normal;letter-spacing:.7px} .nav-version{font-size:11px;color:#b8cdd0;margin:8px 0 18px} .nav-search{width:100%;border:1px solid #52707b;background:#203d47;color:white;padding:8px 10px;border-radius:7px;font-size:13px;margin-bottom:10px} .nav-search::placeholder{color:#b8cdd0} .global-nav details{margin:9px 0;border-top:1px solid #ffffff15;padding-top:8px} .global-nav summary{cursor:pointer;color:#a5c7c8;font-weight:bold;font-size:12px;padding:5px 4px} .global-nav a.nav-item{display:flex;align-items:flex-start;gap:8px;border-radius:7px;padding:7px 9px;color:#e2edef;font-size:12px;line-height:1.7;margin:2px 0;text-decoration:none} .global-nav a.nav-item:hover{background:#294952} .global-nav a.current{background:#d9eee7;color:#183c38;font-weight:bold;border-right:4px solid #49a28d;padding-right:5px} .nav-no{direction:ltr;unicode-bidi:isolate;font-size:10px;opacity:.72;min-width:20px;text-align:center;margin-top:2px} .nav-foot{border-top:1px solid #ffffff20;margin-top:15px;padding-top:10px;color:#b1c6ca;font-size:11px} .work{direction:rtl;min-width:0} .toolbar{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 1px 0 var(--line);display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 24px;min-height:57px} .toolbar-actions{display:flex;gap:7px;align-items:center;flex-wrap:wrap} .tool,.nav-button{border:1px solid var(--line);background:white;color:var(--ink);padding:6px 12px;border-radius:8px;font-size:12px;line-height:1.7;display:inline-block;text-decoration:none} .tool:hover,.nav-button:hover{background:#e8f1ef;text-decoration:none} .toolbar .crumb{font-size:12px;color:var(--muted)} .mobile-toggle{display:none} .page{max-width:1450px;margin:auto;padding:28px 32px 52px;min-width:0} .page-head{background:#183e46;border-radius:15px;color:white;padding:28px 30px;margin-bottom:20px;box-shadow:var(--shadow)} .page-head .eyebrow{font-size:12px;color:#a8ceca;letter-spacing:.5px;margin-bottom:8px} .page-head h1{font-size:clamp(23px,3vw,34px);line-height:1.55;margin:0 0 12px;color:white;overflow-wrap:anywhere} .head-meta{display:flex;flex-wrap:wrap;gap:7px;font-size:12px;color:#d2e5e4;align-items:center} .head-meta span{border:1px solid #ffffff32;padding:3px 9px;border-radius:5px} .progress-track{height:4px;background:#ffffff20;border-radius:8px;overflow:hidden;margin-top:16px} .progress-track span{display:block;background:#87cdb9;height:100%} .local-toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:15px 20px;margin:0 0 18px} .local-toc summary{font-weight:bold;cursor:pointer;color:var(--accent)} .toc-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 22px;margin:10px 0 0;padding:0;list-style:none} .toc-links a{display:block;padding:4px 0;font-size:13px;overflow-wrap:anywhere} .toc-links .sub{padding-right:13px;font-size:12px;color:var(--muted)} .doc-content{background:white;border:1px solid var(--line);border-radius:14px;padding:26px 30px;min-width:0;overflow-wrap:break-word;box-shadow:var(--shadow)} .doc-content h2{color:#195a55;font-size:21px;margin:29px 0 12px;border-bottom:1px solid var(--line);padding-bottom:8px;line-height:1.6} .doc-content h2:first-child{margin-top:0} .doc-content h3{color:#284d57;font-size:17px;margin:24px 0 9px} .doc-content h4{font-size:15px;color:#37535e} .doc-content p{margin:8px 0 13px} .doc-content ul,.doc-content ol{padding-right:25px;padding-left:0} .doc-content li{margin:4px 0} .doc-content a{overflow-wrap:anywhere;border-bottom:1px dotted #8bb7b0} .doc-content pre{direction:ltr;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;background:#edf2f3;border:1px solid var(--line);padding:14px;border-radius:8px;font-size:12px;line-height:1.7} .doc-content code{direction:ltr;unicode-bidi:isolate;font-family:Consolas,monospace;font-size:.9em;background:#edf2f3;border-radius:3px;padding:1px 3px} .doc-content pre code{padding:0;background:none} .doc-content blockquote{margin:15px 0;padding:10px 15px;border-right:3px solid var(--accent);background:#eef6f4} .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:9px;margin:16px 0;max-width:100%} .doc-content table{border-collapse:collapse;width:100%;min-width:420px;font-size:13px;line-height:1.75} .doc-content th,.doc-content td{padding:10px 12px;vertical-align:top;border-bottom:1px solid #e3eaec;text-align:right;overflow-wrap:anywhere} .doc-content th{background:#e6efed;color:#224c47;font-weight:bold} .doc-content tr:nth-child(even) td{background:#f7f9fa} .doc-content tr:last-child td{border-bottom:0} .doc-content section{padding:22px;margin:20px 0;border:1px solid var(--line);box-shadow:none} .doc-content .hero{margin:0 0 20px;padding:32px 26px} .doc-content .hero h1{font-size:28px} .doc-content .hero p{font-size:15px} .doc-content .hero-mark{display:none} .doc-content .glossary{grid-template-columns:repeat(2,minmax(0,1fr))} .doc-content .flow{flex-wrap:wrap} .related{margin-top:20px;background:white;border:1px solid var(--line);padding:16px 20px;border-radius:12px} .related h2{font-size:16px;margin:0 0 6px;color:var(--accent)} .related-links{display:flex;gap:8px;flex-wrap:wrap} .related a{border:1px solid var(--line);border-radius:6px;padding:5px 10px;font-size:12px} .pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px} .pager a,.pager span{display:block;border:1px solid var(--line);border-radius:10px;background:white;padding:14px 17px;min-height:72px} .pager a:hover{background:#e7f1ee;text-decoration:none} .pager small{display:block;font-size:11px;color:var(--muted)} .pager strong{font-size:14px;color:var(--accent)} .footer{font-size:11px;color:var(--muted);margin-top:20px;text-align:center} .guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:15px 0} .guide-card{border:1px solid var(--line);border-radius:10px;padding:14px;background:#f8fbfa} .guide-card h3{margin:0 0 8px} .guide-card p{font-size:13px;color:var(--muted)} .guide-card a{display:block;font-size:13px;padding:4px 0} .warning-note{border-right:3px solid #bc8a42;background:#fff7e9;padding:12px 16px;border-radius:7px;margin:10px 0 16px;color:#5e4627;font-size:13px} .large .doc-content{font-size:18px} .large .doc-content table{font-size:16px} .large .page{max-width:none} .large .doc-content h2{font-size:25px} [hidden]{display:none!important} @media(max-width:900px){:root{--sidebar:245px}.page{padding:20px 16px 35px}.toolbar{padding:10px 12px}.doc-content{padding:18px}.toc-links,.guide-grid{grid-template-columns:1fr}.doc-content .grid.three,.doc-content .grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}} @media(max-width:700px){.site-shell{display:block}.global-nav{position:fixed;left:0;top:0;bottom:0;width:min(88vw,320px);height:100dvh;z-index:10;display:none;box-shadow:12px 0 30px #0004}.nav-open .global-nav{display:block}.mobile-toggle{display:inline-block}.page{padding:14px 10px 30px}.toolbar .crumb{display:none}.page-head{padding:20px}.doc-content{padding:15px}.doc-content .grid.two,.doc-content .grid.three,.doc-content .grid.four,.doc-content .glossary{grid-template-columns:1fr}.pager{gap:7px}.doc-content table{min-width:360px}} @media print{.global-nav,.toolbar,.pager,.related,.footer,.progress-track,.local-toc{display:none!important}.site-shell{display:block}.page{padding:0;max-width:none}.page-head{background:#fff;color:#172b36;padding:0 0 12px;box-shadow:none;border-bottom:1px solid #999}.page-head h1,.page-head .eyebrow,.head-meta{color:#172b36}.doc-content{padding:0;border:0;box-shadow:none}.doc-content section{border:0;padding:0;box-shadow:none}.table-wrap{overflow:visible;border:0}.doc-content table{min-width:0;font-size:10pt}tr{break-inside:avoid}body{background:white;font-size:11pt}.doc-content .hero{color:#172b36;background:white;box-shadow:none}.doc-content .hero p{color:#172b36}a{color:inherit}}
+</style><style id="final-vazir-typography">
+/* Final presentation typography: prefer installed Vazir / Vazirmatn, then optional web font. */
+@font-face {font-family:"Portal Vazir";font-style:normal;font-weight:100 500;font-display:swap;src:local("Vazir Regular"),local("Vazir"),url("https://cdn.jsdelivr.net/npm/vazir-font@30.1.0/dist/Vazir-Regular.woff2") format("woff2");}
+@font-face {font-family:"Portal Vazir";font-style:normal;font-weight:600 900;font-display:swap;src:local("Vazir Bold"),local("Vazir-Bold"),url("https://cdn.jsdelivr.net/npm/vazir-font@30.1.0/dist/Vazir-Bold.woff2") format("woff2");}
+html body,html body .site-shell,html body .work,html body .global-nav,html body .doc-content,html body .doc-content table,html body .local-toc,html body .toolbar,html body .page-head,html body .related,html body .pager,html body .footer,html body button,html body input,html body select,html body textarea {font-family:Vazir,Vazirmatn,"Portal Vazir",Tahoma,"Segoe UI",Arial,sans-serif !important;}
+/* Keep commands and identifiers legible and aligned. */
+html body .doc-content pre,html body .doc-content code,html body .doc-content kbd,html body .doc-content samp {font-family:Consolas,"Courier New",monospace !important;}
+</style></head><body id="top"><div class="site-shell"><aside aria-label="فهرست کلی فایل‌ها" class="global-nav"><a class="nav-brand" href="../index.html">پلتفرم امنیت و مهندسی سازمانی<small>ENTERPRISE SECURITY PLATFORM</small></a><div class="nav-version">v0.4 · ۸ آذر ۱۴۰۵ · بسته آفلاین</div><input aria-label="جست‌وجو در فهرست فایل‌ها" class="nav-search" id="file-filter" placeholder="جست‌وجو در فهرست فایل‌ها" type="search"/><nav><details open=""><summary>شروع و راهنمای مطالعه</summary><a class="nav-item" href="../index.html"><span class="nav-no">1</span><span>راهنمای مطالعه و فهرست کل</span></a></details><details open=""><summary>سند مادر و استراتژی</summary><a aria-current="page" class="nav-item current" href="enterprise-security-product-strategy-v0.2.html"><span class="nav-no">2</span><span>سند مادر اولیه v0.2</span></a><a class="nav-item" href="../01-strategy/01-product-strategy.html"><span class="nav-no">3</span><span>استراتژی محصول</span></a><a class="nav-item" href="../01-strategy/02-competitive-advantage.html"><span class="nav-no">4</span><span>مزیت رقابتی</span></a></details><details open=""><summary>مشخصات محصول و MVP</summary><a class="nav-item" href="../02-mvp/00-overview.html"><span class="nav-no">5</span><span>نمای کلی MVP</span></a><a class="nav-item" href="../02-mvp/M01-identity.html"><span class="nav-no">6</span><span>M01 — هویت و دسترسی</span></a><a class="nav-item" href="../02-mvp/M02-ztna.html"><span class="nav-no">7</span><span>M02 — ZTNA و منابع</span></a><a class="nav-item" href="../02-mvp/M03-workflow.html"><span class="nav-no">8</span><span>M03 — درخواست و تأیید</span></a><a class="nav-item" href="../02-mvp/M04-accounts.html"><span class="nav-no">9</span><span>M04 — حساب‌های ممتاز</span></a><a class="nav-item" href="../02-mvp/M05-vault.html"><span class="nav-no">10</span><span>M05 — خزانه و اعتبارنامه</span></a><a class="nav-item" href="../02-mvp/M06-sessions.html"><span class="nav-no">11</span><span>M06 — نشست ممتاز</span></a><a class="nav-item" href="../02-mvp/M07-audit.html"><span class="nav-no">12</span><span>M07 — ممیزی و شواهد</span></a><a class="nav-item" href="../02-mvp/M08-portal.html"><span class="nav-no">13</span><span>M08 — پنل یکپارچه</span></a><a class="nav-item" href="../02-mvp/M09-integration.html"><span class="nav-no">14</span><span>M09 — یکپارچه‌سازی</span></a><a class="nav-item" href="../02-mvp/M10-operations.html"><span class="nav-no">15</span><span>M10 — زیرساخت و عملیات</span></a></details><details open=""><summary>معماری و تصمیمات</summary><a class="nav-item" href="../03-architecture/reference-architecture.html"><span class="nav-no">16</span><span>معماری مرجع</span></a><a class="nav-item" href="../04-decisions/01-decision-register.html"><span class="nav-no">17</span><span>ثبت تصمیمات</span></a><a class="nav-item" href="../04-decisions/02-open-decisions.html"><span class="nav-no">18</span><span>تصمیمات باز</span></a></details><details open=""><summary>مدل تجاری</summary><a class="nav-item" href="../05-business/business-revenue-model.html"><span class="nav-no">19</span><span>مدل درآمدی و تجاری</span></a></details><details open=""><summary>بازار ایران و رقبا</summary><a class="nav-item" href="../06-market/01-competitor-registry.html"><span class="nav-no">20</span><span>بانک ۲۸ رقیب</span></a><a class="nav-item" href="../06-market/02-company-profiles.html"><span class="nav-no">21</span><span>پرونده‌های اولیه رقبا</span></a><a class="nav-item" href="../06-market/03-feature-comparison.html"><span class="nav-no">22</span><span>ماتریس مقایسه رقبا</span></a><a class="nav-item" href="../06-market/04-sources.html"><span class="nav-no">23</span><span>منابع و مراجع</span></a><a class="nav-item" href="../06-market/05-market-validation.html"><span class="nav-no">24</span><span>اعتبارسنجی بازار</span></a><a class="nav-item" href="../06-market/06-competitor-profile-template.html"><span class="nav-no">25</span><span>الگوی پرونده رقیب</span></a></details><details open=""><summary>پرونده رقبا — ۷ پرونده قبلی</summary><a class="nav-item" href="../06-market/07-IR-02-payampardaz.html"><span class="nav-no">26</span><span>IR-02 — پرونده پیام‌پرداز</span></a><a class="nav-item" href="../06-market/08-IR-01-parsdezh.html"><span class="nav-no">27</span><span>IR-01 — پرونده پارس‌دژ</span></a><a class="nav-item" href="../06-market/09-IR-03-farzan.html"><span class="nav-no">28</span><span>IR-03 — پرونده امن گستران فرزان</span></a><a class="nav-item" href="../06-market/10-IR-04-raja.html"><span class="nav-no">29</span><span>IR-04 — پرونده فناوری اطلاعات رجاء</span></a><a class="nav-item" href="../06-market/11-IR-11-cloudavid.html"><span class="nav-no">30</span><span>IR-11 — پرونده رایانش ابری آوید</span></a><a class="nav-item" href="../06-market/12-IR-05-nimad.html"><span class="nav-no">31</span><span>IR-05 — پرونده پردازش ابری نیماد</span></a><a class="nav-item" href="../06-market/13-IR-06-dezhafzar.html"><span class="nav-no">32</span><span>IR-06 — پرونده دژافزارنت</span></a></details><details open=""><summary>پرونده رقبا — ۲۱ پرونده جدید</summary><a class="nav-item" href="../06-market/14-IR-07-spara.html"><span class="nav-no">33</span><span>IR-07 — پرونده اسپارا — راهکار هوشمند امن</span></a><a class="nav-item" href="../06-market/15-IR-08-amnafzar.html"><span class="nav-no">34</span><span>IR-08 — پرونده امن افزار گستر شریف — Pars PAM</span></a><a class="nav-item" href="../06-market/16-IR-09-douran.html"><span class="nav-no">35</span><span>IR-09 — پرونده گروه دوران</span></a><a class="nav-item" href="../06-market/17-IR-10-fidranet.html"><span class="nav-no">36</span><span>IR-10 — پرونده سامانه هوشمند فیدرانت</span></a><a class="nav-item" href="../06-market/18-IR-12-netpardaz.html"><span class="nav-no">37</span><span>IR-12 — پرونده نت‌پرداز — NetSep</span></a><a class="nav-item" href="../06-market/19-IR-13-karo.html"><span class="nav-no">38</span><span>IR-13 — پرونده طراحان مرکز داده کارو — Isolo</span></a><a class="nav-item" href="../06-market/20-IR-14-qiper.html"><span class="nav-no">39</span><span>IR-14 — پرونده کیپر — آرایه سازان ماندگار</span></a><a class="nav-item" href="../06-market/21-IR-15-mavara.html"><span class="nav-no">40</span><span>IR-15 — پرونده ماورا — Mavara SSO</span></a><a class="nav-item" href="../06-market/22-IR-16-aris.html"><span class="nav-no">41</span><span>IR-16 — پرونده سامانه پرداز آریس — گاندو</span></a><a class="nav-item" href="../06-market/23-IR-17-devops-iran.html"><span class="nav-no">42</span><span>IR-17 — پرونده دواپس ایران</span></a><a class="nav-item" href="../06-market/24-IR-18-parsops.html"><span class="nav-no">43</span><span>IR-18 — پرونده پارس‌آپس</span></a><a class="nav-item" href="../06-market/25-IR-19-dropp.html"><span class="nav-no">44</span><span>IR-19 — پرونده دراپ تمپو</span></a><a class="nav-item" href="../06-market/26-IR-20-safenest.html"><span class="nav-no">45</span><span>IR-20 — پرونده فناوری ارتباطات آشیانه امن</span></a><a class="nav-item" href="../06-market/27-IR-21-lian.html"><span class="nav-no">46</span><span>IR-21 — پرونده گروه لیان — مهرنا رایانه لیان</span></a><a class="nav-item" href="../06-market/28-IR-22-houshafzar.html"><span class="nav-no">47</span><span>IR-22 — پرونده هوش‌افزار نسل پویا — MonoSuite</span></a><a class="nav-item" href="../06-market/29-IR-23-wiunix.html"><span class="nav-no">48</span><span>IR-23 — پرونده ویونیکس — Aegis</span></a><a class="nav-item" href="../06-market/30-IR-24-imenafzar.html"><span class="nav-no">49</span><span>IR-24 — پرونده ایمن‌افزار رایان</span></a><a class="nav-item" href="../06-market/31-IR-25-systechnic.html"><span class="nav-no">50</span><span>IR-25 — پرونده سیس‌تکنیک</span></a><a class="nav-item" href="../06-market/32-IR-26-rasiss.html"><span class="nav-no">51</span><span>IR-26 — پرونده رسیس پردازش پارس</span></a><a class="nav-item" href="../06-market/33-IR-27-ayco.html"><span class="nav-no">52</span><span>IR-27 — پرونده آیکو — آینده نگاران</span></a><a class="nav-item" href="../06-market/34-IR-28-abelit.html"><span class="nav-no">53</span><span>IR-28 — پرونده ابل رایان پویا — AbelIT</span></a></details><details open=""><summary>بازار ایران — جمع‌بندی</summary><a class="nav-item" href="../06-market/35-all-competitors-synthesis.html"><span class="nav-no">54</span><span>جمع‌بندی نهایی ۲۸ رقیب و مقایسه</span></a></details><details open=""><summary>اجرا و کنترل نسخه</summary><a class="nav-item" href="../07-execution/poc-and-roadmap.html"><span class="nav-no">55</span><span>نقشه راه و PoC</span></a><a class="nav-item" href="../integrity.html"><span class="nav-no">56</span><span>شناسنامه یکپارچگی آرشیو اولیه</span></a></details></nav><div class="nav-foot">۵۶ سند HTML · ناوبری محلی<br/>۲۸ پرونده رقبا · لینک منابع بیرونی نیازمند اینترنت است.</div></aside><div class="work"><header class="toolbar"><div class="toolbar-actions"><button aria-expanded="false" class="tool mobile-toggle" id="toggle-nav" type="button">☰ فهرست فایل‌ها</button><a class="tool" href="../index.html">⌂ راهنما</a><a class="tool" href="#contents">فهرست این سند</a><a class="tool" href="../01-strategy/01-product-strategy.html" title="استراتژی محصول">← بعدی</a><a class="tool" href="../index.html" title="راهنمای مطالعه و فهرست کل">قبلی →</a><button aria-pressed="false" class="tool" id="large" type="button">نمای درشت</button><button class="tool" id="print" type="button">چاپ</button></div><span class="crumb">سند مادر و استراتژی · 2/56</span></header><main class="page"><header class="page-head"><div class="eyebrow">DOCUMENT 2 / 56 · سند مادر و استراتژی</div><h1>پلتفرم امنیت و مهندسی سازمانی</h1><div class="head-meta"><span>نسخه مجموعه ۰٫۳</span><span>سند تاریخی</span><span>۸ آذر ۱۴۰۵</span></div><div aria-label="موقعیت در ترتیب مطالعه" class="progress-track"><span style="width:3.57%"></span></div></header><details class="local-toc" id="contents" open=""><summary>فهرست مطالب همین سند</summary><ul class="toc-links"><li><a class="" href="#summary">خلاصه مدیریتی و تصمیم راهبردی</a></li><li><a class="" href="#vision">چشم‌انداز، مأموریت و جایگاه محصول</a></li><li><a class="" href="#market">مشتری هدف، خریدار و مسئله‌های واقعی</a></li><li><a class="" href="#portfolio">سبد محصولات شرکت</a></li><li><a class="" href="#architecture">معماری مرجع پلتفرم</a></li><li><a class="" href="#esa">محصول نخست و MVP: Secure Access &amp; PAM</a></li><li><a class="" href="#devsecops">محصول دوم: Secure Software Factory</a></li><li><a class="" href="#soc">محصول سوم: Intelligent Security Operations</a></li><li><a class="" href="#redblue">خدمات Red Team، Blue Team و اعتبارسنجی مستمر</a></li><li><a class="" href="#integration">یکپارچه‌سازی، محصولات نامزد و قرارداد داده</a></li><li><a class="" href="#nfr">الزامات غیرعملکردی، امنیت و بهره‌برداری</a></li><li><a class="" href="#roadmap">نقشه راه مرحله‌ای و تعریف MVP</a></li><li><a class="" href="#acceptance">معیارهای پذیرش و کنترل کیفیت</a></li><li><a class="" href="#commercial">مدل درآمد، بسته‌بندی و ورود به بازار</a></li><li><a class="" href="#risks">ریسک‌ها، پیش‌فرض‌ها و راه کنترل</a></li><li><a class="" href="#references">منابع، مبانی و واژه‌نامه</a></li></ul></details><article class="doc-content" id="doc"><div class="warning-note">سند تاریخی v0.2؛ محتوای اصلی حفظ شده و فقط قالب ناوبری و وابستگی فونت اینترنتی تغییر کرده است. برای تصمیمات جدید به اسناد تجمیعی v0.3 مراجعه کنید.</div>
+<header class="hero">
+<div class="eyebrow">PRODUCT STRATEGY · PRODUCT ARCHITECTURE · ROADMAP</div>
+<h1>پلتفرم امنیت و مهندسی سازمانی</h1>
+<p>سند مادر محصول برای طراحی، یکپارچه‌سازی و عرضه راهکارهای امنیت، دسترسی کنترل‌شده، مهندسی نرم‌افزار امن و عملیات امنیتی در سازمان‌های حساس.</p>
+<div class="hero-meta">
+<span>نسخه ۰٫۲ · سند محصول</span>
+<span>تاریخ: ۸ آذر ۱۴۰۵</span>
+<span>مبنای بازار: سازمان‌های حساس، مالی و زیرساختی</span>
+<span>وضعیت: برای بحث و تصمیم‌گیری</span>
+</div>
+<div class="hero-mark">SE</div>
+</header>
+<div class="notice"><strong>دامنه و وضعیت سند:</strong> این سند، سبد محصولات شرکت و مشخصات محصول نخست، Secure Access &amp; PAM، را در کنار معماری کلان، نیازمندی‌های فنی، نقشه راه و مدل عرضه تشریح می‌کند. مواردی که نیازمند PoC، بررسی نسخه/لایسنس یا اعتبارسنجی بازار هستند، به‌عنوان «پیشنهادی» یا «نیازمند بررسی» مشخص شده‌اند.</div>
+<section id="summary">
+<div class="kicker">۰۱ · EXECUTIVE SUMMARY</div>
+<h2>خلاصه مدیریتی و تصمیم راهبردی</h2>
+<p class="lead">ایده محوری، ساخت یک شرکت راهکارمحور است که ابزارهای معتبر متن‌باز و تجاری را به محصولات سازمانی قابل استقرار، قابل ممیزی و قابل پشتیبانی تبدیل می‌کند؛ نه صرفاً فروش یا نصب چند نرم‌افزار مستقل.</p>
+<div class="grid three">
+<div class="tile"><div class="num">۶</div><h3 id="sec-02">حوزه محصولی</h3><p>دسترسی امن، مهندسی نرم‌افزار، SOC، PAM و ممیزی، اعتبارسنجی امنیت و زیرساخت.</p></div>
+<div class="tile"><div class="num">۱</div><h3 id="sec-03">لایه یکپارچه‌ساز</h3><p>هویت، سیاست، رخداد، شواهد و مدیریت چرخه عمر در سطح پلتفرم.</p></div>
+<div class="tile"><div class="num">۳</div><h3 id="sec-04">بسته تجاری اصلی</h3><p>Secure Access، Secure Software Factory و Intelligent Security Operations.</p></div>
+</div>
+<h3 id="sec-05">پیشنهاد راهبردی</h3>
+<p>سبد نهایی می‌تواند گسترده باشد، اما محصول نخست باید دامنه روشن، قابلیت تحویل و ارزش قابل سنجش داشته باشد. تصمیم محصولی این سند آن است که <b>Secure Access &amp; PAM</b> به‌عنوان نخستین محصول و MVP شرکت توسعه یابد. «Secure Engineering Environment» و «Developer Security Room» در گام بعد، با استفاده از لایه‌های دسترسی، هویت، نشست و ممیزی همین محصول توسعه پیدا می‌کنند.</p>
+<div class="callout"><strong>تز اصلی محصول</strong>ما کنترل و شواهد را به جریان واقعی کار سازمان وارد می‌کنیم: فرد، دستگاه، منبع، مأموریت، مجوز، نشست، تغییر و نتیجه باید به هم قابل ردیابی باشند؛ بدون اینکه همه کاربران با کنترل‌های سنگین و یکسان مواجه شوند.</div>
+<h3 id="sec-06">چه چیزی از ابتدا نمی‌سازیم؟</h3>
+<ul class="xlist">
+<li>یک محصول عظیم که در نسخه اول تمام حوزه‌های امنیت و DevOps را پوشش دهد.</li>
+<li>یک SIEM جدید از صفر، یا جایگزین کامل SOC سازمان.</li>
+<li>ضبط تصویری فراگیر و دائمی از تمام کارکنان به‌عنوان پیش‌فرض.</li>
+<li>هوش مصنوعی خودمختار با اختیار مسدودکردن حساب یا تغییر زیرساخت بدون تأیید انسانی.</li>
+<li>ادعای جایگزینی کامل VPN بدون آزمون سازگاری تک‌تک برنامه‌ها و وابستگی‌های شبکه‌ای.</li>
+</ul>
+</section>
+<section id="vision">
+<div class="kicker">۰۲ · PRODUCT VISION</div>
+<h2>چشم‌انداز، مأموریت و جایگاه محصول</h2>
+<h3 id="sec-08">چشم‌انداز</h3>
+<p>تبدیل‌شدن به شریک فناوری سازمان‌های حساس برای ساخت و بهره‌برداری از محیط‌های کاری و مهندسی امن؛ با راهکارهایی که در شبکه داخلی، دیتاسنتر خصوصی و محیط‌های محدود یا بدون اینترنت قابل استقرار و نگهداری باشند.</p>
+<h3 id="sec-09">مأموریت</h3>
+<p>کاهش ریسک عملیاتی و امنیتی سازمان از طریق طراحی معماری، یکپارچه‌سازی ابزارها، خودکارسازی کنترل‌ها، تولید شواهد قابل اتکا و ارائه خدمات مهندسی و پشتیبانی بلندمدت.</p>
+<h3 id="sec-10">جایگاه شرکت</h3>
+<div class="grid two">
+<div class="tile"><h3 id="sec-11">ما چه هستیم؟</h3><p>راهکارساز امنیت و مهندسی سازمانی؛ صاحب معماری مرجع، لایه یکپارچه‌سازی، بسته استقرار، افزونه‌ها و خدمات پشتیبانی.</p></div>
+<div class="tile"><h3 id="sec-12">ما چه نیستیم؟</h3><p>فروشگاه ابزار، پیمانکار نصب یک‌باره، بازفروشنده بدون مجوز، یا سازنده یک SIEM/PAM کامل از صفر در فاز نخست.</p></div>
+</div>
+<h3 id="sec-13">اصول طراحی محصول</h3>
+<ul class="check">
+<li><b>Modular by Design:</b> ماژول‌ها مستقل و قابل فروش باشند، اما قراردادهای API و مدل داده مشترک داشته باشند.</li>
+<li><b>On-premise First:</b> استقرار داخل سازمان، تفکیک شبکه و حالت محدود/بدون اینترنت از الزامات پایه طراحی باشد.</li>
+<li><b>Least Privilege:</b> دسترسی به فرد، منبع، زمان و مأموریت محدود شود.</li>
+<li><b>Evidence over Claims:</b> هر هشدار یا تحلیل مهم به رویداد و مدرک قابل بازبینی ارجاع دهد.</li>
+<li><b>Human Accountability:</b> تصمیم امنیتی حساس و اقدام مخرب با مسئولیت و تأیید انسانی انجام شود.</li>
+<li><b>Repeatable Delivery:</b> نصب، ارتقا، پشتیبان‌گیری و بازیابی تکرارپذیر و مستند باشد.</li>
+<li><b>Open Ecosystem:</b> از قفل‌شدن داده و وابستگی غیرضروری به یک ابزار جلوگیری شود.</li>
+</ul>
+</section>
+<section id="market">
+<div class="kicker">۰۳ · MARKET &amp; USERS</div>
+<h2>مشتری هدف، خریدار و مسئله‌های واقعی</h2>
+<p>بازار هدف اولیه، سازمان‌هایی هستند که داده حساس، زیرساخت چندبخشی، تیم توسعه یا پیمانکار بیرونی و الزام‌های امنیتی و ممیزی دارند. اندازه بازار و بودجه هر بخش هنوز باید با مصاحبه و فرصت‌سنجی واقعی بررسی شود.</p>
+<div class="table-wrap"><table><thead><tr><th>بخش بازار</th><th>مسئله محتمل</th><th>محصول ورودی مناسب</th><th>نکته اعتبارسنجی</th></tr></thead><tbody>
+<tr><td>بانک، پرداخت و فین‌تک</td><td>دسترسی ممتاز، جداسازی محیط‌ها، شواهد ممیزی، توسعه امن</td><td>Secure Access &amp; PAM / Secure Software Factory</td><td>چرخه خرید، الزامات نهاد ناظر و محدودیت لایسنس</td></tr>
+<tr><td>کارگزاری و نهاد مالی</td><td>دسترسی کارکنان و پیمانکاران، اینترنت کنترل‌شده، لاگ و شواهد</td><td>Secure Workspace / Privileged Operations</td><td>بررسی برنامه‌های قدیمی و امکان همزیستی با VPN</td></tr>
+<tr><td>سازمان دولتی و خصولتی</td><td>شبکه تفکیک‌شده، Air-gap، ممیزی و گزارش مدیریتی</td><td>Secure Access / Infrastructure Security</td><td>مقررات خرید، پشتیبانی داخلی و شرایط استفاده تجاری</td></tr>
+<tr><td>شرکت توسعه نرم‌افزار و پیمانکار</td><td>دسترسی محدود به محیط مشتری، کنترل کد و داده تست</td><td>Developer Security Room</td><td>هزینه هر توسعه‌دهنده و سهولت تجربه کاربری</td></tr>
+<tr><td>اپراتور و زیرساخت حیاتی</td><td>دسترسی راه دور، تغییرات حساس، مانیتورینگ و پاسخ‌گویی</td><td>PAM / SOC Integration / Security Engineering</td><td>مقیاس‌پذیری، HA و فرایندهای تغییر</td></tr>
+</tbody></table></div>
+<h3 id="sec-15">نقش‌های کاربری و ذی‌نفعان</h3>
+<div class="grid three">
+<div class="tile"><h4>مدیر امنیت اطلاعات</h4><p>کاهش ریسک، اجرای سیاست، شواهد و گزارش قابل دفاع.</p></div>
+<div class="tile"><h4>مدیر فناوری / زیرساخت</h4><p>پایداری، قابلیت نگهداری، سازگاری، هزینه و کاهش پیچیدگی.</p></div>
+<div class="tile"><h4>مالک سامانه</h4><p>کنترل دسترسی به منبع، تأیید مأموریت و بازبینی مجوزها.</p></div>
+<div class="tile"><h4>توسعه‌دهنده / DevOps</h4><p>محیط کاری روان، ابزار در دسترس و عدم افشای کد و رازها.</p></div>
+<div class="tile"><h4>SOC / ممیز</h4><p>رخداد ساخت‌یافته، پیوند به شواهد، زمان و زنجیره نگهداری.</p></div>
+<div class="tile"><h4>خرید / مدیرعامل</h4><p>توجیه هزینه، کاهش ریسک، SLA و امکان پاسخ‌گویی قراردادی.</p></div>
+</div>
+<div class="callout amber"><strong>قاعده کشف بازار</strong>در مصاحبه با مشتری، ابتدا مسئله و پیامد آن را استخراج کنید؛ سپس درباره ابزار صحبت کنید. فهرست ابزارها، به‌تنهایی اثبات وجود تقاضا یا بودجه نیست.</div>
+</section>
+<section id="portfolio">
+<div class="kicker">۰۴ · PRODUCT PORTFOLIO</div>
+<h2>سبد محصولات شرکت</h2>
+<p>شش حوزه زیر، نقشه سبد محصول را تشکیل می‌دهند. لازم نیست همه آن‌ها محصول مستقل آماده فروش باشند؛ برخی ابتدا به‌صورت خدمت مهندسی یا افزونه در بسته‌های اصلی عرضه می‌شوند.</p>
+<div class="grid two">
+<div class="tile"><span class="tag">محصول ۱</span><h3 id="sec-17">Enterprise Secure Access</h3><p>ZTNA، دسترسی به منابع، دسترسی ممتاز، PAM/PSM، مدیریت نشست و شواهد.</p></div>
+<div class="tile"><span class="tag">محصول ۲</span><h3 id="sec-18">Secure Workspace</h3><p>مرور امن، Browser Isolation، دسکتاپ یا Workspace ایزوله، کنترل انتقال فایل و دسترسی کارکنان.</p></div>
+<div class="tile"><span class="tag">محصول ۳</span><h3 id="sec-19">Secure Software Factory</h3><p>Developer Workspace، Git، CI/CD، Secrets، اسکن کد و Image و داده تست امن.</p></div>
+<div class="tile"><span class="tag">محصول ۴</span><h3 id="sec-20">Intelligent Security Operations</h3><p>تجمیع رخداد، SIEM/SOAR integration، Threat Detection، تحلیل رفتار و دستیار تحلیلگر AI.</p></div>
+<div class="tile"><span class="tag">محصول ۵</span><h3 id="sec-21">Continuous Security Validation</h3><p>Red Team، Blue Team، Purple Team، ارزیابی پیکربندی و آزمون مستمر کنترل‌ها.</p></div>
+<div class="tile"><span class="tag">محصول ۶</span><h3 id="sec-22">Infrastructure Security Engineering</h3><p>معماری شبکه امن، Kubernetes Hardening، زیرساخت خصوصی، مانیتورینگ، Backup و DR.</p></div>
+</div>
+<h3 id="sec-23">بسته‌های قابل فروش</h3>
+<div class="module"><div class="module-head"><h3 id="sec-24">Package A · Secure Access &amp; PAM</h3><span class="badge">MVP محصول نخست</span></div><p>دسترسی کارکنان و پیمانکاران، ZTNA، احراز هویت، سیاست منابع، موجودی حساب ممتاز، Vault، دسترسی JIT، چرخه اعتبارنامه، مدیریت و ثبت نشست ممتاز و ممیزی. قابلیت‌های پیشرفته مانند OCR و تحلیل تصویری پس از تثبیت هسته MVP توسعه می‌یابند.</p></div>
+<div class="module"><div class="module-head"><h3 id="sec-25">Package B · Secure Engineering Environment</h3><span class="badge warn">گام توسعه بعدی</span></div><p>محیط توسعه ایزوله، Git و CI/CD، مدیریت Secrets، اسکن امنیتی، Test Data، دسترسی کنترل‌شده به سرویس‌های داخلی و گزارش زنجیره Build/Deploy.</p></div>
+<div class="module"><div class="module-head"><h3 id="sec-26">Package C · Intelligent Security Operations</h3><span class="badge later">مرحله بلوغ محصول</span></div><p>یکپارچه‌سازی لاگ، ساختاردهی هشدار، جست‌وجوی شواهد، اتوماسیون گردش‌کار و تحلیل AI با پیوند مستند به داده منبع.</p></div>
+<div class="callout"><strong>Enterprise Security Suite</strong>ترکیب ماژول‌های بالا به‌همراه طراحی معماری، استقرار On-premise، اتصال به سامانه‌های موجود، مستندات، آموزش، پشتیبانی و SLA. این بسته نباید شرط خرید اولیه باشد.</div>
+</section>
+<section id="architecture">
+<div class="kicker">۰۵ · REFERENCE ARCHITECTURE</div>
+<h2>معماری مرجع پلتفرم</h2>
+<p>معماری باید ابزارمحور نباشد. محصولات مختلف می‌توانند با فناوری‌های متفاوت پیاده‌سازی شوند، اما قراردادهای مشترک هویت، سیاست، رخداد، شواهد و مدیریت را رعایت کنند.</p>
+<div class="flow">
+<div class="step">کاربر و دستگاه<br/><small>Employee · Contractor · Admin</small></div><div class="arrow">←</div>
+<div class="step">هویت و سیاست<br/><small>IdP · MFA · RBAC · JIT</small></div><div class="arrow">←</div>
+<div class="step">درگاه و Workspace<br/><small>ZTNA · Browser · Session</small></div><div class="arrow">←</div>
+<div class="step">منابع سازمان<br/><small>Apps · Servers · DB · Cloud</small></div>
+</div>
+<div class="grid three">
+<div class="tile"><h4>Control Plane</h4><p>هویت، نقش، سیاست، درخواست، تأیید، موجودی منابع، گردش‌کار و پیکربندی.</p></div>
+<div class="tile"><h4>Data Plane</h4><p>ارتباط WireGuard/Proxy، مسیر دسترسی، Broker نشست و اتصال به منابع.</p></div>
+<div class="tile"><h4>Evidence &amp; Intelligence</h4><p>Audit، Transcript، Recording، Host Event، OCR، Event Correlation و گزارش.</p></div>
+</div>
+<h3 id="sec-28">لایه‌های مشترک در سطح شرکت</h3>
+<div class="table-wrap"><table><thead><tr><th>لایه</th><th>مسئولیت</th><th>دارایی اختصاصی بالقوه شرکت</th></tr></thead><tbody>
+<tr><td>Identity &amp; Policy</td><td>اتصال به IdP، نگاشت نقش، سیاست و تصمیم دسترسی</td><td>مدل مشترک مجوز و Policy Adapter</td></tr>
+<tr><td>Product Connectors</td><td>اتصال به Kasm، Pangolin، Git، SIEM، Ticketing و زیرساخت</td><td>Connector Framework، قرارداد API و تست سازگاری</td></tr>
+<tr><td>Event &amp; Evidence</td><td>شناسه مشترک کاربر، منبع، نشست، تیکت، رخداد و مدرک</td><td>Common Event Schema و Evidence Registry</td></tr>
+<tr><td>Management Plane</td><td>وضعیت سلامت، نسخه، پیکربندی، مجوز و ظرفیت</td><td>Unified Control Plane و داشبورد عملیاتی</td></tr>
+<tr><td>Delivery Automation</td><td>نصب، ارتقا، Backup/Restore و استقرار آفلاین</td><td>بسته نصب، Runbook، تست بازیابی و Release Process</td></tr>
+</tbody></table></div>
+<div class="callout blue"><strong>نکته معماری</strong>یکپارچگی به معنی ادغام همه محصولات در یک کدبیس نیست. ترجیح اولیه، معماری ماژولار با API، Event Schema، مدیریت هویت و عملیات مشترک است؛ هر جزء باید بتواند در صورت نیاز مستقل ارتقا یا جایگزین شود.</div>
+</section>
+<section id="esa">
+<div class="kicker">۰۶ · PRODUCT SPECIFICATION A</div>
+<h2>محصول نخست و MVP: Secure Access &amp; PAM</h2>
+<p class="lead">راهکار یکپارچه دسترسی امن سازمانی و مدیریت دسترسی ممتاز برای اتصال کارکنان، پیمانکاران و مدیران به منابع سازمان؛ همراه با کنترل هویت و مجوز، خزانه اعتبارنامه، دسترسی زمان‌دار، مدیریت نشست ممتاز و شواهد قابل ممیزی.</p>
+<div class="callout"><strong>تصمیم محصولی</strong>Secure Access و PAM دو قابلیت جدا از هم در سبد MVP نیستند؛ هر دو در محصول نخست عرضه می‌شوند. تحویل می‌تواند مرحله‌ای باشد، اما پذیرش MVP نهایی زمانی انجام می‌شود که جریان دسترسی عادی و جریان دسترسی ممتاز هر دو به‌صورت عملیاتی و آزمون‌شده کار کنند.</div>
+<div class="grid two">
+<div class="tile"><h4>دسته محصول</h4><p>Secure Access / ZTNA / PAM / PSM</p></div>
+<div class="tile"><h4>هدف اصلی</h4><p>کاهش دسترسی گسترده و دائمی و افزایش قابلیت ردیابی مجوز، نشست و عملیات حساس.</p></div>
+<div class="tile"><h4>مشتریان اولیه</h4><p>سازمان مالی، شرکت حساس، پیمانکار پشتیبانی و تیم‌های زیرساخت.</p></div>
+<div class="tile"><h4>مدل تحویل</h4><p>On-premise، اتصال به IdP و Ticketing موجود، پشتیبانی از شبکه محدود.</p></div>
+</div>
+<h3 id="sec-30">مسئله‌ای که حل می‌کند</h3>
+<ul>
+<li>اعطای VPN یا دسترسی شبکه‌ای گسترده در جایی که دسترسی به یک منبع مشخص کافی است.</li>
+<li>دسترسی دائمی پیمانکار به سامانه یا سرور، بدون ارتباط روشن با مأموریت و تأیید مالک.</li>
+<li>استفاده از حساب‌های ممتاز بدون Vault، چرخه اعتبارنامه و ثبت قابل اتکا.</li>
+<li>نبود ارتباط روشن بین فرد، تیکت، مقصد، نشست و مدرک ممیزی.</li>
+<li>ناتوانی در بازبینی دقیق اینکه چه چیزی واقعاً اجرا شده و چه چیزی صرفاً در تصویر یا متن مشاهده شده است.</li>
+</ul>
+<h3 id="sec-31">مخاطبان و ارزش برای هرکدام</h3>
+<div class="table-wrap"><table><thead><tr><th>نقش</th><th>نیاز</th><th>ارزش محصول</th></tr></thead><tbody>
+<tr><td>کارمند دورکار</td><td>ورود ساده به برنامه مجاز</td><td>فهرست منابع مشخص و تجربه دسترسی روشن</td></tr>
+<tr><td>پیمانکار</td><td>انجام مأموریت محدود و زمان‌دار</td><td>درخواست، تأیید، نشست کنترل‌شده و سابقه پایان کار</td></tr>
+<tr><td>مدیر ممتاز</td><td>کار با حساب حساس بدون افشای بی‌رویه راز</td><td>خزانه، تزریق اعتبارنامه، JIT و ثبت نشست</td></tr>
+<tr><td>مالک سامانه</td><td>دانستن علت و محدوده دسترسی</td><td>تأیید، بازبینی مجوز و گزارش مصرف منبع</td></tr>
+<tr><td>ممیز و SOC</td><td>شواهد مرتبط و قابل بازیابی</td><td>پرونده شواهد، رخداد ساخت‌یافته و پیوند به منبع</td></tr>
+</tbody></table></div>
+<h3 id="sec-32">مرزهای محصول</h3>
+<div class="grid two">
+<div class="callout"><strong>در دامنه</strong>تصمیم دسترسی، اتصال به منبع، درخواست و تأیید، موجودی حساب ممتاز، خزانه و چرخه اعتبارنامه، مدیریت نشست، ثبت رویداد و شواهد، هشدار سیاستی و خروجی SOC.</div>
+<div class="callout red"><strong>خارج از دامنه یا وابسته به محصول دیگر</strong>تشخیص قطعی حمله، جایگزینی SOC سازمان، مدیریت کامل Endpoint، کنترل مجوزهای درون‌برنامه‌ای، ضبط همه فعالیت‌های کاربر و تضمین سازگاری تمام نرم‌افزارهای قدیمی.</div>
+</div>
+<h3 id="sec-33">ماژول‌های محصول</h3>
+<div class="module"><div class="module-head"><h3 id="sec-34">۱. Identity &amp; Resource Access</h3><span class="module-id">ESA-01</span></div><p>تعریف Site، Resource، مالک، گروه، Role و سیاست. کاربر پس از احراز هویت فقط منابع مجاز خود را مشاهده می‌کند. خروجی تصمیم باید Allow/Deny همراه با دلیل و شناسه سیاست باشد.</p><span class="tag">IdP</span><span class="tag">MFA</span><span class="tag">RBAC</span><span class="tag">Default Deny</span></div>
+<div class="module"><div class="module-head"><h3 id="sec-35">۲. Access Request &amp; Ticketing</h3><span class="module-id">ESA-02</span></div><p>درخواست پیمانکار شامل علت، مقصد و بازه زمانی است. مالک منبع تأیید یا محدود می‌کند. درخواست، نشست و نتیجه کار به شناسه مشترک متصل می‌شوند. در صورت وجود سامانه تیکت سازمانی، اتصال به آن بر ساخت سامانه تیکت موازی اولویت دارد.</p></div>
+<div class="module"><div class="module-head"><h3 id="sec-36">۳. Privileged Account Inventory</h3><span class="module-id">ESA-03</span></div><p>ثبت مقصد، مالک، سطح اختیار، کاربرد، نوع اعتبارنامه و وابستگی حساب ممتاز. شناسایی حساب به معنی تحت مدیریت شدن آن نیست؛ ورود به مدیریت پس از آزمون اتصال و سیاست انجام می‌شود. حساب‌های بدون مالک باید قابل گزارش باشند.</p></div>
+<div class="module"><div class="module-head"><h3 id="sec-37">۴. Vault &amp; Credential Lifecycle</h3><span class="module-id">ESA-04</span></div><p>جداکردن مجوز استفاده از مجوز مشاهده رمز؛ Checkout/Check-in، تزریق اعتبارنامه در مقصدهای پشتیبانی‌شده، Rotation، Verification و Reconciliation. رازها نباید در Log، تیکت یا خروجی SIEM درج شوند. برای Service Account، وابستگی‌ها باید پیش از چرخش شناخته شوند.</p><span class="tag">Vault</span><span class="tag">Rotation</span><span class="tag">Credential Injection</span><span class="tag">Break-glass</span></div>
+<div class="module"><div class="module-head"><h3 id="sec-38">۵. Privileged Session Management</h3><span class="module-id">ESA-05</span></div><p>Session Broker باید فرد، مجوز، تیکت و حساب مقصد را به هم مرتبط کند. پیش از شروع نشست، اعتبار مجوز و آماده‌بودن ثبت اجباری بررسی می‌شود. Transcript، Session Recording و Host Event انواع متفاوت مدرک‌اند و نباید معادل فرض شوند.</p><span class="tag">JIT</span><span class="tag">JEA</span><span class="tag">Session Broker</span><span class="tag">Recording</span></div>
+<div class="module"><div class="module-head"><h3 id="sec-39">۶. OCR &amp; Searchable Evidence</h3><span class="module-id">ESA-06</span></div><p>استخراج متن از تصویر/ویدئو به همراه Timestamp، Bounding Box و Confidence Score. نتیجه جست‌وجو باید کارشناس را به همان لحظه و فریم برساند. اصلاح انسانی به‌صورت لایه تحلیلی ثبت شود و اصل مدرک دست‌نخورده بماند. OCR به‌تنهایی اثبات اجرای فرمان نیست.</p><span class="tag amber">مرحله پس از MVP پایه</span></div>
+<div class="module"><div class="module-head"><h3 id="sec-40">۷. Policy Alerts &amp; SOC Output</h3><span class="module-id">ESA-07</span></div><p>هشدار بر اساس نقض سیاست، شکست Rotation، ورود خارج از محدوده، دریافت غیرعادی راز یا قطع ضبط. شدت (Severity) از اطمینان (Confidence) جداست. محصول رخداد و مدرک را صادر می‌کند؛ تشخیص نهایی Incident و مدیریت پاسخ در مسئولیت SOC سازمان باقی می‌ماند.</p></div>
+<div class="module"><div class="module-head"><h3 id="sec-41">۸. Evidence Case &amp; Operations</h3><span class="module-id">ESA-08</span></div><p>پرونده شواهد شامل فیلم، متن، تیکت و رخدادهای مرتبط. Hash برای بررسی تغییر فایل است و به‌تنهایی صحت اولیه محتوا را تضمین نمی‌کند. Chain of Custody، Retention، Legal Hold، مجوز مشاهده/دریافت، تفکیک وظایف، Backup و Recovery باید طراحی و آزموده شوند.</p></div>
+<h3 id="sec-42">دو سناریوی مرجع</h3>
+<h4>سناریو A: کارمند دورکار</h4>
+<div class="flow"><div class="step">هویت سازمانی + MFA</div><div class="arrow">←</div><div class="step">بررسی نقش و دستگاه</div><div class="arrow">←</div><div class="step">فهرست منابع مجاز</div><div class="arrow">←</div><div class="step">اتصال به برنامه</div></div>
+<p>کارمند برنامه مالی تحت وب را از خانه باز می‌کند. دسترسی روزمره از قبل برای گروه مصوب شده و لزوماً نیازمند تیکت در هر ورود نیست. مجوز کاری داخل خود برنامه همچنان برقرار است. اگر خطا رخ دهد، تیکت پشتیبانی با شناسه رخداد و منبع ثبت می‌شود. در پایان همکاری یا تغییر نقش، مجوز بازبینی می‌شود.</p>
+<div class="callout amber"><strong>محدودیت مهم جایگزینی VPN</strong>جایگزینی VPN باید برای هر برنامه به‌صورت جداگانه بررسی شود. برنامه وب، نرم‌افزار دارای Client اختصاصی، DNS، پورت‌ها و وابستگی‌های شبکه‌ای رفتار یکسان ندارند. در پایلوت ممکن است برخی برنامه‌ها از مسیر جدید و برخی تا پایان آزمون از مسیر قبلی استفاده کنند.</div>
+<h4>سناریو B: پیمانکار ممتاز</h4>
+<div class="flow"><div class="step">درخواست + تیکت</div><div class="arrow">←</div><div class="step">تأیید مالک + JIT</div><div class="arrow">←</div><div class="step">Vault + Session Broker</div><div class="arrow">←</div><div class="step">نشست ثبت‌شده</div><div class="arrow">←</div><div class="step">بازبینی + پایان مجوز</div></div>
+<p>پیمانکار علت، مقصد و مدت را ثبت می‌کند. مالک سامانه دامنه کار را تأیید می‌کند. محصول نشست را به فرد، تیکت و حساب مقصد پیوند می‌دهد و در روش پشتیبانی‌شده اعتبارنامه را بدون نمایش رمز در اختیار مسیر اتصال قرار می‌دهد. پایان نشست، لغو مجوز اتصال و Rotation اعتبارنامه سه عمل مجزا هستند و باید نتیجه هرکدام ثبت شود.</p>
+<h3 id="sec-43">مدل مفهومی هویت و دسترسی</h3>
+<div class="table-wrap"><table><thead><tr><th>مفهوم</th><th>معنا</th><th>نکته طراحی</th></tr></thead><tbody>
+<tr><td>Site</td><td>شبکه یا محل منابع سازمانی</td><td>مرز مکانی/شبکه‌ای و سیاست‌های اتصال</td></tr>
+<tr><td>Resource</td><td>برنامه، میزبان یا سرویس مشخص</td><td>واحد اصلی تعریف مجوز</td></tr>
+<tr><td>Connector / Newt</td><td>جزء ارتباطی در شبکه مقصد</td><td>وضعیت سلامت و نسخه باید پایش شود</td></tr>
+<tr><td>Client</td><td>نرم‌افزار سمت کاربر</td><td>سازگاری سیستم‌عامل و مسیر اتصال بررسی شود</td></tr>
+<tr><td>Control Plane</td><td>مدیریت، سیاست و تصمیم</td><td>از مسیر انتقال واقعی داده تفکیک شود</td></tr>
+<tr><td>Data Plane</td><td>عبور ترافیک و اتصال</td><td>مسیر P2P/Relay و NAT باید در آزمون شبکه پوشش یابد</td></tr>
+</tbody></table></div>
+<h3 id="sec-44">چرخه عمر دسترسی و اعتبارنامه</h3>
+<p>غیرفعال‌کردن حساب، لغو مجوز، قطع نشست، ابطال Credential و توقف فرایند پس‌زمینه روی مقصد، رویدادهای متفاوتی هستند. طراحی باید اثر هر عملیات را در هر نوع اتصال مشخص و آزمایش کند.</p>
+<div class="flow"><div class="step">درخواست / تخصیص</div><div class="arrow">←</div><div class="step">تأیید مالک</div><div class="arrow">←</div><div class="step">اعمال مجوز</div><div class="arrow">←</div><div class="step">استفاده و ثبت</div><div class="arrow">←</div><div class="step">پایان / لغو / Rotation</div></div>
+<div class="callout red"><strong>کنترل امنیتی غیرقابل تعویق</strong>پیش از استفاده از حساب واقعی حساس، امنیت Vault، مسیر Break-glass، Backup/Restore و آزمون بازیابی باید عملیاتی باشند. این موارد نباید به فاز پایانی موکول شوند.</div>
+</section>
+<section id="devsecops">
+<div class="kicker">۰۷ · PRODUCT SPECIFICATION B</div>
+<h2>محصول دوم: Secure Software Factory</h2>
+<p class="lead">کارخانه امن نرم‌افزار، محیط توسعه و چرخه تولید را از ورود توسعه‌دهنده تا استقرار کنترل‌شده به هم متصل می‌کند.</p>
+<h3 id="sec-46">جریان هدف توسعه‌دهنده</h3>
+<div class="flow"><div class="step">ورود به Developer Workspace</div><div class="arrow">←</div><div class="step">دریافت کد و وابستگی</div><div class="arrow">←</div><div class="step">Build و Test</div><div class="arrow">←</div><div class="step">Security Gates</div><div class="arrow">←</div><div class="step">Approval و Deploy</div></div>
+<div class="table-wrap"><table><thead><tr><th>ماژول</th><th>قابلیت هدف</th><th>خروجی قابل ممیزی</th></tr></thead><tbody>
+<tr><td>Developer Workspace</td><td>محیط ایزوله و قابل بازسازی برای هر پروژه/توسعه‌دهنده</td><td>مالک، زمان ایجاد، Image، منابع و وضعیت Workspace</td></tr>
+<tr><td>Source Control</td><td>Git، گروه‌ها، مجوز Repository و Branch protection</td><td>تغییرات، Commit، Pull/Merge Request و تأییدها</td></tr>
+<tr><td>CI/CD Governance</td><td>Pipelineهای استاندارد، Runnerهای ایزوله، Approval Gate</td><td>Pipeline ID، Artifact، نتیجه تست و هویت تأییدکننده</td></tr>
+<tr><td>Secrets Management</td><td>مدیریت Secret، توکن، کلید و اعتبارنامه کوتاه‌عمر</td><td>مصرف Secret بدون افشای مقدار آن</td></tr>
+<tr><td>Software Supply Chain</td><td>SAST، SCA، Container/Image scanning، SBOM و امضای Artifact</td><td>گزارش یافته‌ها، نسخه اسکنر و منشأ Artifact</td></tr>
+<tr><td>Test Data</td><td>داده مصنوعی، Masking و کنترل دسترسی به داده واقعی</td><td>منشأ داده، روش Masking و تأیید مالک داده</td></tr>
+<tr><td>Deployment Governance</td><td>تأیید استقرار، تفکیک توسعه/تأیید/بهره‌برداری</td><td>نسخه مستقرشده، مجوز، زمان و نتیجه تغییر</td></tr>
+</tbody></table></div>
+<h3 id="sec-47">Developer Security Room</h3>
+<p>این بسته برای توسعه‌دهندگان داخلی و پیمانکاران توسعه طراحی می‌شود. توسعه‌دهنده از یک Workspace امن وارد می‌شود؛ کد و Artifact در زیرساخت سازمان باقی می‌مانند؛ دسترسی اینترنتی از مسیر کنترل‌شده است؛ انتقال Clipboard و فایل طبق سیاست اعمال می‌شود؛ داده Production به‌صورت مستقیم به محیط تست منتقل نمی‌شود؛ و Build/Deploy فقط از Pipeline و Gateهای مصوب انجام می‌گیرد.</p>
+<h3 id="sec-48">معیارهای موفقیت</h3>
+<ul class="check">
+<li>زمان Provision محیط توسعه قابل اندازه‌گیری و برای کاربر قابل قبول باشد.</li>
+<li>هیچ Secret در Log یا Artifact عمومی افشا نشود.</li>
+<li>دسترسی توسعه‌دهنده به Production از مسیرهای تأییدشده و ثبت‌شده انجام شود.</li>
+<li>هر Release به Commit، Pipeline، Artifact و تأییدکننده قابل ردیابی باشد.</li>
+<li>داده تست از نظر مالکیت، حساسیت و روش Masking مستند باشد.</li>
+</ul>
+<div class="callout amber"><strong>مرز فنی</strong>صرفاً قرار دادن IDE در Kasm، یک کارخانه امن نرم‌افزار نمی‌سازد. ایزوله‌سازی Workspace فقط یک جزء است؛ چرخه Git، Secrets، CI/CD، کنترل Artifact، داده تست و مجوز استقرار باید مستقل طراحی و یکپارچه شوند.</div>
+</section>
+<section id="soc">
+<div class="kicker">۰۸ · PRODUCT SPECIFICATION C</div>
+<h2>محصول سوم: Intelligent Security Operations</h2>
+<p class="lead">لایه‌ای برای جمع‌آوری، استانداردسازی، ارتباط‌دهی و تحلیل شواهد امنیتی؛ با هدف کمک به تحلیلگر انسانی، نه جایگزینی مسئولیت SOC.</p>
+<h3 id="sec-50">قابلیت‌های محصول</h3>
+<div class="grid two">
+<div class="tile"><h4>Telemetry Collection</h4><p>جمع‌آوری لاگ و رخداد از سیستم‌عامل، شبکه، Kubernetes، Workspace، PAM، Git و CI/CD.</p></div>
+<div class="tile"><h4>Normalization &amp; Correlation</h4><p>استانداردسازی و ارتباط رویدادها بر اساس هویت، میزبان، منبع، زمان، نشست و تغییر.</p></div>
+<div class="tile"><h4>Detection Engineering</h4><p>قواعد، آستانه‌ها، رفتار غیرعادی و نگاشت مستند به چارچوب‌های تهدید.</p></div>
+<div class="tile"><h4>Incident Workflow</h4><p>پرونده، ارجاع، اولویت‌بندی، مالک، اقدام و وضعیت رسیدگی.</p></div>
+</div>
+<h3 id="sec-51">AI Security Analyst</h3>
+<p>کاربر می‌تواند پرسش‌هایی مانند «در ۲۴ ساعت گذشته چه دسترسی غیرعادی به Production رخ داده؟» مطرح کند. سامانه باید Queryهای واقعی را روی منابع مجاز اجرا کند، رخدادهای مرتبط را بیابد، خط زمانی بسازد و هر گزاره را به Event ID، منبع، Timestamp و در صورت امکان مدرک پیوند دهد.</p>
+<div class="flow"><div class="step">پرسش تحلیلگر</div><div class="arrow">←</div><div class="step">تبدیل به Queryهای مجاز</div><div class="arrow">←</div><div class="step">بازیابی Event و Evidence</div><div class="arrow">←</div><div class="step">تحلیل و ساخت Timeline</div><div class="arrow">←</div><div class="step">گزارش + ارجاع</div></div>
+<h3 id="sec-52">قواعد طراحی هوش مصنوعی</h3>
+<ul class="check">
+<li>هر ادعای مهم باید منبع و شناسه شواهد داشته باشد.</li>
+<li>Severity با Confidence تفکیک شود؛ متن مشاهده‌شده در OCR معادل اجرای قطعی فرمان نیست.</li>
+<li>مدل و نسخه، Prompt/Rule، زمان تحلیل و منابع مورد استفاده ثبت شوند.</li>
+<li>داده حساس به سرویس خارجی ارسال نشود مگر با مجوز روشن و معماری مصوب.</li>
+<li>اقدامات حساس مانند قطع حساب، Kill Session یا تغییر Firewall نیازمند تأیید انسانی و ثبت مسئول است.</li>
+<li>در نبود داده یا دسترسی کافی، سامانه باید صریحاً عدم قطعیت را گزارش کند.</li>
+</ul>
+<div class="callout red"><strong>عدم ادعای تشخیص کامل</strong>جمع‌آوری لاگ یا داشتن داشبورد، به معنی SOC عملیاتی و کشف قطعی حمله نیست. این محصول می‌تواند داده و تحلیل را به SOC موجود ارائه کند؛ تشخیص نهایی و Incident Response باید در مدل مسئولیت مشتری تعریف شود.</div>
+</section>
+<section id="redblue">
+<div class="kicker">۰۹ · SECURITY SERVICES</div>
+<h2>خدمات Red Team، Blue Team و اعتبارسنجی مستمر</h2>
+<div class="grid three">
+<div class="tile"><h3 id="sec-54">Red Team</h3><p>تست نفوذ شبکه، وب/API، زیرساخت، Kubernetes و شبیه‌سازی سناریوهای تهدید در محدوده مجاز.</p></div>
+<div class="tile"><h3 id="sec-55">Blue Team</h3><p>Hardening، Detection Engineering، Threat Hunting، بررسی رخداد، Incident Response و بهبود کنترل‌ها.</p></div>
+<div class="tile"><h3 id="sec-56">Purple Team</h3><p>اعتبارسنجی اینکه کنترل دفاعی حمله شبیه‌سازی‌شده را می‌بیند، هشدار می‌دهد و به‌درستی پاسخ می‌دهد.</p></div>
+</div>
+<h3 id="sec-57">محصول/خدمت: Continuous Security Validation</h3>
+<p>ارزیابی دوره‌ای وضعیت کنترل‌ها با گزارش روندی: چه سناریویی اجرا شد، کدام کنترل باید آن را تشخیص می‌داد، چه شواهدی تولید شد، کجا شکست خورد و اقدام اصلاحی چه نتیجه‌ای داشت.</p>
+<div class="callout amber"><strong>شرط ارائه خدمت</strong>تمام فعالیت‌های Red Team و شبیه‌سازی باید Scope، مجوز کتبی، پنجره اجرا، نقاط تماس اضطراری، معیار توقف و روش حفاظت از داده داشته باشند. فعالیت عملیاتی خارج از محدوده مجاز جزء محصول نیست.</div>
+</section>
+<section id="integration">
+<div class="kicker">۱۰ · INTEGRATION &amp; DATA</div>
+<h2>یکپارچه‌سازی، محصولات نامزد و قرارداد داده</h2>
+<p>ابزارها در این جدول نامزد ارزیابی‌اند، نه تصمیم قطعی خرید یا پیاده‌سازی. نسخه، لایسنس، قابلیت‌های لازم، کیفیت مستندات، پشتیبانی، امنیت زنجیره تأمین و امکان استقرار آفلاین باید پیش از انتخاب بررسی شود.</p>
+<div class="table-wrap"><table><thead><tr><th>نیاز</th><th>گزینه‌های اولیه</th><th>نقش در معماری</th><th>احتیاط / شکاف</th></tr></thead><tbody>
+<tr><td>Secure Workspace / Browser Isolation</td><td>Kasm Workspaces</td><td>مرورگر، دسکتاپ و Workspace ایزوله</td><td>شرایط استفاده تجاری و قابلیت‌های Enterprise، به‌ویژه Recording، بررسی شود.</td></tr>
+<tr><td>ZTNA / Private Access</td><td>Pangolin</td><td>سایت، Resource، Client، تونل و دسترسی مبتنی بر هویت</td><td>Community و Enterprise مجوز و قابلیت‌های متفاوت دارند؛ برای مشتری دولتی/عمومی باید شرایط تجاری تأیید شود.</td></tr>
+<tr><td>Remote Session Gateway</td><td>Apache Guacamole</td><td>دسترسی RDP/VNC/SSH و گزینه‌ای برای Recording/Playback</td><td>یکپارچه‌سازی با IdP، PAM و مدل مجوز به طراحی و آزمون نیاز دارد.</td></tr>
+<tr><td>Vault / Secrets</td><td>OpenBao</td><td>خزانه و مدیریت Secrets، بعضی چرخه‌های اعتبارنامه</td><td>Vault به‌تنهایی PAM کامل نیست؛ پوشش مقصدها و روش Rotation باید موردی سنجیده شود.</td></tr>
+<tr><td>Identity Provider</td><td>Keycloak یا IdP سازمان</td><td>OIDC/SAML، MFA و چرخه هویت</td><td>اتصال SSO به درگاه الزاماً SSO داخل تمام برنامه‌های قدیمی را فراهم نمی‌کند.</td></tr>
+<tr><td>Ticketing</td><td>سامانه موجود مشتری یا Zammad</td><td>درخواست، تأیید، مالک و ارتباط تیکت با نشست</td><td>اتصال دوطرفه وضعیت‌ها، Webhook، خطا و تکرار پیام باید طراحی شود.</td></tr>
+<tr><td>OCR</td><td>PaddleOCR و Tesseract</td><td>تبدیل تصویر/ویدئو به متن قابل جست‌وجو</td><td>دقت فارسی/انگلیسی، فونت ترمینال، سرعت و خطای مثبت باید با مجموعه نمونه واقعی سنجیده شود.</td></tr>
+<tr><td>Evidence Search</td><td>OpenSearch</td><td>ایندکس متن، متادیتا و شناسه شواهد</td><td>اصل فیلم در مخزن شواهد جداگانه؛ کنترل دسترسی، Retention و حذف ضروری است.</td></tr>
+<tr><td>SIEM / Analytics</td><td>Wazuh، OpenSearch، Elastic، Splunk</td><td>دریافت/تحلیل رخداد و هم‌بسته‌سازی</td><td>انتخاب براساس نیاز، مقیاس، لایسنس، مهارت SOC و هزینه عملیاتی مشتری.</td></tr>
+<tr><td>DevSecOps</td><td>GitLab، Trivy و ابزارهای SAST/SCA</td><td>Source Control، Pipeline و اسکن زنجیره نرم‌افزار</td><td>Community/Open Core/Enterprise را تفکیک و لایسنس تک‌تک اجزا را بررسی کنید.</td></tr>
+<tr><td>Test Data</td><td>Greenmask و ابزارهای داده مصنوعی</td><td>Masking و تولید داده غیرحساس برای تست</td><td>پشتیبانی هر پایگاه داده و کیفیت داده خروجی جداگانه ارزیابی شود.</td></tr>
+</tbody></table></div>
+<h3 id="sec-59">مدل داده مشترک پیشنهادی</h3>
+<p>حداقل، رویدادهای بین محصولی باید فیلدهای استاندارد و قابل جست‌وجو داشته باشند:</p>
+<div class="table-wrap"><table><thead><tr><th>گروه</th><th>فیلدهای پیشنهادی</th></tr></thead><tbody>
+<tr><td>Identity &amp; Target</td><td>user_id، organization_id، source_id، resource_id، target_account_id</td></tr>
+<tr><td>Traceability</td><td>event_id، session_id، ticket_id، evidence_case_id، correlation_id</td></tr>
+<tr><td>Time</td><td>event_time، ingest_time، timezone، clock_sync_status</td></tr>
+<tr><td>Decision</td><td>policy_id، policy_version، decision، reason، approver_id</td></tr>
+<tr><td>Alert</td><td>alert_id، rule_id، rule_version، severity، confidence، status</td></tr>
+<tr><td>Evidence</td><td>evidence_id، evidence_type، controlled_uri، hash، retention_class</td></tr>
+<tr><td>Provenance</td><td>source_product، source_version، collector_version، parser_version</td></tr>
+</tbody></table></div>
+<h3 id="sec-60">قابلیت اطمینان انتقال رخداد</h3>
+<ul>
+<li>ارسال از مسیر امن و احراز هویت‌شده انجام شود.</li>
+<li>صف (Queue)، Retry، Deduplication و گزارش عدم تحویل وجود داشته باشد.</li>
+<li>قطع ارتباط با SIEM باعث حذف خاموش رخداد نشود.</li>
+<li>رمز، کلید، Secret و ویدئوی کامل بدون نیاز مشخص در Payload رخداد قرار نگیرد.</li>
+<li>نسخه Schema و Parser برای بازتولید تحلیل ثبت شود.</li>
+</ul>
+</section>
+<section id="nfr">
+<div class="kicker">۱۱ · NON-FUNCTIONAL REQUIREMENTS</div>
+<h2>الزامات غیرعملکردی، امنیت و بهره‌برداری</h2>
+<div class="table-wrap"><table><thead><tr><th>حوزه</th><th>نیازمندی محصول</th><th>روش اثبات</th></tr></thead><tbody>
+<tr><td>استقرار</td><td>On-premise؛ امکان نصب در شبکه محدود و طراحی مسیر به‌روزرسانی آفلاین</td><td>نصب از بسته داخلی و آزمون بدون اینترنت</td></tr>
+<tr><td>دسترس‌پذیری</td><td>تعریف HA برای اجزای حیاتی و رفتار مشخص در خرابی</td><td>آزمون Failover، بازیابی و ثبت رخداد خرابی</td></tr>
+<tr><td>مقیاس</td><td>ظرفیت کاربر، نشست هم‌زمان، ذخیره‌سازی و نرخ رخداد بر مبنای پروفایل بار</td><td>Load/Stress Test با سناریوی توافق‌شده</td></tr>
+<tr><td>امنیت</td><td>Hardening، MFA، RBAC، Segregation of Duties، رمزنگاری و مدیریت Secret</td><td>Threat Model، تست امنیت و بازبینی پیکربندی</td></tr>
+<tr><td>ممیزی</td><td>Audit تغییرناپذیر تا حد طراحی، دسترسی محدود به شواهد و Chain of Custody</td><td>آزمون دسترسی، Hash، تاریخچه مشاهده و Export</td></tr>
+<tr><td>حریم خصوصی</td><td>حداقل‌گرایی داده، ضبط هدفمند، Retention مصوب، دسترسی و حذف کنترل‌شده</td><td>بازبینی سیاست و آزمون چرخه نگهداری</td></tr>
+<tr><td>قابلیت نگهداری</td><td>نسخه‌بندی، مانیتورینگ سلامت، Runbook، Backup و Restore</td><td>آزمون بازیابی و تحویل مستندات</td></tr>
+<tr><td>قابلیت انتقال</td><td>Export داده، متادیتا و شواهد با فرمت قابل استفاده</td><td>آزمون خروج داده و مهاجرت به مقصد دیگر</td></tr>
+<tr><td>سازگاری</td><td>ماتریس پشتیبانی مرورگر، Client، پروتکل، OS و نسخه ابزار</td><td>Compatibility Test و ثبت Version Baseline</td></tr>
+</tbody></table></div>
+<h3 id="sec-62">سیاست ضبط و مشاهده فعالیت کاربران</h3>
+<ul class="check">
+<li>Audit Event برای اقدامات مدیریتی و امنیتی از فاز اول وجود داشته باشد.</li>
+<li>Recording تصویری برای نشست‌های حساس و بر اساس سیاست، نه به‌عنوان پیش‌فرض تمام کارکنان.</li>
+<li>Transcript، Recording، OCR و Host Event در UI از هم تفکیک شوند.</li>
+<li>بازبین فقط شواهدی را ببیند که مجوز صریح مشاهده آن را دارد و خود فعالیت بازبین نیز ثبت شود.</li>
+<li>مدت نگهداری، Legal Hold، Export و حذف داده با سیاست سازمان تعیین شود.</li>
+</ul>
+<h3 id="sec-63">Air-gapped و مدیریت چرخه انتشار</h3>
+<p>برای مشتریان بدون اینترنت، باید Mirror داخلی بسته‌ها و Imageها، امضای Artifact، فهرست وابستگی‌ها، SBOM، کنترل نسخه، فرایند تأیید و Rollback، و روش انتقال امن بسته به شبکه مقصد طراحی شود. «قابل نصب بودن» با «قابل نگهداری و به‌روزرسانی بودن» یکسان نیست.</p>
+</section>
+<section id="roadmap">
+<div class="kicker">۱۲ · ROADMAP</div>
+<h2>نقشه راه مرحله‌ای و تعریف MVP</h2>
+<p>تاریخ و مدت هر فاز پس از شناخت تعداد کاربران هم‌زمان، برنامه‌ها، حساب‌ها، مسیرهای شبکه، مدت نگهداری شواهد و لایسنس تعیین می‌شود. این بخش ترتیب وابستگی‌ها را نشان می‌دهد، نه تعهد زمانی.</p>
+<div class="phase"><h3 id="sec-65">فاز صفر — کشف، ارزیابی و تثبیت خط مبنا <span class="badge">ضروری</span></h3><div class="meta">خروجی: ماتریس قابلیت/نسخه/مجوز/اتصال و طرح پایلوت</div><ul><li>Inventory برنامه‌ها، منابع و حساب‌های منتخب.</li><li>تعیین روش اتصال برای هر Resource و امکان coexistence با VPN.</li><li>آزمون لغو مجوز، قطع نشست، ثبت، Rotation و بازیابی.</li><li>بررسی Kasm/Pangolin/Guacamole و گزینه‌های جایگزین، با ارزیابی لایسنس.</li><li>تعریف تعداد کاربر و نشست هم‌زمان، محل استقرار، Retention و مالک پذیرش.</li></ul></div>
+<div class="phase"><h3 id="sec-66">فاز یک — هسته دسترسی امن و هویت <span class="badge">MVP-1</span></h3><div class="meta">خروجی: دسترسی به منابع منتخب، رد مقصد نامجاز و گزارش قابل ممیزی</div><ul><li>اتصال IdP، MFA و گروه/Role.</li><li>Site، Resource، مالک و سیاست Default Deny.</li><li>Resource Launcher و مسیر اتصال برنامه منتخب.</li><li>Audit پایه برای ورود، درخواست اتصال، تصمیم و نتیجه.</li><li>آزمون تغییر نقش و غیرفعال‌شدن حساب.</li></ul></div>
+<div class="phase"><h3 id="sec-67">فاز دو — هسته PAM و چرخه اعتبارنامه <span class="badge">MVP-2</span></h3><div class="meta">خروجی: حساب منتخب تحت مدیریت و چرخه Credential قابل آزمون</div><ul><li>Inventory حساب ممتاز، مالک و وابستگی.</li><li>Vault، استفاده کنترل‌شده و در صورت امکان Credential Injection.</li><li>JIT و تأیید برای مأموریت‌های ممتاز.</li><li>Rotation، Verification و مسیر رسیدگی به Reconciliation failure.</li><li>Break-glass و بازیابی امن قبل از اتصال حساب حساس.</li></ul></div>
+<div class="phase"><h3 id="sec-68">فاز سه — مدیریت نشست ممتاز، تیکت و شواهد پایه <span class="badge">MVP-3</span></h3><div class="meta">خروجی: ردیابی فرد تا حساب مقصد، نشست ممتاز قابل ثبت و سابقه قابل ممیزی</div><ul><li>Session Broker و پیوند Session ID با User، Ticket و Target.</li><li>ثبت متنی یا تصویری نشست‌های ممتاز برای پروتکل‌ها و نسخه‌های پشتیبانی‌شده.</li><li>کنترل شروع نشست در صورت آماده‌نبودن Recording اجباری در منابع حساس.</li><li>ثبت Audit Event و خروجی ساخت‌یافته پایه برای رخدادهای دسترسی و PAM.</li><li>تعریف جداگانه رفتار End، Revoke، ابطال Credential و Stop process.</li></ul></div>
+<div class="callout"><strong>مرز MVP</strong>فازهای یک، دو و سه در کنار هم محدوده MVP محصول Secure Access &amp; PAM هستند. ترتیب آن‌ها برای کاهش ریسک پیاده‌سازی مرحله‌ای است؛ اما محصول زمانی MVP کامل و قابل پذیرش محسوب می‌شود که هسته ZTNA، چرخه اصلی PAM، کنترل نشست ممتاز، ثبت قابل اتکا و پیوند نشست با درخواست/تیکت را پوشش دهد. OCR پیشرفته، جست‌وجوی ویدئویی و تحلیل هوشمند شواهد در MVP پایه قرار ندارند.</div>
+<div class="phase"><h3 id="sec-69">فاز چهار — Evidence Search و OCR <span class="badge later">پس از MVP</span></h3><div class="meta">خروجی: جست‌وجو با ارجاع دقیق به Timestamp و Frame</div><ul><li>ذخیره امن اصل مدرک و متادیتا.</li><li>مقایسه PaddleOCR و Tesseract با مجموعه نمونه فارسی/انگلیسی.</li><li>Confidence، Bounding Box و نسخه مدل.</li><li>بازبینی انسانی و ثبت اصلاحات بدون تغییر اصل مدرک.</li></ul></div>
+<div class="phase"><h3 id="sec-70">فاز پنج — Policy Alert و SIEM Integration <span class="badge later">پس از MVP</span></h3><div class="meta">خروجی: رخداد ساخت‌یافته، انتقال قابل‌اعتماد و هشدار قابل پیگیری</div><ul><li>تعریف Rule و نسخه، Severity و Confidence.</li><li>ارسال به SIEM از مسیر امن همراه Queue/Retry/Dedup.</li><li>ارجاع به Evidence Case بدون قراردادن ویدئو یا Secret در Event.</li><li>آزمون قطع شبکه و تحویل مجدد.</li></ul></div>
+<div class="phase"><h3 id="sec-71">فاز شش — توسعه سازمانی و محصولات مکمل <span class="badge later">پس از MVP</span></h3><div class="meta">خروجی: مقیاس، HA و اتصال به Secure Software Factory</div><ul><li>حساب‌های خدماتی و Discovery منتخب.</li><li>افزایش ظرفیت، HA، چندسایتی و Runbookهای عملیاتی.</li><li>توسعه Developer Security Room و اتصال به Git/CI/CD.</li><li>خلاصه‌سازی Evidence-linked و قابلیت‌های AI پس از تثبیت کیفیت داده.</li></ul></div>
+<div class="callout"><strong>معیار عرضه MVP</strong>نسخه قابل عرضه باید دست‌کم دو جریان کامل را اجرا کند: (۱) دسترسی کارمند به منبع مجاز با هویت سازمانی و ثبت ممیزی؛ (۲) دسترسی پیمانکار یا مدیر ممتاز با درخواست و تأیید، مجوز زمان‌دار، استفاده کنترل‌شده از اعتبارنامه، نشست قابل ثبت، پایان/لغو دسترسی و سابقه قابل بازیابی. هر دو جریان باید در محیط پایلوت و با آزمون‌های پذیرش مصوب اثبات شوند.</div>
+</section>
+<section id="acceptance">
+<div class="kicker">۱۳ · ACCEPTANCE &amp; GOVERNANCE</div>
+<h2>معیارهای پذیرش و کنترل کیفیت</h2>
+<div class="table-wrap"><table><thead><tr><th>شناسه</th><th>نیاز پذیرش</th><th>روش اثبات</th><th>اولویت</th></tr></thead><tbody>
+<tr><td>ACC-01</td><td>منبع غیرمجاز برای نقش فاقد مجوز قابل استفاده نباشد.</td><td>آزمون نقش‌های متفاوت و تلاش منفی</td><td><span class="badge">Must</span></td></tr>
+<tr><td>ACC-02</td><td>تغییر نقش یا غیرفعال‌سازی حساب اثر مورد انتظار بر دسترسی جدید داشته باشد.</td><td>آزمون Lifecycle و بررسی Audit</td><td><span class="badge">Must</span></td></tr>
+<tr><td>PAM-01</td><td>چرخه اعتبارنامه شامل استفاده، Rotation، خطا و رفع ناسازگاری صحیح باشد.</td><td>آزمون مقصد واقعی غیرتولیدی و Verification</td><td><span class="badge">Must برای PAM</span></td></tr>
+<tr><td>SES-01</td><td>ضبط اجباری قابل اتکا باشد و شکاف ثبت پنهان نماند.</td><td>آزمون شروع، قطع ضبط، بازپخش و گزارش شکاف</td><td><span class="badge">Must برای PSM</span></td></tr>
+<tr><td>OCR-01</td><td>نتیجه OCR به متن، زمان و تصویر درست ارجاع دهد.</td><td>مقایسه با مجموعه نمونه برچسب‌خورده</td><td><span class="badge warn">Later</span></td></tr>
+<tr><td>OUT-01</td><td>رخداد در قطع شبکه از دست نرود و تحویل تکراری کنترل شود.</td><td>قطع مسیر، Queue، Retry و Deduplication</td><td><span class="badge">Must برای SIEM</span></td></tr>
+<tr><td>OPS-01</td><td>بازیابی Vault، تنظیمات و شواهد در دامنه مصوب ممکن باشد.</td><td>Restore در محیط آزمون و ثبت نتایج</td><td><span class="badge">Must</span></td></tr>
+<tr><td>PRV-01</td><td>کاربر فاقد مجوز نتواند Recording یا Evidence را مشاهده/دریافت کند.</td><td>آزمون دسترسی منفی و ثبت فعالیت ناظر</td><td><span class="badge">Must</span></td></tr>
+</tbody></table></div>
+<p>مقادیر RTO، RPO، ظرفیت نشست، تأخیر، دقت OCR و False Positive Rate باید پیش از آزمون با مشتری توافق و سپس اندازه‌گیری شوند. بدون داده آزمون، عدد تضمینی در پیشنهاد فروش درج نشود.</p>
+<h3 id="sec-73">تفکیک وظایف</h3>
+<div class="table-wrap"><table><thead><tr><th>نقش</th><th>مسئولیت</th><th>کنترل تفکیک</th></tr></thead><tbody>
+<tr><td>Access Administrator</td><td>مدیریت نقش و سیاست</td><td>نباید به‌صورت پیش‌فرض مالک همه منابع و ممیز نیز باشد.</td></tr>
+<tr><td>Resource Owner</td><td>تأیید مجوز منبع و بازبینی دوره‌ای</td><td>تأیید دسترسی به منبع تحت مالکیت خود.</td></tr>
+<tr><td>Vault Administrator</td><td>عملیات خزانه و چرخه Credential</td><td>دسترسی به مقدار Secret محدود و ثبت شود.</td></tr>
+<tr><td>Session Observer</td><td>مشاهده نشست در دامنه مجاز</td><td>مشاهده و دریافت مدرک خودش ثبت شود.</td></tr>
+<tr><td>Auditor</td><td>بازبینی شواهد و گزارش</td><td>ترجیحاً بدون اختیار تغییر سیاست یا مدرک.</td></tr>
+<tr><td>SOC Analyst</td><td>بررسی هشدار و Incident</td><td>مالک رسیدگی امنیتی؛ نه لزوماً مالک زیرساخت محصول.</td></tr>
+<tr><td>Platform Operator</td><td>سلامت اجزا، ارتقا، Backup و Recovery</td><td>دسترسی عملیاتی ثبت‌شده و کنترل‌شده.</td></tr>
+</tbody></table></div>
+</section>
+<section id="commercial">
+<div class="kicker">۱۴ · BUSINESS MODEL</div>
+<h2>مدل درآمد، بسته‌بندی و ورود به بازار</h2>
+<h3 id="sec-75">منابع درآمد</h3>
+<div class="grid three">
+<div class="tile"><h4>طراحی و ارزیابی</h4><p>Discovery، معماری، Threat Model، ارزیابی سازگاری و طراحی پایلوت.</p></div>
+<div class="tile"><h4>استقرار و یکپارچه‌سازی</h4><p>پیاده‌سازی، سفارشی‌سازی، اتصال به سامانه‌های موجود و مهاجرت مرحله‌ای.</p></div>
+<div class="tile"><h4>پشتیبانی و نگهداری</h4><p>قرارداد سالانه، ارتقا، رفع اشکال، ظرفیت و آزمون بازیابی.</p></div>
+<div class="tile"><h4>خدمات تخصصی</h4><p>Red/Purple Team، Detection Engineering، Hardening و Incident Readiness.</p></div>
+<div class="tile"><h4>توسعه اختصاصی</h4><p>Connector، ماژول، داشبورد و قابلیت‌هایی که تمایز محصول را ایجاد می‌کنند.</p></div>
+<div class="tile"><h4>خدمات مدیریت‌شده</h4><p>Managed Platform/SOC Support در صورت وجود تیم، قرارداد و کنترل دسترسی مناسب.</p></div>
+</div>
+<h3 id="sec-76">ورود مرحله‌ای به حساب مشتری</h3>
+<div class="flow"><div class="step">Assessment</div><div class="arrow">←</div><div class="step">Pilot محدود</div><div class="arrow">←</div><div class="step">Production Rollout</div><div class="arrow">←</div><div class="step">Support &amp; Expansion</div></div>
+<h3 id="sec-77">شاخص‌های تجاری که باید از اولین پروژه اندازه‌گیری شوند</h3>
+<ul>
+<li>زمان از شروع ارزیابی تا پایلوت قابل استفاده.</li>
+<li>درصد قابلیت‌های قابل استفاده مجدد بین مشتری‌ها.</li>
+<li>هزینه استقرار و پشتیبانی به تفکیک مشتری و ماژول.</li>
+<li>درآمد تکرارشونده و نرخ تمدید قرارداد نگهداری.</li>
+<li>نرخ تبدیل پایلوت به قرارداد عملیاتی.</li>
+<li>میزان سفارشی‌سازی مخصوص هر مشتری و اثر آن بر حاشیه سود.</li>
+</ul>
+<div class="callout amber"><strong>مرز بین محصول و پروژه</strong>هر نیاز خاص مشتری باید از نظر امکان تبدیل به قابلیت عمومی ارزیابی شود. اگر هر مشتری Fork و معماری جداگانه بخواهد، کسب‌وکار به پیمانکاری سفارشی با هزینه نگهداری بالا تبدیل می‌شود.</div>
+</section>
+<section id="risks">
+<div class="kicker">۱۵ · RISK &amp; GOVERNANCE</div>
+<h2>ریسک‌ها، پیش‌فرض‌ها و راه کنترل</h2>
+<div class="table-wrap"><table><thead><tr><th>ریسک</th><th>اثر احتمالی</th><th>راه کنترل</th></tr></thead><tbody>
+<tr><td>گستردگی سبد در شروع</td><td>پراکنده‌شدن سرمایه و تأخیر عرضه</td><td>یک MVP باریک، Gate برای ورود قابلیت و نقشه وابستگی</td></tr>
+<tr><td>تبدیل‌شدن به شرکت پروژه‌ای</td><td>سفارشی‌سازی زیاد و کاهش تکرارپذیری</td><td>Core Product، Connector استاندارد و سیاست پذیرش Feature</td></tr>
+<tr><td>لایسنس و مالکیت فکری</td><td>عدم امکان فروش یا توزیع قانونی</td><td>SBOM، License BOM، بررسی حقوقی و تأیید Vendor پیش از پیشنهاد فروش</td></tr>
+<tr><td>وابستگی به پروژه‌های خارجی</td><td>تغییر لایسنس، حذف قابلیت یا توقف توسعه</td><td>معماری جایگزین‌پذیر، Pin نسخه و ارزیابی سلامت پروژه</td></tr>
+<tr><td>ثبت ناقص نشست</td><td>شواهد گمراه‌کننده و ریسک ممیزی</td><td>Fail-closed در منابع حساس، نمایش Gap و آزمون Recording</td></tr>
+<tr><td>هوش مصنوعی نادقیق</td><td>هشدار غلط یا نتیجه بدون شاهد</td><td>Evidence-linked, Human-in-the-loop و سنجش کیفیت</td></tr>
+<tr><td>حریم خصوصی کارکنان</td><td>مخالفت داخلی و مسئولیت حقوقی</td><td>حداقل‌گرایی، سیاست هدفمند ضبط، Retention و دسترسی محدود</td></tr>
+<tr><td>هزینه ذخیره‌سازی و پردازش</td><td>افزایش TCO و افت کارایی</td><td>برآورد ظرفیت بر مبنای نشست، کیفیت، مدت نگهداری و نرخ فریم</td></tr>
+<tr><td>پشتیبانی و SLA</td><td>هزینه عملیاتی و لطمه به اعتبار</td><td>ماتریس سطح خدمت، Runbook، On-call و محدودیت روشن تعهد</td></tr>
+<tr><td>تعارض منافع و محرمانگی</td><td>ریسک حقوقی و اعتماد مشتری</td><td>عدم استفاده از اسناد، داده، لاگ، IP و پیکربندی محرمانه کارفرمای فعلی/قبلی</td></tr>
+</tbody></table></div>
+<h3 id="sec-79">ترکیب نقش‌های تیم مؤسس و اجرایی</h3>
+<div class="table-wrap"><table><thead><tr><th>حوزه مسئولیت</th><th>خروجی مورد انتظار</th></tr></thead><tbody>
+<tr><td>Business &amp; Product</td><td>مصاحبه مشتری، مسئله، Roadmap، قیمت‌گذاری و تصمیم اولویت</td></tr>
+<tr><td>Security Architecture</td><td>مدل تهدید، معماری، کنترل‌ها، آزمون امنیت و مرز مسئولیت</td></tr>
+<tr><td>Infrastructure &amp; DevOps</td><td>شبکه، استقرار، CI/CD، HA، مانیتورینگ و بازیابی</td></tr>
+<tr><td>Software Engineering</td><td>Control Plane، Connector، API، مدل داده و توسعه اختصاصی</td></tr>
+<tr><td>Sales &amp; Partnerships</td><td>ورود سازمانی، قرارداد، Vendor/Reseller و مدیریت چرخه خرید</td></tr>
+<tr><td>Customer Success</td><td>تحویل، مستندات، آموزش، پشتیبانی و تمدید قرارداد</td></tr>
+</tbody></table></div>
+</section>
+<section id="references">
+<div class="kicker">۱۶ · REFERENCES &amp; GLOSSARY</div>
+<h2>منابع، مبانی و واژه‌نامه</h2>
+<h3 id="sec-81">منابع داخل سازمانی / ورودی پروژه</h3>
+<ol class="source">
+<li><b>Enterprise Secure Access Platform</b>، فایل Word ارائه‌شده توسط سیاوش، نسخه ۱٫۰، ۱۸ آبان ۱۴۰۵، ۱۵ صفحه. بخش‌های اصلی: Product Positioning (ص.۱)، Zero Trust و Identity (ص.۲)، مفاهیم اتصال و دسترسی ممتاز (ص.۳–۴)، ماژول‌ها (ص.۴–۶)، سناریوهای کارمند و پیمانکار (ص.۷–۱۰)، Telemetry و Capability Baseline (ص.۱۰–۱۲)، فازبندی و پذیرش (ص.۱۲–۱۴)، تصمیمات پیش از برآورد (ص.۱۵).</li>
+</ol>
+<h3 id="sec-82">منابع استانداردی پیشنهادی</h3>
+<ol class="source">
+<li><a href="https://csrc.nist.gov/pubs/sp/800/207/final" rel="noopener noreferrer" target="_blank">NIST SP 800-207 — Zero Trust Architecture</a>: مبنای مفهومی دسترسی مبتنی بر منبع و ارزیابی هویت/مجوز.</li>
+<li><a href="https://www.nist.gov/cyberframework" rel="noopener noreferrer" target="_blank">NIST Cybersecurity Framework 2.0</a>: چارچوب مدیریت ریسک امنیت سایبری.</li>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final" rel="noopener noreferrer" target="_blank">NIST SP 800-61 Rev. 3</a>: راهنمای پاسخ به رخداد.</li>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/86/final" rel="noopener noreferrer" target="_blank">NIST SP 800-86</a>: راهنمای یکپارچه‌سازی تکنیک‌های جرم‌یابی دیجیتال در پاسخ به رخداد.</li>
+<li><a href="https://attack.mitre.org/" rel="noopener noreferrer" target="_blank">MITRE ATT&amp;CK</a>: دانش‌نامه تکنیک‌های مهاجم؛ نگاشت باید فقط با ارتباط معتبر انجام شود.</li>
+</ol>
+<h3 id="sec-83">بررسی‌های لایسنس و قابلیت (وضعیت بررسی: ۲۹ نوامبر ۲۰۲۶)</h3>
+<ol class="source">
+<li><a href="https://docs.kasm.com/docs/latest/reference/license" rel="noopener noreferrer" target="_blank">Kasm Workspaces — Licensing</a>: مستند رسمی درباره مدل‌های Community و لایسنس تجاری؛ Community برای استفاده غیرتجاری/ارزیابی و با ظرفیت محدود معرفی شده است.</li>
+<li><a href="https://docs.kasm.com/docs/guide/session_recording" rel="noopener noreferrer" target="_blank">Kasm Workspaces — Session Recording</a>: Recording به Enterprise License نیاز دارد و بر ظرفیت CPU/Storage اثر می‌گذارد.</li>
+<li><a href="https://pangolin.net/faq" rel="noopener noreferrer" target="_blank">Pangolin — FAQ</a> و <a href="https://docs.pangolin.net/self-host/enterprise-edition/commercial-use" rel="noopener noreferrer" target="_blank">Commercial Use</a>: Community Edition تحت AGPLv3 و Enterprise Edition تحت Fossorial Commercial License است؛ شرایط استفاده سازمان‌های عمومی باید جداگانه تأیید شود.</li>
+<li><a href="https://github.com/fosrl/pangolin" rel="noopener noreferrer" target="_blank">Pangolin GitHub Repository</a>: اطلاعات پروژه و مجوز اعلام‌شده.</li>
+</ol>
+<div class="callout amber"><strong>یادآوری لایسنس</strong>متن‌باز بودن یک جزء، مجوز خودکار برای بازفروش، میزبانی تجاری، توزیع نسخه تغییر‌یافته یا استفاده در سازمان دولتی نیست. برای هر Release، فهرست SBOM/License BOM و تأیید شرایط استفاده باید بخشی از Gate انتشار باشد. وضعیت لایسنس و قیمت ممکن است تغییر کند؛ در هر قرارداد باید دوباره بررسی شود.</div>
+<h3 id="sec-84">واژه‌نامه تخصصی</h3>
+<p>در هر مدخل، اصطلاح انگلیسی یا مخفف در خط مستقل و با جهت نوشتار چپ‌به‌راست آمده است؛ شرح فارسی در خط بعد قرار دارد تا ترتیب حروف در متن دوزبانه به‌هم نریزد.</p>
+<div class="glossary-group"><h4>هویت، احراز هویت و کنترل دسترسی</h4><div class="glossary">
+<div class="glossary-item"><div class="glossary-term" dir="ltr">IAM — Identity and Access Management</div><div class="glossary-definition" dir="rtl">مدیریت هویت و دسترسی؛ مجموعه فرایندها و سامانه‌های ایجاد، نگهداری، تأیید و لغو هویت‌ها و مجوزهای کاربران و سرویس‌ها.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">IdM — Identity Management</div><div class="glossary-definition" dir="rtl">مدیریت چرخه عمر هویت، از ایجاد حساب تا تغییر مشخصات، نقش و غیرفعال‌سازی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">IdP — Identity Provider</div><div class="glossary-definition" dir="rtl">ارائه‌دهنده هویت؛ مرجع سازمانی احراز هویت و ارائه ادعاهای هویتی به برنامه‌ها.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">SP — Service Provider</div><div class="glossary-definition" dir="rtl">ارائه‌دهنده سرویس در الگوهای ورود یکپارچه؛ برنامه‌ای که احراز هویت را از یک IdP دریافت می‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">SSO — Single Sign-On</div><div class="glossary-definition" dir="rtl">ورود یکپارچه؛ امکان ورود به چند برنامه با یک فرایند احراز هویت سازمانی، در صورت پشتیبانی برنامه‌ها.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">MFA — Multi-Factor Authentication</div><div class="glossary-definition" dir="rtl">احراز هویت چندعاملی؛ استفاده از بیش از یک عامل مستقل مانند دانسته، داشته یا ویژگی زیستی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">2FA — Two-Factor Authentication</div><div class="glossary-definition" dir="rtl">احراز هویت دومرحله‌ای؛ گونه‌ای از MFA که دقیقاً دو عامل مستقل به کار می‌گیرد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">OIDC — OpenID Connect</div><div class="glossary-definition" dir="rtl">لایه هویت مبتنی بر OAuth 2.0 که اطلاعات هویت کاربر را در قالب استاندارد در اختیار Client قرار می‌دهد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">OAuth 2.0</div><div class="glossary-definition" dir="rtl">چارچوب واگذاری مجوز دسترسی به منابع؛ به‌تنهایی پروتکل احراز هویت کاربر نیست.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">SAML 2.0 — Security Assertion Markup Language</div><div class="glossary-definition" dir="rtl">استاندارد تبادل Assertionهای احراز هویت و ویژگی‌های کاربر، معمولاً برای SSO سازمانی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">LDAP — Lightweight Directory Access Protocol</div><div class="glossary-definition" dir="rtl">پروتکل دسترسی به سرویس دایرکتوری برای جست‌وجو و مدیریت اطلاعات هویتی و گروه‌ها.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Active Directory (AD)</div><div class="glossary-definition" dir="rtl">سرویس دایرکتوری مایکروسافت برای مدیریت حساب‌ها، گروه‌ها، سیاست‌ها و منابع دامنه ویندوز.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">RBAC — Role-Based Access Control</div><div class="glossary-definition" dir="rtl">کنترل دسترسی مبتنی بر نقش؛ مجوزها بر اساس نقش شغلی یا عملیاتی به کاربر تخصیص می‌یابند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">ABAC — Attribute-Based Access Control</div><div class="glossary-definition" dir="rtl">کنترل دسترسی مبتنی بر ویژگی؛ تصمیم مجوز بر اساس ویژگی‌های کاربر، منبع، عملیات و زمینه درخواست.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">PBAC — Policy-Based Access Control</div><div class="glossary-definition" dir="rtl">کنترل دسترسی مبتنی بر سیاست؛ تصمیم‌گیری با ارزیابی قواعد و سیاست‌های تعریف‌شده سازمان.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Authentication</div><div class="glossary-definition" dir="rtl">احراز هویت؛ فرایند بررسی اینکه یک کاربر، دستگاه یا سرویس واقعاً همان هویت ادعاشده است.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Authorization</div><div class="glossary-definition" dir="rtl">مجوزدهی؛ تعیین اینکه هویت احراز‌شده اجازه انجام چه عملیات یا دسترسی به کدام منبع را دارد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Least Privilege</div><div class="glossary-definition" dir="rtl">حداقل دسترسی؛ تخصیص کمترین سطح اختیار لازم برای انجام وظیفه مشخص.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Default Deny</div><div class="glossary-definition" dir="rtl">رد پیش‌فرض؛ در نبود مجوز صریح، دسترسی رد می‌شود و سکوت سیاست به‌معنای اجازه نیست.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Device Posture</div><div class="glossary-definition" dir="rtl">وضعیت امنیتی دستگاه؛ اطلاعاتی مانند به‌روزبودن، رمزنگاری، وضعیت عامل امنیتی و انطباق دستگاه که در تصمیم دسترسی لحاظ می‌شود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Access Lifecycle</div><div class="glossary-definition" dir="rtl">چرخه عمر دسترسی؛ ایجاد، تأیید، تغییر، بازبینی، تعلیق و لغو مجوزها در طول عمر همکاری.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Access Review</div><div class="glossary-definition" dir="rtl">بازبینی دسترسی؛ بررسی دوره‌ای ضرورت و صحت مجوزهای کاربران و حساب‌های سرویس.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">SoD — Segregation of Duties</div><div class="glossary-definition" dir="rtl">تفکیک وظایف؛ جلوگیری از تمرکز اختیارهای ناسازگار در یک نقش یا یک فرد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">JIT — Just-in-Time Access</div><div class="glossary-definition" dir="rtl">دسترسی هنگام نیاز؛ اعطای مجوز برای بازه زمانی محدود و مرتبط با مأموریت.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">JEA — Just Enough Administration / Access</div><div class="glossary-definition" dir="rtl">اختیار به‌اندازه کافی؛ محدودکردن عملیات مجاز به مجموعه اقدامات لازم، نه صرفاً محدودکردن مدت دسترسی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">ZTNA — Zero Trust Network Access</div><div class="glossary-definition" dir="rtl">دسترسی شبکه‌ای مبتنی بر اعتماد صفر؛ اتصال به منابع مشخص بر پایه هویت، سیاست و زمینه درخواست، نه اعتماد ضمنی به حضور در شبکه.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">ZTA — Zero Trust Architecture</div><div class="glossary-definition" dir="rtl">معماری اعتماد صفر؛ معماری‌ای که احراز هویت و مجوز را برای هر دسترسی به منبع، به‌صورت صریح و مستمر ارزیابی می‌کند.</div></div>
+</div></div>
+<div class="glossary-group"><h4>دسترسی شبکه، پروتکل‌ها و محیط کاری</h4><div class="glossary">
+<div class="glossary-item"><div class="glossary-term" dir="ltr">VPN — Virtual Private Network</div><div class="glossary-definition" dir="rtl">شبکه خصوصی مجازی؛ تونل رمزگذاری‌شده برای اتصال به شبکه یا منابع دوردست. VPN سنتی ممکن است دسترسی شبکه‌ای گسترده‌تری از نیاز واقعی بدهد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">VDI — Virtual Desktop Infrastructure</div><div class="glossary-definition" dir="rtl">زیرساخت دسکتاپ مجازی؛ ارائه دسکتاپ کاربران از زیرساخت متمرکز به‌جای اجرای کامل آن روی دستگاه محلی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">RDP — Remote Desktop Protocol</div><div class="glossary-definition" dir="rtl">پروتکل دسکتاپ راه دور مایکروسافت برای اتصال تعاملی به محیط دسکتاپ یا سرور ویندوز.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">SSH — Secure Shell</div><div class="glossary-definition" dir="rtl">پروتکل امن دسترسی خط فرمان و انتقال داده به میزبان‌های راه دور، معمولاً در سیستم‌های Unix/Linux.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">VNC — Virtual Network Computing</div><div class="glossary-definition" dir="rtl">فناوری دسترسی و کنترل دسکتاپ از راه دور؛ در پیاده‌سازی‌های مختلف از پروتکل RFB استفاده می‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">HTTP — Hypertext Transfer Protocol</div><div class="glossary-definition" dir="rtl">پروتکل تبادل درخواست و پاسخ وب؛ بدون TLS، محتوای انتقالی به‌صورت پیش‌فرض رمزنگاری نمی‌شود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">HTTPS — HTTP Secure</div><div class="glossary-definition" dir="rtl">HTTP روی TLS؛ ارتباط وب را با رمزنگاری و احراز هویت سرور محافظت می‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">TLS — Transport Layer Security</div><div class="glossary-definition" dir="rtl">پروتکل رمزنگاری لایه انتقال برای محرمانگی، یکپارچگی و احراز هویت ارتباط.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">mTLS — Mutual TLS</div><div class="glossary-definition" dir="rtl">TLS دوسویه؛ هم Client و هم Server با گواهی دیجیتال هویت خود را اثبات می‌کنند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">DNS — Domain Name System</div><div class="glossary-definition" dir="rtl">سامانه نام دامنه؛ نام میزبان‌ها را به اطلاعاتی مانند نشانی IP تبدیل می‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">NAT — Network Address Translation</div><div class="glossary-definition" dir="rtl">ترجمه نشانی شبکه؛ تغییر نشانی‌های IP و گاهی پورت‌ها هنگام عبور ترافیک از مرز شبکه.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">STUN — Session Traversal Utilities for NAT</div><div class="glossary-definition" dir="rtl">پروتکلی برای شناسایی نشانی و پورت قابل مشاهده از بیرون، جهت کمک به برقراری ارتباط پشت NAT.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">TURN — Traversal Using Relays around NAT</div><div class="glossary-definition" dir="rtl">پروتکل استفاده از Relay برای عبور ارتباط در شرایطی که ارتباط مستقیم پشت NAT ممکن نیست.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">P2P — Peer-to-Peer</div><div class="glossary-definition" dir="rtl">ارتباط همتا‌به‌همتا؛ تبادل مستقیم داده میان دو نقطه بدون عبور دائمی از یک واسط مرکزی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Relay</div><div class="glossary-definition" dir="rtl">واسط انتقال؛ گره‌ای که ترافیک دو طرف را در شرایط ناممکن‌بودن اتصال مستقیم عبور می‌دهد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Reverse Proxy</div><div class="glossary-definition" dir="rtl">پراکسی معکوس؛ واسطی در سمت سرویس که درخواست ورودی را دریافت و به مقصد داخلی مناسب هدایت می‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Forward Proxy</div><div class="glossary-definition" dir="rtl">پراکسی خروجی؛ واسطی که درخواست‌های کاربران یا سامانه‌های داخلی را به مقصدهای بیرونی ارسال می‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">API Gateway</div><div class="glossary-definition" dir="rtl">درگاه API؛ نقطه ورودی مدیریت‌شده برای مسیریابی، احراز هویت، محدودسازی نرخ و اعمال سیاست روی APIها.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">WireGuard</div><div class="glossary-definition" dir="rtl">فناوری VPN سبک مبتنی بر رمزنگاری مدرن که برای ایجاد تونل‌های شبکه‌ای استفاده می‌شود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Site</div><div class="glossary-definition" dir="rtl">در مدل Pangolin، محل یا شبکه‌ای که منابع خصوصی در آن قرار دارند و اتصال‌دهنده مربوط به آن مستقر می‌شود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Resource</div><div class="glossary-definition" dir="rtl">منبعی مشخص مانند برنامه، میزبان، سرویس یا مقصدی که دسترسی به آن جداگانه تعریف و مجاز می‌شود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Connector</div><div class="glossary-definition" dir="rtl">جزء اتصال‌دهنده مستقر در سمت شبکه یا منبع مقصد که مسیر ارتباط امن را برقرار می‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Client</div><div class="glossary-definition" dir="rtl">نرم‌افزار یا عامل سمت کاربر که برای احراز هویت، نمایش منابع یا ایجاد اتصال استفاده می‌شود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Control Plane</div><div class="glossary-definition" dir="rtl">صفحه کنترل؛ بخش مدیریت هویت، سیاست، پیکربندی و تصمیم‌های دسترسی، جدا از مسیر واقعی عبور داده.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Data Plane</div><div class="glossary-definition" dir="rtl">صفحه داده؛ اجزایی که ترافیک و نشست واقعی را میان کاربر و منبع عبور می‌دهند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Network Segmentation</div><div class="glossary-definition" dir="rtl">تقسیم‌بندی شبکه؛ جداکردن بخش‌های شبکه برای محدودکردن مسیرهای ارتباطی و دامنه اثر رخداد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Microsegmentation</div><div class="glossary-definition" dir="rtl">ریزتقسیم‌بندی؛ اعمال سیاست‌های دسترسی در سطح بارکاری، سرویس یا میزبان، نه فقط مرزهای بزرگ شبکه.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Browser Isolation</div><div class="glossary-definition" dir="rtl">ایزوله‌سازی مرورگر؛ اجرای محتوای وب در محیط جدا از Endpoint کاربر برای کاهش ریسک بدافزار و نشت داده.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">RBI — Remote Browser Isolation</div><div class="glossary-definition" dir="rtl">ایزوله‌سازی مرورگر از راه دور؛ پردازش محتوای وب در محیطی دوردست و ارسال خروجی کنترل‌شده به کاربر.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Workspace</div><div class="glossary-definition" dir="rtl">محیط کاری آماده و کنترل‌شده شامل دسکتاپ، برنامه‌ها، تنظیمات و دسترسی‌های موردنیاز یک کاربر یا گروه.</div></div>
+</div></div>
+<div class="glossary-group"><h4>PAM، اعتبارنامه و مدیریت نشست</h4><div class="glossary">
+<div class="glossary-item"><div class="glossary-term" dir="ltr">PAM — Privileged Access Management</div><div class="glossary-definition" dir="rtl">مدیریت دسترسی ممتاز؛ کنترل حساب‌ها و مجوزهای دارای اختیار بالا، از جمله نگهداری اعتبارنامه، تأیید، استفاده زمان‌دار و ممیزی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">PSM — Privileged Session Management</div><div class="glossary-definition" dir="rtl">مدیریت نشست ممتاز؛ واسطه‌گری، کنترل، ثبت و بازبینی نشست‌هایی که با حساب‌های دارای اختیار بالا انجام می‌شوند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">EPM — Endpoint Privilege Management</div><div class="glossary-definition" dir="rtl">مدیریت سطح اختیار در Endpoint؛ کنترل اجرای برنامه‌ها و ارتقای موقت امتیاز روی سیستم کاربر یا سرور.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Privileged Account</div><div class="glossary-definition" dir="rtl">حساب ممتاز؛ حسابی با اختیار حساس مانند مدیریت سیستم‌عامل، پایگاه داده، شبکه، هویت یا زیرساخت.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Service Account</div><div class="glossary-definition" dir="rtl">حساب خدماتی؛ حسابی که برنامه، سرویس یا Job برای ارتباط خودکار از آن استفاده می‌کند و ممکن است مالک انسانی مستقیم نداشته باشد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Shared Account</div><div class="glossary-definition" dir="rtl">حساب مشترک؛ حسابی که بیش از یک نفر از آن استفاده می‌کند و باید استفاده آن به هویت فردی و نشست قابل ردیابی متصل شود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Credential</div><div class="glossary-definition" dir="rtl">اعتبارنامه؛ داده‌ای که برای اثبات هویت یا اجازه دسترسی استفاده می‌شود، مانند رمز، کلید خصوصی، Token یا گواهی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Secret</div><div class="glossary-definition" dir="rtl">راز؛ داده حساس احراز هویت یا رمزنگاری که افشای آن می‌تواند دسترسی غیرمجاز ایجاد کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Credential Vault</div><div class="glossary-definition" dir="rtl">خزانه اعتبارنامه؛ محل نگهداری رمزها، کلیدها و سایر رازها با کنترل دسترسی، ثبت استفاده و چرخه عمر.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Checkout / Check-in</div><div class="glossary-definition" dir="rtl">دریافت و بازگرداندن کنترل‌شده اعتبارنامه از خزانه؛ این عملیات لزوماً به معنی حذف حافظه کاربر یا چرخش خودکار رمز نیست.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Credential Injection</div><div class="glossary-definition" dir="rtl">تزریق اعتبارنامه؛ تحویل رمز یا کلید به مسیر اتصال یا مقصد، بدون نمایش مستقیم آن به کاربر، در روش‌های پشتیبانی‌شده.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Credential Rotation</div><div class="glossary-definition" dir="rtl">چرخش اعتبارنامه؛ تغییر رمز یا کلید در مقصد و همگام‌سازی مقدار جدید در خزانه و مصرف‌کنندگان وابسته.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Verification</div><div class="glossary-definition" dir="rtl">بررسی صحت؛ آزمودن اینکه اعتبارنامه جدید یا عملیات چرخش واقعاً در مقصد کار می‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Reconciliation</div><div class="glossary-definition" dir="rtl">رفع ناسازگاری؛ رسیدگی به اختلاف میان مقدار ثبت‌شده در خزانه و وضعیت واقعی اعتبارنامه در مقصد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Session Broker</div><div class="glossary-definition" dir="rtl">واسط نشست؛ جزء میانی که هویت فرد، مجوز، حساب مقصد و مسیر اتصال را به هم مرتبط می‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Session Recording</div><div class="glossary-definition" dir="rtl">ضبط نشست؛ ثبت تصویری یا متنی تعامل کاربر با مقصد، با توجه به پروتکل و قابلیت محصول.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Command Recording</div><div class="glossary-definition" dir="rtl">ثبت فرمان؛ نگهداری فرمان‌های واردشده در نشست خط فرمان، با محدودیت‌های مربوط به Shell، تاریخچه و روش ضبط.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Transcript</div><div class="glossary-definition" dir="rtl">متن تعامل؛ نسخه متنی فرمان‌ها یا داده‌های ردوبدل‌شده در نشست، که الزاماً تمام محتوای تصویری یا نتیجه اجرای فرمان را نشان نمی‌دهد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Host Event</div><div class="glossary-definition" dir="rtl">رویداد میزبان؛ رخدادی که از سیستم‌عامل یا مقصد ثبت می‌شود و می‌تواند برای تأیید اجرای واقعی یک عمل به کار رود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Break-glass Access</div><div class="glossary-definition" dir="rtl">دسترسی اضطراری؛ مسیر ویژه و محدود برای شرایط اضطراری، همراه با ثبت، اطلاع‌رسانی و بازبینی پس از استفاده.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Privileged Session</div><div class="glossary-definition" dir="rtl">نشست ممتاز؛ نشست ارتباطی که با هویت یا اعتبارنامه دارای اختیار بالا به مقصد برقرار می‌شود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Credential Lifecycle</div><div class="glossary-definition" dir="rtl">چرخه عمر اعتبارنامه؛ ایجاد، نگهداری، استفاده، چرخش، انقضا، ابطال و حذف اعتبارنامه.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Just-in-Time Provisioning</div><div class="glossary-definition" dir="rtl">تخصیص موقت؛ ایجاد حساب یا مجوز فقط برای مدت مأموریت و حذف یا غیرفعال‌سازی آن پس از پایان.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Access Request</div><div class="glossary-definition" dir="rtl">درخواست دسترسی؛ ثبت دلیل، منبع، دامنه و مدت موردنیاز برای دریافت مجوز.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Approval Workflow</div><div class="glossary-definition" dir="rtl">گردش‌کار تأیید؛ زنجیره مشخص بررسی و تصویب درخواست توسط مالک یا مسئول مجاز.</div></div>
+</div></div>
+<div class="glossary-group"><h4>توسعه نرم‌افزار، DevOps و امنیت زنجیره تأمین</h4><div class="glossary">
+<div class="glossary-item"><div class="glossary-term" dir="ltr">DevOps — Development and Operations</div><div class="glossary-definition" dir="rtl">رویکرد همکاری و خودکارسازی میان توسعه نرم‌افزار و عملیات برای تحویل و نگهداری سریع‌تر و پایدارتر.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">DevSecOps — Development, Security and Operations</div><div class="glossary-definition" dir="rtl">ادغام کنترل‌های امنیتی در چرخه توسعه و عملیات، از طراحی و کدنویسی تا Build، استقرار و بهره‌برداری.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">SDLC — Software Development Life Cycle</div><div class="glossary-definition" dir="rtl">چرخه عمر توسعه نرم‌افزار؛ مراحل نیازمندی، طراحی، پیاده‌سازی، آزمون، انتشار و نگهداری.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">SCM — Source Code Management</div><div class="glossary-definition" dir="rtl">مدیریت کد منبع؛ نگهداری نسخه‌ها، شاخه‌ها، تغییرات و تاریخچه کد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Git</div><div class="glossary-definition" dir="rtl">سامانه کنترل نسخه توزیع‌شده برای مدیریت تاریخچه تغییرات کد و همکاری توسعه‌دهندگان.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">CI — Continuous Integration</div><div class="glossary-definition" dir="rtl">یکپارچه‌سازی پیوسته؛ ادغام مکرر تغییرات کد و اجرای خودکار Build و آزمون‌ها.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">CD — Continuous Delivery / Deployment</div><div class="glossary-definition" dir="rtl">تحویل یا استقرار پیوسته؛ آماده‌سازی خودکار تغییرات برای انتشار یا انتقال خودکار آن‌ها به محیط مقصد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">CI/CD Pipeline</div><div class="glossary-definition" dir="rtl">خط لوله خودکار مراحل Build، Test، Scan، بسته‌بندی، تأیید و Deploy نرم‌افزار.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Runner</div><div class="glossary-definition" dir="rtl">عامل اجرایی Pipeline که Jobهای ساخت، آزمون یا استقرار را در محیط کنترل‌شده اجرا می‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Build</div><div class="glossary-definition" dir="rtl">فرایند تبدیل کد و وابستگی‌ها به Artifact قابل اجرا یا قابل استقرار.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Artifact</div><div class="glossary-definition" dir="rtl">خروجی قابل نسخه‌بندی فرایند Build، مانند Package، فایل اجرایی، Container Image یا Manifest.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Artifact Registry</div><div class="glossary-definition" dir="rtl">مخزن نگهداری و توزیع Artifactها و Packageهای نسخه‌بندی‌شده.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Container</div><div class="glossary-definition" dir="rtl">بسته اجرایی ایزوله که برنامه و وابستگی‌های لازم را در قالبی قابل حمل اجرا می‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Container Image</div><div class="glossary-definition" dir="rtl">الگوی غیرقابل‌تغییر یا نسخه‌بندی‌شده‌ای که برای ایجاد Container استفاده می‌شود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Kubernetes (K8s)</div><div class="glossary-definition" dir="rtl">سامانه ارکستراسیون Container برای استقرار، مقیاس‌دهی و مدیریت بارکاری‌های کانتینری.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Namespace</div><div class="glossary-definition" dir="rtl">محدوده منطقی جداسازی منابع و نام‌ها در Kubernetes؛ به‌تنهایی مرز امنیتی کامل محسوب نمی‌شود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Ingress</div><div class="glossary-definition" dir="rtl">قابلیت ورود ترافیک به سرویس‌های داخل Kubernetes بر اساس قواعد مسیریابی و کنترل ورودی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">SAST — Static Application Security Testing</div><div class="glossary-definition" dir="rtl">آزمون ایستای امنیت برنامه؛ تحلیل کد یا ساختار برنامه بدون اجرای آن برای یافتن الگوهای آسیب‌پذیر.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">DAST — Dynamic Application Security Testing</div><div class="glossary-definition" dir="rtl">آزمون پویای امنیت برنامه؛ بررسی برنامه در حال اجرا از طریق ارسال ورودی و مشاهده رفتار آن.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">SCA — Software Composition Analysis</div><div class="glossary-definition" dir="rtl">تحلیل ترکیب نرم‌افزار؛ شناسایی کتابخانه‌ها و وابستگی‌ها و بررسی آسیب‌پذیری و مجوز آن‌ها.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">IaC — Infrastructure as Code</div><div class="glossary-definition" dir="rtl">زیرساخت به‌عنوان کد؛ تعریف و مدیریت منابع زیرساختی با فایل‌های قابل نسخه‌بندی و اجرای خودکار.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Secrets Scanning</div><div class="glossary-definition" dir="rtl">اسکن کد و مخازن برای یافتن رمز، Token، کلید خصوصی و سایر رازهای افشاشده.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">SBOM — Software Bill of Materials</div><div class="glossary-definition" dir="rtl">فهرست اجزای نرم‌افزار؛ بیان ساخت‌یافته کتابخانه‌ها، نسخه‌ها و اجزای سازنده یک محصول نرم‌افزاری.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">VEX — Vulnerability Exploitability eXchange</div><div class="glossary-definition" dir="rtl">اطلاعات ساخت‌یافته درباره قابل بهره‌برداری بودن یا نبودن آسیب‌پذیری مشخص در یک محصول.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">CVE — Common Vulnerabilities and Exposures</div><div class="glossary-definition" dir="rtl">شناسه استاندارد و عمومی برای ارجاع به آسیب‌پذیری‌های شناخته‌شده.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">CVSS — Common Vulnerability Scoring System</div><div class="glossary-definition" dir="rtl">چارچوب امتیازدهی شدت آسیب‌پذیری؛ امتیاز آن به‌تنهایی ریسک واقعی سازمان را تعیین نمی‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Dependency</div><div class="glossary-definition" dir="rtl">وابستگی نرم‌افزاری؛ کتابخانه، Package یا سرویس دیگری که برنامه برای Build یا اجرا به آن نیاز دارد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Test Data</div><div class="glossary-definition" dir="rtl">داده آزمایشی برای آزمون برنامه؛ باید از نظر حساسیت، صحت و شباهت به داده عملیاتی کنترل شود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Synthetic Data</div><div class="glossary-definition" dir="rtl">داده مصنوعی؛ داده تولیدشده برای آزمون یا تحلیل که از رکوردهای واقعی کپی مستقیم نشده است.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Data Masking</div><div class="glossary-definition" dir="rtl">پوشاندن یا جایگزینی مقادیر حساس در داده، به‌گونه‌ای که کاربرد آزمایشی حفظ و افشای اطلاعات کاهش یابد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Anonymization</div><div class="glossary-definition" dir="rtl">ناشناس‌سازی؛ پردازش داده با هدف جلوگیری از شناسایی مجدد فرد، با توجه به خطر پیوند با داده‌های دیگر.</div></div>
+</div></div>
+<div class="glossary-group"><h4>SOC، پایش و پاسخ‌گویی امنیتی</h4><div class="glossary">
+<div class="glossary-item"><div class="glossary-term" dir="ltr">SOC — Security Operations Center</div><div class="glossary-definition" dir="rtl">مرکز عملیات امنیت؛ تیم و فرایند سازمانی برای پایش، تحلیل، تشخیص و هماهنگی پاسخ به رخدادهای امنیتی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">SIEM — Security Information and Event Management</div><div class="glossary-definition" dir="rtl">مدیریت اطلاعات و رویدادهای امنیتی؛ گردآوری، نرمال‌سازی، جست‌وجو و هم‌بسته‌سازی داده‌های امنیتی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">SOAR — Security Orchestration, Automation and Response</div><div class="glossary-definition" dir="rtl">هماهنگ‌سازی، خودکارسازی و پاسخ امنیتی؛ اجرای گردش‌کارهای تکرارشونده بر اساس هشدار و تأییدهای تعریف‌شده.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">EDR — Endpoint Detection and Response</div><div class="glossary-definition" dir="rtl">تشخیص و پاسخ در Endpoint؛ پایش فعالیت میزبان و ابزارهای بررسی و مهار رخداد در دستگاه‌ها.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">XDR — Extended Detection and Response</div><div class="glossary-definition" dir="rtl">تشخیص و پاسخ توسعه‌یافته؛ هم‌بسته‌سازی داده‌های امنیتی از چند دامنه مانند Endpoint، شبکه و هویت.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">NDR — Network Detection and Response</div><div class="glossary-definition" dir="rtl">تشخیص و پاسخ شبکه؛ تحلیل ترافیک و رفتار شبکه برای کشف فعالیت مشکوک.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">UEBA — User and Entity Behavior Analytics</div><div class="glossary-definition" dir="rtl">تحلیل رفتار کاربر و موجودیت؛ شناسایی انحراف از الگوی معمول فعالیت کاربران، میزبان‌ها یا سرویس‌ها.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">IOC — Indicator of Compromise</div><div class="glossary-definition" dir="rtl">نشانه نفوذ؛ داده‌ای مانند Hash، دامنه یا IP که می‌تواند با فعالیت مخرب مرتبط باشد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">IOA — Indicator of Attack</div><div class="glossary-definition" dir="rtl">نشانه حمله؛ رفتار یا توالی عملیاتی که ممکن است نشان‌دهنده تلاش برای حمله باشد، حتی پیش از شناسایی اثر نهایی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">TTP — Tactics, Techniques and Procedures</div><div class="glossary-definition" dir="rtl">راهبردها، فنون و رویه‌ها؛ توصیف اهداف و روش‌های عملیاتی مهاجم.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">MITRE ATT&amp;CK</div><div class="glossary-definition" dir="rtl">دانش‌نامه ساخت‌یافته تاکتیک‌ها و تکنیک‌های مهاجمان که برای تحلیل، نگاشت Detection و ارزیابی پوشش دفاعی استفاده می‌شود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Threat Hunting</div><div class="glossary-definition" dir="rtl">شکار تهدید؛ جست‌وجوی فعال و فرضیه‌محور در داده‌ها برای یافتن فعالیت مخربی که هشدار خودکار کشف نکرده است.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Incident Response (IR)</div><div class="glossary-definition" dir="rtl">پاسخ به رخداد؛ فرایند آماده‌سازی، تحلیل، مهار، ریشه‌کنی، بازیابی و درس‌آموخته از رخداد امنیتی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Security Event</div><div class="glossary-definition" dir="rtl">رویداد امنیتی؛ مشاهده یا ثبت یک اتفاق مرتبط با هویت، سامانه، شبکه یا کنترل امنیتی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Alert</div><div class="glossary-definition" dir="rtl">هشدار؛ اطلاع تولیدشده بر اساس یک قاعده یا الگوی مشکوک که نیازمند بررسی است و لزوماً به معنای رخداد قطعی نیست.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Event Correlation</div><div class="glossary-definition" dir="rtl">هم‌بسته‌سازی رویداد؛ ارتباط‌دادن رویدادهای مستقل بر اساس زمان، هویت، منبع یا الگوی رفتاری.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Detection Rule</div><div class="glossary-definition" dir="rtl">قاعده تشخیص؛ منطق قابل اجرا برای شناسایی یک رفتار، رخداد یا الگوی مشکوک.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Sigma</div><div class="glossary-definition" dir="rtl">قالب عمومی و قابل انتقال برای توصیف قواعد تشخیص مبتنی بر Log؛ اجرای آن به مبدل و سامانه مقصد وابسته است.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">False Positive (FP)</div><div class="glossary-definition" dir="rtl">مثبت کاذب؛ هشدار یا تشخیصی که فعالیت سالم را به‌اشتباه مشکوک یا مخرب ارزیابی می‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">False Negative (FN)</div><div class="glossary-definition" dir="rtl">منفی کاذب؛ رخداد یا رفتار مخربی که سامانه آن را شناسایی نمی‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Severity</div><div class="glossary-definition" dir="rtl">شدت؛ سطح اثر یا اهمیت بالقوه یک هشدار یا رخداد طبق معیارهای تعریف‌شده.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Confidence Score</div><div class="glossary-definition" dir="rtl">امتیاز اطمینان؛ میزان اطمینان سامانه به یک مشاهده یا تحلیل؛ با شدت رخداد یکسان نیست.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Log Normalization</div><div class="glossary-definition" dir="rtl">نرمال‌سازی لاگ؛ تبدیل داده‌های ناهمگون منابع مختلف به ساختار و فیلدهای قابل مقایسه.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Telemetry</div><div class="glossary-definition" dir="rtl">داده عملیاتی و پایشی؛ رویدادها، شاخص‌ها، Traceها و اطلاعاتی که برای مشاهده وضعیت سامانه جمع‌آوری می‌شوند.</div></div>
+</div></div>
+<div class="glossary-group"><h4>شواهد، داده، یکپارچه‌سازی و بهره‌برداری</h4><div class="glossary">
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Audit Log</div><div class="glossary-definition" dir="rtl">لاگ ممیزی؛ ثبت زمان‌دار فعالیت‌ها، تصمیم‌ها و تغییرات مهم برای پاسخ‌گویی و بررسی بعدی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Audit Trail</div><div class="glossary-definition" dir="rtl">ردپای ممیزی؛ زنجیره قابل پیگیری از اینکه چه کسی، چه عملی را، در چه زمانی و با چه نتیجه‌ای انجام داده است.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">OCR — Optical Character Recognition</div><div class="glossary-definition" dir="rtl">تشخیص نوری نویسه؛ استخراج متن از تصویر یا فریم ویدئو. خروجی OCR مشاهده متن است و به‌تنهایی اجرای آن را ثابت نمی‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Timestamp</div><div class="glossary-definition" dir="rtl">مهر زمانی؛ زمان ثبت‌شده برای رویداد یا فریم، همراه با منطقه زمانی و وضعیت همگامی ساعت.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Bounding Box</div><div class="glossary-definition" dir="rtl">کادر محدودکننده؛ مختصات ناحیه‌ای از تصویر که متن یا شیء شناسایی‌شده در آن قرار دارد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Cryptographic Hash</div><div class="glossary-definition" dir="rtl">درهم‌ساز رمزنگاری‌شده؛ مقدار محاسبه‌شده از داده برای بررسی تغییرات فایل؛ Hash به‌تنهایی اصالت اولیه محتوا را اثبات نمی‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Chain of Custody</div><div class="glossary-definition" dir="rtl">زنجیره نگهداری مدرک؛ ثبت اینکه مدرک چه زمانی، توسط چه کسی، چگونه دریافت، مشاهده، منتقل یا نگهداری شده است.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Evidence Case</div><div class="glossary-definition" dir="rtl">پرونده شواهد؛ مجموعه‌ای سازمان‌یافته از نشست، تیکت، لاگ، تصویر، متن و رویدادهای مرتبط با یک بررسی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Retention</div><div class="glossary-definition" dir="rtl">مدت نگهداری؛ بازه‌ای که داده، لاگ یا مدرک طبق سیاست سازمان حفظ می‌شود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Legal Hold</div><div class="glossary-definition" dir="rtl">توقف حذف؛ نگه‌داشتن داده یا مدرک مرتبط با پرونده یا الزام حقوقی، حتی اگر زمان نگهداری عادی پایان یافته باشد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">JSON — JavaScript Object Notation</div><div class="glossary-definition" dir="rtl">قالب متنی ساخت‌یافته برای تبادل داده میان سامانه‌ها و APIها.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">REST API — Representational State Transfer API</div><div class="glossary-definition" dir="rtl">سبک رایج طراحی API مبتنی بر منابع و عملیات HTTP برای تبادل داده میان سرویس‌ها.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Webhook</div><div class="glossary-definition" dir="rtl">اعلان ماشینی؛ درخواست ارسالی یک سامانه به نشانی سامانه دیگر هنگام وقوع رویداد مشخص.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Queue</div><div class="glossary-definition" dir="rtl">صف پیام؛ سازوکاری برای نگهداری موقت پیام‌ها تا پردازش یا تحویل آن‌ها به مقصد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Retry</div><div class="glossary-definition" dir="rtl">تلاش مجدد؛ تکرار کنترل‌شده عملیات ناموفق با سیاست فاصله زمانی و تعداد تلاش مشخص.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Deduplication</div><div class="glossary-definition" dir="rtl">حذف تکرار؛ شناسایی و کنترل پیام‌ها یا رویدادهای تکراری تا یک رخداد چند بار پردازش نشود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">ECS — Elastic Common Schema</div><div class="glossary-definition" dir="rtl">طرح‌واره مشترک Elastic برای نام‌گذاری و ساختاردهی فیلدهای رویداد و لاگ.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">OCSF — Open Cybersecurity Schema Framework</div><div class="glossary-definition" dir="rtl">چارچوب باز طرح‌واره امنیت سایبری برای استانداردسازی رخدادهای امنیتی میان ابزارها.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">HEC — HTTP Event Collector</div><div class="glossary-definition" dir="rtl">قابلیت Splunk برای دریافت رویدادها از طریق HTTP/HTTPS و API.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Logstash</div><div class="glossary-definition" dir="rtl">ابزار دریافت، پردازش، تبدیل و ارسال داده‌های لاگ و رویداد به مقصدهای مختلف.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">OpenSearch</div><div class="glossary-definition" dir="rtl">پلتفرم متن‌باز جست‌وجو و تحلیل داده که برای جست‌وجوی لاگ، داشبورد و تحلیل رویداد قابل استفاده است.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">RTO — Recovery Time Objective</div><div class="glossary-definition" dir="rtl">هدف زمان بازیابی؛ حداکثر زمان قابل قبول برای بازگرداندن سرویس پس از اختلال.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">RPO — Recovery Point Objective</div><div class="glossary-definition" dir="rtl">هدف نقطه بازیابی؛ حداکثر میزان قابل قبول ازدست‌رفتن داده بر حسب زمان.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">HA — High Availability</div><div class="glossary-definition" dir="rtl">دسترس‌پذیری بالا؛ طراحی برای کاهش قطعی سرویس با افزونگی و مدیریت خرابی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">DR — Disaster Recovery</div><div class="glossary-definition" dir="rtl">بازیابی پس از بحران؛ برنامه و زیرساخت بازگرداندن سرویس و داده پس از خرابی گسترده.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Backup</div><div class="glossary-definition" dir="rtl">پشتیبان‌گیری؛ تهیه نسخه قابل بازیابی از داده، تنظیمات یا سامانه.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Restore</div><div class="glossary-definition" dir="rtl">بازیابی؛ بازگرداندن داده یا سرویس از نسخه پشتیبان و بررسی صحت آن.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Failover</div><div class="glossary-definition" dir="rtl">تغییر خودکار یا کنترل‌شده سرویس به گره یا مسیر جایگزین هنگام خرابی جزء اصلی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Rollback</div><div class="glossary-definition" dir="rtl">بازگشت به نسخه یا پیکربندی قبلی در صورت شکست ارتقا یا تغییر.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Runbook</div><div class="glossary-definition" dir="rtl">دستورالعمل اجرایی مرحله‌به‌مرحله برای عملیات تکرارشونده، عیب‌یابی یا پاسخ به رخداد.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Air-gapped</div><div class="glossary-definition" dir="rtl">محیط جدا از شبکه‌های بیرونی؛ انتقال به‌روزرسانی و داده به آن باید از مسیر کنترل‌شده انجام شود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">On-premises</div><div class="glossary-definition" dir="rtl">استقرار در محل یا زیرساخت تحت مدیریت سازمان، به‌جای استفاده از سرویس میزبانی‌شده بیرونی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">SLA — Service Level Agreement</div><div class="glossary-definition" dir="rtl">توافق‌نامه سطح خدمت؛ تعهد قراردادی درباره دسترس‌پذیری، زمان پاسخ، رفع اشکال و دامنه پشتیبانی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">SLO — Service Level Objective</div><div class="glossary-definition" dir="rtl">هدف سطح خدمت؛ هدف داخلی یا توافق‌شده برای سنجش کیفیت یک سرویس.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">SLI — Service Level Indicator</div><div class="glossary-definition" dir="rtl">شاخص سطح خدمت؛ معیار قابل اندازه‌گیری مانند دسترس‌پذیری، تأخیر یا نرخ خطا.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">TCO — Total Cost of Ownership</div><div class="glossary-definition" dir="rtl">هزینه کل مالکیت؛ مجموع هزینه خرید، لایسنس، استقرار، زیرساخت، نیروی انسانی، نگهداری و ارتقا.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">PoC — Proof of Concept</div><div class="glossary-definition" dir="rtl">اثبات مفهوم؛ آزمایش محدود برای سنجش امکان‌پذیری فنی یا تجاری یک راهکار.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">MVP — Minimum Viable Product</div><div class="glossary-definition" dir="rtl">حداقل محصول پذیرفتنی؛ کوچک‌ترین نسخه‌ای که مسئله واقعی مشتری را به‌صورت کامل و قابل ارزیابی حل می‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Pilot</div><div class="glossary-definition" dir="rtl">پایلوت؛ اجرای محدود محصول در محیط و با کاربران منتخب برای سنجش عملکرد و پذیرش پیش از Rollout گسترده.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Acceptance Criteria</div><div class="glossary-definition" dir="rtl">معیارهای پذیرش؛ شرایط روشن و قابل آزمونی که نشان می‌دهد نیازمندی محصول برآورده شده است.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Version Baseline</div><div class="glossary-definition" dir="rtl">خط مبنای نسخه؛ ثبت نسخه دقیق نرم‌افزارها، تنظیمات و قابلیت‌هایی که آزمون و تحویل بر اساس آن انجام شده است.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Compatibility Matrix</div><div class="glossary-definition" dir="rtl">ماتریس سازگاری؛ جدول سیستم‌عامل، پروتکل، برنامه، نسخه و محدودیت‌های آزموده‌شده.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Vendor Lock-in</div><div class="glossary-definition" dir="rtl">وابستگی به فروشنده؛ دشواری تغییر تأمین‌کننده یا انتقال داده و فرایندها به راهکار دیگر.</div></div>
+</div></div>
+<div class="glossary-group"><h4>ابزارها و فناوری‌های مورد اشاره در سند</h4><div class="glossary">
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Pangolin</div><div class="glossary-definition" dir="rtl">پلتفرم دسترسی امن و شبکه‌ای مبتنی بر مدل Site و Resource؛ می‌تواند بخشی از هسته دسترسی محصول باشد، اما به‌تنهایی معادل PAM کامل نیست.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Newt</div><div class="glossary-definition" dir="rtl">اتصال‌دهنده سمت شبکه مقصد در معماری Pangolin که ارتباط منابع خصوصی را برقرار می‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Traefik</div><div class="glossary-definition" dir="rtl">Reverse Proxy و Ingress Controller که برای مسیریابی و مدیریت ترافیک ورودی استفاده می‌شود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Gerbil</div><div class="glossary-definition" dir="rtl">جزء شبکه‌ای Pangolin برای مدیریت مسیرهای تونل و ارتباطات WireGuard.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Badger</div><div class="glossary-definition" dir="rtl">جزء احراز هویت/کنترل دسترسی منابع عمومی در معماری Pangolin.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Kasm Workspaces</div><div class="glossary-definition" dir="rtl">پلتفرم ارائه مرورگر، دسکتاپ و برنامه‌های ایزوله در Workspaceهای کنترل‌شده.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">OpenBao</div><div class="glossary-definition" dir="rtl">سامانه متن‌باز مدیریت Secret و قابلیت‌های Vault؛ دامنه پشتیبانی هر نوع Credential و Rotation باید جداگانه آزموده شود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Apache Guacamole</div><div class="glossary-definition" dir="rtl">درگاه دسترسی از راه دور مبتنی بر مرورگر برای پروتکل‌هایی مانند RDP، VNC و SSH؛ ضبط نشست به پیکربندی و پروتکل وابسته است.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Keycloak</div><div class="glossary-definition" dir="rtl">سامانه مدیریت هویت و دسترسی متن‌باز با قابلیت‌هایی مانند OIDC، OAuth 2.0، SAML و SSO.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Wazuh</div><div class="glossary-definition" dir="rtl">پلتفرم امنیتی برای جمع‌آوری و تحلیل رویداد میزبان، تشخیص تهدید، بررسی آسیب‌پذیری و پایش پیکربندی.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Trivy</div><div class="glossary-definition" dir="rtl">ابزار اسکن امنیتی برای Container Image، فایل‌سیستم، مخازن کد، تنظیمات و وابستگی‌ها.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Greenmask</div><div class="glossary-definition" dir="rtl">ابزار ناشناس‌سازی و Masking داده پایگاه داده؛ پشتیبانی و محدودیت هر موتور پایگاه داده باید بررسی شود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">PaddleOCR</div><div class="glossary-definition" dir="rtl">مجموعه ابزار OCR مبتنی بر یادگیری عمیق با مدل‌ها و Pipelineهای قابل ارزیابی برای زبان‌ها و سناریوهای مختلف.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Tesseract</div><div class="glossary-definition" dir="rtl">موتور OCR متن‌باز برای استخراج متن از تصویر؛ دقت آن به زبان، مدل و کیفیت تصویر وابسته است.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Elastic Security</div><div class="glossary-definition" dir="rtl">مجموعه قابلیت‌های امنیتی و تحلیل در اکوسیستم Elastic برای پایش، Detection و بررسی رویدادها.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Splunk</div><div class="glossary-definition" dir="rtl">پلتفرم جمع‌آوری، جست‌وجو و تحلیل داده‌های ماشین؛ قابلیت‌های امنیتی و مدل لایسنس به محصول و طرح انتخابی وابسته است.</div></div>
+</div></div>
+<div class="glossary-group"><h4>مجوز نرم‌افزار و عرضه تجاری</h4><div class="glossary">
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Open Source</div><div class="glossary-definition" dir="rtl">نرم‌افزار متن‌باز؛ مجوز آن امکان‌هایی مانند مشاهده، تغییر و بازتوزیع را طبق شروط مشخص فراهم می‌کند. متن‌باز بودن به معنی بی‌قیدوشرط بودن استفاده تجاری نیست.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">AGPLv3 — GNU Affero General Public License v3</div><div class="glossary-definition" dir="rtl">مجوز کپی‌لفت قوی که در برخی شرایط استفاده شبکه‌ای نیز تعهدات ارائه کد منبع نسخه تغییر‌یافته را فعال می‌کند؛ بررسی حقوقی موردی لازم است.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">MPL-2.0 — Mozilla Public License 2.0</div><div class="glossary-definition" dir="rtl">مجوز کپی‌لفت در سطح فایل؛ تعهدات آن با مجوزهای کپی‌لفت قوی‌تر تفاوت دارد و باید همراه با شیوه توزیع بررسی شود.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Apache-2.0</div><div class="glossary-definition" dir="rtl">مجوز permissive متن‌باز با شروط مربوط به اعلان مجوز، کپی‌رایت و پتنت؛ توزیع محصول همچنان نیازمند رعایت متن مجوز است.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Commercial License</div><div class="glossary-definition" dir="rtl">مجوز تجاری اختصاصی که شرایط استفاده، تعداد کاربر، قابلیت‌ها، پشتیبانی و حق توزیع یا ارائه خدمت را تعیین می‌کند.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">License BOM</div><div class="glossary-definition" dir="rtl">فهرست مجوزهای اجزای نرم‌افزار؛ برای شناسایی شروط مجوز و تعهدات بازتوزیع و عرضه محصول.</div></div>
+<div class="glossary-item"><div class="glossary-term" dir="ltr">Trademark</div><div class="glossary-definition" dir="rtl">علامت تجاری؛ نام و نشان محصول ممکن است مستقل از مجوز کد، محدودیت استفاده و بازاریابی داشته باشد.</div></div>
+</div></div>
+<a class="page-top" href="#top">↑ بازگشت به ابتدای سند</a>
+</section>
+<div class="foot">پایان سند · نسخه ۰٫۲</div>
+</article><section class="related"><h2>اسناد مرتبط</h2><div class="related-links"><a href="../02-mvp/00-overview.html">نمای کلی MVP</a><a href="../04-decisions/02-open-decisions.html">تصمیمات باز</a><a href="../01-strategy/01-product-strategy.html">استراتژی محصول</a><a href="../06-market/05-market-validation.html">اعتبارسنجی بازار</a></div></section><nav aria-label="پیمایش ترتیبی" class="pager"><a href="../01-strategy/01-product-strategy.html" title="استراتژی محصول"><small>سند بعدی ←</small><strong>استراتژی محصول</strong></a><a href="../index.html" title="راهنمای مطالعه و فهرست کل"><small>→ سند قبلی</small><strong>راهنمای مطالعه و فهرست کل</strong></a></nav><div class="footer"><a href="#top">بازگشت به بالای صفحه ↑</a> · مجموعه مستندات پروژه · v0.4</div></main></div></div><script>(()=>{const body=document.body, q=document.getElementById('file-filter'),items=[...document.querySelectorAll('.nav-item')],groups=[...document.querySelectorAll('.global-nav details')];q.addEventListener('input',()=>{let v=q.value.trim().toLowerCase();items.forEach(a=>a.hidden=!!v&&!a.textContent.toLowerCase().includes(v));groups.forEach(g=>{g.hidden=!!v&&![...g.querySelectorAll('.nav-item')].some(a=>!a.hidden);if(v&&!g.hidden)g.open=true})});const current=document.querySelector('.nav-item.current');if(current){const nav=document.querySelector('.global-nav');nav.scrollTop=Math.max(0,current.offsetTop-nav.clientHeight*.45)}document.getElementById('toggle-nav').onclick=()=>{const open=body.classList.toggle('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded',String(open))};document.getElementById('large').onclick=()=>{const on=body.classList.toggle('large');document.getElementById('large').setAttribute('aria-pressed',String(on))};document.getElementById('print').onclick=()=>window.print();document.addEventListener('keydown',e=>{if(e.key==='Escape'){body.classList.remove('nav-open');document.getElementById('toggle-nav').setAttribute('aria-expanded','false')}});})();</script></body></html>
